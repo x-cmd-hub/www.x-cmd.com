@@ -1,0 +1,1 @@
+var e=`/ja/deb/assets/MiraclePlus.CRYx7NWd.webp`;export{e as t};

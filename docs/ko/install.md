@@ -1,0 +1,2632 @@
+---
+url: /ko/install.md
+---
+# `x install`
+
+Installing software across different systems is tedious. Homebrew on macOS, apt on Ubuntu, yum on CentOS—each has different commands, and some tools only provide a `curl | sh` script.
+
+`x install` hides all these complexities behind simple, consistent aliases:
+
+```bash
+x install <package>
+```
+
+## Supported packages
+
+### AI & LLM
+
+- [9router](/ko/9router): 40개 이상의 제공업체와 100개 이상의 모델을 집계하고 자동 폴백과 RTK 토큰 압축(20~40% 절감)을 제공하는 로컬 AI 라우터로, Claude Code / Codex / Cursor 등 코딩 도구를 하나로 통합합니다.
+- [AionUi](/ko/aionui): OpenClaw, Hermes Agent, Claude Code, Codex, OpenCode, Gemini CLI 등 20개 이상의 CLI를 위한 무료 로컬 오픈 소스 24/7 협업 앱 | 어시스턴트 사용자 지정 | 마음에 들면 별을 눌러주세요!
+- [Anthropic-Cybersecurity-Skills](/ko/anthropic-cybersecurity-skills): 커뮤니티가 만든 AI 에이전트 사이버보안 스킬 라이브러리 · 817개의 구조화된 스킬을 6개 프레임워크(MITRE ATT&CK, NIST CSF 2.0, ATLAS, D3FEND, AI RMF, F3)에 매핑 · agentskills.io 표준 · Claude Code, Codex, Cursor 외 26개 이상 플랫폼에서 동작
+- [AstrBot](/ko/astrbot): 다양한 IM 플랫폼, LLM, 플러그인, AI 기능을 통합하는 AI 에이전트 어시스턴트 및 개발 프레임워크로, OpenClaw의 대안이 될 수 있습니다. ✨
+- [BentoML](/ko/bentoml): AI 앱과 모델을 제공하는 가장 쉬운 방법 - 모델 추론 API, 작업 큐, LLM 앱, 멀티모델 파이프라인 등을 구축하세요!
+- [CLIProxyAPI](/ko/cliproxyapi): Gemini CLI, Antigravity, ChatGPT Codex, Claude Code, Grok Build를 OpenAI/Gemini/Claude/Codex 호환 API 서비스로 감싸서 무료 Gemini 3.1 Pro, GPT 5.5, Grok 4.3, Claud...를 이용할 수 있습니다.
+- [Chat2DB](/ko/chat2db): AI 기반 데이터베이스 도구이자 SQL 클라이언트로, 가장 인기 있는 GUI 클라이언트입니다. MySQL, Oracle, PostgreSQL, DB2, SQL Server, DB2, SQLite, H2, ClickHouse 등을 지원합니다.
+- [CliRelay](/ko/clirelay): Gemini CLI, Antigravity, ChatGPT Codex, Claude Code, Qwen Code, iFlow를 OpenAI/Gemini/Claude/Codex 호환 API 서비스로 감싸서 무료 Gemini 2.5 Pro, GPT 5, Claude, Qwe...를 이용할 수 있습니다.
+- [ClickUi](/ko/clickui): AI를 사용하는 가장 좋은 방법은 자신의 컴퓨터에서입니다. 로컬 또는 유료 API 모델을 사용하고, ctrl+k로 채팅 UI를 표시/숨기세요. AI의 미래를 경험하고 함께 만들어가세요!
+- [CodeGPT](/ko/codegpt): Go로 작성된 CLI로, ChatGPT AI(gpt-4.1, gpt-4o 모델)를 이용해 git 커밋 메시지를 작성하거나 코드 리뷰 요약을 생성하고, git prepare-commit-msg 훅을 자동으로 설치합니다.
+- [ComfyUI](/ko/comfyui): 그래프/노드 인터페이스를 갖춘 가장 강력하고 모듈식인 확산 모델 GUI, API 및 백엔드입니다.
+- [ECC](/ko/ecc): AI 에이전트 하네스의 성능 최적화 시스템. Claude Code, Codex, Opencode, Cursor 등을 위한 스킬, 직감, 메모리, 보안, 리서치 우선 개발을 제공합니다.
+- [Flowise](/ko/flowise): AI 에이전트를 시각적으로 구축
+- [Fooocus](/ko/fooocus): 프롬프트와 생성에 집중
+- [GhidraMCP](/ko/ghidramcp): Ghidra용 MCP 서버
+- [IRIS-Mini](/ko/iris-mini): IRIS Mini ⚡ — 에이전트형 CLI의 심장. 코드 스캐폴드를 만들고 🏗️, 로컬 파일 시스템을 다루며 📂, 개발 워크플로를 터미널에서 바로 자동화합니다 🚀. 순수 실행, 마찰 없음, 로컬...
+- [KiroGate](/ko/kirogate): OpenAI 및 Anthropic 호환 Kiro IDE API 프록시 게이트웨이, Claude Code CLI 지원
+- [KoboldAI-Client](/ko/koboldai-client): GGUF 지원은 KoboldCPP를 참고하세요: https://github.com/LostRuins/koboldcpp
+- [LLM2CLIP](/ko/llm2clip): LLM2CLIP는 이미 최고 성능인 CLIP 모델을 크게 개선합니다.
+- [Langchain-Chatchat](/ko/langchain-chatchat): Langchain-Chatchat(이전 langchain-ChatGLM)는 Langchain와 ChatGLM, Qwen, Llama 등의 언어 모델을 이용한 로컬 지식 기반 RAG 및 Agent 애플리케이션입니다
+- [LightRAG](/ko/lightrag): [EMNLP2025] "LightRAG: Simple and Fast Retrieval-Augmented Generation"
+- [LlamaFactory](/ko/llamafactory): 100개 이상의 LLM과 VLM을 위한 통합적이고 효율적인 파인튜닝 (ACL 2024)
+- [MetaGPT](/ko/metagpt): 🌟 멀티 에이전트 프레임워크: 최초의 AI 소프트웨어 회사, 자연어 프로그래밍을 향해
+- [MoneyPrinterTurbo](/ko/moneyprinterturbo): AI LLM을 사용해 한 번의 클릭으로 짧은 동영상을 만드세요.
+- [NextChat](/ko/nextchat): ✨ 가볍고 빠른 AI 어시스턴트. 지원: Web | iOS | MacOS | Android | Linux | Windows
+- [OfficeCLI](/ko/officecli): OfficeCLI는 AI 에이전트를 위해 설계된 최초이자 최고의 Office 제품군으로, Word, Excel, PowerPoint 파일을 읽고, 편집하고, 자동화합니다. 무료, 오픈소스, 단일 바이너리, Office 설치 불필요
+- [Open-ClaudeCode](/ko/open-claudecode): ClaudeCode 관련 저장소
+- [OpenAI-CLIP](/ko/openai-clip): PyTorch로 구현한 간단한 OpenAI CLIP 모델.
+- [OpenHands](/ko/openhands): 🙌 OpenHands: AI 기반 개발
+- [PDFMathTranslate](/ko/pdfmathtranslate): [EMNLP 2025 데모] 서식을 보존한 PDF 과학 논문 번역 - AI를 기반으로 서식을 그대로 유지하며 PDF 문서 전체를 번역하고, Google/DeepL/Ollama/OpenAI를 지원하며 CLI/GUI/MCP/Docker/Zotero를 제공
+- [Windows-MCP](/ko/windows-mcp): Windows에서 컴퓨터 사용을 위한 MCP 서버
+- [abtop](/ko/abtop): abtop은 top과 유사한 CLI 도구로, 여러 AI 코딩 에이전트를 실시간으로 모니터링하며 토큰 사용량, 컨텍스트 윈도우, 속도 제한을 보여줍니다.
+- [adk-go](/ko/adk-go): Agent Development Kit(ADK)는 AI 에이전트를 개발하고 배포하기 위한 유연하고 모듈식 프레임워크입니다.
+- [agent-reach](/ko/agent-reach): 여러 인터넷 플랫폼의 콘텐츠를 읽고 검색할 수 있는 접근 권한을 AI 에이전트에 부여합니다
+- [agents-cli](/ko/agents-cli): 어떤 코딩 어시스턴트든 Google Cloud에서 AI 에이전트를 만들고 평가하고 배포하는 전문가로 바꾸는 CLI와 스킬 모음입니다.
+- [agentsview](/ko/agentsview): 모든 AI 코딩 에이전트의 세션과 비용을 로컬에서 탐색, 검색, 추적하세요.
+- [ai-renamer](/ko/ai-renamer): Ollama와 LM Studio 모델(Llava, Gemma, Llama 등)을 사용해 내용에 따라 파일을 지능적으로 이름을 바꾸는 Node.js 기반 CLI입니다.
+- [ai-shell](/ko/ai-shell): 자연어를 셸 명령으로 변환하는 CLI입니다.
+- [ai.cli](/ko/ai.cli): 🤖 다중 제공자 지원, 도구 호출, 스트리밍 출력, 비전 입력을 갖춘 AI 기반 CLI 챗봇. C++20으로 구축되었습니다.
+- [aichat](/ko/aichat): Shell 어시스턴트, Chat-REPL, RAG, AI 도구와 에이전트를 갖춘 올인원 LLM CLI 도구로, OpenAI, Claude, Gemini, Ollama, Groq 등에 접근할 수 있습니다.
+- [aicommit2](/ko/aicommit2): Ollama, ChatGPT, Gemini, Claude, Mistral 등 AI를 사용해 Git 및 Jujutsu용 커밋 메시지를 생성하는 반응형 CLI입니다.
+- [aicommits](/ko/aicommits): AI가 git 커밋 메시지를 대신 작성해 주는 CLI 도구입니다.
+- [aider](/ko/aider): aider는 터미널에서 이루어지는 AI 페어 프로그래밍입니다
+- [ainovel-cli](/ko/ainovel-cli): 멀티 에이전트 기반 완전 자동 AI 소설 생성 도구
+- [aiwitch](/ko/aiwitch): AI CLI(Codex, Claude Code)용 다중 계정 관리자
+- [anthropic-cli](/ko/anthropic-cli): Claude API용 CLI
+- [anything-llm](/ko/anything-llm): 지능을 빌리지 마세요. AnythingLLM으로 직접 소유하세요. 강력한 로컬 우선 에이전트 경험에 필요한 모든 것
+- [apm](/ko/apm): APM (Agent Package Manager)는 AI 코딩 에이전트를 위한 오픈소스 커뮤니티 주도 의존성 관리자입니다. 에이전트 의존성을 apm.yml에 한 번 선언하고 GitHub Copilot, Claude Code, Cursor, OpenCode, Codex, Gemini, Windsurf, Kiro 등에서 완전히 구성된 환경을 재현하세요. 전이적 해석, lockfile, 정책 강제, SBOM 내보내기를 지원합니다.
+- [architecture-diagram-generator](/ko/architecture-diagram-generator): Cocoon-AI의 오픈소스 Claude Skill으로 평문 시스템 설명을 어두운 테마의 전문 아키텍처 다이어그램으로 바꿔 하나의 자체 완결형 HTML 파일로 만듭니다. Copy/PNG/PDF 내보내기와 채팅을 통한 반복 다듬기를 지원합니다.
+- [bark](/ko/bark): 간단한 HTTP API를 통해 iPhone으로 사용자 정의 푸시 알림을 보내는 iOS 알림 앱으로, 알림 그룹화, 사용자 지정 아이콘과 사운드, 시간 민감 알림, 암호화, 자체 호스팅 서버 지원을 제공합니다.
+- [beads](/ko/beads): 코딩 에이전트를 위한 메모리 업그레이드
+- [brabble](/ko/brabble): Star Trek의 "Hey, Computer". 에이전트와 대화하세요. 트리거 명령 후에 훅을 실행합니다. 무서운 일이니까 로컬에서 실행됩니다.
+- [browser-use-py](/ko/browser-use-py): 웹사이트를 AI 에이전트가 접근할 수 있게 하세요. 온라인 작업을 손쉽게 자동화하세요.
+- [byterover-cli](/ko/byterover-cli): ByteRover CLI (brv) - 자율 코딩 에이전트를 위한 휴대용 메모리 계층(이전 Cipher)
+- [camsnap](/ko/camsnap): RTSP/ONVIF 카메라에서 스냅숏과 짧은 클립을 촬영하고 동작 감지를 수행하는 CLI
+- [canvas-cli](/ko/canvas-cli): 순수 Rust로 구현된 드로잉 라이브러리(Canvas와 같은 API)로, 원시 이미지를 생성하지 못하는 AI 모델도 이미지를 만들 수 있습니다
+- [career-ops](/ko/career-ops): Claude Code를 기반으로 한 AI 구인 검색 시스템. 14가지 스킬 모드, Go 대시보드, PDF 생성, 일괄 처리.
+- [catai](/ko/catai): Llama 모델을 위한 채팅 UI 및 로컬 API
+- [caveman](/ko/caveman): 🪨 토큰을 많이 쓸 필요 없이 적은 토큰으로 해결할 수 있습니다 — 동굴 사람처럼 말해 토큰 사용량을 65% 줄이는 Claude Code 스킬
+- [cc-connect](/ko/cc-connect): 로컬 AI 코딩 에이전트(Claude Code, Cursor, Gemini CLI, Codex, Kimi CLI, OpenCode 외 10여 개)를 채팅 플랫폼(Feishu/Lark, DingTalk, Slack, Telegram, Discord, WeChat Work, 개인 WeChat, QQ, LINE, Matrix, 총 13개)과 연결합니다. 채팅으로 로컬 에이전트를 원격 구동해 코드 리뷰, 디버깅, 자동화를 수행하세요 — 대부분의 플랫폼은 공인 IP가 필요 없습니다.
+- [cc-switch-cli](/ko/cc-switch-cli): ⭐️ Claude Code, Codex, Gemini CLI를 위한 크로스 플랫폼 All-in-One CLI 어시스턴트 도구.
+- [cc-switch](/ko/cc-switch): CC-Switch는 여러 AI CLI 코딩 어시스턴트의 API 설정, MCP 서버, Skills를 통합 관리하고 원클릭으로 전환할 수 있는 크로스 플랫폼 데스크톱 앱입니다.
+- [ccmanager](/ko/ccmanager): Claude Code / Gemini CLI / Codex CLI / Cursor Agent / Copilot CLI / Cline CLI / OpenCode / Kimi CLI를 위한 코딩 에이전트 세션 관리자
+- [ccstatusline](/ko/ccstatusline): Claude Code CLI를 위한 고도로 사용자 지정 가능한 상태줄 포매터로, Powerline 지원, 테마, 모델 정보·git 브랜치·토큰 사용량·캐시 적중률 등의 위젯을 제공합니다.
+- [ccxt](/ko/ccxt): JavaScript, TypeScript, Python, PHP, C#, Go, Java에서 100개 이상의 거래소를 지원하는 암호화폐 거래 API.
+- [chatblade](/ko/chatblade): Chatblade는 OpenAI의 ChatGPT와 상호작용하기 위한 다목적 명령줄 인터페이스 (CLI) 도구입니다.
+- [chatbox](/ko/chatbox): 강력한 AI 클라이언트
+- [chatgpt](/ko/chatgpt): ChatGPT를 위한 명령줄 인터페이스
+- [chroma](/ko/chroma): AI를 위한 검색 인프라
+- [clanker](/ko/clanker): 터미널에서 자연어 명령으로 AWS, Kubernetes 등의 클라우드 인프라를 조회, 생성 및 관리합니다.
+- [claude-code-router](/ko/claude-code-router): Claude Code가 여러 모델 백엔드와 함께 작동하도록 하는 라우터로, 유연한 전환, 자동 라우팅, 원활한 멀티 모델 협업을 지원합니다.
+- [claude-code](/ko/claude-code): Claude Code는 터미널에서 동작하는 에이전트형 코딩 도구로, 코드베이스를 이해하고 일상적인 작업 실행, 복잡한 코드 설명, git 워크플로 처리를 통해 더 빠르게 코드를 작성하도록 도와줍니다. 모두 자연어 명령으로 이루어집니다.
+- [claude-conversation-extractor](/ko/claude-conversation-extractor): Claude Code의 내부 저장소에서 깔끔한 대화 로그를 추출합니다.
+- [claude-gym](/ko/claude-gym): 로컬 로그를 감시하면서 장시간 실행되는 작업 중 Claude Code를 사용하는 개발자에게 책상 옆 스트레칭을 상기시킵니다.
+- [claude-hud](/ko/claude-hud): 무엇이 진행되고 있는지 보여주는 Claude Code 플러그인 - 컨텍스트 사용량, 활성 도구, 실행 중인 에이전트, 할 일 진행 상황
+- [claude-mem](/ko/claude-mem): 모든 에이전트를 위한 세션 간 지속 컨텍스트로, 세션 중 에이전트가 수행한 모든 작업을 캡처하고 AI로 압축한 뒤 관련 컨텍스트를 이후 세션에 다시 주입합니다.
+- [claude-scholar](/ko/claude-scholar): 학술 연구와 소프트웨어 개발을 위한 반자동 연구 어시스턴트로, 아이디어 도출부터 코딩, 실험, 집필, 출판까지 Claude Code, Codex CLI, Kimi Code CLI, OpenCode를 지원합니다.
+- [claude-squad](/ko/claude-squad): Claude Code, Codex, OpenCode, Amp 등 여러 AI 터미널 에이전트를 관리합니다.
+- [claude-tap](/ko/claude-tap): Claude Code, Codex CLI, Gemini CLI, Cursor CLI, OpenCode, Kimi/Kimi Code, Pi, Hermes 등 코딩 에이전트의 API 트래픽을 로컬 트레이스 뷰어에서 가로채고 검사합니다.
+- [claude-usage](/ko/claude-usage): 로컬 로그를 스캔해 브라우저나 VS Code에서 대시보드를 제공하여 Claude 토큰 사용량을 시각화하고 비용을 추정합니다.
+- [claude_code_src](/ko/claude_code_src): 2026.3.31 Claude Code가 실수로 소스 코드가 포함된 파일을 npm 저장소에 업로드했습니다(버전 2.1.88). cli.js.map 파일은 57MB이며 Claude Code 소스 코드는 해당 파일의 sourcesContent 필드에 있고, 압축 해제 및 복원하면 약 70만 줄의 코드가 됩니다.
+- [claudecodeui](/ko/claudecodeui): CloudCLI(Claude Code UI aka)를 사용해 모바일과 웹에서 Claude Code, OpenCode, Cursor CLI, Codex를 이용하세요. CloudCLI는 Claude Code 세션과 프로젝트를 관리하게 해 주는 무료 오픈소스 웹UI/GUI입니다.
+- [claudex](/ko/claudex): Anthropic 호환 로컬 프록시를 통해 Claude Code를 ChatGPT Codex에 연결합니다.
+- [claurst](/ko/claurst): 결과물을 완성하는 개발자를 위한 에이전틱 코딩.
+- [cli-anything](/ko/cli-anything): HKU Data Science Lab의 오픈소스 agent-native 툴킷으로, 7단계 자동화 파이프라인을 통해 모든 소프트웨어(GIMP, Blender, LibreOffice, Draw.io 등)에 대한 구조화된 CLI를 생성합니다. 이를 통해 취약한 GUI 자동화나 제한된 API 없이도 AI 에이전트가 실제 전문 소프트웨어를 조작할 수 있습니다.
+- [cli-pulse](/ko/cli-pulse): 50개 이상의 AI CLI 도구(Claude Code, Codex, Gemini, Cursor, Copilot…)의 사용량, 비용, 할당량을 실시간으로 추적하고, 휴대폰에서 Mac의 AI 코딩 세션을 원격으로 제어할 수 있습니다. macOS 메뉴바 · iOS 앱
+- [cli](/ko/cli): Bito CLI(Command Line Interface)는 Bito AI 채팅 기능에 명령줄 인터페이스를 제공합니다. 앞으로 CLI는 복잡한 자동화와 생산성을 지원하기 위해 더 많은 기능과 새로운 명령 옵션을 추가할 예정입니다.
+- [clickclickclick](/ko/clickclickclick): 어떤 LLM(로컬 또는 원격)을 이용한 자율적인 Android 및 컴퓨터 사용
+- [cline](/ko/cline): SDK, IDE 확장 프로그램 또는 CLI 어시스턴트로 제공되는 자율형 코딩 에이전트.
+- [clipsketch-ai](/ko/clipsketch-ai): 영상의 순간을 손으로 그린 이야기로 바꿔보세요
+- [cloudflare-agents](/ko/cloudflare-agents): Cloudflare 네트워크에서 지속적이고 상태를 유지하는 AI 에이전트를 구축하고 배포하며, 상태 관리, 스케줄링, 워크플로, 실시간 통신을 기본으로 지원합니다.
+- [clypra](/ko/clypra): Tauri, React, TypeScript로 만든 오픈 소스 데스크톱 비디오 편집기로, 멀티트랙 타임라인, 프레임 단위 정밀 자르기, 프로급 오디오 파형, FFmpeg 기반 내보내기, 네이티브 크로스 플랫폼 성능을 제공합니다.
+- [code2prompt](/ko/code2prompt): 코드베이스를 소스 트리, Handlebars 템플릿, 토큰 카운팅, Git 통합을 갖춘 하나의 LLM 프롬프트로 변환하는 Rust CLI이며, Python SDK와 MCP Server를 함께 제공합니다.
+- [codegraph](/ko/codegraph): 코드베이스를 로컬 지식 그래프로 인덱싱하여 파일 탐색을 효율적인 그래프 질의로 대체함으로써 AI 코딩 에이전트를 더 빠르고 저렴하게 만듭니다.
+- [codewhale](/ko/codewhale): 오픈 소스, 커뮤니티 주도의 에이전트 하네스
+- [codex](/ko/codex): OpenAI Codex CLI - 터미널에서 실행되는 가벼운 코딩 에이전트
+- [conductor](/ko/conductor): GitHub Copilot SDK와 Anthropic Agents SDK를 사용해 멀티에이전트 워크플로를 정의하고 실행하는 CLI 도구
+- [confucius4-tts](/ko/confucius4-tts): NetEase Youdao의 오픈 소스 LLM 기반 다국어 제로샷 음성 복제 TTS 엔진으로, 참조 텍스트 없이 14개 언어에서 억양 없는 언어 간 전이와 감정 보존을 지원합니다.
+- [context-mode](/ko/context-mode): AI 에이전트를 위한 컨텍스트 샌드박스와 세션 연속성 엔진으로, 큰 도구 출력을 가로채고 11개의 MCP 도구를 제공해 원시 데이터가 컨텍스트 창 밖에 머물게 하며, SQLite + FTS5로 세션 이벤트를 추적해 압축 시에도 상태가 손실되지 않습니다.
+- [continue](/ko/continue): 오픈 소스 코딩 에이전트
+- [copilot](/ko/copilot): GitHub Copilot CLI는 Copilot 코딩 에이전트의 힘을 터미널로 직접 가져옵니다.
+- [crawl4ai](/ko/crawl4ai): 웹사이트를 크롤링하고 스크레이핑해 웹 콘텐츠를 깨끗한 LLM용 Markdown로 변환해 RAG, 에이전트, 데이터 파이프라인에 활용합니다.
+- [cross-platform-llm-client](/ko/cross-platform-llm-client): 표준 클라우드 API와 사용자 정의 및 무검열 언어 모델의 기기 내 오프라인 실행 사이를 매끄럽게 전환하는 통합 크로스 플랫폼 AI 클라이언트.
+- [crush](/ko/crush): Charm 팀이 제공하는 터미널용 AI 코딩 에이전트
+- [ctx](/ko/ctx): 과거 코딩 에이전트 세션을 빠르게 로컬 검색하는 오픈 소스 CLI입니다. Rust와 로컬 SQLite 인덱스로 작성되었으며, ctx는 Claude Code, Codex, Cursor, Pi 등 40개 이상의 에이전트에서 기록을 자동으로 찾아 가져와서 현재와 미래의 에이전트가 원본 기록 검색보다 약 50배 적은 토큰으로 이전 결정, 명령, 실패를 재사용할 수 있게 합니다.
+- [cursor](/ko/cursor): AI 보조 코딩이 깊이 통합된 현대적인 코드 편집기
+- [deadend-cli](/ko/deadend-cli): 에이전트형 펜테스트 도구. 완전 자체 호스팅 지원. LiteLLM에서 사용할 수 있는 모든 모델(Ollama, anthropic, openai...)을 지원합니다
+- [deepseek-harness](/ko/deepseek-harness): DeepSeek의 오픈소스 에이전트 하네스(dsh)로, Cordis 기반의 "모든 것이 플러그인" 아키텍처를 사용합니다. 프로필 부팅, 플러그인 관리, npx로 로컬에서 실행할 수 있는 웹 UI를 통합합니다.
+- [deepseek-reasonix](/ko/deepseek-reasonix): 터미널에서 비용 효율적인 AI 코딩 에이전트를 실행하세요. DeepSeek의 접두사 캐싱에 맞춰 설계되어 API 비용을 최소화합니다.
+- [design-extract](/ko/design-extract): 실제 웹사이트에서 포괄적인 디자인 언어를 추출하고 멀티플랫폼 코드와 디자인 토큰을 생성하며 시스템 일관성을 감사합니다.
+- [determined](/ko/determined): Determined는 분산 학습, 하이퍼파라미터 튜닝, 실험 추적, 리소스 관리를 단순화하는 오픈소스 기계 학습 플랫폼입니다. PyTorch와 TensorFlow를 지원합니다.
+- [dexter](/ko/dexter): 심층 금융 리서치를 위한 자율형 에이전트 — 금융을 위한 Claude Code입니다. TypeScript로 작성되고 Bun에서 실행되는 Dexter는 복잡한 질문을 단계별 계획으로 나누고, 적합한 금융 데이터 API(실시간 손익계산서, 현금흐름, 재무상태표)를 선택하며, 결과를 자체 검증해 데이터에 근거한 확신 있는 답을 낼 때까지 다듬습니다.
+- [dify](/ko/dify): 에이전트 워크플로 개발을 위한 프로덕션 준비 플랫폼.
+- [easy-llm-cli](/ko/easy-llm-cli): 여러 LLM 모델과 호환되는 오픈소스 AI 에이전트
+- [eightctl](/ko/eightctl): 데이터를 가져오고 포드를 제어하는 Eight Sleep CLI.
+- [elia](/ko/elia): elia는 LLM과 상호작용하기 위한 애플리케이션으로, 완전히 터미널에서 실행되며 키보드 중심적이고 효율적이며 사용하기 재미있도록 설계되었습니다!
+- [evo](/ko/evo): 병렬 LLM 서브에이전트를 실행해 지표를 찾고, 실험을 통해 코드를 반복 개선하며, 트리 서치 방식으로 점수를 끌어올리는 오토리서치 오케스트레이터. Karpathy의 autoresearch에 공유 상태, 게이트, 원격 샌드박스를 더했습니다.
+- [excel-mcp-server](/ko/excel-mcp-server): Excel 파일 조작을 위한 Model Context Protocol 서버
+- [fara](/ko/fara): 웹페이지를 시각적으로 인식하고 컴퓨터의 마우스와 키보드를 제어해 여러 단계의 동작을 수행함으로써 웹 작업을 자동화합니다.
+- [firecrawl-mcp-server](/ko/firecrawl-mcp-server): 🔥 Firecrawl 공식 MCP 서버 - Cursor, Claude 및 기타 LLM 클라이언트에 강력한 웹 스크래핑과 검색을 추가합니다.
+- [firecrawl](/ko/firecrawl): 웹을 대규모로 검색하고 스크레이핑하며 상호작용하고, 페이지를 깔끔한 Markdown나 구조화된 데이터로 변환해 AI 에이전트가 바로 쓸 수 있게 하는 API와 SDK입니다.
+- [fireworks-tech-graph](/ko/fireworks-tech-graph): yizhiyanhua-ai의 오픈소스 Claude Code 스킬로, 중국어/영어 등 자연어로 작성한 시스템 설명을 8가지 시각 스타일과 14종류의 UML / AI-Agent 다이어그램 SVG 및 1920px PNG로 변환합니다. AI/RAG/Mem0/Multi-Agent 패턴을 위한 도메인 지식이 내장되어 있으며 DSL이나 드래그 앤 드롭이 필요 없습니다.
+- [flowtrace](/ko/flowtrace): AI 에이전트 워크플로를 감사 가능한 단계들의 연속으로 실행하고, 각 출력을 버전 관리 저장소에 저장해 검증과 디버깅, 재사용에 활용합니다.
+- [fox](/ko/fox): 고성능 로컬 LLM 추론 서버로 Ollama의 직접 대체제, 프리픽스 캐싱과 연속 배치 처리로 더 낮은 TTFT와 더 높은 처리량을 제공합니다.
+- [gastown](/ko/gastown): 멀티 에이전트 워크스페이스 관리자
+- [gemini-cli](/ko/gemini-cli): Gemini CLI는 Google의 공식 명령줄 도구입니다. 개발자를 위한 AI 어시스턴트로 설계되어 로컬 도구와 연결되고, 코드를 이해하며, 작업 흐름을 간소화해 줍니다.
+- [gemini-mcp-tool](/ko/gemini-mcp-tool): AI 어시스턴트가 Google Gemini CLI와 상호작용할 수 있게 하는 MCP 서버로, Gemini의 거대한 토큰 윈도우를 활용해 대용량 파일 분석과 코드베이스 이해를 지원합니다.
+- [gemini-web2api](/ko/gemini-web2api): Google Gemini의 웹 인터페이스를 무료이며 자체 호스팅되고 OpenAI 호환 API로 변환하여 개발과 실험에 사용할 수 있습니다.
+- [get-shit-done](/ko/get-shit-done): 계획과 조사부터 코드 실행과 검증까지, 명세 기반 소프트웨어 개발을 AI 에이전트로 관리합니다. 명령줄에서 바로 실행할 수 있습니다.
+- [gifgrep](/ko/gifgrep): GIF를 grep 하세요. 땅에 무릎 꿇으세요.
+- [github-mcp-server](/ko/github-mcp-server): GitHub 공식 MCP 서버
+- [gpt-cli](/ko/gpt-cli): ChatGPT, Claude, Bard를 위한 명령줄 인터페이스
+- [gpt-engineer](/ko/gpt-engineer): gpt-engineer는 자연어로 AI와 상호작용하여 웹 애플리케이션을 자동으로 생성하는 상용 프로젝트입니다.
+- [gpt_academic](/ko/gpt_academic): GPT/GLM 같은 대규모 언어 모델을 위한 실용적인 대화 인터페이스를 제공하며, 논문 읽기, 다듬기, 쓰기 경험을 특히 최적화합니다. 모듈형 설계로 사용자 정의 단축 버튼과 함수 플러그인, Python 및 C++ 프로젝트 분석과 자동 번역, PDF/LaTeX 논문 번역 및 요약, 여러 LLM 모델 병렬 질의, chatglm3 같은 로컬 모델 지원, 그리고 Tongyi Qianwen, deepseekcoder, iFlytek Spark, Wenxin Yiyan, llama2, rwkv, claude2 연동을 제공합니다.
+- [gptcommit](/ko/gptcommit): LLM으로 커밋 메시지를 작성하기 위한 git prepare-commit-msg 훅입니다.
+- [gptme](/ko/gptme): 터미널 속의 에이전트로, 로컬 도구를 갖추고 있습니다. 코드 작성, 터미널 사용, 웹 탐색을 지원합니다. 나만의 지속적 자율 에이전트를 만들어 보세요.
+- [gptscript](/ko/gptscript): GPTScript는 OpenAI를 비롯한 대규모 언어 모델 (LLM)과의 대화를 자동화하는 새로운 스크립팅 언어입니다
+- [gptui](/ko/gptui): GPTUI는 터미널에서 실행되는 GPT 대화용 TUI(Textual User Interface) 도구입니다
+- [graphrag](/ko/graphrag): 그래프 기반의 모듈형 Retrieval-Augmented Generation (RAG) 시스템
+- [grok-cli](/ko/grok-cli): Grok API를 위한 오픈소스 코딩 에이전트
+- [gtt](/ko/gtt): Google Translate TUI(오리지널). 현재 Apertium, Bing, ChatGPT, DeepL, DeepLX, Google, LibreTranslate, Reverso를 지원합니다.
+- [guardian-cli](/ko/guardian-cli): Guardian는 Google Gemini와 LangChain를 활용하여 지능적인 단계별 침투 테스트 워크플로를 조율하는 AI 기반 침투 테스트 자동화 CLI 도구입니다.
+- [handler](/ko/handler): 터미널을 위한 A2A 프로토콜 클라이언트
+- [harbor](/ko/harbor): 에이전트 평가를 실행하고 RL 환경을 만들고 사용하는 프레임워크 (git와 Docker 필요)
+- [headroom-desktop](/ko/headroom-desktop): Claude Code와 Codex 사용량을 2배로 늘리세요
+- [headroom](/ko/headroom): 도구 출력, 로그, 파일, RAG 청크를 LLM에 전달하기 전에 압축합니다. 토큰을 60-95% 줄이면서도 같은 답변을 얻습니다. 라이브러리, 프록시, MCP 서버.
+- [hermes-agent](/ko/hermes-agent): Nous Research가 만든 자기 개선형 AI 에이전트로, 내장 학습 루프를 갖춘 유일한 에이전트입니다
+- [hermes-control-interface](/ko/hermes-control-interface): Hermes AI 에이전트 스택을 위한 자체 호스팅 웹 대시보드로, 비밀번호 보호 아래에서 채팅, 터미널, 파일, 토큰 분석, MCP 서버, 멀티 에이전트 워크플로를 관리합니다.
+- [hermes-web-ui](/ko/hermes-web-ui): Hermes Agent 채팅 세션 관리, 채널 구성, 사용량 모니터링, 작업 예약만을 위해 자체 호스팅 웹 대시보드를 배포하세요.
+- [hermes-webui](/ko/hermes-webui): 지속적으로 자기 개선되는 Hermes AI 에이전트와 상호 작용하고 관리할 수 있는 자체 호스팅 웹 인터페이스를 제공하여 지속적인 학습과 작업 자동화를 지원합니다.
+- [hermes-workspace](/ko/hermes-workspace): 채팅, 파일, 메모리, 스킬, 터미널을 위한 통합 워크스페이스로 AI 에이전트를 관리합니다.
+- [hindsight](/ko/hindsight): 장기 기억을 세계/경험/멘탈 모델의 생체 모방 3계층 구조로 정리하고 retain/recall/reflect 프리미티브를 사용해 AI 에이전트가 단순히 기록을 조회하는 것이 아니라 실제로 학습하게 하는 오픈소스 에이전트 메모리 시스템.
+- [horizon](/ko/horizon): 자체 호스팅 AI 뉴스 레이더로 Hacker News, Reddit, RSS, Telegram, GitHub 등을 수집·가져와·채점·중복 제거·요약해 매일 이중 언어 브리핑을 만들고, Pages 게시, 이메일 구독, Feishu/Slack/Webhook 푸시, MCP 통합을 지원합니다.
+- [how2](/ko/how2): 외부 AI 서버를 사용해 가장 좋은 unix 명령줄 제안을 찾습니다
+- [huggingface](/ko/huggingface): Huggingface Hub용 공식 Python 클라이언트
+- [hummingbot](/ko/hummingbot): 중앙화 및 분산형 암호화폐 거래소를 위한 자동 거래 봇을 구축하고 배포합니다.
+- [hyperframes](/ko/hyperframes): CLI와 에이전트 친화적인 프레임워크를 사용해 HTML, CSS, JavaScript 애니메이션으로 결정론적인 MP4 영상을 렌더링합니다.
+- [insforge](/ko/insforge): 에이전트 친화적인 백엔드 플랫폼을 제공하여 AI가 데이터베이스, 인증, 스토리지, 서버리스 함수를 직접 구성할 수 있게 합니다.
+- [inspector](/ko/inspector): MCP 서버를 위한 시각적 테스트 도구
+- [jcode](/ko/jcode): 터미널을 위한 가장 메모리 효율적이고 똑똑한 AI 코딩 에이전트로, Claude, OpenAI, Gemini, Copilot, Azure, MCP, TUI를 지원합니다.
+- [junie](/ko/junie): JetBrains에서 개발한 AI 코딩 어시스턴트
+- [khoj](/ko/khoj): 당신의 AI 세컨드 브레인. 자체 호스팅 가능. 웹이나 내 문서에서 답을 얻으세요. 사용자 정의 에이전트를 만들고, 자동화를 예약하고, 심층 조사를 수행하세요. 어떤 온라인 또는 로컬 LLM이든 개인적이고 자율적인 ...으로 바꾸세요.
+- [kimi-cli](/ko/kimi-cli): MoonshotAI가 출시한 AI 에이전트로, 소프트웨어 개발 작업과 터미널 작업을 도와줍니다.
+- [kimi-code](/ko/kimi-code): MoonshotAI의 차세대 에이전트를 위한 출발점. 터미널 안에서 동작하는 AI 코딩 에이전트로, 코드 읽기 및 편집, 셸 명령 실행, 파일 검색을 도와 소프트웨어 개발 작업을 더 빠르게 완성할 수 있게 합니다.
+- [kolosal-cli](/ko/kolosal-cli): Llama 3.3, DeepSeek-R1, Phi-4, Gemma 3, Mistral Small 3.1 등 대규모 언어 모델을 실행하기 위한 초경량 Ollama + Qwen Code 대안입니다.
+- [kuku](/ko/kuku): macOS에서 개인 위키, AI 편집, 그래프 탐색, 선택적 암호화 동기화를 지원하는 로컬 Markdown 노트 저장소를 관리하세요.
+- [lacy](/ko/lacy): 셸과 대화하세요 — 명령은 실행되고, 질문은 AI로 전달됩니다. 접두사 없이.
+- [langchain](/ko/langchain): 에이전트 엔지니어링 플랫폼.
+- [langflow](/ko/langflow): Langflow는 AI 기반 에이전트와 워크플로를 구축하고 배포하는 강력한 도구입니다.
+- [last30days-skill](/ko/last30days-skill): Reddit, X, YouTube, HN, Polymarket 및 웹에서 모든 주제를 조사한 뒤 근거 있는 요약으로 종합하는 AI 에이전트 스킬
+- [lightpanda](/ko/lightpanda): AI와 자동화를 위해 설계된 헤드리스 브라우저
+- [lightweight-charts](/ko/lightweight-charts): HTML5 canvas에서 인터랙티브 캔들스틱, 라인, 영역 차트를 위한 TradingView의 경량 고성능 금융 차팅 라이브러리.
+- [linkedin-cli](/ko/linkedin-cli): LinkedIn 계정을 제어하고 실시간 데이터를 가져오기 위한 AI 에이전트 친화적 CLI.
+- [linkedin-mcp-server](/ko/linkedin-mcp-server): LinkedIn용 오픈소스 MCP 서버. Claude 및 모든 MCP 호환 AI 에이전트가 프로필, 기업, 채용 공고, 메시지에 접근하도록 합니다.
+- [litecode](/ko/litecode): 8k 컨텍스트 AI 모델을 위한 CLI 도구
+- [litellm](/ko/litellm): OpenAI 형식으로 모든 LLM API를 호출하세요. Bedrock, Azure, OpenAI, Cohere, Anthropic, Ollama, Sagemaker, HuggingFace, Replicate (100개 이상의 LLM)
+- [llama.cpp](/ko/llama.cpp): C/C++로 구현한 LLM 추론
+- [llamafile](/ko/llamafile): 단일 파일로 LLM을 배포하고 실행합니다.
+- [llm-checker](/ko/llm-checker): 하드웨어를 검사해 로컬에서 실행할 수 있는 LLM 또는 sLLM 모델을 정확히 알려주는 고급 CLI 도구이며, Ollama와 완전히 통합됩니다.
+- [llm-course](/ko/llm-course): 로드맵과 Colab 노트를 통해 대형 언어 모델(LLM)을 입문하는 과정.
+- [llm-pid-tuner](/ko/llm-pid-tuner): LLM 기반 미니멀 PID 자동 튜닝 시스템 (CLI 버전)
+- [llm-wiki-compiler](/ko/llm-wiki-compiler): 지식 컴파일러. 원시 소스를 넣으면 상호 연결된 위키가 나옵니다. Karpathy의 LLM Wiki 패턴에서 영감.
+- [llm-workflow-engine](/ko/llm-workflow-engine): LLM을 위한 강력한 CLI 및 워크플로 관리자 (코어 패키지)
+- [llm](/ko/llm): 명령줄에서 대형 언어 모델에 접근
+- [llm_client](/ko/llm_client): 로컬 LLM을 위한 가장 쉬운 Rust 인터페이스이자 확률적 LLM 바이브에서 결정적 신호를 얻는 인터페이스
+- [llmfit](/ko/llmfit): 수백 개의 모델과 제공자. 하드웨어에서 실행되는 것을 찾는 단 하나의 명령.
+- [lobehub](/ko/lobehub): 🤯 LobeHub는 전체 AI 팀의 채용, 일정 관리, 보고를 통해 에이전트를 7×24 운영으로 조직하는 최고 에이전트 오퍼레이터입니다.
+- [longcat-video](/ko/longcat-video): Meituan의 오픈소스 13.6B 파운데이션 비디오 생성 모델로, 텍스트/이미지/오디오에서 비디오로의 생성과 비디오 연속 생성을 통합하고 분 단위 생성과 멀티 리워드 RLHF를 지원합니다.
+- [lottie](/ko/lottie): Text-to-lottie는 오픈 소스 프레임워크로, 코딩 에이전트(Claude Code, Codex, Cursor 등)가 텍스트 프롬프트로 프로덕션 준비 Lottie 애니메이션을 생성하고, 핫 리로드 플레이어로 실시간 미리보기와 검사를 할 수 있습니다.
+- [maigret](/ko/maigret): 사용자 이름만으로 3,000개 이상의 웹사이트에서 한 사람의 온라인 계정을 찾아 상세한 OSINT 보고서를 생성합니다.
+- [many-ai-cli](/ko/many-ai-cli): 승인을 관리하고 병렬 AI 코딩 CLI 세션을 모니터링하는 로컬 웹 대시보드.
+- [markdansi](/ko/markdansi): Micro-Mark 기반 TypeScript Markdown-to-ANSI 도구로 URL, 표, 목록 등을 지원합니다.
+- [mcp-atlassian](/ko/mcp-atlassian): Atlassian 도구(Confluence, Jira)를 위한 MCP 서버
+- [mcp-cli](/ko/mcp-cli): MCP (Model Context Protocol) 서버와 상호작용하기 위한 가벼운 Bun 기반 CLI.
+- [mcp-client-cli](/ko/mcp-client-cli): LLM 프롬프트를 실행하고 MCP 클라이언트를 구현하기 위한 간단한 CLI.
+- [mcp-client-for-ollama](/ko/mcp-client-for-ollama): 로컬 LLM의 성능을 활용하는 Ollama용 TUI MCP 클라이언트로, 모든 핵심 MCP 프리미티브(도구, 프롬프트, 리소스), 에이전트 모드, 멀티 서버, 모델 전환, 스트리밍 응답을 지원합니다.
+- [mcp-server-browserbase](/ko/mcp-server-browserbase): LLM이 Browserbase와 Stagehand를 사용해 브라우저를 제어할 수 있게 하는 MCP 서버
+- [mcp-server](/ko/mcp-server): Financial Datasets 주식 시장 API와 상호작용하기 위한 MCP 서버입니다.
+- [mcp](/ko/mcp): Browser MCP는 AI 애플리케이션이 사용자의 브라우저를 제어할 수 있게 하는 Model Context Provider (MCP) 서버입니다.
+- [mcphost](/ko/mcphost): CLI 호스트 애플리케이션으로, Large Language Model (LLM)이 Model Context Protocol (MCP)를 통해 외부 도구와 상호작용할 수 있게 합니다.
+- [mcpm.sh](/ko/mcpm.sh): MCPM은 MCP 서버를 위한 오픈 소스 서비스이자 CLI 패키지 관리 도구입니다.
+- [meetily](/ko/meetily): Rust로 만든 개인정보 우선 AI 회의 어시스턴트입니다. Parakeet/Whisper 실시간 속기 4배 가속, 화자 분리, Ollama 요약을 모두 로컬에서 처리합니다. macOS와 Windows용 원클릭 인스톨러를 제공하며 Linux는 소스에서 빌드합니다. 클라우드가 필요 없습니다.
+- [mempalace](/ko/mempalace): 벤치마크 성능이 가장 우수한 오픈 소스 AI 메모리 시스템입니다. 무엇보다 무료입니다.
+- [mercury-agent](/ko/mercury-agent): 영혼으로 움직이는 AI 에이전트로, 권한이 강화된 도구, 토큰 예산, 멀티채널 접근을 제공합니다. CLI나 Telegram에서 24/7로 실행됩니다.
+- [milvus](/ko/milvus): Milvus는 확장 가능한 벡터 ANN 검색을 위해 구축된 고성능 클라우드 네이티브 벡터 데이터베이스입니다
+- [mission-control](/ko/mission-control): AI 에이전트 플릿을 오케스트레이션하기 위한 자체 호스팅 대시보드 — 작업 분배, 비용 추적, 보안 감사
+- [mistral-vibe](/ko/mistral-vibe): Mistral의 오픈 소스 CLI 코딩 어시스턴트.
+- [ml-intern](/ko/ml-intern): 명령줄 인터페이스를 통해 Hugging Face 에코시스템으로 코드를 조사하고 작성하며 배포하여 머신러닝 개발을 자동화합니다.
+- [mlx-knife](/ko/mlx-knife): huggingface의 MLX 모델을 관리하는 ollama 유사 CLI 도구 (pull, rm, list, show, serve 등)
+- [mmx-cli](/ko/mmx-cli): MiniMax AI 플랫폼 공식 CLI로, 텍스트 채팅, 이미지 생성, 동영상 생성, 음성 합성, 음악 창작, 이미지 이해 및 웹 검색을 지원합니다.
+- [mods](/ko/mods): 파이프라인을 위해 설계된 명령줄 AI.
+- [moltbot](/ko/moltbot): Moltbot은 내 기기에서 직접 실행하는 개인 AI 어시스턴트입니다.
+- [moss-tts-nano](/ko/moss-tts-nano): MOSS-TTS-Nano는 MOSI.AI와 OpenMOSS 팀이 만든 0.1B 파라미터 오픈소스 다국어 음성 합성 모델로, 순수 자기회귀(Audio Tokenizer + LLM) 파이프라인을 사용합니다. 48 kHz 스테레오, 4코어 CPU 스트리밍, 20개 언어, 제로샷 음성 복제를 지원합니다.
+- [motion-canvas](/ko/motion-canvas): TypeScript 라이브러리와 실시간 미리보기 편집기를 사용하여 벡터 애니메이션을 프로그래밍 방식으로 만들고 오디오에 동기화합니다.
+- [n8n-mcp](/ko/n8n-mcp): AI 어시스턴트에 n8n의 전체 노드 라이브러리(코어 816개 + 커뮤니티 1029개), 작업, 템플릿 2352개, 워크플로 관리 API를 노출하여 n8n 워크플로를 검색, 검증, 생성, 배포할 수 있게 하는 MCP 서버입니다.
+- [nanobot](/ko/nanobot): 도구, 대화, 워크플로를 위한 가벼운 오픈소스 AI 에이전트.
+- [new-api](/ko/new-api): 집계와 배포를 위한 통합 AI 모델 허브. 다양한 LLM을 OpenAI 호환, Claude 호환 또는 Gemini 호환 형식으로 변환할 수 있습니다. 중앙 집중형 게이트웨이입니다. p...
+- [next-ai-draw-io](/ko/next-ai-draw-io): 웹 또는 데스크톱 앱에서 자연어 명령으로 복잡한 클라우드 아키텍처와 플로우차트를 포함한 draw.io 다이어그램을 생성하고 편집합니다.
+- [nika](/ko/nika): AI를 위한 워크플로 엔진: 단일 .nika.yaml DAG(LLM 단계, 셸 단계, 도구 호출)를 토큰을 쓰기 전에 정적으로 검사하고(nika check: schema, permits, cost floor) 실행 후 변조 방지 추적 기록(nika trace verify)을 남깁니다. Local-first이며 mock과 Ollama 경로에는 API 키가 필요 없습니다.
+- [no-mistakes](/ko/no-mistakes): 실제 remote 앞에 놓이는 로컬 git 프록시입니다. no-mistakes로 push하면 일회용 worktree를 띄우고 AI 주도 검증 파이프라인(review → test → docs → lint → push → PR → CI)을 실행한 뒤, 모든 게이트가 통과한 후에만 설정된 push 대상으로 브랜치를 전달하고 깨끗한 PR을 엽니다.
+- [notebooklm-mcp-cli](/ko/notebooklm-mcp-cli): Google NotebookLM에 대한 프로그래밍 방식 접근 — 명령줄 인터페이스(CLI), Model Context Protocol(MCP) 서버, AI 에이전트 스킬을 통해 제공됩니다.
+- [notion-mcp-server](/ko/notion-mcp-server): 공식 Notion MCP 서버
+- [oh-my-claudecode](/ko/oh-my-claudecode): 팀 중심의 Claude Code 멀티 에이전트 오케스트레이션
+- [oh-my-openagent](/ko/oh-my-openagent): omo/lazycodex: 토큰 최대주의자를 위한 코딩 에이전트. 복잡한 코드베이스를 위한 유일한 에이전트 하네스. 당신의 Codex를 위해, 당신의 OpenCode를 위해
+- [oh-my-pi](/ko/oh-my-pi): 미니멀한 Pi 코딩 에이전트의 batteries-included 포크 — LSP, 디버그 어댑터, 지속 런타임, 브라우저/데스크톱 자동화, 서브에이전트를 기본 제공으로 추가합니다.
+- [ollama](/ko/ollama): Llama 2, Mistral 및 다른 대규모 언어 모델을 빠르게 시작하세요
+- [open-design](/ko/open-design): Claude Design의 오픈소스 대안 — 노트북의 Claude Code / Codex / Cursor CLI를 디자인 엔진으로 바꿉니다. 브리프를 입력하면 UI 프로토타입, 덱, 영상, 브랜드급 산출물을 스트리밍합니다. 150개의 DESIGN.md 시스템, 100개 이상의 skills, 261개의 플러그인이 기본 제공됩니다.
+- [open-interpreter](/ko/open-interpreter): OpenAI의 Code Interpreter를 로컬에서 실행하는 오픈소스 구현
+- [open-notebook](/ko/open-notebook): Google NotebookLM의 오픈소스이며 프라이버시 중심적인 대안. 18개 이상의 AI 제공업체, 멀티모달 리서치, 컨텍스트 인식 채팅, 전문적인 다중 화자 팟캐스트 생성을 갖춘 개인 지식 베이스를 직접 호스팅하세요.
+- [open-webui](/ko/open-webui): 사용하기 쉬운 AI 인터페이스 (Ollama, OpenAI API 등 지원)
+- [openagent](/ko/openagent): 터미널을 위한 오픈소스 에이전트형 코딩 CLI. 멀티 제공자 지원(OpenAI, Anthropic, Gemini, Mistral, Groq, DeepSeek, xAI, Ollama, OpenRouter), 토큰 효율적, 웹 검색과 MCP 서버 지원...
+- [openai-cli](/ko/openai-cli): OpenAI API용 커맨드라인 클라이언트
+- [openai_realtime_client](/ko/openai_realtime_client): Python에서 OpenAI Realtime API와 상호작용하기 위한 간단한 클라이언트와 유틸리티
+- [openalice](/ko/openalice): 혼자 일하는 월 스트리트 — 주식, 암호화폐, 원자재, 외환, 매크로를 다루는 AI 트레이딩 에이전트. 리서치부터 포지션 진입, 지속적인 관리, 청산까지 엔드투엔드로 지원합니다. UTA는 브로커 자격 증명을 격리하고, Trading-as-Git는 검토 가능한 감사 추적을 남기며, 모든 주문은 사람의 명시적 승인이 필요합니다.
+- [openapi-tui](/ko/openapi-tui): OpenAPI v3.0 및 v3.1 스펙으로 정의된 API를 나열, 탐색, 실행하는 터미널 UI
+- [openclaude](/ko/openclaude): 어디서나 실행되고, 무엇이든 사용
+- [openclaw](/ko/openclaw): 자신의 기기에서 실행하는 개인 AI 어시스턴트.
+- [opencli](/ko/opencli): 어떤 웹사이트든 CLI로 만들고 AI 에이전트로 로그인된 브라우저를 활용하세요.
+- [opencode-anthropic-login-via-cli](/ko/opencode-anthropic-login-via-cli): Claude Pro/Max 구독으로 Anthropic 모델을 사용하기 위한 OpenCode 플러그인
+- [opencode](/ko/opencode): 터미널을 위해 만들어진 AI 코딩 에이전트.
+- [openfang](/ko/openfang): 일정에 따라 자율 에이전트를 실행하여 리서치, 리드 생성, 소셜 미디어 관리 등 지속적인 작업을 수행합니다.
+- [openharness](/ko/openharness): 어떤 LLM이든 지원하는 오픈 소스 로컬 터미널 cli
+- [openhuman](/ko/openhuman): 데스크톱에서 개인 AI 에이전트를 실행해 Gmail, Slack, Notion 등 연결된 앱으로 사적인 지식 기반을 자동으로 구축합니다.
+- [openspec](/ko/openspec): 명세 중심 개발을 위한 AI 네이티브 시스템
+- [openwolf](/ko/openwolf): 더 날카로운 컨텍스트. 더 적은 토큰. Claude Code용 오픈 소스 미들웨어.
+- [orca](/ko/orca): Orca는 병렬 에이전트 무리를 다루기 위한 ADE입니다. Codex, ClaudeCode, OpenCode 또는 Pi를 각각 전용 worktree에서 나란히 실행하고 한곳에서 추적합니다. 데스크톱, 모바일, VPS에서 사용할 수 있습니다.
+- [ordercli](/ko/ordercli): Foodora 및 Deliveroo용 CLI
+- [oterm](/ko/oterm): ollama를 위한 텍스트 기반 터미널 클라이언트.
+- [paddleocr](/ko/paddleocr): 이미지와 PDF 문서에서 구조화된 텍스트, 표, 수식을 추출해 LLM으로 처리할 수 있도록 만듭니다.
+- [pal-mcp-server](/ko/pal-mcp-server): Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / 사용자 정의 모델 / 모두]가 하나로 함께 작동하는 힘.
+- [patent](/ko/patent): 19개 소스에서 개발 도구 아이디어의 기존 구현을 검색하고 로컬 의미 유사도로 순위를 매기며, 선택적 LLM으로 포화 정도를 평가
+- [personal_ai_infrastructure](/ko/personal_ai_infrastructure): 자체 호스팅 개인 AI 인프라: 파일 시스템을 컨텍스트로, 스킬과 메모리를 기반으로 하여 Claude Code 위에 오래 동작하는 디지털 어시스턴트를 만들고, 여러분의 목표와 이상적인 상태를 학습합니다.
+- [pi](/ko/pi): AI 에이전트 툴킷: 통합 LLM API, 에이전트 루프, TUI, 코딩 에이전트 CLI
+- [pixel2motion](/ko/pixel2motion): nolangz의 오픈 소스 Codex/Claude Skill으로, 정적 래스터 로고를 깔끔한 SVG로 변환하고 감사 및 재생 가능한 SVG 애니메이션과 HTML 쇼케이스 페이지를 생성합니다.
+- [playwright-mcp](/ko/playwright-mcp): Microsoft의 공식 MCP 서버로, 구조화된 접근성 스냅샷을 통해 Playwright 브라우저 자동화를 LLM에 제공합니다
+- [pocketpaw](/ko/pocketpaw): 30초 만에 준비되는 AI 에이전트. 30시간이 아닙니다. 자체 호스팅 개인 AI로, 데스크톱 설치 관리자, 멀티 에이전트 Command Center(Deep Work), 7단계 보안 기능을 제공합니다. Anthropic, OpenAI, Ollama 지원.
+- [ponytail](/ko/ponytail): AI 에이전트가 방 안 가장 게으른 시니어 개발자처럼 생각하게 합니다. 최고의 코드는 절대 작성하지 않은 코드입니다.
+- [popnow-cli](/ko/popnow-cli): PopNow 공식 CLI로, 상용 API를 통해 영상, 이미지, 음악 및 음성을 생성하며 유료 실행 전에 가격을 확인합니다. Node.js 22.12 이상이 필요합니다.
+- [praisonai](/ko/praisonai): 5줄의 코드로 자율적이고 자기 개선형 멀티에이전트 AI 시스템을 구축하고 배포하세요. 100개 이상의 LLM, MCP, 딥 리서치, 비주얼 오케스트레이션을 지원하는 Python/YAML 프레임워크입니다.
+- [prime-agent](/ko/prime-agent): Prime Agent는 지속형 IPython 제어 환경과 계속 정제되는 하네스를 갖춘 자기 개선형 RLM 코딩 및 리서치 에이전트로, 장시간 작업과 백그라운드 처리를 위해 설계되었습니다.
+- [qdrant](/ko/qdrant): Qdrant - 차세대 AI를 위한 고성능 대규모 벡터 데이터베이스 및 벡터 검색 엔진. https://cloud.qdrant.io/ 에서 클라우드 버전도 제공됩니다.
+- [quivr](/ko/quivr): 앱에 GenAI를 통합하기 위한 확고한 RAG 🧠 RAG 대신 여러분의 제품에 집중하세요. 기존 제품에 쉽게 통합하고 사용자 지정할 수 있습니다! 모든 LLM: GPT4, Groq, Llama. 모든 벡터 스토어...
+- [rea](/ko/rea): REA (Reverse Engineer Anything)는 AI 코딩 에이전트가 네이티브 바이너리, Electron, .NET, APK, 펌웨어, 웹사이트 등을 종단 간으로 리버스 엔지니어링할 수 있게 하는 MCP 도구 모음입니다. 결과는 침묵하지 않는 근거와 함께 제한 사항도 함께 제시됩니다.
+- [remotion](/ko/remotion): React 컴포넌트, CSS 및 기타 웹 기술을 사용해 MP4 비디오를 프로그래밍 방식으로 만드세요.
+- [repomix](/ko/repomix): 📦 Repomix는 저장소 전체를 AI에 적합한 단일 파일로 묶어주는 강력한 도구입니다. 코드베이스를 Large Language Models (LLM) 또는 다른 AI 도구에 전달할 때 완벽합니다...
+- [repowise](/ko/repowise): 코드베이스의 의존성, git 기록, 아키텍처를 색인하여 AI 코딩 에이전트에게 깊은 컨텍스트를 제공하고, 답변 품질과 토큰 효율을 높입니다.
+- [rtk](/ko/rtk): 일반적인 개발 명령에서 LLM 토큰 소비를 60-90% 줄이는 CLI 프록시. 단일 Rust 바이너리, 의존성 없음
+- [rust-anything](/ko/rust-anything): 원래 프로그램의 동작을 기록하고 재생해 동일한 출력을 검증함으로써 코딩 에이전트가 애플리케이션을 점진적으로 Rust로 재작성하도록 지원
+- [sag](/ko/sag): macOS의 say 명령과 같지만, 현대적인 목소리를 사용합니다.
+- [semantica](/ko/semantica): AI 에이전트 시스템에 감사 가능한 지식 그래프 계층과 의사결정 인텔리전스 계층을 추가해 거버넌스, 추론, 설명 가능성을 높입니다.
+- [semble](/ko/semble): AI 코딩 에이전트를 위한 빠르고 정확한 코드 검색 도구로, grep+read보다 토큰을 약 99% 적게 사용
+- [sentry-for-ai](/ko/sentry-for-ai): AI 코딩 어시스턴트를 위한 Sentry 공식 스킬 라이브러리 - Claude Code / Cursor / Codex / Grok에 Sentry 설정, 운영 이슈 분류, Sentry 컨텍스트를 활용한 코드 리뷰를 가르치는 35개의 Agent Skills.
+- [server](/ko/server): Triton Inference Server는 클라우드 및 엣지용으로 최적화된 추론 솔루션을 제공합니다.
+- [sgpt](/ko/sgpt): SGPT(shell-gpt라고도 함)는 터미널에서 OpenAI 모델과 매끄럽게 상호작용하도록 설계된 강력한 명령줄 인터페이스(CLI) 도구입니다.
+- [shell-ai](/ko/shell-ai): LangChain 기반 셸 명령 생성 및 실행 CLI
+- [shell_gpt](/ko/shell_gpt): GPT-5 같은 AI 대형 언어 모델로 구동되는 명령줄 생산성 도구로, 더 빠르고 효율적으로 작업을 마칠 수 있습니다.
+- [short-video-maker](/ko/short-video-maker): 텍스트 프롬프트로 숏폼 동영상을 만들고 자동 음성 내레이션, 자막, 스톡 영상, 배경 음악을 더합니다.
+- [skill-seekers](/ko/skill-seekers): 문서 사이트, GitHub 저장소, PDF 파일을 프로덕션에 바로 쓸 수 있는 Claude AI 스킬로 변환하는 자동화 도구입니다.
+- [skills-31](/ko/skills-31): 터미널에서 모듈형 AI 스크립트를 실행해 프로젝트 계획, TDD, 코드 리팩터링, 도구 설정 같은 소프트웨어 개발 작업을 자동화합니다.
+- [skills](/ko/skills): 블록체인 프로토콜 및 분산형 애플리케이션과 상호작용하는 AI 에이전트를 만들기 위한 오픈소스 플러그 앤 플레이 모듈 모음을 제공합니다.
+- [skillspector](/ko/skillspector): AI 에이전트 스킬을 설치하기 전에 취약점, 악성 코드, 보안 위험을 탐지하는 NVIDIA 보안 스캐너입니다.
+- [snow-cli](/ko/snow-cli): 터미널에서 에이전트형 코딩을 수행합니다 — DeepSeek, OpenAI, Gemini, Claude을 동시에 지원합니다.
+- [sonoscli](/ko/sonoscli): 터미널에서 SONOS 스피커를 제어합니다.
+- [squeez](/ko/squeez): Claude Code, Copilot CLI, OpenCode, Gemini CLI, Codex CLI를 위한 hook 기반 토큰 압축기. 런타임 의존성 없이 bash 출력을 최대 95% 압축합니다.
+- [stable-diffusion-webui](/ko/stable-diffusion-webui): Stable Diffusion의 웹 UI
+- [std-ai](/ko/std-ai): AI CLI 설정(rules / skills / commands / references / MCP)을 11개 도구 간에 동기화합니다 — Claude Code, Codex, Cursor, Copilot, Windsurf, Gemini CLI, Aider, Cline, OpenCode, Continue.dev, An...
+- [sukgo](/ko/sukgo): 의사결정의 기술 CLI: Claude Pro, ChatGPT Plus, Gemini를 한곳에 모아 비교·종합·원탁 토론으로 더 깊이 생각할 수 있게 도와줍니다.
+- [superx](/ko/superx): Grok Build CLI로 X/Twitter 데이터를 조회하고 게시물을 Markdown 파일로 캐시해 AI 에이전트가 사용할 수 있게 합니다.
+- [sweet-cookie](/ko/sweet-cookie): 브라우저 쿠키 추출 라이브러리. inline 우선이며 로컬 읽기는 최선으로 시도합니다. 네이티브 Node 애드온 없음, TypeScript, 크로스 플랫폼 (macOS/Windows/Linux).
+- [taste-skill](/ko/taste-skill): Taste-Skill - AI에 좋은 취향을 부여하여 지루하고 평범한 콘텐츠를 생성하는 것을 막습니다.
+- [tencentdb-agent-memory](/ko/tencentdb-agent-memory): AI 에이전트에 계층적 장기 기억과 기호적 단기 기억을 추가해 토큰 사용량을 줄이고 작업 성공률을 높입니다.
+- [tenere](/ko/tenere): Rust로 작성된 LLM용 TUI 인터페이스
+- [terminal-bench](/ko/terminal-bench): 터미널 환경에서의 AI 에이전트 벤치마크 (git와 Docker 필요)
+- [terminalGPT](/ko/terminalgpt): 터미널에서 ChatGPT처럼 GPT를 사용하세요
+- [tgpt](/ko/tgpt): tgpt은 API 키 없이 터미널에서 AI 챗봇을 사용할 수 있게 해주는 크로스 플랫폼 명령줄 인터페이스(CLI) 도구입니다.
+- [tlm](/ko/tlm): Ollama를 기반으로 한 로컬 CLI Copilot. 💻🦙
+- [tmuxwatch](/ko/tmuxwatch): tmux 세션을 관찰하기 위한 간단한 TUI
+- [tokscale](/ko/tokscale): tokscale는 터미널 TUI에서 Claude Code, Codex, Cursor, Gemini CLI, OpenCode 등 수십 개 AI 코딩 에이전트의 토큰 사용량과 비용을 추적하며, 일일 비용 보고와 선택적 글로벌 리더보드를 제공합니다.
+- [tolaria](/ko/tolaria): Tauri + React + TypeScript로 만든 오픈 소스 데스크톱 앱(macOS / Windows / Linux)입니다. 개인 Markdown 지식 베이스를 관리하며, 노트는 디스크의 평범한 .md 파일로 저장되고 작업 공간은 네이티브 git 저장소이며 형식은 AI 코딩 에이전트에 적합합니다.
+- [twitter-cli](/ko/twitter-cli): 명령줄에서 Twitter/X를 사용해 타임라인 읽기, 트윗 관리, 데이터 내보내기를 API 키 없이 할 수 있습니다.
+- [ui-tars-desktop](/ko/ui-tars-desktop): ByteDance의 오픈 소스 데스크톱 GUI 에이전트로, 자연어로 비전-언어 모델을 구동해 로컬 및 원격 데스크톱과 브라우저 인터페이스를 자동화합니다
+- [understand-anything](/ko/understand-anything): 코드베이스나 위키를 분석해 시각적 탐색, 검색, 영향 분석을 위한 대화형 지식 그래프를 생성합니다.
+- [vercel-agent-browser](/ko/vercel-agent-browser): AI 에이전트를 위한 헤드리스 브라우저 자동화 CLI. Node.js 폴백을 갖춘 빠른 Rust CLI.
+- [vimax](/ko/vimax): HKU 데이터 인텔리전스 랩(HKUDS)의 오픈 소스 멀티 에이전트 비디오 생성 프레임워크로, 아이디어, 대본 또는 소설 원고 완성된 멀티샷 비디오로 전환하며 대본, 캐릭터, 스토리보드, 샷, 영상 제작을 종단 간 자동화합니다.
+- [vllm-cli](/ko/vllm-cli): vLLM을 사용하여 LLM을 제공하는 명령줄 도구.
+- [vllm](/ko/vllm): LLM을 위한 고처리량·메모리 효율적인 추론 및 서빙 엔진
+- [voice-pro](/ko/voice-pro): 무료 자체 호스팅 웹 앱을 사용해 음성 복제 기술로 오디오나 비디오 콘텐츠를 전사, 번역, 더빙합니다.
+- [voicebox](/ko/voicebox): 오픈소스 로컬 우선 AI 음성 스튜디오가 내 컴퓨터에서 실행되어, 음성 복제, 다국어 음성 생성, 모든 앱으로의 음성 입력을 지원합니다.
+- [wandb](/ko/wandb): AI 개발자 플랫폼. Weights & Biases로 모델을 학습시키고 미세 조정하며, 실험부터 프로덕션까지 모델을 관리하세요.
+- [weaviate](/ko/weaviate): Weaviate는 객체와 벡터를 모두 저장하는 오픈 소스 벡터 데이터베이스로, 벡터 검색과 구조화된 필터링을 결합할 수 있으며 내결함성과 확장성을 제공합니다 ...
+- [websum](/ko/websum): 교체 가능한 LLM 백엔드(Ollama, OpenAI)로 웹페이지와 YouTube 동영상을 요약합니다. CLI, 라이브러리, Gradio UI를 제공합니다.
+- [wechat-cli](/ko/wechat-cli): 로컬 WeChat 데이터를 조회하는 CLI 도구로, 채팅 기록, 연락처, 세션, 즐겨찾기 등을 지원합니다. LLM 통합을 위해 설계되었습니다.
+- [whatsapp-mcp](/ko/whatsapp-mcp): WhatsApp MCP 서버
+- [whatsapp](/ko/whatsapp): WhatsApp Web 멀티디바이스 프로토콜을 기반으로 한 독립형 WhatsApp 명령줄 인터페이스.
+- [whichllm](/ko/whichllm): 벤치마크와 시스템 사양에 따라 HuggingFace 모델을 순위 매겨 하드웨어에서 실행되는 최적의 로컬 LLM을 찾아줍니다.
+- [whisper.cpp](/ko/whisper.cpp): OpenAI의 Whisper 모델을 C/C++로 포팅한 것
+- [whispercpp](/ko/whispercpp): OpenAI의 Whisper 모델을 C/C++로 포팅한 것
+- [whisperlivekit](/ko/whisperlivekit): 초저지연 자체 호스팅 음성 인식 기능으로 화자 식별도 지원합니다
+- [yai](/ko/yai): OpenAI ChatGPT를 사용해 명령을 만들어 실행해 주는 터미널용 어시스턴트.
+
+### GUI 앱
+
+- [7-Zip](/ko/7-zip): 7-Zip은 높은 압축률을 제공하는 파일 아카이버입니다
+- [BaiduNetdisk](/ko/baidunetdisk): Baidu Netdisk는 Baidu가 출시한 클라우드 서비스로, 사진, 문서, 음악, 연락처를 다양한 기기에서 사용하고 친구들과 공유할 수 있습니다
+- [CPU-X](/ko/cpu-x): CPU-X는 시스템 분석 및 모니터링 애플리케이션(Windows용 CPU-Z와 유사)이며, GNU/Linux와 FreeBSD를 위한 무료 오픈 소스 소프트웨어입니다
+- [CapCut](/ko/capcut): CapCut, 다재다능하고 사용하기 쉬운 동영상 편집 도구입니다
+- [Chrome](/ko/chrome): Google Chrome는 Google Inc에서 개발한 웹 브라우저입니다
+- [Discord](/ko/discord): Discord는 채팅 소프트웨어입니다
+- [Geeknote](/ko/geeknote): Geeknote는 Evernote의 명령줄 클라이언트로 Linux, FreeBSD, OS X에서 사용할 수 있습니다
+- [GitHub-Desktop](/ko/github-desktop): GitHub Desktop는 Electron을 기반으로 한 오픈 소스 GitHub 앱입니다
+- [Krita](/ko/krita): Krita는 무료 오픈 소스 디지털 페인팅 애플리케이션입니다
+- [Microsoft-Office](/ko/microsoft-office): Microsoft Office는 Microsoft의 Windows 운영 체제용 오피스 소프트웨어 묶음입니다
+- [OBS-Studio](/ko/obs-studio): 동영상 녹화 및 실시간 스트리밍을 위한 무료 오픈 소스 소프트웨어
+- [Obsidian-CLI](/ko/obsidian-cli): Obsidian는 로컬 일반 텍스트 노트 폴더 위에서 동작하는 강력하고 확장 가능한 지식 기반 애플리케이션입니다
+- [PowerToys](/ko/powertoys): Microsoft PowerToys는 고급 사용자가 Windows 경험을 조정하고 간소화하여 생산성을 높일 수 있도록 하는 유틸리티 모음입니다
+- [Raspberry-Pi-Imager](/ko/raspberry-pi-imager): Raspberry Pi Imager는 Raspberry Pi OS 및 다른 운영 체제를 microSD 카드에 설치하여 Raspberry Pi에서 바로 사용할 수 있도록 하는 빠르고 쉬운 방법입니다
+- [Slack](/ko/slack): Slack은 모든 사람이 코딩 없는 자동화와 AI 기능을 활용할 수 있게 하는 생산성 관리 플랫폼으로, 검색과 지식 공유를 매끄럽게 연결하고 팀을 계속 함께 유지합니다
+- [Steam](/ko/steam): Steam은 Valve의 비디오 게임 디지털 배포 플랫폼입니다
+- [Telegram](/ko/telegram): Telegram은 인터넷을 통해 메시지, 사진, 오디오, 비디오 및 기타 파일을 주고받을 수 있는 인스턴트 메시징 애플리케이션입니다
+- [Tencent_QQ](/ko/tencent_qq): QQ (Tencent QQ)는 Tencent가 ICQ를 바탕으로 개발한 인터넷 기반 인스턴트 메시징 소프트웨어입니다
+- [ToDesk](/ko/todesk): ToDesk, 안전하고 빠른 원격 제어 소프트웨어
+- [VLC](/ko/vlc): VLC는 대부분의 멀티미디어 파일뿐 아니라 DVD, 오디오 CD, VCD 및 다양한 스트리밍 프로토콜을 재생하는 자유 오픈 소스 크로스 플랫폼 멀티미디어 플레이어이자 프레임워크입니다
+- [VSCodium](/ko/vscodium): VSCodium는 Microsoft 편집기 VS Code를 커뮤니티 주도로 자유 라이선스한 바이너리 배포판입니다
+- [Visual-Studio-2022](/ko/visual-studio-2022): Windows에서 .NET 및 C++ 개발자를 위한 가장 포괄적인 IDE
+- [Visual-Studio-Code](/ko/visual-studio-code): Visual Studio Code는 데스크톱에서 실행되는 가볍지만 강력한 소스 코드 편집기로 Windows, macOS, Linux에서 사용할 수 있습니다
+- [WPS-Office](/ko/wps-office): WPS Office는 가볍고 기능이 풍부하며 호환성이 높은 종합 오피스 스위트입니다
+- [WeChat-Work](/ko/wechat-work): WeChat Work는 Tencent가 개발한 효율적인 기업용 업무 관리 플랫폼입니다
+- [WeChat](/ko/wechat): WeChat는 스마트 단말에 인스턴트 메시징 서비스를 제공하는 Tencent가 출시한 무료 애플리케이션입니다
+- [aDrive](/ko/adrive): Alibaba Cloud Disk은 빠르고 방해하지 않으며 충분히 안전하고 공유하기 쉬운 네트워크 디스크입니다
+- [aliyundrive-webdav](/ko/aliyundrive-webdav): Alibaba Cloud Disk용 WebDAV 서비스
+- [aliyunpan](/ko/aliyunpan): Alibaba Cloud Disk의 명령줄 클라이언트는 JavaScript 플러그인과 동기화 백업을 지원합니다
+- [bilibili](/ko/bilibili): Bilibili 공식 클라이언트
+- [blender](/ko/blender): 무료 오픈 소스 크로스 플랫폼 프로페셔널 3D 제작 소프트웨어.
+- [bottles](/ko/bottles): Bottles는 좋아하는 Linux 배포판에서 Windows 프리픽스를 쉽게 관리할 수 있는 애플리케이션입니다.
+- [chrome-cli](/ko/chrome-cli): 명령줄에서 Google Chrome 제어하기
+- [darktable](/ko/darktable): darktable는 사진 워크플로 및 RAW 개발을 위한 오픈 소스 애플리케이션입니다.
+- [duck](/ko/duck): macOS와 Windows를 위한 자유로운 파일 전송 클라이언트.
+- [flameshot](/ko/flameshot): 강력하면서도 사용하기 쉬운 스크린샷 소프트웨어
+- [immich](/ko/immich): 고성능 셀프호스팅 사진 및 동영상 관리 솔루션
+- [iterm2](/ko/iterm2): iTerm2는 Mac OS X용 터미널 에뮬레이터로 놀라운 일을 할 수 있습니다.
+- [lunacy](/ko/lunacy): AI 도구와 내장 그래픽으로 작업 흐름을 유지하는 무료 디자인 소프트웨어
+- [onedrive-cli](/ko/onedrive-cli): OneDrive(개인용)를 위한 크로스 플랫폼 명령줄 인터페이스
+- [qtcreator](/ko/qtcreator): Qt Creator는 여러 데스크톱, 임베디드 및 모바일 기기 플랫폼용 애플리케이션을 만들기 위한 크로스 플랫폼 통합 개발 환경(IDE)입니다
+- [seelen-ui](/ko/seelen-ui): Seelen UI는 사용자 지정과 생산성에 초점을 맞춰 Windows 데스크톱 경험을 개선하도록 설계된 도구입니다
+- [sunlogin-cli](/ko/sunlogin-cli): 모바일 기기, Windows, Mac, Linux 등 시스템의 원격 제어를 지원하는 sunlogin 원격 제어 소프트웨어입니다.(GUI 버전)
+- [telegram-cli](/ko/telegram-cli): Telegram용 명령줄 인터페이스
+- [tgt](/ko/tgt): Telegram용 터미널 사용자 인터페이스
+- [vc-redist](/ko/vc-redist): Visual C++ Redistributable은 Microsoft C 및 C++ (MSVC) 런타임 라이브러리를 설치합니다
+- [zen-browser](/ko/zen-browser): Firefox 엔진 기반의 Arc 스타일 오픈 소스 브라우저
+
+### asdf
+
+- [clusterawsadm](/ko/clusterawsadm): asdf 버전 관리자를 위한 Clusterawsadm 플러그인
+- [conduit](/ko/conduit): Conduit는 소프트웨어 엔지니어를 위한 데이터 통합 도구입니다
+- [copper](/ko/copper): Copper는 구성 파일을 검증하는 간단한 도구입니다
+- [critest](/ko/critest): Kubelet Container Runtime Interface (CRI)를 위한 CLI 및 검증 도구
+- [crossplane-cli](/ko/crossplane-cli): Crossplane은 코드를 작성하지 않고 클라우드 네이티브 제어 평면을 구축할 수 있는 프레임워크입니다
+- [gator](/ko/gator): Gatekeeper는 CNCF가 graduated project로 관리하는 클라우드 네이티브 환경용 정책 엔진 Open Policy Agent가 실행하는 CRD 기반 정책을 강제하는 검증 및 변조 webhook입니다
+- [kcctl](/ko/kcctl): Kafka Connect를 위한 현대적이고 직관적인 명령줄 클라이언트
+- [kubeval](/ko/kubeval): kubeval은 Kubernetes YAML 또는 JSON 구성 파일을 검증하는 도구입니다
+- [kubevela](/ko/kubevela): KubeVela는 오늘날의 하이브리드 멀티 클라우드 환경에서 애플리케이션 배포와 운영을 더 쉽고 빠르고 안정적으로 만드는 현대적인 소프트웨어 제공 플랫폼입니다
+- [kubie](/ko/kubie): kubie는 kubectx, kubens 및 k 프롬프트 수정 스크립트의 대체재입니다
+- [kustomize](/ko/kustomize): kustomize는 원본 YAML을 그대로 유지한 채 여러 용도로 템플릿 없는 원본 YAML 파일을 사용자 지정할 수 있게 해줍니다
+- [kuttl](/ko/kuttl): KUbernetes Test TooL (KUTTL)은 YAML만 사용하여 Kubernetes Operator를 쉽게 테스트할 수 있도록 하는 도구 모음입니다
+- [kwt](/ko/kwt): kwt(Kubernetes Workstation Tools) CLI는 Kubernetes로 애플리케이션을 개발하는 애플리케이션 개발자에게 유용한 명령 모음을 제공합니다
+- [linkerd](/ko/linkerd): Linkerd는 Kubernetes용 서비스 메시입니다
+- [liqoctl](/ko/liqoctl): Liqo는 동적이고 매끄러운 Kubernetes 멀티 클러스터 토폴로지를 가능하게 하는 오픈 소스 프로젝트로, 이종적인 온프레미스, 클라우드 및 엣지 인프라를 지원합니다
+- [oc](/ko/oc): OpenShift Command Line, OKD의 일부
+- [odo](/ko/odo): odo는 Kubernetes에서 애플리케이션을 작성, 빌드 및 배포하는 개발자를 위한 빠르고 반복적인 CLI 도구입니다
+- [okteto](/ko/okteto): Okteto는 직접 구축하는 전문 지식 없이도 클라우드 개발 환경 시작 과정을 단순화하는 플랫폼입니다
+- [operator-sdk](/ko/operator-sdk): Kubernetes 네이티브 애플리케이션인 Operators를 효과적이고 자동화된 방식으로 관리하는 오픈 소스 툴킷
+- [pipectl](/ko/pipectl): 어떤 애플리케이션에도 일관된 배포 및 운영 경험을 제공하는 GitOps 스타일의 지속적 전달 플랫폼
+- [polaris](/ko/polaris): Polaris는 리소스 구성을 검증하고 복구하는 Kubernetes용 오픈 소스 정책 엔진입니다
+- [popeye](/ko/popeye): Popeye는 실행 중인 Kubernetes 클러스터를 스캔하여 배포된 리소스와 구성의 잠재적인 문제를 보고하는 유틸리티입니다
+- [rbac-lookup](/ko/rbac-lookup): RBAC Lookup은 임의의 사용자, 서비스 계정 또는 그룹 이름에 바인딩된 Kubernetes role과 cluster role을 쉽게 찾을 수 있게 해 주는 CLI입니다. 각 릴리스의 바이너리는 goreleaser로 생성되어 설치가 간단합니다
+- [rke](/ko/rke): Rancher Kubernetes Engine (RKE)는 완전히 컨테이너 내에서 실행되는 매우 단순하고 빠른 Kubernetes 배포판입니다
+- [skaffold](/ko/skaffold): Skaffold는 컨테이너 기반 및 Kubernetes 애플리케이션의 지속적 개발을 지원하는 명령줄 도구입니다
+- [sonobuoy](/ko/sonobuoy): Sonobuoy는 다양한 구성 테스트를 접근 가능하고 비파괴적인 방식으로 실행하여 Kubernetes 클러스터 상태를 파악하기 쉽게 하는 진단 도구입니다
+- [starboard](/ko/starboard): Kubernetes 네이티브 보안 툴킷
+- [steampipe](/ko/steampipe): Steampipe는 API와 서비스에서 직접 데이터를 가져오기 위한 zero-ETL 솔루션입니다
+- [stern](/ko/stern): Stern을 사용하면 Kubernetes의 여러 pod와 pod 내의 여러 컨테이너를 tail할 수 있습니다
+- [talhelper](/ko/talhelper): talhelper는 Talos 구성 파일을 선언적으로 만드는 것을 돕는 도구입니다
+- [talos](/ko/talos): Talos Linux은 Kubernetes를 위해 설계된 Linux로, 안전하고 불변이며 최소한입니다
+- [talosctl](/ko/talosctl): Talos Linux 제어 애플리케이션의 설계 및 사용
+- [tanka](/ko/tanka): Grafana Tanka는 독특한 Jsonnet 언어 기반으로 동작하는 Kubernetes 클러스터용 강력한 설정 유틸리티입니다
+- [tekton-cli](/ko/tekton-cli): Tekton과 상호작용하기 위한 CLI
+- [teleport-community](/ko/teleport-community): Teleport 커뮤니티는 업무, 집 또는 안전한 인프라 접근이 필요한 모든 상황에서 Teleport를 사용하는 사람들로 이루어져 있습니다
+- [telepresence](/ko/telepresence): Telepresence는 Kubernetes 애플리케이션 개발자를 위한 오픈 소스 도구로, 단일 서비스를 로컬에서 실행하면서 동시에 원격 Kubernetes 클러스터에 연결할 수 있게 해줍니다
+- [teller](/ko/teller): Teller는 클라우드 네이티브 앱과 여러 클라우드 제공자를 지원하는 개발자를 위한 생산적인 비밀 관리자입니다
+- [tfctl](/ko/tfctl): Weave GitOps의 Terraform Controller(Weave TF-Controller라고도 함)는 Terraform 리소스를 GitOps 방식으로 조정하는 Flux용 컨트롤러입니다
+- [tilt](/ko/tilt): 마이크로서비스 개발의 골치를 해결하는 도구 모음
+- [timoni](/ko/timoni): Timoni는 CUE로 구동되며 Helm에서 영감을 받은 Kubernetes용 패키지 매니저입니다
+- [tonnage](/ko/tonnage): Tonnage는 Kubernetes 클러스터의 리소스 용량과 할당을 요약하는 작은 유틸리티입니다
+- [tridentctl](/ko/tridentctl): 컨테이너를 위한 스토리지 오케스트레이터
+- [vcluster](/ko/vcluster): 가상 클러스터는 다른 Kubernetes 클러스터 위에서 실행되는 완전하게 작동하는 Kubernetes 클러스터입니다
+- [vela](/ko/vela): KubeVela는 오늘날의 하이브리드 멀티 클라우드 환경에서 애플리케이션을 배포하고 운영하기 더 쉽고 빠르고 안정적으로 만드는 현대적인 소프트웨어 제공 플랫폼입니다
+- [velad](/ko/velad): VelaD는 KubeVela 환경을 빠르게 구성하도록 도와주는 가벼운 배포 도구입니다
+- [velero](/ko/velero): Velero는 Kubernetes 클러스터 리소스와 영구 볼륨을 안전하게 백업하고 복원하며, 재해 복구와 마이그레이션을 수행하는 오픈 소스 도구입니다
+- [weave-gitops](/ko/weave-gitops): Weave GitOps는 선명한 GitOps 엔진이자 CNCF 프로젝트인 Flux를 위한 강력한 확장입니다
+
+### AWK
+
+- [dpkg-awk](/ko/dpkg-awk): /var/lib/dpkg/{status,available} 및 Packages를 파싱하는 Gawk 스크립트
+- [gawk](/ko/gawk): awk 유틸리티는 몇 줄의 코드만으로 간단한 데이터 재형식화 작업을 처리할 수 있는 특수 목적 프로그래밍 언어를 해석합니다
+- [nawk](/ko/nawk): UNIX V7에서 파생된 "The one true awk"
+- [original-awk](/ko/original-awk): "The AWK Programming Language"에서 설명된 최초의 awk
+
+### 블록체인
+
+- [bitcoin](/ko/bitcoin): Bitcoin Core는 Bitcoin 피어투피어 네트워크에 연결되어 블록과 트랜잭션을 다운로드하고 완전히 검증합니다
+- [cointop](/ko/cointop): cointop는 암호화폐 통계를 실시간으로 추적하고 모니터링하는 빠르고 가벼운 대화형 터미널 UI 애플리케이션입니다
+- [kaspa-miner](/ko/kaspa-miner): Kaspa를 위한 빠른 CPU 마이너
+- [lighthouse](/ko/lighthouse): Rust로 작성되고 Sigma Prime에서 관리하는 오픈 소스 Ethereum 컨센서스 클라이언트입니다
+- [ord](/ko/ord): ord는 인덱서, 블록 탐색기이자 명령줄 지갑입니다
+
+### 빌드
+
+- [appium](/ko/appium): Appium은 네이티브, 하이브리드, 모바일 웹 및 데스크톱 앱을 위한 오픈 소스 크로스 플랫폼 테스트 자동화 도구입니다
+- [bazel](/ko/bazel): Bazel은 Make, Maven, Gradle과 유사한 오픈 소스 빌드 및 테스트 도구입니다
+- [ccache](/ko/ccache): Ccache는 컴파일러 캐시입니다.
+- [cmake](/ko/cmake): CMake는 소스 코드 빌드를 관리하는 도구입니다. 처음에는 CMake는 다양한 Makefile 방언을 위한 생성기로 설계되었지만, 현재는 Ninja와 같은 현대적인 빌드 시스템과 Visual Studio 및 Xcode 같은 IDE의 프로젝트 파일을 생성합니다.
+- [esbuild](/ko/esbuild): 극도로 빠른 JavaScript 번들러 및 미니파이터
+- [fastlane](/ko/fastlane): Fastlane은 iOS 및 Android 개발자를 위한 도구로, 스크린샷 생성, 프로비저닝 프로파일 처리, 애플리케이션 배포와 같은 번거로운 작업을 자동화합니다
+- [jake](/ko/jake): Make나 Rake와 유사한 JavaScript 빌드 도구. Node.js와 함께 동작하도록 설계되었습니다
+- [just](/ko/just): just는 프로젝트별 명령을 저장하고 실행하는 편리한 방법입니다
+- [llvm](/ko/llvm): LLVM Project는 모듈식이며 재사용 가능한 컴파일러 및 툴체인 기술의 모음입니다
+- [meson](/ko/meson): Meson은 극도로 빠르고, 그보다 더 중요한 점으로 가능한 한 사용자 친화적인 것을 목표로 하는 오픈 소스 빌드 시스템입니다
+- [ninja](/ko/ninja): Ninja는 속도에 중점을 둔 작은 빌드 시스템입니다
+- [pkg](/ko/pkg): Node.js 프로젝트를 Node.js가 설치되지 않은 기기에서도 실행할 수 있는 실행 파일로 패키징합니다
+- [pkgconf](/ko/pkgconf): pkgconf는 개발 라이브러리를 위한 컴파일러 및 링커 플래그를 설정하도록 돕는 프로그램입니다
+- [rollup](/ko/rollup): 여러 개의 작은 JavaScript 모듈을 하나의 큰 애플리케이션이나 라이브러리로 패키징합니다
+- [rspack](/ko/rspack): Rust 기반의 빠른 웹 번들러
+- [tsup](/ko/tsup): esbuild를 기반으로 하는 TypeScript 라이브러리 번들러
+- [vite](/ko/vite): Vite는 새로운 세대의 프론트엔드 빌드 도구로, 프론트엔드 개발 경험을 크게 개선합니다
+- [webpack](/ko/webpack): Webpack는 JavaScript 및 유사 언어를 위한 번들러로, 여러 모듈을 소수의 번들 애셋으로 묶어 줍니다.
+- [xmake](/ko/xmake): Xmake는 Lua 스크립팅 언어를 기반으로 한 크로스 플랫폼 빌드 유틸리티입니다
+
+### C/C++
+
+- [abseil](/ko/abseil): Abseil는 C++ 표준 라이브러리를 확장하기 위해 설계된 오픈 소스 C++ 코드 모음(C++14 준수)입니다
+- [assimp](/ko/assimp): Open Asset Import Library는 다양한 3D 파일 형식을 메모리의 공통 형식으로 불러오는 라이브러리입니다
+- [ceres-solver](/ko/ceres-solver): Ceres Solver는 크고 복잡한 최적화 문제를 모델링하고 해결하기 위한 오픈 소스 C++ 라이브러리입니다
+- [cgal](/ko/cgal): Computational Geometry Algorithms Library(CGAL)는 계산 기하 알고리즘에 쉽고 편리하게 접근할 수 있도록 설계된 C++ 라이브러리입니다
+- [cppman](/ko/cppman): Linux용 C++ 98/11/14/17/20 맨 페이지
+- [cppunit](/ko/cppunit): CppUnit는 유닛 테스트를 위한 유명한 JUnit 프레임워크의 C++ 포트입니다
+- [doxygen](/ko/doxygen): Doxygen는 주석이 달린 C++ 소스에서 문서를 생성하는 사실상 표준 도구입니다
+- [fmt](/ko/fmt): {fmt}는 C stdio와 C++ iostreams에 대한 빠르고 안전한 대안을 제공하는 오픈 소스 서식 라이브러리입니다
+- [gcc](/ko/gcc): GNU Compiler Collection은 C, C++, Objective-C, Fortran, Ada, Go, D용 프런트엔드와 이 언어들을 위한 라이브러리(libstdc++ 등)를 포함합니다
+- [thrift](/ko/thrift): Thrift는 포인트투포인트 RPC 구현을 위한 가볍고 언어 독립적인 소프트웨어 스택입니다
+- [uchardet](/ko/uchardet): 인코딩 감지 라이브러리
+
+### CI/CD
+
+- [circleci](/ko/circleci): circleci는 CircleCI의 명령줄 애플리케이션입니다
+- [fluentci](/ko/fluentci): Fluent CI는 코드를 빌드, 테스트 및 배포할 수 있게 해주는 CI/CD 도구입니다
+- [jx](/ko/jx): Jenkins X는 클라우드에서 개발자를 위해 지속적 통합과 지속적 전달을 자동화하고 가속화하여 훌륭한 소프트웨어 개발에 집중할 수 있게 합니다
+- [wrkflw](/ko/wrkflw): GitHub Actions를 로컬에서 검증하고 실행합니다.
+
+### 퍼블릭 클라우드 리소스
+
+- [aliyun](/ko/aliyun): Alibaba Cloud CLI는 명령줄 인터페이스를 통해 Alibaba Cloud 리소스를 관리하고 사용하는 도구입니다
+- [athenacli](/ko/athenacli): AthenaCLI는 AWS Athena 서비스를 위한 CLI 도구로 자동 완성과 구문 강조 표시를 지원합니다.
+- [aws-cdk](/ko/aws-cdk): AWS Cloud Development Kit은 코드로 클라우드 인프라를 정의하기 위한 프레임워크입니다
+- [awscli](/ko/awscli): Amazon Web Services를 위한 범용 명령줄 인터페이스
+- [azure-cli](/ko/azure-cli): Azure에 연결하고 Azure 리소스에서 관리 명령을 실행하는 Azure 명령줄 인터페이스
+- [cf-cli](/ko/cf-cli): Cloud Foundry용 공식 명령줄 클라이언트
+- [create-cloudflare](/ko/create-cloudflare): Cloudflare Workers용 CLI
+- [doctl](/ko/doctl): DigitalOcean API용 공식 명령줄 인터페이스.
+- [drive](/ko/drive): 명령줄용 Google Drive 클라이언트
+- [eas-cli](/ko/eas-cli): Expo Application Services (EAS)는 Expo 팀이 제공하는 Expo 및 React Native 앱을 위한 깊이 통합된 클라우드 서비스입니다
+- [fastly](/ko/fastly): fastly는 Fastly API와 상호작용하기 위한 오픈소스 명령줄 도구입니다. 서비스 생성, 백엔드 및 도메인 관리, VCL 업로드, Compute 패키지 빌드 및 배포에 사용합니다
+- [firebase-tools](/ko/firebase-tools): Firebase Command Line Interface (CLI) 도구는 명령줄에서 Firebase 프로젝트를 테스트하고 관리하며 배포하는 데 사용할 수 있습니다
+- [flarectl](/ko/flarectl): Cloudflare 계정과 상호작용하기 위한 CLI 애플리케이션
+- [gcloud](/ko/gcloud): Google Cloud에서 호스팅되는 리소스와 애플리케이션을 관리하는 Google Cloud 명령줄 도구
+- [hcloud](/ko/hcloud): hcloud는 Hetzner Cloud와 상호작용하기 위한 명령줄 인터페이스입니다.
+- [heroku](/ko/heroku): 명령줄에서 Heroku 애플리케이션을 관리하기 위한 Heroku CLI
+- [ibmcloud](/ko/ibmcloud): 이것은 IBM Cloud용 명령줄 클라이언트입니다
+- [influx](/ko/influx): InfluxDB v2에서 리소스를 관리하는 CLI
+- [jdcloud_cli](/ko/jdcloud_cli): JD Cloud용 CLI
+- [koocli](/ko/koocli): HUAWEI cloud Command Line Tool은 CLI를 통해 클라우드 서비스 API를 호출하는 방법을 제공합니다
+- [ksyun](/ko/ksyun): ksyun — 소프트웨어 설치
+- [linode-cli](/ko/linode-cli): Linode 명령줄 인터페이스
+- [oci-cli](/ko/oci-cli): Oracle Cloud Infrastructure용 명령줄 인터페이스
+- [ovhcli](/ko/ovhcli): OVH 명령줄 인터페이스
+- [qingcloud-cli](/ko/qingcloud-cli): qingcloud-cli는 qingcloud 리소스를 관리하기 위한 명령줄 인터페이스입니다
+- [qshell](/ko/qshell): Qiniu Cloud용 셸 도구
+- [scw](/ko/scw): Scaleway CLI는 터미널에서 직접 Scaleway 인프라를 운영할 수 있도록 돕는 도구입니다
+- [tccli](/ko/tccli): tccli는 Tencent Cloud 리소스를 관리하기 위한 명령줄 도구입니다
+- [ucloud](/ko/ucloud): UCloud 명령줄 인터페이스
+- [vultr-cli](/ko/vultr-cli): Vultr 서비스를 위한 공식 명령줄 도구
+- [wrangler](/ko/wrangler): Cloudflare Workers용 CLI
+
+### 클라우드 관리 도구
+
+- [ansible](/ko/ansible): Ansible는 애플리케이션과 시스템의 배포 및 유지 관리를 훨씬 쉽게 만들어 주는 매우 단순한 IT 자동화 플랫폼입니다
+- [awsesh](/ko/awsesh): AWS 세션 및 자격 증명 관리자이자 SDK
+- [cloudlist](/ko/cloudlist): Cloudlist는 클라우드 제공업체에서 자산을 가져오는 멀티 클라우드 도구로, 매우 적은 설정 작업만으로 여러 클라우드에 걸친 중앙화된 자산 목록을 유지합니다
+- [cueitup](/ko/cueitup): 간결하고도 명료한 방식으로 AWS SQS 큐의 메시지를 살펴봅니다
+- [gws](/ko/gws): Google Workspace CLI — Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin 등을 위한 단일 명령줄 도구입니다. Google Discovery Service에서 동적으로 생성되며 AI 에이전트 스킬을 포함합니다.
+- [opentofu](/ko/opentofu): OpenTofu는 사람이 읽을 수 있는 구성 파일에 클라우드 및 온-premises 리소스를 정의할 수 있게 하는 인프라스트럭처-as-code 도구로, 버전 관리, 재사용, 공유가 가능합니다. Terraform 0.11.14의 포크이며 Linux Foundation의 지원을 받습니다.
+- [planor](/ko/planor): Planor는 클라우드 서비스를 위한 텍스트 사용자 인터페이스입니다.
+- [pyinfra](/ko/pyinfra): pyinfra는 Python을 사용하여 인프라를 자동화합니다. 빠르며 서버 1대에서 수천 대까지 확장됩니다
+- [rclone](/ko/rclone): 클라우드 스토리지 파일을 관리하기 위한 명령줄 도구
+- [s3cmd](/ko/s3cmd): Linux와 Mac용 명령줄 S3 클라이언트 및 백업 도구
+- [s4cmd](/ko/s4cmd): 슈퍼 S3 명령줄 도구
+- [s5cmd](/ko/s5cmd): S3 및 로컬 파일 시스템 작업을 위한 매우 빠른 실행 도구입니다.
+- [saws](/ko/saws): 강화된 AWS 명령줄 인터페이스 (CLI)
+- [terraform](/ko/terraform): Terraform으로 어떤 클라우드에서든 인프라를 자동화하세요
+- [vscli](/ko/vscli): VSCode 프로젝트 실행을 단순화하는 CLI/TUI로, 개발 컨테이너에 중점을 둡니다
+
+### 자주 사용
+
+- [7za](/ko/7za): 7za는 파일 압축 및 해제 도구인 오픈 소스 7-Zip의 명령줄 버전입니다
+- [7zz](/ko/7zz): 7-Zip은 압축률이 높은 파일 아카이버입니다
+- [ack](/ko/ack): ack은 grep과 유사한 소스 코드 검색 도구입니다
+- [archiver](/ko/archiver): 크로스 플랫폼, 멀티 포맷 아카이브 유틸리티 및 Go 라이브러리
+- [busybox](/ko/busybox): 여러 가지 자주 쓰이는 명령과 도구를 통합한 경량 도구 모음
+- [chsrc](/ko/chsrc): 모든 플랫폼에서 동작하는 명령줄 소스 전환 도구
+- [dnote](/ko/dnote): Dnote는 프로그래머를 위한 간단한 명령줄 노트북입니다
+- [has](/ko/has): has는 PATH에 있는 여러 명령줄 도구의 존재 여부를 확인하고 설치된 버전을 보고합니다
+- [jrnl](/ko/jrnl): 명령줄을 벗어나지 않고 생각과 메모를 모을 수 있습니다
+- [lha](/ko/lha): lha는 클래식 LZH 압축 도구 jca02266/lha (LHa for UNIX 1.14i)입니다. 업스트림 라이선스가 바이너리 재배포를 제한하여 주요 배포판은 더 이상 재배포 가능한 바이너리를 포함하지 않습니다. 대신 lhasa (`x install lhasa`)를 사용하거나 업스트림 소스에서 빌드하십시오.
+- [lhasa](/ko/lhasa): Lhasa는 LHA(.lzh), LArc(.lzs), PMarc(.pma) 아카이브를 파싱하기 위한 라이브러리와 CLI로, 상용 Unix LHA 도구를 대체하는 순수 FOSS(ISC) 구현입니다. CLI 바이너리는 의도적으로 `lha`로 이름이 정해졌습니다(upstream Makefile.am `bin_PROGRAMS=lha`). 설치 후에는 `lhasa`가 아니라 `lha`를 실행하십시오.
+- [ouch](/ko/ouch): 다양한 형식을 압축하고 해제하는 CLI 도구
+- [reviewdog](/ko/reviewdog): reviewdog는 GitHub 같은 코드 호스팅 서비스에 리뷰 댓글을 자동으로 게시할 수 있도록, 모든 linter 도구와 간단히 통합하는 방법을 제공합니다
+- [tealdeer](/ko/tealdeer): Rust로 작성한 매우 빠른 tldr 구현
+- [unzip](/ko/unzip): UnZip는 .zip 형식("zipfiles"라고도 함)으로 압축된 아카이브를 풀어내는 유틸리티입니다
+- [zip](/ko/zip): Zip는 압축 및 파일 패킹/아카이브 유틸리티입니다
+- [zstd](/ko/zstd): ZStandard 알고리즘을 기반으로 한 효율적인 파일 압축 도구
+
+### 컨테이너
+
+- [argocd](/ko/argocd): Argo CD는 Kubernetes를 위한 선언적 GitOps 지속적 배포 도구입니다
+- [bwrap](/ko/bwrap): bwrap는 Flatpak 및 유사한 프로젝트에서 사용하는 저수준 비특권 샌드박스 도구입니다
+- [colima](/ko/colima): 최소한의 설정으로 macOS(및 Linux)에서 동작하는 컨테이너 런타임
+- [container](/ko/container): macOS에서 경량 가상 머신을 사용해 Linux 컨테이너를 생성하고 실행하는 Apple 도구로, Apple Silicon에 최적화됨
+- [copacetic](/ko/copacetic): copa는 Go로 작성되고 buildkit을 기반으로 한 CLI 도구로, Trivy 같은 인기 도구의 취약점 스캔 결과를 바탕으로 컨테이너 이미지를 직접 패치할 수 있습니다
+- [cosign](/ko/cosign): Cosign은 sigstore 프로젝트의 일부로 개발되었습니다
+- [ctop](/ko/ctop): 컨테이너를 간결하게 모니터링하는 명령줄 도구
+- [dcv](/ko/dcv): docker-compose용 TUI 뷰어
+- [devcontainer-features](/ko/devcontainer-features): Claude Code CLI를 포함한 Anthropic Dev Container Features
+- [dive](/ko/dive): Docker 이미지, 레이어 내용물을 탐색하고 Docker/OCI 이미지 크기를 줄이는 방법을 찾는 도구
+- [dockbridge](/ko/dockbridge): DockBridge는 Go 기반 클라이언트-서버 시스템으로 Docker 컨테이너를 위한 Hetzner Cloud 서버를 프로비저닝하며, 노트북 잠금 감지와 keep-alive 기능을 제공합니다
+- [docker-compose-v2](/ko/docker-compose-v2): Compose는 멀티 컨테이너 Docker 애플리케이션을 정의하고 실행하는 도구입니다.
+- [docker-desktop](/ko/docker-desktop): 개발자와 팀을 위한 1위 컨테이너화 소프트웨어
+- [docker-machine](/ko/docker-machine): 컨테이너 중심 세계를 위한 머신 관리
+- [docker-slim](/ko/docker-slim): 컨테이너 경험을 최적화하세요. 컨테이너를 더 좋고, 더 작고, 더 안전하게 만들고, 그 과정에서 번거로움을 줄이세요
+- [docker-test](/ko/docker-test): Docker 설치 스크립트
+- [docker](/ko/docker): 모든 애플리케이션을 가벼운 컨테이너로 패키징하고 배포하여 실행
+- [dockle](/ko/dockle): 보안을 위한 컨테이너 이미지 린터로, 모범 사례에 맞는 Docker 이미지를 구축하도록 도와주며 사용하기 쉽습니다
+- [docuum](/ko/docuum): Docuum은 지속적 통합(CI) 워커, 개발자 워크스테이션 또는 Docker 이미지가 시간이 지나 디스크에 쌓이는 기타 환경에 이상적입니다
+- [dry](/ko/dry): Dry는 Docker와 Docker Swarm을 관리하는 터미널 애플리케이션입니다
+- [dtop](/ko/dtop): 실시간 모니터링, 고급 로그 보기, 포괄적인 컨테이너 작업을 지원하는 고성능 Docker 컨테이너 관리용 터미널 UI.
+- [ducker](/ko/ducker): K9s에서 영감을 받은 docker 컨테이너 관리용 터미널 앱
+- [e1s](/ko/e1s): E1S - 터미널에서 AWS ECS 리소스를 손쉽게 관리 (ECS용 k9s) 🐱
+- [envd](/ko/envd): envd는 AI/ML을 위한 재현 가능한 컨테이너 기반 개발 환경입니다. build.envd에 의존성을 선언하면 `envd up`이 BuildKit으로 격리된 환경을 구축하여 OCI 호환 이미지로 내보내며, 설치 후 한 번만 `envd bootstrap`을 실행하면 됩니다.
+- [firejail](/ko/firejail): Firejail은 SUID 샌드박스 프로그램으로, Linux 네임스페이스, seccomp-bpf, Linux capability를 사용해 신뢰할 수 없는 애플리케이션의 실행 환경을 제한하여 보안 침해 위험을 줄입니다
+- [gollama](/ko/gollama): Ollama 모델을 관리하는 Go 도구
+- [hadolint](/ko/hadolint): Dockerfile 린터로, Dockerfile을 분석해 제안을 줄 수 있으며 (shellcheck를 기반으로 RUN 지시문의 bash 코드를 검사할 수 있습니다)
+- [landrun](/ko/landrun): Landlock을 사용해 Linux 프로세스를 실행하기 위한 가볍고 안전한 샌드박스입니다. firejail과 비슷하지만 커널 수준 보안과 최소한의 오버헤드를 제공합니다.
+- [lazydocker](/ko/lazydocker): docker와 docker-compose를 위한 간단한 터미널 UI
+- [lima](/ko/lima): Lima는 자동 파일 공유와 포트 포워딩을 제공하는 Linux 가상 머신을 실행합니다 (WSL2와 유사)
+- [nono](/ko/nono): AI 에이전트, MCP 및 LLM 워크로드를 위한 안전한 커널 강제 샌드박스입니다.
+- [nvidia-container-toolkit](/ko/nvidia-container-toolkit): NVIDIA Container Toolkit는 사용자가 GPU 가속 컨테이너를 빌드하고 실행할 수 있도록 하는 라이브러리와 유틸리티 모음입니다.
+- [one-api](/ko/one-api): OpenAI, Azure, Anthropic, Gemini 등 주요 모델을 지원하는 LLM API 관리 및 배포 시스템으로, 단일 파일로 배포
+- [orbstack](/ko/orbstack): OrbStack은 Docker 컨테이너와 Linux를 빠르고 가볍게 실행하는 방법입니다. Docker Desktop 대안으로 빛의 속도로 개발하세요.
+- [oxker](/ko/oxker): docker 컨테이너를 확인하고 제어하는 간단한 tui
+- [pocker](/ko/pocker): Docker 작업을 관리하기 위한 TUI 도구.
+- [podman](/ko/podman): Podman은 컨테이너, pod, 컨테이너 이미지를 관리하는 오픈 소스 엔진
+- [process-compose](/ko/process-compose): Process Compose는 비컨테이너화 애플리케이션을 관리하기 위한 간단하고 유연한 스케줄러이자 오케스트레이터입니다.
+- [purple](/ko/purple): macOS와 Linux를 위한 무료 오픈 소스 Rust 기반 터미널 SSH 관리자 및 SSH 설정 편집기입니다. ~/.ssh/config를 16개 클라우드 제공업체와 동기화하고, 활성 SSH 터널을 모니터링하며, Docker와 P...를 관리합니다
+- [pvetui](/ko/pvetui): Proxmox VE용 터미널 UI
+- [reqlog](/ko/reqlog): 요청 ID, 트레이스 ID, 키/값 검색을 사용해 파일, Docker 컨테이너, 원격 호스트 전반에서 로그를 검색하고 추적하며 스트리밍하는 빠른 CLI.
+- [sandbox-runtime](/ko/sandbox-runtime): 컨테이너 없이 임의의 프로세스에 파일 시스템 및 네트워크 제한을 OS 수준에서 적용하는 경량 샌드박싱 도구.
+- [sen](/ko/sen): 컨테이너를 위한 터미널 사용자 인터페이스
+- [skopeo](/ko/skopeo): skopeo는 컨테이너 이미지와 이미지 저장소에서 다양한 작업을 수행하는 명령줄 유틸리티
+- [slick](/ko/slick): Caddy로 컨테이너를 선언적으로 배포하는 CLI 도구
+- [slim](/ko/slim): Slim(toolkit): 컨테이너 이미지의 어떤 것도 변경하지 않고 최대 30배(컴파일 언어의 경우 그 이상)까지 축소하여 더 안전하게 만듭니다. (무료이며 오픈 소스)
+- [sou](/ko/sou): 직관적인 인터페이스로 컨테이너 이미지 레이어를 탐색하는 현대적인 TUI 도구
+- [superseedr](/ko/superseedr): 터미널에서 동작하는 BitTorrent 클라이언트
+- [sydbox](/ko/sydbox): Linux>=5.19에서 애플리케이션을 샌드박싱하는 견고한 애플리케이션 커널.
+- [syft](/ko/syft): 컨테이너 이미지와 파일 시스템에서 소프트웨어 자재 목록(SBOM)을 생성하는 CLI 도구와 Go 라이브러리.
+- [tinifier](/ko/tinifier): TinyPNG를 사용하여 이미지를 압축하는 CLI 도구
+- [tori](/ko/tori): 스택 없이 Docker 서버 모니터링. 터미널에서 메트릭, 로그, 알림을 확인하세요. 단일 바이너리, 노출 포트 없음, SSH 전용.
+- [wine](/ko/wine): Wine은 Unix에서 Microsoft Windows 프로그램(DOS, Windows 3.x, Win32, Win64 실행 파일 포함)을 실행할 수 있게 해 주는 프로그램입니다
+
+### Kubernetes
+
+- [aks-engine](/ko/aks-engine): Azure용 Kubernetes 레거시 도구 (상태 보기)
+- [argo-rollouts](/ko/argo-rollouts): Argo Rollouts는 Kubernetes 컨트롤러이자 CRD 모음으로, blue-green, canary, canary 분석, 실험, 점진적 배포와 같은 고급 배포 기능을 Kubernetes에 제공합니다
+- [argo-workflows](/ko/argo-workflows): Argo Workflows는 Kubernetes에서 병렬 작업을 오케스트레이션하기 위한 오픈 소스 컨테이너 네이티브 워크플로 엔진입니다
+- [argo](/ko/argo): Kubernetes에서 워크플로 실행, 클러스터 관리, 올바른 GitOps 수행을 위한 오픈 소스 도구
+- [aws-iam-authenticator](/ko/aws-iam-authenticator): AWS IAM 자격 증명을 사용하여 Kubernetes 클러스터에 인증하는 도구
+- [b4n](/ko/b4n): Rust로 작성된 Kubernetes API용 터미널 사용자 인터페이스(TUI)
+- [brig](/ko/brig): Brigade는 Kubernetes 위에 구축된 완전 featured 이벤트 기반 스크립팅 플랫폼입니다
+- [calicoctl](/ko/calicoctl): Calico는 Kubernetes 워크로드와 비 Kubernetes/레거시 워크로드가 매끄럽고 안전하게 통신할 수 있게 하는 네트워킹 및 보안 솔루션입니다
+- [carvel](/ko/carvel): Carvel은 애플리케이션을 빌드하고 구성하며 Kubernetes에 배포하는 데 도움을 주는 신뢰할 수 있고 단일 목적이며 조합 가능한 도구 모음을 제공합니다
+- [click](/ko/click): Click은 Kubernetes용 명령줄 대화형 컨트롤러입니다. 목적은 대량의 Kubernetes 클러스터/오브젝트를 빠르고 효율적으로 관리하는 것입니다
+- [clusterctl](/ko/clusterctl): Cluster API는 Kubernetes의 서브프로젝트로, 선언적 API와 도구를 제공하여 여러 Kubernetes 클러스터의 프로비저닝, 업그레이드 및 운영을 단순화합니다
+- [cmctl](/ko/cmctl): Kubernetes에서 TLS 인증서를 자동으로 발급하고 관리합니다
+- [crictl](/ko/crictl): Kubelet Container Runtime Interface(CRI)를 위한 CLI 및 검증 도구
+- [ctlptl](/ko/ctlptl): ctlptl은 로컬 Kubernetes 클러스터를 선언적으로 설정하는 CLI입니다
+- [datree](/ko/datree): Datree는 잘못 구성된 리소스의 배포를 차단하여 Kubernetes를 보호합니다
+- [devspace](/ko/devspace): DevSpace는 Kubernetes를 위한 오픈소스 개발 도구로, 클라우드 네이티브 소프트웨어를 더 빠르게 개발하고 배포할 수 있게 해줍니다
+- [draft](/ko/draft): Draft는 Kubernetes를 막 시작한 사용자나 Kubernetes 사용 경험을 단순화하려는 사용자를 위해 만들어진 도구입니다
+- [e2c](/ko/e2c): AWS EC2 인스턴스를 관리하기 위한 터미널 기반 UI 애플리케이션.
+- [eksctl](/ko/eksctl): eksctl은 EKS에서 클러스터를 생성하기 위한 간단한 CLI 도구로, EKS는 EC2를 위한 Amazon의 새로운 관리형 Kubernetes 서비스입니다
+- [fission](/ko/fission): Fission은 Kubernetes에서 서버리스 함수를 위한 프레임워크입니다
+- [flux](/ko/flux): Flux는 Kubernetes를 위한 지속적이고 점진적 배포 솔루션 모음으로, 개방형이며 확장 가능합니다
+- [flux2](/ko/flux2): Flux는 Kubernetes를 위한 지속적이고 점진적 배포 솔루션 모음으로, 개방형이며 확장 가능합니다
+- [furyctl](/ko/furyctl): furyctl은 Kubernetes Fury 배포판의 명령줄 도우미로, Kubernetes Fury 클러스터의 전체 수명 주기를 관리합니다
+- [helm](/ko/helm): helm은 Kubernetes의 패키지 관리자입니다
+- [k2tf](/ko/k2tf): Kubernetes API 객체(YAML 형식)를 HashiCorp의 Terraform 구성 언어로 변환하는 도구
+- [k3d](/ko/k3d): k3d는 Docker에서 k3s(Rancher Labs의 경량 Kubernetes 배포판)를 실행하기 위한 가벼운 래퍼입니다
+- [k3s](/ko/k3s): K3s는 경량 Kubernetes입니다
+- [k3sup](/ko/k3sup): k3sup은 로컬 또는 원격 VM에서 k3s를 사용해 0에서 KUBECONFIG까지 설정하는 가벼운 유틸리티입니다
+- [k8s](/ko/k8s): Kubernetes는 컨테이너화된 애플리케이션의 배포, 스케일링, 관리를 자동화하는 오픈 소스 컨테이너 오케스트레이션 엔진입니다
+- [k9s](/ko/k9s): K9s는 Kubernetes 클러스터와 상호작용하기 위한 터미널 기반 UI입니다
+- [kapp](/ko/kapp): kapp은 "Kubernetes 애플리케이션" 개념(같은 라벨을 가진 리소스 모음)에 초점을 둔 간단한 배포 도구입니다
+- [kardinal](/ko/kardinal): Kardinal은 공유 Kubernetes 클러스터 내에 매우 가벼운 임시 개발 환경을 생성하기 위한 프레임워크입니다
+- [kat](/ko/kat): Kubernetes 매니페스트를 위한 TUI 및 규칙 기반 렌더링 엔진
+- [kcl](/ko/kcl): KCL은 주로 구성 및 정책 시나리오에 사용되는 오픈 소스 제약 기반 레코드 및 함수형 언어입니다
+- [kconf](/ko/kconf): 여러 kubeconfig를 관리하기 위한 opinionated 커맨드라인 도구
+- [kctx](/ko/kctx): Kubernetes 컨텍스트 도구
+- [kdash](/ko/kdash): Rust로 만든 간단한 Kubernetes용 터미널 대시보드
+- [kind](/ko/kind): kind는 Docker 컨테이너 "노드"를 사용하여 로컬 Kubernetes 클러스터를 실행하는 도구입니다
+- [kl](/ko/kl): 터미널을 위한 대화형 Kubernetes 로그 뷰어
+- [kli](/ko/kli): 빠르고 키보드로 조작하는 Kubernetes TUI. 모든 리소스를 탐색하고, 객체를 편집하고, 로그를 따라가며, pod에 셸로 들어가세요.
+- [ko](/ko/ko): ko는 Go 애플리케이션을 위한 단순하고 빠른 컨테이너 이미지 빌더입니다.
+- [kompose](/ko/kompose): Kompose는 Docker Compose를 Kubernetes(또는 OpenShift)와 같은 컨테이너 오케스트레이터로 변환하는 도구입니다
+- [kops](/ko/kops): Kubernetes Operations (kOps) - 프로덕션 수준의 k8s 설치, 업그레이드 및 관리
+- [kpt](/ko/kpt): Kubernetes 구성 편집 자동화
+- [krew](/ko/krew): Krew는 kubectl 명령줄 도구의 플러그인 관리자입니다
+- [ksonnet](/ko/ksonnet): CLI를 지원하는 프레임워크로 여러 클러스터에 Kubernetes 구성을 쓰고 배포하는 과정을 단순화합니다
+- [ktop](/ko/ktop): Kubernetes 클러스터 메트릭을 위한 top과 같은 도구
+- [kube-capacity](/ko/kube-capacity): Kubernetes 클러스터의 리소스 요청, 제한 및 사용률에 대한 개요를 제공하는 간단한 CLI
+- [kube-code-generator](/ko/kube-code-generator): CRD 매니페스트와 Go 클라이언트를 쉽게 생성할 수 있게 해주는 Kubernetes 코드 생성기 컨테이너
+- [kube-controller-tools](/ko/kube-controller-tools): Kubernetes controller-tools 프로젝트는 Controller를 빌드하기 위한 Go 라이브러리 모음입니다
+- [kube-credential-cache](/ko/kube-credential-cache): kubernetes 접근용 가속 캐시
+- [kube-linter](/ko/kube-linter): Kubernetes YAML 파일과 Helm 차트를 위한 정적 분석 도구
+- [kube-score](/ko/kube-score): kube-score는 Kubernetes 오브젝트 정의에 대해 정적 코드 분석을 수행하는 도구입니다
+- [kube-shell](/ko/kube-shell): Kubernetes CLI로 작업하기 위한 통합 셸
+- [kubebuilder](/ko/kubebuilder): Kubebuilder는 사용자 정의 리소스 정의(CRD)를 사용하여 Kubernetes API를 구축하는 프레임워크입니다
+- [kubecm](/ko/kubecm): kubeconfig 관리를 위한 목록, 전환, 추가, 삭제 및 기타 대화형 작업
+- [kubecolor](/ko/kubecolor): kubecolor는 kubectl 명령 출력에 색을 입힐 뿐 다른 작업은 하지 않습니다
+- [kubeconform](/ko/kubeconform): Kubeconform는 Kubernetes 매니페스트 검증 도구입니다
+- [kubectl-ai](/ko/kubectl-ai): AI 기반 Kubernetes 어시스턴트
+- [kubectl-bindrole](/ko/kubectl-bindrole): 지정된 주체(ServiceAccount, User, Group)의 RBAC 역할을 요약합니다
+- [kubectl-buildkit](/ko/kubectl-buildkit): kubectl용 BuildKit CLI는 Kubernetes 클러스터로 OCI 및 Docker 이미지를 빌드하는 도구입니다
+- [kubectl-convert](/ko/kubectl-convert): 서로 다른 API 버전 간에 설정 파일을 변환합니다
+- [kubectl-kots](/ko/kubectl-kots): KOTS는 Kubernetes Off-The-Shelf 소프트웨어 관리를 돕는 kubectl 플러그인 및 관리 콘솔입니다
+- [kubectl](/ko/kubectl): kubectl는 Kubernetes 명령줄 도구입니다
+- [kubectx](/ko/kubectx): kubectl 컨텍스트를 쉽게 전환하고 별칭을 만들 수 있는 도구
+- [kubefedctl](/ko/kubefedctl): 여러 Kubernetes 클러스터를 관리하고 조정하기 위한 연합
+- [kubefirst](/ko/kubefirst): kubefirst는 Kubernetes 생태계에서 가장 널리 쓰이는 오픈 소스 도구 몇 가지를 포함하며, 모두 한 번의 클릭으로 함께 작동하는 무료이며 완전 자동화되어 즉시 사용할 수 있는 오픈 소스 플랫폼입니다
+- [kubelogin](/ko/kubelogin): kubelogin은 azure 인증을 구현하는 client-go 자격 증명(exec) 플러그인입니다
+- [kubemqctl](/ko/kubemqctl): KubeMQ는 Kubernetes용 메시지 큐 브로커입니다
+- [kubent](/ko/kubent): 클러스터가 더 이상 사용되지 않는 API를 사용하는지 쉽게 확인할 수 있습니다
+- [kubergrunt](/ko/kubergrunt): Kubergrunt는 Terraform, Helm, Kubectl 사이의 간극을 채우는 명령 모음을 담은 독립형 Go 바이너리입니다
+- [kubeseal](/ko/kubeseal): Kubeseal은 단방향 암호화된 Secrets를 위한 Kubernetes 컨트롤러이자 도구입니다
+- [kubesec](/ko/kubesec): Kubernetes를 위한 안전한 Secret 관리(gpg, Google Cloud KMS 및 AWS KMS 백엔드 지원)
+- [kubeshark](/ko/kubeshark): Kubernetes API 트래픽 분석기
+- [kubespy](/ko/kubespy): kubespy는 Kubernetes 리소스가 실시간으로 어떻게 변하는지 쉽게 관찰할 수 있게 하는 작은 도구로, Pulumi의 CLI에서 Kubernetes 배포를 예측 가능하게 만들기 위한 작업에서 파생되었습니다
+- [lfk](/ko/lfk): ⚡ LFK는 Kubernetes 클러스터를 탐색하고 관리하기 위한 매우 빠르고 키보드 중심이며 yazi에서 영감을 받은 터미널 사용자 인터페이스로, 속도와 효율성을 위해 구축된 3열 Miller 레이아웃입니다
+- [minikube](/ko/minikube): minikube는 로컬 컴퓨터에서 단일 노드 Kubernetes 클러스터를 실행하기 위한 도구입니다
+- [nless](/ko/nless): 표 형식 데이터, 구분자 추론 및 교체, 실시간 이벤트 파싱을 위한 고급 지원을 갖춘 TUI 페이저
+- [pluto](/ko/pluto): Pluto는 사용자가 코드 저장소와 Helm 릴리스에서 사용 중단된 Kubernetes apiVersion을 찾는 데 도움을 주는 유틸리티입니다
+- [podman-desktop](/ko/podman-desktop): Podman Desktop는 개발자가 Containers와 Kubernetes를 함께 다루기 위한 최고의 무료 오픈 소스 도구입니다
+- [resterm](/ko/resterm): HTTP/GraphQL/gRPC용 터미널 API 클라이언트로, SSH 터널, WebSocket, SSE, Workflows, Profiling, OpenAPI, Kubernetes 포트 포워딩 및 헤드리스 API를 지원합니다
+- [skypilot](/ko/skypilot): 모든 AI 인프라에서 AI 워크로드를 실행, 관리 및 확장합니다. 하나의 시스템으로 모든 AI 컴퓨팅(Kubernetes, Slurm, 20개 이상의 클라우드, 온프레미스)에 접근하고 관리하세요.
+- [xpdig](/ko/xpdig): 🧰 TUI를 통해 Crossplane 트레이스를 깊이 파고들기 (k9s 스타일)
+
+### 바이너리 데이터
+
+- [bcal](/ko/bcal): bcal(Byte CALculator)은 저장소 표현식(예: "(2GiB * 2) / (2KiB >> 2)") 평가, SI/IEC 변환, 바이트 주소 계산, 진법 변환 및 LBA/CHS 계산을 위한 REPL CLI 유틸리티입니다.
+- [bed](/ko/bed): Go로 작성된 바이너리 에디터
+- [binsider](/ko/binsider): Binsider는 정적 및 동적 분석, 문자열 검사, 연결된 라이브러리 살펴보기, hexdump 수행을 사용하기 쉬운 터미널 UI 안에서 모두 지원합니다!
+- [cargo-selector](/ko/cargo-selector): 바이너리/예제 타깃을 선택하고 실행하는 Cargo 하위 명령
+- [elfutils](/ko/elfutils): elfutils는 ELF 바이너리 파일을 읽고 만들고 수정하며, GNU/Linux에서 프로세스와 코어 파일의 DWARF 디버그 데이터, 심볼, 스레드 상태 및 스택 트레이스를 찾아 처리하는 유틸리티와 라이브러리 모음입니다.
+- [fq](/ko/fq): 이진 형식을 위한 jq - 바이너리 및 텍스트 형식을 다루는 도구, 언어 및 디코더
+- [hevi](/ko/hevi): 간단한 16진수 뷰어.
+- [hexabyte](/ko/hexabyte): 현대적이고 모듈식이며 안정적인 TUI 16진수 편집기.
+- [hexowl](/ko/hexowl): 변수와 함수를 갖춘 가볍고 유연한 프로그래머용 계산기
+- [hexpatch](/ko/hexpatch): 터미널 사용자 인터페이스(TUI)를 갖춘 Rust로 작성된 바이너리 패처와 편집기.
+- [hexyl](/ko/hexyl): 명령줄용 16진수 뷰어
+- [ktool](/ko/ktool): MachO/ObjC 분석 및 편집 툴킷.
+- [protobuf](/ko/protobuf): Protocol Buffers는 구조화된 데이터를 직렬화하기 위한 언어 중립이며 플랫폼 중립적인 확장 가능한 메커니즘입니다
+- [qrc](/ko/qrc): 텍스트 터미널용 QR 코드 생성기 (ANSI 색상, Unicode, Sixel)
+- [sq](/ko/sq): SQL 데이터베이스와 CSV 또는 Excel 같은 문서 형식을, 구조화된 데이터 소스에 jq 스타일 쿼리를 제공하는 명령줄 도구.
+- [tone](/ko/tone): tone은 mp3, m4b, flac 등 다양한 형식의 메타데이터를 덤프하고 수정하는 크로스 플랫폼 오디오 태거 및 메타데이터 편집기
+- [tran](/ko/tran): 컴퓨터 간에 파일과 디렉터리를 안전하게 전송하고 보내는 것을 허용하는 명령줄 도구이자 TUI.
+- [upx](/ko/upx): UPX는 여러 실행 파일 형식을 위한 무료이고 안전한 이식성 높은 확장 가능한 고성능 실행 파일 패커입니다.
+- [xxd](/ko/xxd): 16진수 덤프 유틸리티 xxd
+
+### CSV/TSV
+
+- [csview](/ko/csview): cjk/emoji를 지원하는 고성능 csv 뷰어
+- [csvkit](/ko/csvkit): csvkit는 CSV로 변환하고 CSV를 다루기 위한 명령줄 도구 모음입니다("표 형식 파일 형식의 왕")
+- [csvlens](/ko/csvlens): csvlens는 명령줄용 CSV 파일 뷰어
+- [miller](/ko/miller): Miller는 CSV, TSV, JSON, JSON Lines 등 다양한 형식의 데이터 파일을 조회하고 가공하며 재포맷하는 명령줄 도구
+- [qsv](/ko/qsv): 번개같이 빠른 데이터 처리 도구 모음
+- [sc-im](/ko/sc-im): sc-im - 즉석 스프레드시트 계산기 -- 터미널용 ncurses 스프레드시트 프로그램.
+- [sqly](/ko/sqly): sqly는 CSV, TSV, LTSV, JSON, 심지어 Microsoft Excel™ 파일에 대해 SQL 쿼리를 실행할 수 있는 강력한 명령줄 도구입니다.
+- [tabiew](/ko/tabiew): Tabiew는 CSV나 TSV 파일과 같은 구분자 구분 값 형식의 문서를 보고 질의하기 위한 가벼운 터미널 기반 애플리케이션입니다.
+- [textql](/ko/textql): CSV나 TSV 같은 구조화된 텍스트에 대해 SQL을 실행합니다.
+- [tidy-viewer](/ko/tidy-viewer): Tidy Viewer (tv)는 열 스타일을 활용하여 보는 경험을 극대화하는 크로스 플랫폼 CSV pretty printer입니다.
+- [trdsql](/ko/trdsql): trdsql는 CSV, LTSV, JSON, YAML 및 TBLN 파일에 대해 SQL 쿼리를 실행할 수 있는 CLI 도구입니다.
+- [visidata](/ko/visidata): VisiData는 데이터를 탐색하고 정리하는 터미널 도구로, 다양한 데이터 형식을 지원합니다.
+- [xan](/ko/xan): 셸에서 직접 CSV 파일을 처리하는 데 사용할 수 있는 명령줄 도구입니다.
+- [xled](/ko/xled): 표 형식 데이터를 위한 sed와 awk: 값을 손상시키지 않고 CSV를 정리하고 변환합니다.
+- [xsv](/ko/xsv): xsv는 CSV 파일의 인덱싱, 슬라이싱, 분석, 분할 및 결합을 위한 명령줄 프로그램입니다.
+
+### JSON/YML
+
+- [dasel](/ko/dasel): 하나의 도구로 JSON, TOML, YAML, XML 및 CSV 파일에서 데이터를 선택, 삽입, 삭제할 수 있습니다. 형식 간 변환을 지원하며 Go 패키지로도 사용할 수 있습니다.
+- [domain-check](/ko/domain-check): 빠르고 범용적인 도메인 가용성 검사기 - 1,200개 이상의 TLD, 패턴 생성, WHOIS 폴백을 갖춘 RDAP. CLI + Rust 라이브러리 + AI 에이전트용 MCP 서버.
+- [drivel](/ko/drivel): drivel은 Rust로 작성된 명령줄 도구로, 예제 JSON(또는 JSON lines) 파일에서 스키마를 추론하고 추론한 스키마를 바탕으로 합성 데이터를 생성합니다.
+- [dyff](/ko/dyff): YAML 파일, 그리고 때때로 JSON 파일을 위한 diff 도구입니다.
+- [fx](/ko/fx): Fx는 JSON에 맞춰 설계된 이중 목적 명령줄 도구로, 터미널 기반 JSON 뷰어와 JSON 처리 유틸리티를 모두 제공합니다.
+- [goji](/ko/goji): Go로 작성된 Commitizen과 유사한 Emoji 커밋 도구이자 AI 커밋 메시지 생성기(cz-emoji 등 다른 commitizen 어댑터의 Go 버전) 🚀
+- [gojo](/ko/gojo): jo의 또 다른 Go 구현
+- [gojq](/ko/gojq): 순수 Go로 작성된 jq 구현
+- [gron](/ko/gron): gron은 JSON을 개별 할당으로 변환하여 원하는 내용을 `grep`으로 찾고 절대적인 '경로'를 확인하기 쉽게 만듭니다. 거대한 JSON을 반환하지만 문서가 형편없는 API를 탐색하기 쉽게 해줍니다
+- [hcl2json](/ko/hcl2json): hcl2를 json으로 변환
+- [jc](/ko/jc): 일반적인 명령줄 도구, 파일 형식, 문자열의 출력을 JSON, YAML 또는 딕셔너리로 변환합니다
+- [jellex](/ko/jellex): Python 구문으로 JSON 및 JSON Lines 데이터를 필터링하는 TUI
+- [jiq](/ko/jiq): jq 표현식을 사용하는 대화형 JSON 질의 도구
+- [jless](/ko/jless): jless는 JSON 데이터를 읽고, 탐색하고, 검색하기 위해 설계된 명령줄 JSON 뷰어입니다
+- [jnv](/ko/jnv): jnv는 JSON 탐색을 위해 설계되었으며 대화형 JSON 뷰어와 jq 필터 편집기를 제공합니다
+- [jq](/ko/jq): jq는 가볍고 유연한 명령줄 JSON 처리기입니다
+- [jqp](/ko/jqp): jq를 살펴보기 위한 TUI 플레이그라운드
+- [jwt-ui](/ko/jwt-ui): JSON Web Token을 디코딩/인코딩하기 위한 터미널 UI
+- [motus](/ko/motus): 아주 간단한 비밀번호 생성기
+- [qq](/ko/qq): jq이지만, 상호 운용 가능한 설정 형식 transcoding과 대화형 쿼리를 많이 제공합니다.
+- [strip-json-comments-cli](/ko/strip-json-comments-cli): JSON에서 주석을 제거합니다. JSON 파일에서 주석을 사용할 수 있습니다
+- [tv-cli](/ko/tv-cli): json을 테이블 보기로 변환합니다
+- [yq](/ko/yq): yq는 YAML, JSON, XML, CSV, TOML 및 properties를 처리하는 이식 가능한 명령줄 도구입니다
+- [ytt](/ko/ytt): ytt(철자로 발음)는 YAML 구조를 이해하는 템플릿 도구입니다
+
+### 행 데이터
+
+- [docfd](/ko/docfd): TUI 기반 여러 줄 퍼지 문서 검색기
+- [fsrx](/ko/fsrx): (f)low (s)tate (r)eading e(x)change – 터미널에서 흐름 상태 읽기
+- [fzf](/ko/fzf): 범용 명령줄 퍼지 파인더
+- [huniq](/ko/huniq): 명령줄의 중복 항목을 걸러냅니다
+- [igrep](/ko/igrep): 대화형 Grep
+- [peco](/ko/peco): 간단한 대화형 필터링 도구
+- [rg](/ko/rg): rg는 현재 디렉터리에서 정규식 패턴을 재귀적으로 검색하는 줄 단위 검색 도구입니다
+- [serpl](/ko/serpl): VS Code 스타일의 간단한 검색 및 바꾸기 터미널 UI
+- [skim](/ko/skim): Rust용 퍼지 파인더
+- [television](/ko/television): 크로스 플랫폼이며 빠르고 확장 가능한 퍼지 파인더 TUI
+
+### 텍스트 데이터
+
+- [arrow](/ko/arrow): Apache Arrow는 가속된 데이터 교환과 메모리 내 처리를 위한 다국어 도구 모음입니다
+- [asciidoctor](/ko/asciidoctor): Asciidoctor는 빠르고 오픈 소스인 Ruby 기반 텍스트 처리기입니다
+- [chardet](/ko/chardet): chardetng로 텍스트 파일 인코딩 감지 — BOM 인식 단일 바이너리 Rust CLI로 인코딩, 신뢰도, 경로를 출력합니다
+- [countryfetch](/ko/countryfetch): 자신의 국가에 대한 정보를 얻기 위한 Neofetch와 유사한 명령줄 도구
+- [difftastic](/ko/difftastic): 문법을 이해하는 구조적 diff 🟥🟩
+- [docutils](/ko/docutils): Docutils는 일반 텍스트 문서를 유용한 형식으로 변환하는 오픈 소스 텍스트 처리 시스템입니다
+- [feluda](/ko/feluda): 프로젝트에서 라이선스 사용 제한을 감지하세요!
+- [gomplate](/ko/gomplate): gomplate는 템플릿 렌더링을 위한 유연한 명령줄 도구로, 다양한 로컬 및 원격 데이터 소스를 지원합니다
+- [goose3](/ko/goose3): Python으로 완전히 다시 작성된 기사 추출기
+- [grex](/ko/grex): 사용자가 제공한 테스트 케이스로부터 정규식을 생성하는 명령줄 도구이자 Rust 라이브러리
+- [incplot](/ko/incplot): 터미널과 HTML에서 보기 좋은 그래프를 그리는 CLI 도구로, 사용자 편의성과 단순성을 중시합니다
+- [mcat](/ko/mcat): 터미널용 이미지, 비디오 및 Markdown 뷰어
+- [pandoc](/ko/pandoc): 오픈 소스 문서 변환 도구로 Markdown, HTML, PDF, DOCX 등 여러 문서 형식을 서로 변환할 수 있습니다
+- [pastel](/ko/pastel): 색상을 생성, 분석, 변환 및 조작하는 명령줄 도구
+- [rga](/ko/rga): rga는 줄 단위 검색 도구로, 다양한 파일 형식에서 정규식을 찾을 수 있게 해줍니다.
+- [roff](/ko/roff): Unix man 페이지(roff/mdoc)를 구조화된 JSON이나 읽기 쉬운 Markdown으로 변환 — 문서 파이프라인, LLM 컨텍스트 또는 pager 없이 빠르게 확인하는 용도
+- [sd](/ko/sd): sd는 직관적인 검색 및 교체 CLI입니다
+- [sig](/ko/sig): 스트리밍을 위한 대화형 grep
+- [srgn](/ko/srgn): 소스 코드 구문을 이해하며 검색 뿐 아니라 편집도 가능한 grep 도구
+- [sttr](/ko/sttr): sttr는 문자열에 다양한 변환 작업을 빠르게 수행할 수 있게 하는 명령줄 소프트웨어입니다.
+- [the_silver_searcher](/ko/the_silver_searcher): ack와 유사하지만 더 빠른 코드 검색 도구입니다
+- [trzsz](/ko/trzsz): trzsz는 lrzsz(rz / sz)와 유사한 간단한 파일 전송 도구이며 tmux와 호환됩니다
+- [typst](/ko/typst): Typst의 CLI(Typst는 LaTeX만큼 강력하면서도 배우고 사용하기 쉽게 설계된 새로운 마크업 조판 시스템입니다)
+- [ugrep](/ko/ugrep): ugrep는 TUI, Google식 불리언 쿼리, 퍼지 검색, 헥스 덤프, 아카이브·압축 파일·PDF·문서 내부 검색을 지원하는 더 친절하고 빠르고 강력한 grep 대체 도구입니다.
+- [unidecode](/ko/unidecode): 유니코드 텍스트의 ASCII 음역
+- [xlsxsql](/ko/xlsxsql): xlsx 파일을 포함한 다양한 파일에 SQL 쿼리를 실행하고 결과를 다양한 파일로 출력하는 CLI 도구
+
+### 일반 데이터베이스 도구
+
+- [atlasgo](/ko/atlasgo): Atlas는 현대적인 DevOps 원칙에 따라 데이터베이스 스키마를 관리하고 마이그레이션하는 언어 독립 도구입니다
+- [bibiman](/ko/bibiman): BibLaTeX 데이터베이스를 관리하기 위한 간단한 TUI입니다.
+- [datarig](/ko/datarig): 터미널용 데이터베이스 클라이언트이자 SQL 편집기(TUI). 데이터베이스를 탐색하고 조회하며 편집하고 모니터링합니다
+- [datasette](/ko/datasette): Datasette는 데이터를 탐색하고 게시하기 위한 도구입니다. 어떤 형태의 데이터든 얻고 분석하며 탐색한 뒤 대화형 웹사이트와 API로 게시하도록 돕습니다.
+- [datui](/ko/datui): 터미널에서 데이터 탐색
+- [dblab](/ko/dblab): Dblab은 Go로 작성된 PostgreSQL, MySQL, SQLite3를 위한 빠르고 가벼운 대화형 터미널 UI 애플리케이션으로, OSX, Linux, Windows에서 동작합니다
+- [dbx](/ko/dbx): DBX는 가벼운 크로스 플랫폼 데이터베이스 관리 도구로, 80개 이상의 데이터베이스(MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, Dameng 등)를 지원하는 약 20 MB 단일 바이너리이며 내장 AI, MCP Server, CLI, 데스크톱 및 Docker 배포를 제공합니다
+- [ddh](/ko/ddh): DDH은 빠른 중복 파일 탐색 도구입니다
+- [ddv](/ko/ddv): DDV는 터미널에서 Amazon DynamoDB를 조회하는 TUI 애플리케이션입니다.
+- [dolphie](/ko/dolphie): MySQL/MariaDB와 ProxySQL를 실시간 분석하기 위한 단일 대시보드입니다.
+- [duckdb](/ko/duckdb): DuckDB는 인프로세스 SQL OLAP 데이터베이스 관리 시스템입니다
+- [edgedb](/ko/edgedb): EdgeDB는 SQL과 관계형 패러다임의 정신적 후속자로 설계된 오픈 소스 데이터베이스입니다
+- [elasticsearch](/ko/elasticsearch): Elasticsearch는 분산형 REST 스타일 검색 및 분석 엔진으로, 확장 가능한 데이터 저장소이자 벡터 데이터베이스로, 늘어나는 사용 사례를 처리할 수 있습니다
+- [etcd](/ko/etcd): etcd는 강한 일관성을 제공하는 분산 키-값 저장소로, 분산 시스템이나 머신 클러스터에서 접근해야 하는 데이터를 안정적으로 저장할 수 있게 합니다
+- [glues](/ko/glues): Vim에서 영감을 받은 멀티 백엔드 스토리지 TUI 노트 앱 — 개인정보 보호에 중점
+- [gobackup](/ko/gobackup): GoBackup는 애플리케이션 서버를 위해 특별히 설계된 백업 도구로, 데이터베이스(MySQL, PostgreSQL, Redis, MongoDB, SQLite, Microsoft SQL Server, InfluxDB, MariaDB, etcd)와 파일을 클라우드 저장소(FTP, SCP, S3, GCS, Alibaba Cloud OSS 등)에 정기적으로 백업하는 데 사용됩니다.
+- [gomigrate](/ko/gomigrate): 데이터베이스 마이그레이션. CLI 및 Golang 라이브러리
+- [harlequin](/ko/harlequin): Harlequin은 DuckDB, SQLite 및 기타 데이터베이스를 위한 SQL IDE로, 터미널에서 실행됩니다
+- [hbase](/ko/hbase): Apache HBase™는 Hadoop 데이터베이스로, 분산형 확장 가능한 빅데이터 저장소입니다
+- [holo](/ko/holo): Android 개발자를 위한 터미널 UI입니다. 성능을 모니터링하고, 로그를 살펴보고, 데이터베이스를 질의하고, 트레이스를 기록하며, 기기를 제어할 수 있습니다 — 터미널을 벗어나지 않고.
+- [houseplant](/ko/houseplant): Houseplant는 ClickHouse를 위한 데이터베이스 마이그레이션을 관리하도록 돕는 CLI 도구입니다.
+- [influxdb](/ko/influxdb): 메트릭, 이벤트 및 실시간 분석을 위한 확장 가능한 데이터 저장소
+- [iredis](/ko/iredis): IRedis는 자동 완성과 구문 강조 표시를 지원하는 redis용 터미널 클라이언트입니다.
+- [kure](/ko/kure): 세션을 지원하는 CLI 비밀번호 관리자
+- [lazysql](/ko/lazysql): Go로 작성된 크로스 플랫폼 TUI 데이터베이스 관리 도구
+- [libsql](/ko/libsql): libsql — 소프트웨어 설치
+- [marchat](/ko/marchat): 개발자를 위한 터미널 채팅: Go WebSocket 서버 + Bubble Tea TUI 클라이언트, 선택적 E2E, 반응, DM, 채널, 플러그인, 파일, 코드 조각, 관리 UI. 백엔드: SQLite, PostgreSQL 또는 MySQL. S...
+- [micasa](/ko/micasa): 가정 프로젝트, 유지 보수 일정, 가전제품, 공급업체 견적을 관리하는 모달 TUI.
+- [migrate](/ko/migrate): Go로 작성된 데이터베이스 마이그레이션으로 CLI로 사용하거나 라이브러리로 가져올 수 있습니다.
+- [mssql-cli](/ko/mssql-cli): 자동 완성과 구문 강조 표시를 지원하는 SQL Server용 명령줄 클라이언트
+- [oxigraph](/ko/oxigraph): Rust로 작성된 SPARQL 그래프 데이터베이스로, RDF 파싱/직렬화, HTTP 서버, CLI를 제공합니다.
+- [perch](/ko/perch): Mastodon과 Bluesky를 위한 아름다운 터미널 소셜 클라이언트 🐦
+- [pspg](/ko/pspg): 테이블 작업을 위해 설계된 기능이 풍부한 Unix 페이저입니다. PostgreSQL용으로 설계되었지만 MySQL도 지원하며 pgcli와도 잘 연동됩니다. CSV나 TSV 뷰어로도 사용할 수 있습니다. 지원...
+- [qo](/ko/qo): qo는 SQL을 사용해 JSON과 CSV를 조회하는 대화형 미니멀 TUI입니다.
+- [rainfrog](/ko/rainfrog): 🐸 터미널용 데이터베이스 도구
+- [redis](/ko/redis): Redis는 BSD 라이선스로 배포되는 오픈 소스 인메모리 데이터 구조 저장소로, 데이터베이스, 캐시, 메시지 브로커 및 스트리밍 엔진으로 사용됩니다
+- [rustormy](/ko/rustormy): 🌦️ neofetch 스타일의 미니멀한 날씨 CLI
+- [scap-workbench](/ko/scap-workbench): SCAP Workbench는 일반적인 oscap 작업을 쉽게 수행할 수 있도록 하는 그래픽 유틸리티입니다
+- [simtool](/ko/simtool): iOS 시뮬레이터를 관리하기 위한 보기 좋고 강력한 TUI
+- [sleek](/ko/sleek): Sleek는 SQL을 서식 지정하는 CLI 도구입니다. SQL 코드 전체에서 일관된 스타일을 유지하도록 도와 가독성과 생산성을 높여줍니다
+- [sqlfluff](/ko/sqlfluff): 여러 방언과 템플릿 코드를 지원하는 모듈식 SQL 린터 및 자동 포매터
+- [squall](/ko/squall): TUI 기반 SQLite 뷰어 및 편집기
+- [squix](/ko/squix): 여러 데이터베이스에 걸친 SQL 쿼리 관리 및 실행을 위한 미니멀한 CLI 도구. Go로 작성되었으며 BubbleTea로 멋지게 만들었습니다
+- [superdb](/ko/superdb): SuperDB는 관계형 테이블과 JSON을 동등하게 지원하는 새로운 분석형 데이터베이스입니다
+- [taskdog](/ko/taskdog): 지능형 일정 최적화를 갖춘 터미널 작업 관리자. 키보드 전용. 드래그 없음, 과도한 관리 없음.
+- [termdbms](/ko/termdbms): 데이터베이스를 조회하고 편집하기 위한 TUI
+- [twig](/ko/twig): 대용량 파일을 탐색하고 검색하기 위한 터미널 기반 JSON 및 YAML 뷰어(TUI) — 빠르고 대화형이며 프라이버시를 존중
+- [usql](/ko/usql): SQL 데이터베이스를 위한 범용 명령줄 인터페이스
+- [uuinfo](/ko/uuinfo): 고유 식별자(UUID, ULID, Snowflake 등)를 디버그하는 도구
+- [vi-mongo](/ko/vi-mongo): 데이터 시각화와 빠른 조작을 단순화하도록 설계된 MongoDB TUI 관리자
+- [yozefu](/ko/yozefu): Kafka 클러스터의 데이터를 탐색하기 위한 대화형 터미널 사용자 인터페이스(TUI).
+
+### MySQL 데이터베이스
+
+- [mycli](/ko/mycli): MyCLI는 자동 완성과 구문 강조 표시를 지원하는 MySQL, MariaDB, Percona용 명령줄 인터페이스입니다.
+- [mysql-workbench](/ko/mysql-workbench): Workbench는 데이터베이스 모델링, 관리 및 대기열 처리를 위한 시각적 도구입니다
+- [mysql](/ko/mysql): 오픈 소스 관계형 데이터베이스 관리 시스템
+
+### PostgreSQL 데이터베이스
+
+- [backupdrill](/ko/backupdrill): Supabase 프로젝트의 Postgres 데이터베이스(S3 키를 추가하면 Storage 파일도)를 직접 소유한 S3 호환 버킷에 백업하고, 임시 Docker Postgres에서 복원 훈련을 실행해 백업이 복원되는지 확인합니다.
+- [pgcli](/ko/pgcli): 자동 완성과 구문 강조 표시를 지원하는 postgres용 CLI
+- [pigsty](/ko/pigsty): Pigsty는 더 나은 오픈 소스 RDS 대안입니다
+- [postgresql](/ko/postgresql): PostgreSQL은 강력한 오픈 소스 객체 관계형 데이터베이스 시스템입니다
+- [supabase](/ko/supabase): postgres 마이그레이션 관리, Supabase 로컬 실행, edge 함수 배포. Postgres 백업. 데이터베이스 스키마에서 타입 생성
+- [vcli](/ko/vcli): pgcli를 기반으로 한 자동 완성 및 구문 강조 기능을 제공하는 Vertica 클라이언트
+
+### SQLite 데이터베이스
+
+- [goose](/ko/goose): goose는 데이터베이스 마이그레이션 도구입니다. 점진적 SQL 변경 및/또는 Go 함수를 만들어 데이터베이스 스키마를 관리합니다
+- [litecli](/ko/litecli): 자동 완성 및 구문 강조 기능을 갖춘 SQLite 데이터베이스용 CLI
+- [litestream](/ko/litestream): Litestream은 SQLite를 위한 독립적인 재해 복구 도구입니다
+- [sqlean](/ko/sqlean): sqlean은 확장된 sqlite 확장 모음입니다
+- [sqlit](/ko/sqlit): SQL 데이터베이스를 위한 사용자 친화적인 TUI입니다. python로 작성되었으며 SQL server, Mysql, PostreSQL, SQLite, Turso 등을 지원합니다.
+- [sqlite3](/ko/sqlite3): SQLite는 작고 빠르며 자체 완결적이고 신뢰성이 높고 기능이 풍부한 SQL 데이터베이스 엔진을 구현한 C 언어 라이브러리입니다
+- [sqlpkg](/ko/sqlpkg): sqlpkg은 Python 패키지에 대한 pip나 macOS 프로그램에 대한 brew와 마찬가지로 SQLite 확장 기능을 관리합니다
+- [ws4sqlite](/ko/ws4sqlite): ws4sqlite는 서버 측 애플리케이션으로, 하나 이상의 SQLite 파일에 적용하여 REST(더 정확히는 HTTP 위의 JSON)를 통해 해당 파일에 SQL 쿼리와 문을 실행할 수 있게 합니다
+
+### 편집기
+
+- [1j01-textual-paint](/ko/1j01-textual-paint): :art: 터미널에서 MS Paint.
+- [amp](/ko/amp): 터미널을 위한 완전한 텍스트 편집기
+- [blesh](/ko/blesh): 구문 강조, 자동 제안, vim 모드 등을 갖춘 순수 Bash로 작성된 줄 편집기.
+- [caps-log](/ko/caps-log): 작은 TUI 저널 도구. 📖
+- [cgdb](/ko/cgdb): cgdb는 GNU 디버거(GDB)를 위한 가벼운 curses(터미널 기반) 인터페이스입니다.
+- [context7](/ko/context7): Context7 Platform -- LLM과 AI 코드 편집기를 위한 최신 코드 문서
+- [csvi](/ko/csvi): Csvi - 터미널용 CSV 편집기
+- [dasht](/ko/dasht): dasht는 API 문서를 검색하고 탐색하며 관리하기 위한 셸 스크립트 모음입니다 (macOS용 Dash 후원의 200개 이상의 오프라인 문서 세트 형태), 모두 터미널 안에서 편하게 사용할 수 있습니다!
+- [dawn](/ko/dawn): 방해 없는 글쓰기 환경. 무엇이든 초안을 쓰고 지금 바로 쓰세요.
+- [desed](/ko/desed): Sed용 디버거: 터미널에서 편하게 sed 스크립트를 분석하고 디버깅하세요.
+- [docsify-cli](/ko/docsify-cli): 핫 리로드를 지원하는 문서 생성기
+- [druk](/ko/druk): 터미널용 코드 편집기 — 단일 바이너리에 tree-sitter 구문, 언어 서버, git 마크, 파일 트리, 탭을 모두 담았습니다
+- [dte](/ko/dte): 작고 사용자 설정 가능한 터미널 텍스트 편집기
+- [ec](/ko/ec): 터미널 네이티브 3방향 git 병합 도구, vim 유사 워크플로
+- [edamame](/ko/edamame): 편집 중에도 Markdown 렌더링을 유지하고 현재 줄만 원본으로 표시하는 터미널 에디터로, 표, 이미지, Mermaid, LaTeX 수식을 지원
+- [edit](/ko/edit): Microsoft의 가볍고 오픈 소스인 명령줄 텍스트 편집기로, MS-DOS Editor에 대한 오마주이며 VS Code와 유사한 인터페이스를 제공합니다
+- [ekphos](/ko/ekphos): Obsidian에서 영감을 받은 가볍고 빠른 터미널 기반 Markdown 조사 도구
+- [elio](/ko/elio): 풍부한 미리보기, 인라인 이미지, 일괄 작업, 휴지통 지원을 갖춘 빠르고 완전한 터미널 파일 관리자
+- [emacs](/ko/emacs): GNU Emacs는 확장 가능하고 사용자 지정이 가능한 자유로운 텍스트 편집기입니다
+- [epiq](/ko/epiq): 로컬 우선의 CLI 네이티브 이슈 트래커로, 분산형이며 git을 기반으로 합니다
+- [euporie](/ko/euporie): 터미널에서 사용하는 Jupyter 노트북
+- [fend](/ko/fend): 임의 정밀도를 지원하고 단위를 인식하는 계산기
+- [fex](/ko/fex): 빠른 탐색을 중시하는 명령줄 파일 탐색기
+- [flow-control](/ko/flow-control): 프로그래머를 위한 텍스트 편집기
+- [flowcontrol](/ko/flowcontrol): Flow Control: 프로그래머를 위한 텍스트 편집기
+- [fresh](/ko/fresh): 쉽고 강력하며 빠른 현대적인 터미널 텍스트 편집기 및 IDE
+- [gaze](/ko/gaze): 파일을 저장한 직후 관련 명령을 실행합니다.
+- [genji](/ko/genji): Markdown Genji는 대화형 문서를 작성하기 위한 Markdown 확장입니다
+- [gorae](/ko/gorae): gorae는 PDF/EPUB 문서를 정리하는 터미널 TUI 프로그램으로, vim 유사 탐색, 메타데이터 관리, 전체 텍스트 검색을 지원합니다
+- [gotip](/ko/gotip): Go 테스트 대화형 선택기 🧪
+- [hackernews-tui](/ko/hackernews-tui): Hacker News를 탐색하는 터미널 UI
+- [heh](/ko/heh): 바이트를 니블 단위로 편집하는 터미널 UI.
+- [helix](/ko/helix): 다중 창 편집을 지원하는 포스트모던 멀티모달 텍스트 편집기
+- [hexapoda](/ko/hexapoda): 알록다운 모달 16진수 편집기
+- [hexhog](/ko/hexhog): 16진수 뷰어/편집기
+- [hygg](/ko/hygg): 📚 읽기를 더 간단하게. 미니멀한 Vim 스타일 TUI 문서 리더.
+- [iamb](/ko/iamb): Vim 매니아를 위한 Matrix 클라이언트
+- [kakoune](/ko/kakoune): 더 나은 코드 편집기를 위한 mawww의 실험
+- [kibi](/ko/kibi): Rust로 작성된 ≤1024줄 코드 규모의 텍스트 편집기
+- [kite-tui](/ko/kite-tui): Kagi News용 터미널 리더.
+- [lazykiq](/ko/lazykiq): Sidekiq를 위한 풍부한 터미널 UI
+- [mandown](/ko/mandown): man 페이지를 참고한 Markdown 뷰어
+- [micro](/ko/micro): 현대적이고 직관적인 터미널 기반 텍스트 편집기
+- [moe](/ko/moe): Vim에서 영감을 받은 명령줄 기반 에디터, Nim으로 작성됨
+- [nano](/ko/nano): Nano는 터미널에서 사용하는 작고 간단한 텍스트 편집기입니다
+- [neovide](/ko/neovide): Rust로 만든 깔끔한 Neovim 클라이언트 — TUI와 기능적으로 유사하게 동작하면서 더 보기 좋은 그래픽을 제공하는 간단한 Neovim용 GUI
+- [nvim](/ko/nvim): Neovim은 Vim의 전통(그 자체로 Stevie에서 유래)을 따르는 리팩터링이며, 때로는 재작성이기도 합니다. 완전한 재작성이 아니라 Vim의 계승과 확장입니다.
+- [obs](/ko/obs): 터미널에서 Obsidian과 상호작용하세요. 노트 열기, 검색, 만들기, 업데이트, 이동, 삭제
+- [orbiton](/ko/orbiton): Orbiton은 텍스트 에디터이자 간단한 IDE입니다
+- [ov](/ko/ov): 기능이 풍부한 터미널 텍스트 뷰어
+- [ox](/ko/ox): Ox는 텍스트부터 코드까지 무엇이든 작성할 수 있는 텍스트 에디터입니다
+- [oyui](/ko/oyui): Jujutsu (jj) 및 Git을 위한 현대적인 TUI 병합 도구이자 대화형 diff 편집기
+- [podliner](/ko/podliner): 어떤 터미널에서나 팟캐스트를. 빠르고 깔끔하며 오프라인으로 동작합니다.
+- [reddix](/ko/reddix): Reddix – 터미널에 맞춰 다듬어진 Reddit
+- [rgx](/ko/rgx): 터미널용 regex101 — 실시간 매칭, 3개 엔진, 캡처 그룹, 치환 모드, 구문 강조, 쉬운 영어 설명, 실행 취소/다시 실행, 마우스 지원. Rust로 작성되었습니다.
+- [rura](/ko/rura): 셸 파이프라인을 만들기 위한 대화형 TUI 스크래치패드
+- [rusticon](/ko/rusticon): 터미널을 위한 마우스 조작형 SVG 파비콘 에디터(Rust로 작성)
+- [rustlens](/ko/rustlens): 당신의 Rust 코드베이스를 드러냅니다. Rust 소스 파일을 파싱해 함수, 구조체, enum, trait 등을 살펴보는 대화형 인터페이스를 제공합니다 — 모두 터미널 안에서.
+- [see-tui](/ko/see-tui): see (Service Event Extraction)는 서비스 로그(systemd)를 조회하는 TUI 기반 도구입니다
+- [sheets](/ko/sheets): 터미널 기반 스프레드시트 도구
+- [siggy](/ko/siggy): vim 키바인딩을 지원하는 터미널 기반 Signal 메신저 클라이언트
+- [sops](/ko/sops): 암호화된 파일 편집기
+- [sphinx](/ko/sphinx): Sphinx는 똑똑하고 아름다운 문서를 쉽게 만들 수 있게 해준다.
+- [taws](/ko/taws): AWS용 터미널 UI (taws) - 터미널 기반 AWS 리소스 뷰어 및 관리자
+- [textual-paint](/ko/textual-paint): :art: 터미널에서 즐기는 MS Paint.
+- [tuios](/ko/tuios): 터미널 UI 운영체제 (터미널 멀티플렉서)
+- [vim](/ko/vim): Vim은 오래된 UNIX 편집기 Vi를 크게 개선한 버전입니다
+- [wordgrinder](/ko/wordgrinder): 방해하지 않고 일에 집중하게 해 주는 워드 프로세서
+- [ytm-player](/ko/ytm-player): vim 키바인딩, 동기화된 가사, 크로스 플랫폼 미디어 키를 지원하는 YouTube Music TUI 클라이언트
+- [zf](/ko/zf): 파일 경로 필터링을 위한 명령줄 퍼지 파인더 및 zig 모듈
+
+### 이메일
+
+- [himalaya](/ko/himalaya): email-lib 기반 이메일을 관리하기 위한 명령줄 인터페이스
+- [lark-cli](/ko/lark-cli): Lark/Feishu 오픈 플랫폼을 위한 명령줄 도구
+- [matcha](/ko/matcha): Go와 매력적인 Bubble Tea TUI 라이브러리로 만든 아름답고 기능적인 터미널 이메일 클라이언트. 이제 받은편지함을 확인하거나 메일을 보내기 위해 명령줄을 벗어나지 않아도 됩니다!
+- [neomutt](/ko/neomutt): ✉️ 오래된 개에게 새로운 재주 가르치기 -- IRC: irc.libera.chat 의 #neomutt
+- [pop](/ko/pop): 터미널에서 이메일 보내기
+- [rail](/ko/rail): Gmail 및 Microsoft 365용 터미널 메일 클라이언트. 메일을 로컬 SQLite에 저장하고 백그라운드 데몬이 동기화하며, AI 에이전트용 MCP 서버를 내장
+- [wecom-cli](/ko/wecom-cli): WeCom Open Platform용 명령줄 도구
+
+### 엔터테인먼트
+
+- [anidbcli](/ko/anidbcli): Anidbcli는 로컬 컴퓨터나 NAS에서 애니메이션 컬렉션을 관리하는 간단한 명령줄 인터페이스입니다 (ssh만 사용)
+- [astroterm](/ko/astroterm): 당신의 터미널을 위한 천체관! 별, 행성, 별자리 등을 탐색해 보세요. 모두 명령줄에 바로 렌더링되어 망원경이 필요 없습니다. ✨🪐
+- [chess-tui](/ko/chess-tui): 어떤 터미널에서든 체스를 두세요. Rust TUI, Stockfish, Lichess.
+- [dwarf-fortress](/ko/dwarf-fortress): Dwarf Fortress는 정교한 시스템과 높은 자유도로 유명한, 매우 복잡한 건설 및 시뮬레이션 게임입니다.
+- [frotz](/ko/frotz): Infocom 게임과 기타 Z-machine 게임을 위한 인터프리터.
+- [genact](/ko/genact): 무의미한 활동 생성기
+- [golazo](/ko/golazo): 터미널에서 즐기는 아름다운 게임. Go로 작성된 미니멀 TUI 앱으로 실시간 및 최근 축구 경기를 확인하세요.
+- [lutris](/ko/lutris): Lutris는 오랫동안 게임 컬렉션을 계속 사용할 수 있도록 하는 비디오 게임 보존 플랫폼입니다
+- [nethack](/ko/nethack): 깊이, 복잡성, 엄청난 재플레이 가치로 유명한 클래식 오픈 소스 roguelike 던전 탐험 게임.
+- [pokete](/ko/pokete): 터미널 기반의 포켓몬풍 게임
+- [poketex](/ko/poketex): TUI(터미널 사용자 인터페이스) 기반의 간단한 포켓덱
+- [rebels-in-the-sky](/ko/rebels-in-the-sky): 은하계를 가로질러 농구를 하는 우주 해적에 대한 P2P 터미널 게임
+- [shtris](/ko/shtris): shell로 구현된 테트리스 게임
+- [tetrigo](/ko/tetrigo): 2009년 공식 Tetris 디자인 가이드라인을 따르는 Golang 기반 테트리스 구현입니다.
+- [ttyper](/ko/ttyper): ttyper는 Rust와 Ratatui로 만든 터미널 기반 타이핑 테스트입니다
+- [tukai](/ko/tukai): 터미널 기반 터치 타이핑 애플리케이션.
+- [typeinc](/ko/typeinc): Typeinc는 ncurses 기반의 멋진 타이핑 속도 테스트로, 다양한 난이도로 터미널에서 타이핑을즐길 수 있습니다.
+- [typioca](/ko/typioca): 터미널에서 편안하게 사용할 수 있는 타이핑 속도 테스터.
+- [wumpus](/ko/wumpus): 고전 BASIC 게임 Hunt the Wumpus의 정확한 복제본
+
+### 파일 시스템
+
+- [bat](/ko/bat): git 통합과 구문 강조 표시를 지원하는 `cat` 클론
+- [bfs](/ko/bfs): UNIX find 명령의 너비 우선 버전
+- [ca-certificates](/ko/ca-certificates): 빌드와 생성된 이미지에 사용자 정의 CA 인증서를 추가하는 Cloud Native Buildpack
+- [chezmoi](/ko/chezmoi): 다양한 여러 대의 머신에서 dotfiles를 안전하게 관리하세요
+- [croc](/ko/croc): 임의의 두 컴퓨터 사이에서 파일과 폴더를 간단하고 안전하게 전송할 수 있는 도구
+- [cscope](/ko/cscope): Cscope은 소스 코드를 탐색하기 위한 개발자 도구입니다
+- [diffoscope](/ko/diffoscope): 파일, 아카이브, 디렉터리의 심층 비교.
+- [difft](/ko/difft): Difftastic는 구문을 기준으로 파일을 비교하는 구조적 diff 도구입니다.
+- [drft](/ko/drft): 파일을 트리 형태로 탐색하는 차이 뷰어라서 큰 패치도 쉽게 읽을 수 있습니다.
+- [dskditto](/ko/dskditto): 엄청나게 빠르고 간편한 중복 파일 탐색 도구이며, 결과를 관리할 멋진 TUI/GUI를 제공합니다.
+- [dysk](/ko/dysk): df처럼 파일 시스템 정보를 얻되 더 나은 Linux 유틸리티
+- [fclones](/ko/fclones): 효율적인 중복 파일 찾기 및 삭제 도구
+- [fd](/ko/fd): 파일 시스템에서 파일과 디렉터리를 빠르게 검색하기 위한 `find` 명령의 현대적인 대안
+- [ffsend](/ko/ffsend): 안전하고 비공개 링크를 통해 명령줄에서 파일과 디렉터리를 쉽고 안전하게 암호화해 공유할 수 있는 다기능 Firefox Send 클라이언트
+- [fselect](/ko/fselect): 파일 시스템에서 파일과 디렉터리를 빠르게 찾기 위한 find 명령의 현대적인 대체
+- [gomi](/ko/gomi): Go로 작성된 간단한 CLI 도구로 명령줄에 휴지통 기능을 추가합니다.
+- [hf](/ko/hf): 크로스 플랫폼 숨김 파일 라이브러리 및 유틸리티
+- [magika](/ko/magika): Magika는 딥러닝을 사용해 일반적인 파일 콘텐츠 유형을 감지하는 도구입니다.
+- [ncp](/ko/ncp): 비동기 재귀 파일 복사 유틸리티.
+- [pathpicker](/ko/pathpicker): Facebook PathPicker는 bash 출력에서 파일을 고르는 골치 아픈 문제를 해결하는 간단한 명령줄 도구입니다.
+- [renux](/ko/renux): TUI를 갖춘 터미널 기반 파일 일괄 이름 변경 도구
+- [rsync](/ko/rsync): Rsync은 원격 및 로컬 파일을 위한 빠르고 매우 다재용능한 파일 복사 도구입니다.
+- [rsyncy](/ko/rsyncy): rsync용 상태/진행률 표시줄.
+- [scooter](/ko/scooter): 터미널에서의 대화형 찾기 및 바꾸기
+- [smartcat](/ko/smartcat): `cat` 뒤에 두뇌를 두다 텍스트 스트림을 통해 언어 모델을 Unix 명령 생태계에 통합합니다
+- [syncthing](/ko/syncthing): Syncthing은 지속적인 파일 동기화 프로그램입니다
+- [systeroid](/ko/systeroid): systeroid는 procfs를 사용하여 구현되며, procfs는 부팅 시 일반적으로 /proc라는 마운트 포인트에 매핑되는 가상 파일 시스템입니다
+- [tere](/ko/tere): tere는 터미널 파일 탐색기입니다. 터미널에서 cd와 ls로 폴더를 탐색하는 것보다 빠른 대안입니다.
+- [termscp](/ko/termscp): Termscp는 SCP/SFTP/FTP/S3를 지원하는 다기능 터미널 파일 전송 및 탐색 도구입니다
+- [trash-cli](/ko/trash-cli): trash-cli는 원래 경로와 삭제 날짜를 기록하면서 파일을 휴지통으로 보냅니다
+- [tre](/ko/tre): tree 명령의 현대적인 대안
+- [tree](/ko/tree): 현재 디렉터리 내용을 트리 형태로 표시합니다
+- [unoconv](/ko/unoconv): LibreOffice/OpenOffice가 지원하는 모든 문서 형식 간에 변환합니다
+- [vignore](/ko/vignore): 무시되는 파일을 시각화하는 강력한 도구
+- [walk](/ko/walk): Walk는 기존 ls 및 cd 명령을 대체하는 터미널 탐색 도구입니다
+- [zfs](/ko/zfs): OpenZFS는 처음에 Solaris용으로 개발된 고급 파일 시스템 및 볼륨 관리자이며, 현재는 OpenZFS 커뮤니티가 관리합니다.
+- [zoxide](/ko/zoxide): 더 똑똑한 cd 명령어. 모든 주요 셸을 지원합니다.
+
+### 디스크
+
+- [bkp](/ko/bkp): 파일/디렉터리를 백업하는 유틸리티.
+- [borg](/ko/borg): BorgBackup(줄여서 Borg)는 중복 제거 백업 프로그램입니다. 선택적으로 압축과 인증된 암호화를 지원합니다
+- [caligula](/ko/caligula): 디스크 이미징을 위한 가볍고 사용자 친화적인 TUI
+- [cfdisk](/ko/cfdisk): curses UI를 사용하여 하드 디스크의 파티션 테이블과 파티션을 관리하는 프로그램
+- [diskonaut](/ko/diskonaut): 터미널 디스크 공간 탐색기
+- [diskus](/ko/diskus): Diskus는 현재 디렉터리의 전체 크기를 계산하는 매우 간단한 프로그램입니다
+- [diskusage](/ko/diskusage): 디스크 사용량을 보여주는 도구(Linux, MacOS, Windows 지원)로, 가장 큰 디렉터리나 파일을 찾는 매우 빠른 유틸리티입니다
+- [diskwatch](/ko/diskwatch): diskwatch는 단일 호스트용 읽기 전용 디스크 진단 TUI로, 8개 탭(개요, 디바이스, 볼륨, FS, IO, SMART, 핫 파일, 인사이트)에서 이상 카드와 함께 디스크 활동, 용량, SMART 상태, 사용 중인 파일을 점검합니다.
+- [dua](/ko/dua): dua (-> Disk Usage Analyzer)는 특정 디렉터리의 디스크 공간 사용량을 편리하게 확인해 주는 도구입니다
+- [duc](/ko/duc): Duc는 디스크 사용량을 인덱싱하고 조사하며 시각화하는 도구 모음입니다
+- [duf](/ko/duf): `df` 명령의 현대적인 대안으로, 디스크 공간 사용량과 디스크 파일 시스템 정보를 확인하는 데 사용됩니다
+- [dust](/ko/dust): `du` 명령의 현대적인 대안으로, 디스크 공간 사용량을 확인하는 데 사용됩니다
+- [excise](/ko/excise): excise는 터미널용 '외과적' 스토리지 탐색기로, 대화형 스토리지 맵 TUI와 JSON/테이블 출력을 제공하며 정확한 공간 계산, 하드 링크 처리, 범위 제한 스캔, 영구 삭제 전 신중한 검토 단계를 갖추고 있습니다.
+- [gdu](/ko/gdu): Go로 작성된 빠른 디스크 사용량 분석기
+- [godu](/ko/godu): 큰 파일과 폴더를 찾는 데 도움을 주는 간단한 Go 유틸리티
+- [kopia](/ko/kopia): Windows, macOS, Linux를 위한 크로스 플랫폼 백업 도구로, 빠른 증분 백업, 클라이언트 측 종단 간 암호화, 압축, 중복 제거를 지원합니다
+- [ncdu](/ko/ncdu): Ncdu는 ncurses 인터페이스를 가진 디스크 사용량 분석기입니다
+- [pdu](/ko/pdu): pdu는 파일과 디렉터리의 디스크 사용량을 그래프로 표시하는 명령줄 프로그램으로, dust와 dutree의 대안입니다.
+- [redu](/ko/redu): restic 저장소용 ncdu입니다
+- [restic](/ko/restic): Restic는 빠르고 효율적이며 안전한 백업 프로그램입니다
+- [rmlint](/ko/rmlint): 중복 파일, 빈 디렉터리, 깨진 심볼릭 링크 등 파일 시스템의 불필요한 항목을 매우 빠르게 찾고 검토 가능한 정리 스크립트를 생성하는 명령줄 도구
+- [smartctl](/ko/smartctl): smartctl은 Unix 계열 시스템에서 SMART 작업을 수행하는 명령줄 도구 모음입니다
+- [unar](/ko/unar): unar는 The Unarchiver의 명령줄 압축 해제 엔진으로, 수십 가지 아카이브 형식을 지원하며 파일 이름 인코딩을 자동으로 감지합니다.
+
+### 파일 관리자
+
+- [broot](/ko/broot): `broot`는 파일과 디렉터리를 빠르게 찾고 조작할 수 있는 터미널 파일 관리자입니다. 다양한 기준에 따라 파일과 디렉터리를 정렬, 필터링, 작업할 수 있습니다
+- [bt](/ko/bt): 대화형 트리 구조 터미널 파일 관리자
+- [clifm](/ko/clifm): Clifm은 명령줄에서 실행되는 셸과 유사한 텍스트 기반 터미널 파일 관리자입니다.
+- [exa](/ko/exa): `ls` 명령의 현대적인 대안으로, 더 돋보이고 사용자 친화적입니다
+- [eza](/ko/eza): ls의 현대적이고 계속 유지 관리되는 대체품
+- [felix](/ko/felix): Vim과 유사한 키 매핑을 가진 TUI 파일 관리자이며 Rust로 작성되었습니다.
+- [fman](/ko/fman): TUI 파일 관리자
+- [g](/ko/g): ls의 현대적인 대체품
+- [joshuto](/ko/joshuto): ranger에서 영감을 받은 터미널 파일 관리자
+- [kondo](/ko/kondo): 프로젝트에서 node_modules, target, build 등의 불필요한 항목을 정리하는 명령줄 도구입니다.
+- [laser](/ko/laser): 사실상 `ls`인데 `lsr`이며, lua로 설정할 수 있습니다!
+- [lf](/ko/lf): 터미널 파일 관리자
+- [lfm](/ko/lfm): Last File Manager는 UNIX 콘솔을 위한 강력한 파일 관리자입니다. curses 인터페이스를 갖추고 있으며 Python v3.4+로 작성되었습니다
+- [lla](/ko/lla): 초고속 ls 대체품으로 강력한 기능을 제공합니다.
+- [lsd](/ko/lsd): 차세대 ls 명령
+- [midnight-commander](/ko/midnight-commander): Norton Commander와 유사한 인터페이스와 기능을 제공하는 시각적 파일 관리자로, 파일 시스템의 서로 다른 디렉터리를 왼쪽과 오른쪽에 표시하고, 다양한 파일 작업을 지원하며, 내장 텍스트 편집기와 파일 뷰어를 포함합니다. Linux와 macOS를 포함한 여러 운영 체제를 지원하는 크로스 플랫폼 도구입니다.
+- [nnn](/ko/nnn): 완전한 기능을 갖춘 터미널 파일 관리자
+- [ranger](/ko/ranger): Vim에서 영감을 받은 콘솔용 파일 관리자
+- [superfile](/ko/superfile): 아름답고 현대적인 터미널 파일 관리자
+- [vifm](/ko/vifm): Vifm은 curses 인터페이스를 갖춘 파일 관리자로, 파일 시스템 내의 객체를 관리하기 위한 Vim과 유사한 환경을 제공하며 mutt의 유용한 아이디어를 일부 덧붙였습니다
+- [xplr](/ko/xplr): xplr은 터미널 UI 기반 파일 탐색기로, 파일 시스템과 함께 작동하는 점점 더 늘어가는 뛰어난 명령줄 유틸리티를 유연하고 대화형으로 조율하여 터미널 생산성을 높이려 합니다
+- [yazi](/ko/yazi): 아주 빠른 터미널 파일 관리자
+
+### 금융
+
+- [alphai-tui](/ko/alphai-tui): 터미널용 오픈소스 Bloomberg 스타일 주식 대시보드: 실시간 시세와 캔들 차트 옆에 AI 점수 뉴스가 SEC Form 4 내부자 거래와 실적 해석을 제공. ratatui 기반 단일 Rust 바이너리.
+- [bagels](/ko/bagels): 터미널에서 동작하는 강력한 지출 추적 도구입니다.
+- [cashd](/ko/cashd): 개인 재무 관리를 위한 빠르고 편안한 TUI입니다.
+- [finceptterminal](/ko/finceptterminal): CFA 수준 분석, 100개 이상의 데이터 커넥터, AI 기반 리서치 에이전트를 갖춘 오픈소스 데스크톱 터미널로 금융 시장을 분석하세요.
+- [freqtrade](/ko/freqtrade): Python과 머신러닝을 사용해 자동화된 암호화폐 거래 봇을 개발하고 백테스트하며 배포하세요.
+- [hledger-ui](/ko/hledger-ui): CLI, TUI, 웹 인터페이스를 갖춘 견고하고 빠른 직관적 플레인 텍스트 회계 도구입니다.
+- [hledger](/ko/hledger): CLI, TUI, 웹 인터페이스를 제공하는 플레인 텍스트 회계 도구입니다.
+- [invoice](/ko/invoice): 명령줄에서 청구서를 생성합니다.
+- [lean](/ko/lean): C#과 Python을 지원하는 오픈소스 엔진으로 알고리즘 거래 전략을 로컬에서 개발하고 백테스트하며 배포하세요.
+- [moneyterm](/ko/moneyterm): 터미널에서 지출을 관리하고 예산을 추적하기 위한 종합적인 TUI 도구입니다.
+- [mop](/ko/mop): 터미널에서 시장과 개별 종목에 대한 정보를 보여주는 명령줄 도구입니다.
+- [openbb](/ko/openbb): 통합 API를 통해 공개, 비공개, 라이선스 데이터 소스의 금융 데이터를 Python, Excel 또는 사용자 정의 애플리케이션에 통합하세요.
+- [portfolio_rs](/ko/portfolio_rs): Rust로 작성된 금융 투자 포트폴리오 관리용 명령줄 도구
+- [ticker](/ko/ticker): 터미널에서 주식, 암호화폐, 파생상품의 가격과 포지션을 실시간으로 추적하세요.
+- [tickrs](/ko/tickrs): 터미널에서 실시간 시세 데이터 📈
+
+### 글꼴
+
+- [0xProto-Nerd-Font](/ko/0xproto-nerd-font): 0xProto 글꼴
+- [3270-Nerd-Font](/ko/3270-nerd-font): 3270 폰트
+- [Agave-Nerd-Font](/ko/agave-nerd-font): Agave 폰트
+- [AnonymousPro-Nerd-Font](/ko/anonymouspro-nerd-font): AnonymousPro 폰트
+- [Arimo-Nerd-Font](/ko/arimo-nerd-font): Arimo 폰트
+- [AurulentSansMono-Nerd-Font](/ko/aurulentsansmono-nerd-font): AurulentSansMono 폰트
+- [BigBlueTerminal-Nerd-Font](/ko/bigblueterminal-nerd-font): BigBlueTerminal 폰트
+- [BitstreamVeraSansMono-Nerd-Font](/ko/bitstreamverasansmono-nerd-font): BitstreamVeraSansMono 폰트
+- [CascadiaCode-Nerd-Font](/ko/cascadiacode-nerd-font): CascadiaCode 폰트
+- [CascadiaMono-Nerd-Font](/ko/cascadiamono-nerd-font): CascadiaMono 폰트
+- [CodeNewRoman-Nerd-Font](/ko/codenewroman-nerd-font): CodeNewRoman 폰트
+- [ComicShannsMono-Nerd-Font](/ko/comicshannsmono-nerd-font): ComicShannsMono 폰트
+- [CommitMono-Nerd-Font](/ko/commitmono-nerd-font): CommitMono 폰트
+- [Cousine-Nerd-Font](/ko/cousine-nerd-font): Cousine 폰트
+- [D2Coding-Nerd-Font](/ko/d2coding-nerd-font): D2Coding 폰트
+- [DaddyTimeMono-Nerd-Font](/ko/daddytimemono-nerd-font): DaddyTimeMono 폰트
+- [DejaVuSansMono-Nerd-Font](/ko/dejavusansmono-nerd-font): DejaVuSansMono 폰트
+- [EnvyCodeR-Nerd-Font](/ko/envycoder-nerd-font): EnvyCodeR 폰트
+- [FantasqueSansMono-Nerd-Font](/ko/fantasquesansmono-nerd-font): FantasqueSansMono 폰트
+- [FiraCode-Nerd-Font](/ko/firacode-nerd-font): FiraCode 폰트
+- [FiraMono-Nerd-Font](/ko/firamono-nerd-font): FiraMono 폰트
+- [GeistMono-Nerd-Font](/ko/geistmono-nerd-font): GeistMono 폰트
+- [Go-Mono-Nerd-Font](/ko/go-mono-nerd-font): Go-Mono 폰트
+- [Gohu-Nerd-Font](/ko/gohu-nerd-font): Gohu 폰트
+- [Hack-Nerd-Font](/ko/hack-nerd-font): Hack 폰트
+- [Hasklig-Nerd-Font](/ko/hasklig-nerd-font): Hasklig 폰트
+- [HeavyDataMono-Nerd-Font](/ko/heavydatamono-nerd-font): HeavyData 폰트
+- [Hermit-Nerd-Font](/ko/hermit-nerd-font): Hermit 폰트
+- [IBMPlexMono-Nerd-Font](/ko/ibmplexmono-nerd-font): IBMPlexMono 폰트
+- [Inconsolata-Nerd-Font](/ko/inconsolata-nerd-font): Inconsolata 폰트
+- [InconsolataGo-Nerd-Font](/ko/inconsolatago-nerd-font): InconsolataGo 폰트
+- [InconsolataLGC-Nerd-Font](/ko/inconsolatalgc-nerd-font): InconsolataLGC 폰트
+- [IntelOneMono-Nerd-Font](/ko/intelonemono-nerd-font): IntelOneMono 폰트
+- [Iosevka-Nerd-Font](/ko/iosevka-nerd-font): Iosevka 폰트
+- [IosevkaTerm-Nerd-Font](/ko/iosevkaterm-nerd-font): IosevkaTerm 폰트
+- [IosevkaTermSlab-Nerd-Font](/ko/iosevkatermslab-nerd-font): IosevkaTermSlab 폰트
+- [JetBrainsMono-Nerd-Font](/ko/jetbrainsmono-nerd-font): JetBrainsMono 폰트
+- [Lekton-Nerd-Font](/ko/lekton-nerd-font): Lekton 폰트
+- [LiberationMono-Nerd-Font](/ko/liberationmono-nerd-font): LiberationMono 폰트
+- [Lilex-Nerd-Font](/ko/lilex-nerd-font): Lilex 폰트
+- [MPlus-Nerd-Font](/ko/mplus-nerd-font): MPlus 폰트
+- [MartianMono-Nerd-Font](/ko/martianmono-nerd-font): MartianMono 폰트
+- [Meslo-Nerd-Font](/ko/meslo-nerd-font): Meslo 폰트
+- [Monaspace-Nerd-Font](/ko/monaspace-nerd-font): Monaspace 폰트
+- [Monocraft-Nerd-Font](/ko/monocraft-nerd-font): Monocraft는 Minecraft를 너무 좋아하는 개발자를 위한 폰트입니다
+- [Monofur-Nerd-Font](/ko/monofur-nerd-font): Monofur 폰트
+- [Monoid-Nerd-Font](/ko/monoid-nerd-font): Monoid 폰트
+- [Mononoki-Nerd-Font](/ko/mononoki-nerd-font): Mononoki 폰트
+- [NerdFontsSymbolsOnly-Nerd-Font](/ko/nerdfontssymbolsonly-nerd-font): NerdFontsSymbolsOnly 폰트
+- [Noto-Nerd-Font](/ko/noto-nerd-font): Noto 폰트
+- [OpenDyslexic-Nerd-Font](/ko/opendyslexic-nerd-font): OpenDyslexic 폰트
+- [Overpass-Nerd-Font](/ko/overpass-nerd-font): Overpass 폰트
+- [ProFont-Nerd-Font](/ko/profont-nerd-font): ProFont 폰트
+- [ProggyClean-Nerd-Font](/ko/proggyclean-nerd-font): ProggyClean 폰트
+- [RobotoMono-Nerd-Font](/ko/robotomono-nerd-font): RobotoMono 폰트
+- [ShareTechMono-Nerd-Font](/ko/sharetechmono-nerd-font): ShareTechMono 폰트
+- [SourceCodePro-Nerd-Font](/ko/sourcecodepro-nerd-font): SourceCodePro 폰트
+- [SpaceMono-Nerd-Font](/ko/spacemono-nerd-font): SpaceMono 폰트
+- [Terminus-Nerd-Font](/ko/terminus-nerd-font): Terminus 폰트
+- [Tinos-Nerd-Font](/ko/tinos-nerd-font): Tinos 폰트
+- [Ubuntu-Nerd-Font](/ko/ubuntu-nerd-font): Ubuntu 폰트
+- [UbuntuMono-Nerd-Font](/ko/ubuntumono-nerd-font): UbuntuMono 폰트
+- [VictorMono-Nerd-Font](/ko/victormono-nerd-font): VictorMono 폰트
+- [fnt](/ko/fnt): 글꼴을 위한 apt, macOS/Linux에 필요한 글꼴 관리자
+- [font-patcher](/ko/font-patcher): FontForge는 Windows, Mac OS X, GNU+Linux용 무료 (libre) 폰트 편집기입니다
+- [fontconfig](/ko/fontconfig): Fontconfig는 글꼴 접근을 설정하고 사용자 지정하는 라이브러리입니다
+- [fonttools](/ko/fonttools): fontTools는 Python으로 작성된 폰트 조작 라이브러리입니다
+- [homebrew-cask-fonts](/ko/homebrew-cask-fonts): 글꼴 Cask
+- [iA-Writer-Nerd-Font](/ko/ia-writer-nerd-font): iA-Writer 폰트
+
+### IaC
+
+- [arduino-cli](/ko/arduino-cli): Arduino CLI는 보드/라이브러리 관리자, 스케치 빌더, 보드 감지, 업로더 및 명령줄이나 기계 인터페이스에서 Arduino 호환 보드와 플랫폼을 사용하는 데 필요한 다양한 도구를 제공하는 올인원 솔루션입니다
+- [augeas](/ko/augeas): Augeas는 구성 편집 도구입니다
+- [chef](/ko/chef): Chef Infra는 인프라를 코드로 변환하는 강력한 자동화 플랫폼입니다
+- [dagger](/ko/dagger): Dagger는 애플리케이션을 클라우드에 처음부터 끝까지 배포하는 통합 플랫폼입니다
+- [digger](/ko/digger): Digger는 Terraform 및 OpenTofu를 위한 오픈소스 IaC 자동화 및 협업 소프트웨어입니다
+- [flowrs](/ko/flowrs): Flowrs는 Apache Airflow용 TUI 애플리케이션으로 터미널에서 편안하게 Airflow DAG를 모니터링하고 점검하며 트리거할 수 있습니다.
+- [flyctl](/ko/flyctl): flyctl는 fly.io의 명령줄 인터페이스입니다
+- [pipeform](/ko/pipeform): Terraform 실행 진행 상황을 보여주는 TUI입니다.
+- [pug](/ko/pug): Terraform 숙련자를 위한 터미널 사용자 인터페이스입니다.
+- [puppet](/ko/puppet): Puppet는 세계에서 가장 강력한 구성 관리 도구입니다
+- [python-openstackclient](/ko/python-openstackclient): OpenStackClient(OSC라고도 함)는 OpenStack용 명령줄 클라이언트입니다
+- [saltstack](/ko/saltstack): Salt는 세계에서 가장 빠르고 가장 똑똑하며 가장 확장성이 높은 자동화 엔진입니다
+- [tiron](/ko/tiron): Tiron은 사용하기 쉽고 가능한 한 빠르도록 설계된 자동화 도구입니다
+- [tuisky](/ko/tuisky): Bluesky용 TUI 클라이언트입니다.
+
+### 입력기
+
+- [fcitx5](/ko/fcitx5): Fcitx는 확장 기능을 지원하는 입력 방식 프레임워크입니다
+- [ibus](/ko/ibus): IBus는 Linux/Unix 운영 체제용 오픈 소스 입력 프레임워크입니다
+- [im-select](/ko/im-select): macOS에서 입력 방식을 전환하는 명령줄 도구입니다
+
+### 캘린더 및 메모
+
+- [artui](/ko/artui): 최근 arXiv 논문을 읽고 추적하기 위한 작은 TUI입니다
+- [basalt](/ko/basalt): 터미널에서 직접 Obsidian 노트를 관리하는 TUI 애플리케이션입니다
+- [basilk](/ko/basilk): 최소한의 칸반 논리로 작업을 관리하는 TUI입니다.
+- [bmm](/ko/bmm): 링크를 로컬에 저장하는 CLI 북마크 관리자입니다.
+- [braindrop](/ko/braindrop): Braindrop는 raindrop.io 북마킹 서비스를 위한 터미널 기반 클라이언트 애플리케이션입니다.
+- [calcure](/ko/calcure): 인터페이스를 사용자 지정할 수 있는 현대적인 TUI 캘린더 및 작업 관리 도구
+- [calcurse](/ko/calcurse): 명령줄을 위한 캘린더 및 일정 관리 애플리케이션. 행사, 약속, 일상적인 작업을 추적하는 데 도움이 됩니다.
+- [calendar-cli](/ko/calendar-cli): 간단한 CalDav 명령줄 클라이언트로, 캘린더 항목과 할 일 목록 항목을 추가하고 탐색할 수 있습니다
+- [dooit](/ko/dooit): 훌륭한 TUI 할 일 관리 도구
+- [dstask](/ko/dstask): Dstask은 집중력을 높여도록 설계된 개인 작업 추적기입니다. Taskwarrior와 비슷하지만, 별도의 프로토콜 대신 git을 사용해 동기화합니다.
+- [fuzpad](/ko/fuzpad): 미니멀한 노트 관리 솔루션.
+- [gcalcli](/ko/gcalcli): Google 캘린더 명령줄 인터페이스
+- [hours](/ko/hours): hours는 명령줄을 위한 간단한 시간 추적 도구 모음입니다.
+- [kanban-tui](/ko/kanban-tui): Python으로 작성된 TUI 작업 관리 도구
+- [khal](/ko/khal): Khal은 표준 기반 CLI(콘솔) 캘린더 프로그램으로, vdirsyncer를 통해 CalDAV 서버와 동기화할 수 있습니다
+- [nkt](/ko/nkt): nkt는 메모, 할 일 목록, 습관 등을 추적하고 구성하도록 돕는 명령줄 도구입니다.
+- [omm](/ko/omm): 키보드로 조작하는 터미널 작업 관리 도구.
+- [papis](/ko/papis): Papis은 문서와 참고문헌을 관리하는 강력하고 확장성이 뛰어난 CLI 도구입니다
+- [plann](/ko/plann): 간단한 CalDav 명령줄 클라이언트로, 일정 추가, 일정 목록 탐색, 작업 관리가 가능합니다
+- [pueue](/ko/pueue): Pueue는 장시간 실행되는 작업을 순차적 및 병렬로 실행하기 위한 명령줄 작업 관리 도구입니다
+- [taskbook](/ko/taskbook): 명령줄 환경을 위한 작업, 보드, 노트
+- [taskwarrior-tui](/ko/taskwarrior-tui): taskwarrior를 위한 터미널 사용자 인터페이스
+- [taskwarrior](/ko/taskwarrior): Taskwarrior는 다양한 기능을 갖춘 명령줄 작업 목록 관리 유틸리티입니다
+- [td-cli](/ko/td-cli): 명령줄 할 일 관리자
+- [tui-journal](/ko/tui-journal): 터미널에서 노트를 작성, 관리, 정리하는 도구입니다.
+- [yatto](/ko/yatto): 명령줄을 위한 대화형 버전 관리 할 일 목록
+- [zeit](/ko/zeit): 작업 및 프로젝트에 사용한 시간을 추적하는 명령줄 도구입니다.
+
+### 프로그래밍 언어
+
+- [amber](/ko/amber): Bash로 컴파일되는 프로그래밍 언어
+- [arturo](/ko/arturo): arturo 프로그래밍 언어
+- [bestline](/ko/bestline): ANSI X3.64 표준 텔레타이퍼 명령 세션 라이브러리
+- [cedar](/ko/cedar): Cedar는 누가 무엇에 접근해야 하는지를 설명하는 정책으로 권한을 정의하는 언어입니다. 또한 해당 정책을 평가하기 위한 명세이기도 합니다
+- [cosmopolitan](/ko/cosmopolitan): 한 번 빌드하면 어디서나 실행되는 C 라이브러리
+- [crates-tui](/ko/crates-tui): crates-tui는 Ratatui를 기반으로 한 crates.io용 간단한 터미널 사용자 인터페이스 탐색기입니다
+- [crystal](/ko/crystal): Crystal은 사람과 컴퓨터를 위한 언어입니다
+- [cue](/ko/cue): CUE는 풍부한 API와 도구를 갖춘 오픈 소스 언어로, 설정, API, 데이터베이스 스키마, 코드 등 모든 종류의 데이터를 정의하고 생성하며 검증할 수 있습니다
+- [d2](/ko/d2): D2는 텍스트를 다이어그램으로 변환하는 다이어그램 스크립팅 언어입니다. D는 Declarative Diagramming을 뜻합니다
+- [dart-sass](/ko/dart-sass): Sass를 CSS로 컴파일
+- [dart-sdk](/ko/dart-sdk): Dart는 어떤 플랫폼에서든 빠른 앱을 개발하도록 설계된 클라이언트 최적화 언어입니다
+- [duktape](/ko/duktape): Duktape는 이식성과 작은 메모리 사용량에 중점을 둔 임베드 가능한 Javascript 엔진입니다
+- [erlang](/ko/erlang): Erlang은 높은 가용성이 필요한 대용량 확장 가능한 소프트 실시간 시스템을 구축하기 위한 프로그래밍 언어입니다
+- [go](/ko/go): Go는 단순하고 안정적이며 효율적인 소프트웨어를 쉽게 만들 수 있게 하는 오픈 소스 프로그래밍 언어입니다
+- [gop](/ko/gop): Go+ 프로그래밍 언어는 엔지니어링, STEM 교육 및 데이터 과학을 위해 설계되었습니다.
+- [groovy](/ko/groovy): Groovy는 JVM 플랫폼을 위한 강력한 다목적 프로그래밍 언어입니다
+- [haskell-language-server](/ko/haskell-language-server): language server(LSP)를 통한 공식 haskell IDE 지원. ghcide 및 haskell-ide-engine의 후속
+- [haskell-stack](/ko/haskell-stack): Stack은 Haskell 프로젝트 개발을 위한 크로스 플랫폼 프로그램입니다. 초보자와 숙련된 Haskell 개발자 모두를 위한 도구입니다
+- [jart-zsh](/ko/jart-zsh): Actually Portable Executables를 지원하도록 패치된 zsh git://git.code.sf.net/p/zsh/code (업스트림 대기 중)
+- [java](/ko/java): Java는 프로그래밍 언어이자 컴퓨팅 플랫폼으로, 1995년에 Sun Microsystems가 처음 출시했습니다
+- [julia](/ko/julia): Julia는 기술 컴퓨팅을 위한 고수준 고성능 동적 언어입니다
+- [kaitai](/ko/kaitai): Kaitai Struct는 임의의 바이너리 형식을 처리한다는 하나의 목표를 염두에 설계된 도메인 전용 언어(DSL)입니다
+- [kotlin](/ko/kotlin): Kotlin은 개발자가 더 행복해지도록 설계된 현대적이면서 이미 성숙한 프로그래밍 언어입니다
+- [libc-test](/ko/libc-test): musl libc의 테스트 스위트 — C 라이브러리 정확성을 검증하는 회귀 테스트.
+- [lua](/ko/lua): Lua는 강력하고 효율적이며 가볍고 임베드 가능한 스크립트 언어입니다. 절차적, 객체 지향, 함수형, 데이터 기반 프로그래밍과 데이터 설명을 지원합니다.
+- [mawk](/ko/mawk): mawk는 AWK 프로그래밍 언어의 인터프리터입니다.
+- [melt](/ko/melt): 기억하기 쉬운 시드 문구를 사용하여 SSH 개인 키를 백업하고 복원합니다
+- [moonbit](/ko/moonbit): MoonBit는 WebAssembly를 사용하는 클라우드 및 엣지 컴퓨팅용 엔드투엔드 프로그래밍 언어 툴체인입니다
+- [morton](/ko/morton): Morton 인코딩(Z-order 곡선) 라이브러리 — 다차원 좌표를 1차원으로 매핑해 공간 인덱싱과 범위 쿼리를 더 빠르게 처리합니다.
+- [php](/ko/php): 웹 개발에 특히 적합한 널리 쓰이는 범용 스크립트 언어
+- [pledge](/ko/pledge): SECCOMP BPF와 Landlock LSM을 사용해 OpenBSD API를 Linux 사용자 공간으로 이식한 것
+- [python](/ko/python): Python은 해석 가능성, 컴파일, 상호작용성, 객체 지향성을 결합한 스크립팅 언어입니다
+- [python3-venv](/ko/python3-venv): python3용 venv 모듈(기본 python3 버전)
+- [python3](/ko/python3): Python은 해석 가능성, 컴파일, 상호작용성, 객체 지향성을 결합한 스크립팅 언어입니다
+- [ruby](/ko/ruby): Ruby는 웹 개발에 자주 쓰이는 해석형 객체 지향 프로그래밍 언어입니다.
+- [rust](/ko/rust): 누구나 안정적이고 효율적인 소프트웨어를 만들 수 있게 해 주는 언어입니다
+- [scala](/ko/scala): 객체 지향 프로그래밍과 함수형 프로그래밍을 모두 지원하는 강력한 정적 타입 범용 고급 프로그래밍 언어입니다.
+- [sectorlisp](/ko/sectorlisp): 부트 섹터에서 LISP를 부트스트랩하기
+- [tinygo](/ko/tinygo): 작은 기기를 위한 Go 컴파일러
+- [wakatime-cli](/ko/wakatime-cli): WakaTime은 모든 프로그래머를 위해 시간 추적을 완전 자동화하는 데 전념하고 있습니다
+- [wolfram](/ko/wolfram): Wolfram Language는 강력한 프로그램을 빠르게 개발하는 데 필요한 폭과 통일을 갖추도록 의도적으로 설계된 기호 언어입니다.
+- [xgo](/ko/xgo): XGo는 소프트웨어 엔지니어링을 하나의 통일된 전체로 통합한 최초의 AI 네이티브 프로그래밍 언어입니다.
+- [zig](/ko/zig): Zig은 견고하고 최적이며 재사용 가능한 소프트웨어를 관리하기 위한 범용 프로그래밍 언어이자 툴체인입니다
+- [blink-isystem](/ko/blink-isystem): Blink 가상 머신을 위한 Musl Libc 및 Linux Kernel 헤더의 부분집합으로, Blink와 호환되지 않는 API는 주석 처리되어 있습니다
+- [chessy](/ko/chessy): 즐거운 장난감 체스 엔진, 그저 재미를 위한 :) 진짜 체스 엔진을 원한다면 Stockfish를 살펴보세요.
+- [hiptext](/ko/hiptext): caca/aalib보다 더 잘 이미지를 텍스트로 변환합니다
+- [json.cpp](/ko/json.cpp): 클래식 C++용 JSON
+- [jtckdint](/ko/jtckdint): C23 검증 산술
+- [landlock-make](/ko/landlock-make): GNU Make의 샌드박싱이 이렇게 쉬운 적은 없습니다
+- [tensorflow-makefile](/ko/tensorflow-makefile): 순수한 Makefile만 사용하여( Bazel 없이) TensorFlow 1.10을 정적 라이브러리로 빌드하여 임베딩과 교차 컴파일을 지원합니다
+- [gosip](/ko/gosip): 공중 전화망을 해방하다
+- [fabulous](/ko/fabulous): Python에서 색상 텍스트, 스타일리시한 ASCII 아트, 비트맵 이미지를 출력하며, 상세 출력이 경고를 덮지 못하게 하는 임시 로깅 핸들러를 함께 제공합니다.
+
+### JavaScript/TypeScript
+
+- [angular](/ko/angular): 명령 셸에서 직접 Angular 애플리케이션을 초기화, 개발, 빌드, 관리하는 CLI
+- [biome](/ko/biome): Biome은 웹 프로젝트용 고성능 도구 모음으로, 해당 프로젝트의 상태를 관리하는 개발자 도구를 제공하는 것을 목표로 합니다
+- [bun](/ko/bun): 빠르고 올인원인 JavaScript 런타임
+- [concurrently](/ko/concurrently): npm 명령을 동시에 실행
+- [deno](/ko/deno): Deno는 안전한 기본 설정과 훌륭한 개발자 경험을 제공하는 JavaScript, TypeScript, WebAssembly 런타임입니다
+- [eslint](/ko/eslint): ESLint는 ECMAScript/JavaScript 코드에서 발견된 패턴을 식별하고 보고하는 도구입니다
+- [fnm](/ko/fnm): Rust로 만든 빠르고 간단한 Node.js 버전 관리자
+- [hint](/ko/hint): 코드를 모범 사례와 흔한 오류에 대해 검사하여 웹사이트의 접근성, 속도, 브라우저 간 호환성 등을 개선하도록 돕는 사용자 정의 가능한 린팅 도구
+- [lazynpm](/ko/lazynpm): npm 명령을 위한 간단한 TUI.
+- [lynx-cli](/ko/lynx-cli): Lynx는 JavaScript를 사용하여 Android 및 iOS 네이티브 애플리케이션을 만드는 프레임워크입니다.
+- [node](/ko/node): 비동기 이벤트 기반 JavaScript 런타임
+- [nodemon](/ko/nodemon): nodemon은 코드 파일을 변경할 때마다 Node.js 애플리케이션을 자동으로 재시작하여 개발 시간을 절약해 주는 Node.js 개발 도구입니다.
+- [np](/ko/np): 더 나은 npm 게시
+- [nvm](/ko/nvm): nvm은 node.js의 버전 관리자로, 사용자별로 설치하고 셸별로 호출하도록 설계되었습니다
+- [parcel](/ko/parcel): Parcel은 설정 없이 사용할 수 있는 웹용 빌드 도구입니다
+- [pm2](/ko/pm2): 내장 로드 밸런서를 갖춘 Node.js 프로덕션 프로세스 관리자
+- [release-it](/ko/release-it): 버전 관리와 패키지 게시를 자동화합니다
+- [taze](/ko/taze): npm 의존성 업그레이드 관리자
+- [ts-node](/ko/ts-node): node.js를 위한 TypeScript 실행 및 REPL
+- [tsx](/ko/tsx): TypeScript와 ESM을 매끄럽게 실행하기 위한 CLI(tsx는 node를 대체하도록 설계된 독립형 바이너리입니다)
+- [volta](/ko/volta): Volta는 JavaScript 명령줄 도구를 번거로움 없이 관리하는 방법입니다
+
+### Perl/Raku
+
+- [cpan](/ko/cpan): CPAN에 대해 알고 싶은 모든 것을 위한 무료 공개 API
+- [cpanminus](/ko/cpanminus): CPAN에서 모듈을 가져오고, 압축을 풀고, 빌드하고, 설치합니다
+- [exiftool](/ko/exiftool): EXIF 메타데이터를 읽고 쓰기 위한 Perl 라이브러리
+- [perl](/ko/perl): 강력한 텍스트 처리와 정규 표현 기능을 갖춘 범용 스크립팅 언어
+- [podlators](/ko/podlators): podlators 설치
+- [raku](/ko/raku): 여러 프로그래밍 패러다임을 지원하는 점진적 타입의 범용 프로그래밍 언어
+
+### Python
+
+- [black](/ko/black): Black은 자체 스타일을 가진 PEP 8 준수 opinionated 포매터입니다
+- [bowler](/ko/bowler): Bowler는 구문 트리 수준에서 Python을 조작하기 위한 리팩터링 도구입니다
+- [cask](/ko/cask): Emacs를 위한 프로젝트 관리 도구
+- [click-man](/ko/click-man): python click 애플리케이션의 맨 페이지를 자동으로 생성합니다
+- [co-op-translator](/ko/co-op-translator): Co-op Translator는 고급 Large Language Model (LLM) 기술과 Azure AI Services를 사용하여 프로젝트의 다국어 번역을 자동화하도록 설계된 Python 패키지입니다.
+- [cookiecutter](/ko/cookiecutter): 이 명령줄 유틸리티를 사용하면 cookiecutter(프로젝트 템플릿)에서 프로젝트를 빠르게 만들 수 있습니다
+- [copier](/ko/copier): 프로젝트 템플릿을 렌더링하기 위한 라이브러리 및 CLI 앱
+- [cruft](/ko/cruft): 의도적으로 작성한 코드와 분리하여 패키징 및 프로젝트 빌드에 필요한 모든 cruft를 관리할 수 있게 합니다. CookieCutter를 기반으로 구축되었습니다.
+- [doit](/ko/doit): 작업 관리 및 자동화 도구
+- [edencommon](/ko/edencommon): Edencommon은 Meta의 소스 제어 파일 시스템 도구(EdenFS 및 Watchman)를 위한 공유 라이브러리입니다
+- [face_recognition](/ko/face_recognition): Python과 명령줄을 위한 세계에서 가장 간단한 얼굴 인식 API
+- [flit](/ko/flit): Flit은 Python 패키지와 모듈을 PyPI에 올리는 간단한 방법입니다.
+- [hatch](/ko/hatch): 현대적이고 확장 가능한 Python 프로젝트 관리
+- [howdoi](/ko/howdoi): 명령줄을 통해 즉시 얻는 코딩 답변
+- [invoke](/ko/invoke): Invoke는 셸 지향 하위 프로세스를 관리하고 실행 가능한 Python 코드를 CLI에서 호출할 수 있는 작업으로 구성하는 Python 라이브러리(2.7 및 3.4+)입니다
+- [isort](/ko/isort): isort는 import를 알파벳순으로 정렬하고 자동으로 섹션 및 유형별로 분리하는 Python 유틸리티/라이브러리입니다
+- [marimo](/ko/marimo): marimo는 반응형 Python 노트북으로, 셀을 실행하거나 UI 요소를 상호작용하면 marimo가 의존 셀을 자동으로 실행(또는 오래된 것으로 표시)하여 코드와 출력을 일관되게 유지합니다
+- [miniconda](/ko/miniconda): Anaconda Distribution의 간소화된 버전으로, `conda`, `Python` 및 엄선된 패키지 모음을 제공하며 데이터 과학과 기계 학습 분야를 위해 특별히 설계되었습니다.
+- [monkeytype](/ko/monkeytype): 런타임에 타입을 수집하여 정적 타입 주석을 생성하는 Python 라이브러리
+- [mypy](/ko/mypy): 동적(또는 '덕') 타이핑과 정적 타이핑의 장점을 결합하고자 하는 Python용 선택적 정적 타입 검사기
+- [norwegianblue](/ko/norwegianblue): Python, Ubuntu, Centos 등 여러 제품의 지원 종료일을 표시하는 CLI
+- [pdm](/ko/pdm): pdm은 pyproject.toml 파일을 사용해 프로젝트 의존성과 패키지를 관리하는 Python 의존성 관리 도구입니다. 여러 Python 버전, 가상 환경, 플러그인 시스템 등을 지원합니다. (python 버전 3.7 이상)
+- [pipx](/ko/pipx): 격리된 환경에서 Python 애플리케이션을 설치하고 실행합니다
+- [poetry](/ko/poetry): Python 패키지 및 의존성 관리 도구 (python 3.8+)
+- [poppler-qt5](/ko/poppler-qt5): 완전성과 지속적인 유지보수를 목표로 하는 libpoppler-qt5의 Python 바인딩
+- [prospector](/ko/prospector): Prospector는 Python 코드를 분석하여 오류, 잠재적 문제, 규칙 위반 및 복잡도에 대한 정보를 출력하는 도구입니다
+- [pycairo](/ko/pycairo): Pycairo는 cairo 그래픽 라이브러리 바인딩을 제공하는 Python 모듈입니다
+- [pyenv](/ko/pyenv): pyenv는 pyenv 및 그 친구들을 설치하는 데 사용됩니다
+- [pygments](/ko/pygments): Pygments는 Python으로 작성된 범용 구문 강조 도구입니다
+- [pylint](/ko/pylint): Pylint는 Python 2 또는 3을 위한 정적 코드 분석기입니다
+- [pyqt-builder](/ko/pyqt-builder): PyQt-builder는 PyQt 및 PyQt를 확장하는 프로젝트를 위한 PEP 517 준수 빌드 시스템입니다
+- [pyre-check](/ko/pyre-check): Pyre는 PEP 484를 준수하는 빠른 Python 타입 검사기입니다
+- [pyspark](/ko/pyspark): Spark는 대규모 데이터 처리를 위한 통합 분석 엔진입니다
+- [pytest](/ko/pytest): pytest 프레임워크는 작고 읽기 쉬운 테스트를 쉽게 작성할 수 있게 해 주며, 애플리케이션과 라이브러리의 복잡한 기능 테스트도 지원하도록 확장할 수 있습니다.
+- [python-lsp-server](/ko/python-lsp-server): Python 3.8+용 Language Server Protocol 구현
+- [pytype](/ko/pytype): Python 코드를 위한 정적 타입 분석기로, 타입 주석 없이 Python 코드의 타입을 검사하고 추론합니다
+- [rebound-cli](/ko/rebound-cli): 예외가 발생하면 즉시 Stack Overflow 결과를 가져오는 명령줄 도구입니다
+- [rebound](/ko/rebound): REBOUND는 N-body 적분기로, 중력이 작용하는 입자의 운동을 적분할 수 있는 소프트웨어 패키지입니다.
+- [rye](/ko/rye): Python 프로젝트와 패키지 관리를 위한 종합적인 솔루션입니다.
+- [scons](/ko/scons): SCons는 오픈 소스 소프트웨어 빌드 도구입니다
+- [sip](/ko/sip): SIP은 C 및 C++ 라이브러리를 위한 Python 바인딩 생성을 매우 쉽게 해주는 도구입니다
+- [try](/ko/try): try는 Python 패키지를 체험하기 쉽게 하는 CLI 도구입니다
+- [twine](/ko/twine): Twine은 Python 패키지를 PyPI 및 기타 저장소에 게시하는 유틸리티입니다
+- [uv](/ko/uv): Rust로 작성된 매우 빠른 Python 패키지 및 프로젝트 관리자.
+- [virtualenv](/ko/virtualenv): virtualenv는 격리된 Python 환경을 만드는 도구입니다
+- [vulture](/ko/vulture): 사용하지 않는 Python 코드 찾기
+- [wemake-python-styleguide](/ko/wemake-python-styleguide): wemake-python-styleguide는 실제로 다른 여러 플러그인을 의존성으로 사용하는 flake8 플러그인입니다
+
+### 라이브러리
+
+- [apr-util](/ko/apr-util): apr, Apache Portable Runtime 라이브러리의 보조 라이브러리
+- [apr](/ko/apr): Apache Portable Runtime (APR) 프로젝트의 목표는 플랫폼별 구현에 대해 예측 가능하고 일관된 인터페이스를 제공하는 소프트웨어 라이브러리를 만들고 유지하는 것입니다
+- [at-spi2-atk](/ko/at-spi2-atk): libatspi2 API를 이용한 ATK 인터페이스 구현
+- [at-spi2-core](/ko/at-spi2-core): at-spi2-core는 보조 기술 서비스 제공자 인터페이스로, 접근성을 위한 DBus 인터페이스 모음과 해당 인터페이스를 사용하기 위한 C 언어 바인딩을 제공합니다
+- [c-ares](/ko/c-ares): c-ares는 비동기 DNS 요청(이름 해석 포함)을 위한 C 라이브러리입니다
+- [capstone](/ko/capstone): Capstone은 가벼운 다중 플랫폼, 다중 아키텍처 디스어셈블리 프레임워크입니다
+- [dotnet-sdk](/ko/dotnet-sdk): .NET은 현대적인 앱과 강력한 클라우드 서비스를 구축하기 위한 무료 오픈소스 크로스 플랫폼 프레임워크입니다
+- [eigen](/ko/eigen): Eigen은 선형 대수를 위한 C++ 템플릿 라이브러리로, 행렬, 벡터, 수치 솔버 및 관련 알고리즘을 제공합니다
+- [fbthrift](/ko/fbthrift): Thrift는 서비스 간 통신을 위한 직렬화 및 RPC 프레임워크입니다
+- [folly](/ko/folly): Folly는 실용성과 효율성을 고려해 설계된 C++14 컴포넌트 라이브러리입니다
+- [graphene](/ko/graphene): 그래픽 데이터 타입에 대한 얇은 추상화 계층
+- [iconv](/ko/iconv): Erlang / Elixir를 위한 빠른 인코딩 변환 라이브러리
+- [jansson](/ko/jansson): Jansson은 JSON 데이터를 인코딩, 디코딩하고 조작하기 위한 C 라이브러리입니다
+- [libaec](/ko/libaec): 적응형 엔트로피 코딩 라이브러리
+- [libb2](/ko/libb2): BLAKE2b, BLAKE2s, BLAKE2bp, BLAKE2sp를 제공하는 C 라이브러리
+- [libbsd](/ko/libbsd): BSD 시스템의 유틸리티 함수
+- [libdrm](/ko/libdrm): libdrm은 ioctl 인터페이스를 지원하는 Linux, BSD 및 기타 운영체제에서 DRM(Direct Rendering Manager)에 접근하기 위한 사용자 공간 라이브러리입니다
+- [libfido2](/ko/libfido2): libfido2는 USB 또는 NFC를 통해 FIDO 장치와 통신하고 증명 및 어서션 서명을 검증하기 위한 라이브러리 기능과 명령줄 도구를 제공합니다
+- [liblinear](/ko/liblinear): LIBLINEAR은 수백만 개의 인스턴스와 특징을 가진 데이터를 위한 선형 분류기입니다
+- [libslirp](/ko/libslirp): libslirp는 가상 머신, 컨테이너 또는 다양한 도구에서 사용하는 사용자 모드 네트워킹 라이브러리입니다
+- [libsrtp](/ko/libsrtp): libSRTP는 Secure Real-time Transport Protocol(SRTP), Universal Security Transform(UST) 및 지원 암호화 커널을 구현합니다. SRTP API는 include/srtp.h에 문서화되어 있으며 라이브러리는 컴파일 후 libsrtp2.a에 있습니다
+- [mpdecimal](/ko/mpdecimal): mpdecimal은 임의 정밀도 십진 부동소수점 연산을 정확하게 반올림하기 위한 패키지입니다
+- [mvfst](/ko/mvfst): mvfst는 Facebook이 C++로 구현한 IETF QUIC 프로토콜의 클라이언트 및 서버 구현입니다
+- [rasti](/ko/rasti): Rasti는 빠르고 반응형인 사용자 인터페이스를 만들기 위한 가벼운 MVC 라이브러리입니다.
+- [rome](/ko/rome): Rome은 JavaScript, TypeScript, JSON, HTML, Markdown, CSS를 위한 포매터, 린터, 번들러 등입니다
+- [shared-mime-info](/ko/shared-mime-info): Share-MIME-info는 Standards/shared-mime-info-spec에서 Freedesktop이 제공하는 MIME 정보 데이터베이스에 접근하기 위한 순수 Ruby 라이브러리입니다
+- [wangle](/ko/wangle): Wangle은 프로토콜, 애플리케이션 클라이언트 및 애플리케이션 서버를 쉽게 구축할 수 있게 하는 라이브러리입니다
+
+### 린터
+
+- [alex](/ko/alex): alex는 성별을 편향하는 표현, 양 극화를 일으키는 표현, 인종 관련 표현, 종교를 무시하는 표현 등 불평등한 표현을 찾는 데 도움을 줍니다
+- [aspell](/ko/aspell): GNU Aspell은 Ispell을 결국 대체하기 위해 설계된 자유 및 오픈 소스 철자 검사기입니다
+- [ast-grep](/ko/ast-grep): ast-grep(sg)는 대규모 코드 구조 검색, 린팅 및 재작성을 위한 빠르고 다국어 도구입니다
+- [cspell](/ko/cspell): CSpell은 코드를 위한 철자 검사기입니다
+- [didyoumean](/ko/didyoumean): DidYouMean(또는 dym)은 Damerau-Levenshtein 거리의 단순화된 버전을 사용하는 Rust로 작성된 명령줄 맞춤법 검사기입니다
+- [dotenv-linter](/ko/dotenv-linter): dotenv-linter는 애플리케이션 오작동을 일으킬 수 있는 문제를 .env 파일에서 검사 / 수정 / 비교할 수 있습니다
+- [dprint](/ko/dprint): Rust로 작성된 플러그인 가능하고 설정 가능한 코드 포매팅 플랫폼
+- [emmyluacodestyle](/ko/emmyluacodestyle): 빠르고 강력하며 기능이 풍부한 Lua 포매팅 및 검사 도구
+- [flake8](/ko/flake8): flake8는 pycodestyle, pyflakes, mccabe 및 서드파티 플러그인을 함께 사용하여 python 코드의 스타일과 품질을 검사하는 도구입니다
+- [gofumpt](/ko/gofumpt): 더 엄격한 gofmt
+- [golangci-lint](/ko/golangci-lint): golangci-lint는 빠른 Go linter 러너입니다
+- [lint-staged](/ko/lint-staged): git에 스테이징된 파일에 linter를 실행합니다
+- [oxlint](/ko/oxlint): Oxlint는 기본적으로 어떤 설정도 요구하지 않고 잘못되거나 쓸모없는 코드를 잡아내도록 설계되었습니다
+- [prettier](/ko/prettier): Prettier는 자체 스타일이 강한 코드 포매터입니다
+- [ruff](/ko/ruff): 매우 빠른 Python linter이자 코드 포매터
+- [rum](/ko/rum): package.json 스크립트를 나열하고 검색하고 실행하는 TUI
+- [sqlfmt](/ko/sqlfmt): SQL 서식 지정 도구
+- [stylua](/ko/stylua): Lua 5.1, 5.2, 5.3, 5.4 및 Luau를 위한 자체 스타일의 코드 포매터로 full-moon으로 제작되었습니다
+- [vale](/ko/vale): 속도와 확장성을 염두에 두고 만든 마크업 인식형 산문 linter
+- [yapf](/ko/yapf): Python 파일용 포매터
+
+### 로그
+
+- [bartib](/ko/bartib): Bartib은 명령줄에서 쉽게 사용할 수 있는 시간 추적 도구입니다
+- [fblog](/ko/fblog): json 로그 파일을 확인하는 작은 도구입니다
+- [goaccess](/ko/goaccess): GoAccess는 오픈 소스 실시간 웹 로그 분석기이자 대화형 뷰어로, *nix 시스템의 터미널이나 브라우저를 통해 실행됩니다
+- [hl](/ko/hl): JSON 로그나 logfmt 로그를 명확한 사람이 읽을 수 있는 형식으로 변환하는 빠르고 강력한 로그 뷰어이자 프로세서입니다.
+- [lazyjournal](/ko/lazyjournal): journalctl, 파일 시스템, Docker, Podman, Kubernetes 팟의 로그를 위한 TUI입니다.
+- [lnav](/ko/lnav): Log File Navigator, lnav는 터미널을 위한 고급 로그 파일 뷰어입니다
+- [loggo](/ko/loggo): l'oGGo 또는 Log & Go는 golang으로 작성된 풍부한 Terminal User Interface 앱으로, JSON 기반 로그 스트림을 처리하기 위해 터미널의 성능을 활용합니다.
+- [logria](/ko/logria): 로그 집약을 손끝에서 처리할 수 있게 해주는 강력한 CLI 도구입니다.
+- [logss](/ko/logss): 로그 분할을 위한 간단한 CLI
+- [rhit](/ko/rhit): nginx 로그 탐색기입니다.
+- [tailspin](/ko/tailspin): 로그 파일 하이라이터입니다.
+- [toolong](/ko/toolong): 로그 파일(및 JSONL)을 보고, 추적하고, 병합하고, 검색하는 터미널 애플리케이션입니다.
+
+### Mac
+
+- [mackup](/ko/mackup): 애플리케이션 설정을 동기화하여 유지합니다 (OS X/Linux)
+- [macli](/ko/macli): AI 에이전트를 위한 macOS 시스템 도구. 네이티브 Apple 프레임워크와 JSON/TSV 출력 — SMC 센서, 스트리밍 모니터, EventKit 캘린더/리마인더, TTS/알림
+- [maclisten](/ko/maclisten): 가벼운 macOS 음성-텍스트(ASR) CLI — ljh-sh 에이전트 IO 스택의 "청각" 계층입니다. 네이티브 Speech 프레임워크, 다중 로케일 자동 선택, 스트리밍/파일 전사, 간결한 JSON 출력
+- [macmlx](/ko/macmlx): macOS 온디바이스 LLM CLI — ljh-sh 에이전트 IO 스택의 "추론" 계층. Apple MLX 프레임워크로 MLX 모델과 LoRA 어댑터를 로컬에서 실행하며, FIFO 데몬이 모델을 상주시키고, 간결한 JSON을 출력합니다. 비공개이며 API 비용이 없습니다
+- [macvision](/ko/macvision): AI 에이전트를 위한 macOS Vision CLI — ljh-sh 에이전트 IO 스택의 "시각" 계층. 모든 이미지를 에이전트에 적합한 JSON으로 변환합니다. 다국어 OCR, 얼굴/바코드/문서 감지, 분류, 살리언스, 특징 지문 등을 지원하며, 온디바이스에서 동작해 업로드 없이 비공개성을 유지합니다
+- [mas](/ko/mas): 스크립팅과 자동화를 위해 설계된 Mac App Store용 명령줄 인터페이스.
+- [mole](/ko/mole): 터미널에서 Mac을 심층 정리하고, 앱을 삭제하고, 최적화하며, 디스크를 분석하고 실시간으로 모니터링합니다.
+- [pumas](/ko/pumas): Apple Silicon Mac의 전력 사용량을 모니터링하는 TUI 도구
+
+### Markdown/HTML
+
+- [decktape](/ko/decktape): DeckTape는 HTML 프레젠테이션 프레임워크를 위한 고품질 PDF 내보내기 도구입니다
+- [doctave](/ko/doctave): Doctave는 Markdown 파일을 아름다운 개발자 문서 사이트로 변환하는 고집 있는 문서 사이트 생성기입니다
+- [frogmouth](/ko/frogmouth): Textual로 만든 터미널용 Markdown 뷰어/브라우저
+- [hike](/ko/hike): Hike는 터미널용 Markdown 브라우저입니다.
+- [marked](/ko/marked): Markdown 파서 및 컴파일러
+- [markitdown](/ko/markitdown): 파일과 사무 문서를 Markdown로 변환하는 Python 도구.
+- [marp-cli](/ko/marp-cli): Marp 및 Marpit 기반 변환기를 위한 CLI 인터페이스
+- [mdcat](/ko/mdcat): 터미널에서 markdown 문서 표시
+- [mdfried](/ko/mdfried): 이미지와 큰 제목™을 렌더링하는 터미널용 Markdown 뷰어
+- [mdtsql](/ko/mdtsql): SQL 쿼리를 실행하고 결과를 Markdown 테이블로 변환하는 CLI 도구
+- [mdtt](/ko/mdtt): 마크다운 표를 편집하는 TUI
+- [mermaid-ascii](/ko/mermaid-ascii): 터미널 안에서 Mermaid 그래프를 렌더링합니다
+- [minify](/ko/minify): Minify는 Go로 작성된 경량화 패키지입니다. HTML5, CSS3, JS, JSON, SVG 및 XML 경량화 도구와 다른 경량화 도구를 구현할 인터페이스를 제공합니다
+- [monolith](/ko/monolith): 전체 웹 페이지를 하나의 HTML 파일로 저장하는 CLI 도구
+- [readability-cli](/ko/readability-cli): 터미널의 Firefox 리더 모드 - Mozilla의 Readability 라이브러리로 웹 페이지에서 유용한 텍스트를 가져오기
+- [rucola](/ko/rucola): 지ettelkasten 방식의 노트 시스템을 위해 설계된 터미널 기반 markdown 노트 관리자
+- [rumdl](/ko/rumdl): rumdl은 Rust로 작성된 Markdown 린터이자 포맷터로, 문서 문제를 자동으로 찾아 수정하도록 도와줍니다. x-cmd로 설치하면 문서가 더 깔끔해집니다.
+- [stylelint](/ko/stylelint): CSS 코드를 분석하여 CSS 코드의 문제를 찾고 수정하는 도구
+- [zoetic](/ko/zoetic): 웹캠을 사용하는 markdown 프레젠테이션
+
+### 멀티미디어
+
+- [BBDown](/ko/bbdown): 명령줄용 Bilibili 다운로더
+- [LocalAI](/ko/localai): LocalAI는 오픈 소스 AI 엔진입니다. 어떤 모델이든 - LLM, 비전, 음성, 이미지, 비디오 - 어떤 하드웨어에서나 실행할 수 있습니다. GPU가 필요 없습니다.
+- [agg](/ko/agg): asciinema gif 생성기
+- [alsa-lib](/ko/alsa-lib): Linux 운영 체제에 오디오 및 MIDI 기능을 제공합니다
+- [aom](/ko/aom): AV1 비디오 스트림을 인코딩하고 디코딩하는 코덱 라이브러리
+- [asak](/ko/asak): TUI를 갖춘 크로스 플랫폼 오디오 녹음/재생 CLI 도구로 Rust로 작성되었습니다.
+- [ascii-image-converter](/ko/ascii-image-converter): 이미지를 아스키 아트로 변환하여 콘솔에 출력하는 크로스 플랫폼 명령줄 도구
+- [asciinema](/ko/asciinema): 터미널 세션 레코더, 스트리머 및 플레이어
+- [beets](/ko/beets): Beets는 음악에 열광하는 사용자를 위한 미디어 라이브러리 관리 시스템입니다
+- [bili_douyin_xhs_uploader](/ko/bili_douyin_xhs_uploader): 국내 동영상 사이트용 업로더로, 동영상을 일괄 업로드하는 데 사용합니다
+- [cairo](/ko/cairo): Cairo는 여러 출력 장치를 지원하는 2D 그래픽 라이브러리입니다
+- [carbon-now-cli](/ko/carbon-now-cli): Carbon을 사용하면 소스 코드의 아름다운 이미지를 만들고 공유할 수 있습니다
+- [carbonyl](/ko/carbonyl): Carbonyl은 터미널에서 실행되도록 설계된 Chromium 기반 브라우저입니다
+- [castero](/ko/castero): castero는 터미널용 TUI 팟캐스트 클라이언트입니다.
+- [cava](/ko/cava): Cava는 터미널 또는 데스크톱용 막대 스펙트럼 오디오 시각화 도구(SDL)입니다.
+- [cavif](/ko/cavif): AVIF 이미지를 위한 인코더/컨버터
+- [chafa](/ko/chafa): Chafa는 애니메이션 GIF를 포함한 이미지 데이터를 터미널 표시에 적합한 그래픽 형식이나 ANSI/유니코드 문자 아트로 변환하는 명령줄 도구입니다.
+- [cmus](/ko/cmus): cmus는 Unix 계열 운영 체제를 위한 작고 빠르며 강력한 콘솔 음악 플레이어입니다.
+- [code2flow](/ko/code2flow): Code2flow은 동적 프로그래밍 언어의 호출 그래프를 생성합니다
+- [cwebp](/ko/cwebp): WebP 인코딩 도구
+- [diagon](/ko/diagon): 대화형 ASCII 아트 다이어그램 생성기
+- [doitlive](/ko/doitlive): doitlive는 터미널에서 실시간 프레젠테이션을 위한 도구입니다
+- [draw](/ko/draw): SVG 차트 렌더링을 서비스, 라이브러리 및 CLI로 제공 — pie/bar/hbar/line/area/radar/gauge/scatter/combo/sankey/qr, 어디서나 동일한 매개변수
+- [editly](/ko/editly): Editly는 Node.js와 ffmpeg를 사용하는 선언적 NLE(비선형 영상 편집) 도구이자 프레임워크입니다. Editly는 클립, 이미지, 오디오, 타이틀 세트로 부드러운 전환과 음악 오버레이가 있는 영상을 쉽고 프로그래밍 방식으로 만들 수 있게 해줍니다
+- [epsilon](/ko/epsilon): EPSILON은 강력한 오픈소스 웨이블릿 이미지 압축기입니다
+- [feh](/ko/feh): 이미지 뷰어 및 카탈로그 도구
+- [ffmpeg](/ko/ffmpeg): ffmpeg는 오디오, 비디오, 자막 및 관련 메타데이터와 같은 멀티미디어 콘텐츠를 다루기 위한 라이브러리와 도구 모음입니다
+- [gallery-dl](/ko/gallery-dl): 여러 이미지 호스팅 사이트에서 이미지 갤러리와 컬렉션을 다운로드하는 명령줄 프로그램
+- [gifski](/ko/gifski): libimagequant (pngquant) 기반 GIF 인코더
+- [gowall](/ko/gowall): 이미지를 원하는 색상 구성이나 팔레트로 변환하는 도구입니다.
+- [graniet-llm](/ko/graniet-llm): 여러 LLM, Agent 및 음성 백엔드(OpenAI, Claude, Gemini, Ollama, ElevenLabs...)를 하나의 확장 가능한 API로 통합하고 오케스트레이션하는 강력한 Rust 라이브러리와 CLI 도구. 빌드, 체이닝, 평가...
+- [icloudpd](/ko/icloudpd): iCloud Photos Downloader는 iCloud에서 사진을 다운로드하는 명령줄 도구입니다
+- [imgcat](/ko/imgcat): 터미널에 이미지와 gif를 표시합니다.
+- [imgp](/ko/imgp): JPEG 및 PNG 이미지의 크기 조정과 회전을 위한 명령줄 도구
+- [jLink](/ko/jlink): jLink는 Linux에서 Jabra 헤드셋과 동글을 관리하기 위한 최적의 솔루션입니다.
+- [kbt](/ko/kbt): 터미널에서 실행되는 키보드 테스터
+- [kew](/ko/kew): 명령줄 음악 플레이어
+- [magick](/ko/magick): magick는 래스터 및 벡터 이미지 파일을 표시, 변환, 편집하는 데 사용됩니다
+- [mermaid-cli](/ko/mermaid-cli): Mermaid 라이브러리의 명령줄 도구는 명령줄에서 플로우 차트, 시퀀스 다이어그램, 간트 차트 등 다양한 종류의 차트를 생성하는 데 사용됩니다.
+- [mlbt](/ko/mlbt): MLB Stats API를 위한 터미널 사용자 인터페이스입니다. 점수, 순위, 통계를 확인하세요. 터미널에서 야구 경기를 볼 수도 있습니다! ⚾
+- [musikcube](/ko/musikcube): C++로 작성된 크로스 플랫폼 터미널 기반 음악 플레이어, 오디오 엔진, 메타데이터 인덱서 및 서버
+- [mystmd](/ko/mystmd): MyST는 과학적 소통을 혁신하도록 설계된 오픈 소스 커뮤니티 기반 도구 생태계입니다
+- [nasa-cli](/ko/nasa-cli): NASA의 매일 천문 사진용 CLI
+- [ncspot](/ko/ncspot): ncspot은 librespot을 사용하여 Rust로 작성된 ncurses 기반 Spotify 클라이언트입니다.
+- [ocrmypdf](/ko/ocrmypdf): PDF 문서의 이미지 텍스트를 검색 가능한 텍스트(OCR)로 변환하는 오픈 소스 도구
+- [pageres-cli](/ko/pageres-cli): 웹사이트의 스크린샷을 다양한 해상도로 캡처
+- [pdfcpu](/ko/pdfcpu): pdfcpu는 암호화를 지원하는 Go로 작성된 PDF 처리 라이브러리입니다
+- [pdfminer](/ko/pdfminer): PDFMiner는 PDF 문서에서 텍스트를 추출하는 도구입니다
+- [pls](/ko/pls): pls는 전문가를 위한 더 보기 좋고 강력한 ls(1)입니다.
+- [powersession](/ko/powersession): Windows Pseudo Console(ConPTY)를 기반으로 한 Windows용 asciinema 포트
+- [pspdfutils](/ko/pspdfutils): PSUtils는 PDF 및 PostScript 문서를 처리하는 유틸리티 모음입니다
+- [pysentation](/ko/pysentation): pysentation는 Python 발표를 표시하는 CLI입니다.
+- [qpdf](/ko/qpdf): PDF 파일을 변환하고 검사하는 도구
+- [rustel](/ko/rustel): Strudel 패턴 언어용 네이티브 Rust 엔진. 터미널에서 라이브 코딩 음악을 만듭니다
+- [silicon](/ko/silicon): 소스 코드의 아름다운 이미지를 만드세요.
+- [silk](/ko/silk): WeChat SILK 오디오 변환기 — Python 의존성 없는 단일 Rust 바이너리, SILK와 WAV/MP3/Opus/AAC 상호 변환, 형식 감지, 배치 처리
+- [slides](/ko/slides): 터미널 기반 프레젠테이션 도구
+- [spotify-tui](/ko/spotify-tui): Rust로 작성된 터미널용 Spotify 클라이언트입니다.
+- [spotui](/ko/spotui): spotui는 터미널 속의 Spotify입니다.
+- [stego](/ko/stego): stego는 스테가노그래피를 위한 만능 칼입니다
+- [streamtop](/ko/streamtop): streamtop는 HLS, DASH, IPTV, WHEP 스트림을 모니터링하는 Rust 기반 TUI/CLI 입니다 — 와이어 프로브, TR 101 290, SCTE-35, linter 점수, Prometheus 메트릭, CI 친화적 요약 JSON.
+- [terminal-image-cli](/ko/terminal-image-cli): 터미널에 이미지 표시
+- [termsvg](/ko/termsvg): 터미널을 애니메이션 SVG 이미지로 기록, 공유 및 내보내기
+- [themer](/ko/themer): 편집기, 터미널, 배경화면 등을 위한 사용자 지정 가능한 테마 생성기.
+- [tinify](/ko/tinify): Tinify(이미지 압축) API용 Node.js 클라이언트.
+- [tintin](/ko/tintin): TinTin++ (tt++라고도 함)는 Android, iOS, Linux, Mac OS X, Windows용 무료 MUD 클라이언트입니다.
+- [vhs](/ko/vhs): 터미널 동작을 비디오 파일로 기록하는 명령줄 녹화 도구
+- [video-to-ascii](/ko/video-to-ascii): ASCII 문자를 사용해 터미널에서 동영상을 재생하는 간단한 파이썬 패키지
+- [whisper](/ko/whisper): 대규모 약한 지도 학습을 통한 강력한 음성 인식
+- [wiremix](/ko/wiremix): PipeWire를 위한 간단한 TUI 오디오 믹서
+- [yewtube](/ko/yewtube): yewtube는 터미널 기반 YouTube 플레이어 및 다운로더입니다.
+
+### 자연어
+
+- [deepl](/ko/deepl): DeepL 언어 번역 API의 공식 Python 라이브러리
+- [fanyi](/ko/fanyi): 중국어-영어 번역 도구로 youDao/iciba/ChatGPT를 지원합니다
+- [franc-cli](/ko/franc-cli): 텍스트의 언어를 감지하는 CLI
+- [jieba](/ko/jieba): Jieba 중국어 단어 분절, 파이썬 최고의 중국어 단어 분할 구성 요소로 만들어졌습니다
+- [nltk](/ko/nltk): NLTK(Natural Language Toolkit)는 자연어 처리 연구와 개발을 지원하는 오픈소스 Python 모듈, 데이터셋, 튜토리얼 모음입니다.
+- [pypinyin](/ko/pypinyin): 중국어 문자를 병음으로 변환합니다. 중국어 발음 표기, 정렬, 검색에 사용할 수 있습니다
+
+### 네트워크
+
+- [adguardian-term](/ko/adguardian-term): 🛡️ AdGuard Home 인스턴스를 위한 터미널 기반 실시간 트래픽 모니터링 및 통계
+- [aim](/ko/aim): 이어받기 기능이 있는 명령줄 다운로드/업로드 도구.
+- [aria2](/ko/aria2): 높은 압축률을 유지하면서 빠른 압축 및 해제 속도를 제공하는 효율적인 압축 알고리즘과 도구
+- [asn](/ko/asn): ASN 조회 도구 및 traceroute 서버
+- [bandwhich](/ko/bandwhich): bandwhich는 프로세스, 연결, 원격 IP/호스트 이름별로 현재 네트워크 사용량을 표시하는 CLI 유틸리티입니다
+- [benthos](/ko/benthos): Benthos는 단순하고 체인 방식이며 상태 비저장 처리 단계로 광범위한 데이터 엔지니어링 문제를 해결하는 선언적 데이터 스트리밍 서비스입니다.
+- [bmon](/ko/bmon): 대역폭 모니터 및 속도 추정 도구
+- [bore-cli](/ko/bore-cli): Rust로 작성된 현대적이고 간단한 TCP 터널
+- [bore](/ko/bore): localhost로 터널을 설정하기 위한 간단한 CLI 도구
+- [brook](/ko/brook): 크로스 플랫폼 프로그래밍 가능 네트워크 도구
+- [buf](/ko/buf): buf CLI는 Protocol Buffers로 작업하기 위한 도구입니다
+- [certbot](/ko/certbot): Certbot는 Let's Encrypt에서 인증서를 받고 (선택적으로) 서버에서 HTTPS를 자동으로 활성화하는 EFF의 도구입니다.
+- [chiko](/ko/chiko): 터미널에서 동작하는 가장 아름다운 gRPC 클라이언트!
+- [chisel](/ko/chisel): HTTP를 통한 빠른 TCP/UDP 터널
+- [cidr](/ko/cidr): 개수 세기, 겹침 검사, 설명, 세분화 기능을 제공하는 IPv4/IPv6 CIDR 네트워크 접두사 관리를 단순화합니다.
+- [cloudflare-speed-cli](/ko/cloudflare-speed-cli): cloudflare를 통한 인터넷 속도 테스트 CLI
+- [copyparty](/ko/copyparty): 가속된 재개 가능 업로드, 중복 제거, WebDAV, FTP, TFTP, zeroconf, 미디어 인덱서, 썸네일 등을 하나의 파일에 담은 의존성 없는 휴대용 파일 서버
+- [craftql](/ko/craftql): GraphQL 스키마를 시각화하고 그래프 데이터 구조를 graphviz .dot 형식으로 출력하는 CLI 도구
+- [curl](/ko/curl): URL 구문을 사용하여 데이터를 전송하는 명령줄 도구
+- [curlie](/ko/curlie): Curlie는 curl의 프런트엔드로, 기능과 성능을 타협하지 않고 httpie의 사용 편의성을 더합니다
+- [devzat](/ko/devzat): 개발자들은 devzat에 있습니다, SSH로 대화하세요!
+- [dig](/ko/dig): Knot DNS는 고성능 권위 DNS 서버입니다
+- [dns53](/ko/dns53): Amazon Route53 안의 동적 DNS입니다. EC2를 빠르고 간편하게 비공개로 노출하세요.
+- [dnsglobe](/ko/dnsglobe): dnsglobe는 전 세계 34개 공용 리졸버에서 DNS 레코드 전파를 확인하는 TUI로, NSID, EDNS Client Subnet, 워치 모드, 터미널 속 세계 지도/회전 지구구를 지원합니다.
+- [dnspyre](/ko/dnspyre): 높은 QPS를 위한 DNS 벤치마크 CLI 도구
+- [dog](/ko/dog): dog는 명령줄용 오픈소스 DNS 클라이언트입니다
+- [doggo](/ko/doggo): doggo는 Golang으로 작성된 현대적인 명령줄 DNS 클라이언트(dig와 유사)입니다
+- [dstp](/ko/dstp): 웹사이트에 대해 일반적인 네트워크 테스트를 실행합니다
+- [duckdns.sh](/ko/duckdns.sh): IP 주소(집이나 기기에서)를 추적하는 Posix Shell 스크립트(Bash 호환)
+- [duckduckgo_search](/ko/duckduckgo_search): DuckDuckGo.com 검색 엔진으로 단어, 문서, 이미지, 뉴스, 지도 및 텍스트 번역을 검색합니다. 파일과 이미지를 로컬 하드 드라이브에 다운로드합니다.
+- [dug](/ko/dug): 매력적인 출력을 갖춘 CLI 기반 DNS 전파 검사기.
+- [easy-sharing](/ko/easy-sharing): Sharing은 별도의 클라이언트 앱 없이 CLI에서 iOS 및 Android 기기로 디렉터리와 파일을 공유하는 명령줄 도구입니다
+- [endcord](/ko/endcord): 기능이 풍부한 Discord TUI 클라이언트.
+- [enola](/ko/enola): Golang으로 작성된 현대적이고 세련된 CLI 도구로 다음을 도와줍니다: 🔎 사용자 이름으로 소셜 미디어 계정 찾기
+- [fast-cli](/ko/fast-cli): fast.com을 사용하여 다운로드 및 업로드 속도를 테스트하세요
+- [fli](/ko/fli): ⚙️ FLI는 직관적인 명령, 스마트한 필터링, 자동 주석을 통해 AWS VPC Flow Logs 분석을 단순화하는 강력한 명령줄 도구로, 원시 네트워크 데이터를 실행 가능한 인사이트로 바꿔줍니다...
+- [frp](/ko/frp): frp는 빠른 역방향 프록시로, NAT나 방화벽 뒤에 있는 로컬 서버를 인터넷에 노출할 수 있게 해줍니다
+- [globalping](/ko/globalping): Globalping CLI는 네트워크 최적화를 위한 필수 올인원 도구입니다
+- [godap](/ko/godap): LDAP를 위한 완전한 터미널 사용자 인터페이스(TUI).
+- [google-hosts](/ko/google-hosts): Google 호스트 생성기
+- [gost](/ko/gost): Golang으로 작성된 간단한 보안 터널
+- [gping](/ko/gping): Ping, 단 그래프와 함께
+- [grpcurl](/ko/grpcurl): grpcurl는 gRPC 서버와 상호작용할 수 있게 하는 명령줄 도구입니다
+- [gruyere](/ko/gruyere): ✨ 수신 대기 중인 포트를 확인하고 종료하는 작고(아름다운) 프로그램
+- [gurk](/ko/gurk): 터미널용 Signal Messenger 클라이언트
+- [har-viewer](/ko/har-viewer): HAR(HTTP Archive) 파일을 검사하기 위한 터미널 UI
+- [havn](/ko/havn): 합리적인 기본값을 갖춘 빠르고 구성 가능한 포트 스캐너.
+- [httpmonitor](/ko/httpmonitor): 하나 이상의 대상을 모니터링하는 소형 TUI 애플리케이션
+- [httpserver](/ko/httpserver): httpserver — 소프트웨어 설치
+- [hulak](/ko/hulak): age로 암호화된 비밀과 최상급 GraphQL 지원을 갖춘 가벼운 파일 기반 CLI API 클라이언트.
+- [hylafax](/ko/hylafax): HylaFAX™는 팩스 송수신과 영문자 페이지 전송을 위한 엔터프라이즈급 오픈 소스 시스템입니다.
+- [iftop](/ko/iftop): iftop은 인터페이스의 대역폭 사용량을 호스트별로 표시하는 도구입니다
+- [ipatool](/ko/ipatool): iOS App Store에서 앱 패키지(ipa 파일이라고도 함)를 검색하고 다운로드할 수 있는 명령줄 도구
+- [iperf3](/ko/iperf3): iperf3는 IP 네트워크에서 달성 가능한 최대 대역폭을 능동적으로 측정하는 도구로 TCP, UDP, SCTP를 지원합니다.
+- [ipfs](/ko/ipfs): IPFS는 중앙 서버 없이 데이터를 관리하는 개방형 시스템입니다. IPFS의 다재다용은 다양한 산업에서 빛나 분산화 시대의 만능 도구가 됩니다.
+- [iptraf-ng](/ko/iptraf-ng): IPTraf-ng는 IP 트래픽에 대한 정보를 표시하는 Linux용 콘솔 기반 네트워크 모니터링 프로그램입니다.
+- [is-online-cli](/ko/is-online-cli): 인터넷 연결이 활성 상태인지 확인
+- [is-up-cli](/ko/is-up-cli): 웹사이트가 작동하는지 중단되었는지 확인
+- [jfrog](/ko/jfrog): JFrog CLI는 JFrog 제품에 대한 접근을 자동화하는 단순한 인터페이스를 제공하여 자동화 스크립트를 단순화하고 더 읽기 쉽고 관리하기 쉽게 만드는 간결하고 스마트한 클라이언트입니다
+- [json-server](/ko/json-server): 30초도 안 걸리고 코딩 없이 완전한 가짜 REST API를 얻으세요
+- [justray](/ko/justray): justray는 터미널에서 동작하는 현대적인 VPN 클라이언트입니다. TUI 프런트엔드와 내장 sing-box 코어를 가진 헤드리스 데몬으로 구성되며 VMess, VLESS, Trojan, WireGuard, Hysteria 1/2, TUIC, Shadowsocks, SOCKS5 등을 지원합니다.
+- [jwt-cli](/ko/jwt-cli): jwt-cli는 JSON Web Tokens(JWT)를 다루도록 돕는 명령줄 도구입니다
+- [kanha](/ko/kanha): Rust로 작성된 웹 애플리케이션 펜테스팅 스위트.
+- [kplay](/ko/kplay): Kafka 토픽의 메시지를 간단하고 정밀하게 살펴봅니다
+- [lexy](/ko/lexy): Lexy는 "Learn X in Y Minutes"의 프로그래밍 튜토리얼을 터미널로 직접 가져오는 가벼운 CLI 도구입니다. 작업 환경을 벗어나지 않고 코드 예제를 검색하고, 학습하고, 참조할 수 있습니다.
+- [lftp](/ko/lftp): LFTP는 여러 네트워크 프로토콜(ftp, http, sftp, fish, torrent)을 지원하는 정교한 파일 전송 프로그램입니다
+- [localtunnel](/ko/localtunnel): Localtunnel을 사용하면 DNS와 방화벽 설정을 건드리지 않고 로컬 개발 컴퓨터의 웹 서비스를 쉽게 공유할 수 있습니다
+- [ltunify](/ko/ltunify): Logitech Unifying 수신기와 장치를 다루는 도구 (mirror)
+- [magic-wormhole](/ko/magic-wormhole): wormhole을 사용하면 임의 크기의 파일과 디렉터리(또는 짧은 텍스트 조각)를 한 컴퓨터에서 다른 컴퓨터로 옮길 수 있습니다
+- [mastui](/ko/mastui): Python으로 작성된 Mastodon TUI 클라이언트
+- [mdns-scanner](/ko/mdns-scanner): 네트워크를 스캔하고 mDNS 호스트 이름과 기타 별칭을 포함한 IP 주소 및 관련 호스트 이름 목록을 만듭니다.
+- [microbin](/ko/microbin): Microbin은 Rust로 작성된 자체 호스팅형 완전 기능 pastebin 및 파일 공유 서버로, 스니펫, 업로드, URL 단축, 암호화, 만료를 지원합니다.
+- [miniserve](/ko/miniserve): HTTP를 통해 파일과 디렉터리를 제공 하는 CLI 도구
+- [mitmproxy](/ko/mitmproxy): mitmproxy는 무료 오픈 소스 대화형 HTTPS 프록시입니다
+- [mkcert](/ko/mkcert): mkcert는 로컬에서 신뢰되는 개발 인증서를 만들기 위한 간단한 도구입니다
+- [mosquitto](/ko/mosquitto): MQTT 프로토콜을 구현한 메시지 브로커
+- [mq](/ko/mq): 명령줄 처리를 위한 jq 유사 Markdown 질의 언어
+- [mqttui](/ko/mqttui): 터미널에서 MQTT 토픽을 구독하거나 메시지를 빠르게 게시합니다
+- [mtr](/ko/mtr): mtr은 'traceroute'와 'ping' 프로그램의 기능을 하나의 네트워크 진단 도구로 결합합니다
+- [nali](/ko/nali): IP 지리 정보와 CDN 제공업체를 조회하는 오프라인 도구
+- [neoss](/ko/neoss): 네트워크 연결을 확인하는 도구
+- [netscanner](/ko/netscanner): 네트워크 스캔 및 진단 도구
+- [netshow](/ko/netshow): 친숙한 서비스 이름을 보여주는 가볍고 빠른 대화형 네트워크 연결 모니터
+- [netventory](/ko/netventory): NetVentory는 터미널과 웹 인터페이스를 모두 갖춘 빠르고 보기 좋은 네트워크 탐색 도구입니다.
+- [netwatch](/ko/netwatch): 터미널에서 실시간 네트워크 진단. 명령 하나, 설정 없이, 즉시 확인 가능.
+- [nexttrace](/ko/nexttrace): NextTrace, 시각적 경로 추적을 위한 오픈 소스 CLI 도구
+- [nexus](/ko/nexus): REST 및 gRPC API를 지원하는 터미널용 HTTP 클라이언트
+- [ngrok](/ko/ngrok): ngrok은 어디서 실행하든 애플리케이션과 네트워크 서비스를 보호하고 가속하는 전 세계 분산 역방향 프록시입니다.
+- [nico](/ko/nico): 역방향 프록시와 단일 페이지 애플리케이션을 위한 HTTP3 웹 서버
+- [nload](/ko/nload): nload는 네트워크 트래픽과 대역폭 사용량을 실시간으로 모니터링하는 콘솔 애플리케이션입니다.
+- [nmtui](/ko/nmtui): NetworkManager는 Linux의 표준 네트워크 구성 도구 모음입니다.
+- [oq](/ko/oq): 터미널용 OpenAPI Spec 뷰어
+- [oryx](/ko/oryx): eBPF(extended Berkeley Packet Filter)를 사용하는 네트워크 트래픽 스니퍼.
+- [packemon](/ko/packemon): 임의의 입력으로 패킷을 보내고 모든 네트워크 인터페이스에서 패킷을 모니터링하는 TUI 도구 (기본값: eth0). Windows/macOS/Linux
+- [pingtop](/ko/pingtop): 여러 서버에 ping을 보내고 top과 같은 터미널 UI에 결과를 표시하는 TUI 도구.
+- [prettyping](/ko/prettyping): Prettyping은 표준 ping 도구를 감싸서 출력을 더 보기 좋고, 다채롭고, 간결하며, 읽기 쉽게 만듭니다
+- [public-ip-cli](/ko/public-ip-cli): 공개 IP 주소 가져오기
+- [q](/ko/q): UDP, TCP, DoT, DoH, DoQ, ODoH를 지원하는 작은 명령줄 DNS 클라이언트.
+- [qdns](/ko/qdns): UDP, TCP, DoT, DoH, DoQ, ODoH를 지원하는 작고 기능이 풍부한 명령줄 DNS 클라이언트.
+- [quien](/ko/quien): whois와 도메인 인텔리전스를 위한 더 나은 도구 모음.
+- [rustnet](/ko/rustnet): 딥 패킷 인스펙션을 제공하는 터미널용 프로세스별 네트워크 모니터링. 크로스 플랫폼, 샌드박스 지원.
+- [serviceman](/ko/serviceman): Mac, Linux, Windows를 위한 크로스 플랫폼 서비스 관리.
+- [shadowsocks-rust](/ko/shadowsocks-rust): Shadowsocks는 방화벽을 우회하도록 도와주는 빠른 터널 프록시입니다
+- [shodan](/ko/shodan): Shodan은 인터넷에 연결된 기기를 검색하는 검색 엔진입니다
+- [sing-box](/ko/sing-box): 범용 프록시 플랫폼
+- [slumber](/ko/slumber): Slumber는 TUI(터미널 사용자 인터페이스) HTTP 클라이언트입니다.
+- [smassh](/ko/smassh): 키보드를 두드리는 TUI 도구, Smassh.
+- [so](/ko/so): Stack Overflow를 위한 터미널 인터페이스
+- [socat](/ko/socat): 다목적 네트워크 도구
+- [somo](/ko/somo): Linux와 macOS에서 소켓과 포트를 모니터링하기 위한 사용자 친화적인 netstat 대안.
+- [sot](/ko/sot): 명령줄 시스템 관찰 도구
+- [speedtest-cli](/ko/speedtest-cli): speedtest.net을 사용하여 인터넷 대역폭을 테스트하는 명령줄 인터페이스
+- [sprofile](/ko/sprofile): ⚡ Spotify 재생 활동을 확인하는 매우 빠른 TUI 애플리케이션.
+- [surge](/ko/surge): Go로 작성된 매우 빠른 TUI 다운로드 관리자, 전문 사용자를 위한
+- [syswatch](/ko/syswatch): 단일 호스트 시스템 진단 TUI. netwatch의 자매 도구. 12개 탭, 쉬운 설명, 세션 스크러버. macOS + Linux.
+- [t-get](/ko/t-get): tget는 토렌트를 위한 wget입니다
+- [tcping](/ko/tcping): TCP 연결을 통해 ping을 수행하는 도구
+- [tcpterm](/ko/tcpterm): tcpterm은 TUI 기반 패킷 시각화 도구입니다.
+- [tcptrack](/ko/tcptrack): tcptrack은 네트워크 인터페이스에서 감지한 TCP 연결 정보를 표시하는 스니퍼입니다.
+- [termshark](/ko/termshark): Wireshark에서 영감을 받은 tshark용 터미널 UI
+- [tewi](/ko/tewi): Transmission BitTorrent 데몬을 위한 텍스트 기반 인터페이스.
+- [tldx](/ko/tldx): 도메인 가용성 조사 도구
+- [torra](/ko/torra): CLI를 벗어나지 않고 토렌트를 검색하고 다운로드할 수 있는 Python 도구입니다.
+- [tproxy](/ko/tproxy): TCP 연결을 프록시하고 분석하는 CLI 도구입니다.
+- [traceroute](/ko/traceroute): 원본 호스트에서 대상 호스트까지 데이터 패킷의 경로를 추적하는 네트워크 진단 도구입니다.
+- [trippy](/ko/trippy): Trippy는 traceroute와 ping의 기능을 결합하여 네트워크 문제 분석을 지원하도록 설계되었습니다.
+- [trurl](/ko/trurl): trurl은 tr과 같은 취지에서 만들어졌지만 URL을 위한 도구입니다.
+- [tun2brook](/ko/tun2brook): Brook GUI의 CLI 버전입니다.
+- [tunasync](/ko/tunasync): 미러 작업 관리 도구입니다.
+- [unifly](/ko/unifly): 🌐 사람과 에이전트를 위한 우아한 UniFi 네트워크 관리 CLI & TUI
+- [updo](/ko/updo): Updo는 웹사이트의 가동 시간과 성능을 모니터링하는 명령줄 도구입니다.
+- [vegeta](/ko/vegeta): Vegeta는 일정한 요청 속도로 HTTP 서비스를 부하 테스트할 필요에서 만들어진 다목적 HTTP 부하 테스트 도구입니다.
+- [vortix](/ko/vortix): WireGuard와 OpenVPN을 위한 터미널 UI로, 실시간 텔레메트리와 누출 방지를 지원합니다.
+- [wakey](/ko/wakey): Wake-on-LAN을 사용하여 기기를 관리하고 깨우는 TUI입니다.
+- [wavemon](/ko/wavemon): wavemon은 Linux의 무선 네트워크 장치를 모니터링하는 ncurses 기반 애플리케이션입니다.
+- [websocat](/ko/websocat): WebSockets를 위한 Netcat, curl, socat
+- [wetty](/ko/wetty): WeTTY = Web + TTY. http/https를 통해 브라우저에서 터미널 접근
+- [wg-cmd](/ko/wg-cmd): WireGuard 설정 파일을 관리하는 TUI
+- [whosthere](/ko/whosthere): Go로 작성된 대화형 Terminal User Interface(TUI)를 갖춘 Local Area Network 탐색 도구. 직관적인 방식으로 LAN을 발견하고 탐색하고 파악하세요. Knock Knock.. 거기 누구 있나요? 🚪
+- [wifitui](/ko/wifitui): 빠르고 기능이 많으며 친절한 WiFi 터미널 UI
+- [wtfis](/ko/wtfis): 로봇이 아니라 사람을 위한 수동적 호스트명, 도메인 및 IP 조회 도구
+- [wuzz](/ko/wuzz): HTTP 검사를 위한 대화형 CLI 도구
+- [xfr](/ko/xfr): 실시간 TUI, 멀티 클라이언트 서버, QUIC 지원을 갖춘 현대적인 iperf3 대안으로 Rust로 작성되었습니다
+- [xh](/ko/xh): xh는 HTTP 요청을 보내기 위한 친절하고 빠른 도구입니다
+- [you-get](/ko/you-get): You-Get는 웹에서 미디어 콘텐츠(동영상, 오디오, 이미지)를 다운로드하는 작은 명령줄 유틸리티입니다
+- [yt-x](/ko/yt-x): 터미널(fzf) 또는 앱 런처(rofi)에서 YouTube 등 yt-dlp 지원 사이트를 탐색하는 POSIX 스크립트이며, 미리 보기를 선택할 수 있습니다 (bash, zsh, dash 지원)
+- [zigpy-cli](/ko/zigpy-cli): zigpy를 위한 명령줄 인터페이스
+- [zoomeye](/ko/zoomeye): 브라우저를 사용하여 네트워크 장치를 검색할 수 있게 하는 사이버 스페이스 검색 엔진
+- [zoro](/ko/zoro): zoro는 로컬 서버를 외부 네트워크에 노출하는 데 도움을 줄 수 있습니다
+
+### OS 관리
+
+- [CoreFreq](/ko/corefreq): 64비트 프로세서를 위해 설계된 CPU 모니터링 및 조정 소프트웨어.
+- [ad](/ko/ad): 조절 가능한 텍스트 편집기
+- [apw](/ko/apw): Apple Passwords(iCloud Keychain으로도 알려짐)의 CLI 도구
+- [atop](/ko/atop): Atop은 Linux용 텍스트 기반 전체 화면 성능 모니터입니다
+- [austin-tui](/ko/austin-tui): Austin을 위한 top 스타일의 텍스트 사용자 인터페이스
+- [bbrew](/ko/bbrew): Bold Brew (bbrew) - Homebrew용 TUI 관리자
+- [bh](/ko/bh): Bashhub는 모든 세션과 시스템에서 입력된 모든 터미널 명령을 저장하고 모든 명령에 걸쳐 강력한 검색을 제공합니다
+- [bluetui](/ko/bluetui): Linux에서 Bluetooth를 관리하기 위한 TUI.
+- [bluetuith](/ko/bluetuith): bluetuith는 Bluetooth 어댑터 및 장치와 상호작용할 수 있는 TUI 기반 Bluetooth 연결 관리자입니다.
+- [bottom](/ko/bottom): 터미널을 위한 사용자 정의 가능한 크로스 플랫폼 그래픽 프로세스/시스템 모니터
+- [bpftop](/ko/bpftop): bpftop은 실행 중인 eBPF 프로그램을 동적으로 실시간으로 보여줍니다
+- [bpytop](/ko/bpytop): Linux/OSX/FreeBSD용 리소스 모니터
+- [browsr](/ko/browsr): 🗂️ 터미널에서 사용할 수 있는 모든 파일 시스템을 지원하는 편리한 파일 탐색기
+- [btop](/ko/btop): 프로세서, 메모리, 디스크, 네트워크 및 프로세스의 사용량과 통계를 표시하는 리소스 모니터
+- [bttf](/ko/bttf): 날짜/시간 계산, 파싱, 서식 지정 등을 위한 명령줄 도구
+- [cargo-seek](/ko/cargo-seek): cargo 크레이트를 검색, 추가 및 설치하기 위한 터미널 사용자 인터페이스.
+- [chdig](/ko/chdig): TUI 인터페이스로 ClickHouse를 탐색하세요.
+- [claws](/ko/claws): k9s에서 영감을 받은 vim 스타일 탐색을 제공하는 AWS 리소스 관리 TUI
+- [cliamp](/ko/cliamp): cliamp - Winamp에서 영감을 받은 터미널 음악 플레이어
+- [clipboard](/ko/clipboard): 크로스 플랫폼 명령줄 클립보드 도구.
+- [clipse](/ko/clipse): Unix를 위한 설정 가능한 TUI 클립보드 관리자
+- [comchan](/ko/comchan): 시리얼 플로터 TUI 등을 갖춘 아주 빠른 미니멀한 시리얼 모니터
+- [cpufetch](/ko/cpufetch): 터미널에서 컴퓨터나 서버의 CPU 아키텍처 정보를 가져와 표시하도록 설계된 명령줄(CLI) 도구.
+- [cronboard](/ko/cronboard): 로컬 및 서버에서 cron 작업을 관리하기 위한 터미널 기반 대시보드
+- [cyme](/ko/cyme): 시스템 USB 버스와 장치를 나열하도록 설계된 크로스 플랫폼 CLI 도구.
+- [daemontools](/ko/daemontools): Daemontools는 UNIX 서비스 관리를 위한 도구 모음입니다
+- [deletor](/ko/deletor): 대화형 TUI와 스크립팅 가능한 CLI로 파일을 효율적으로 관리하고 삭제
+- [doas](/ko/doas): FreeBSD, Linux, NetBSD, illumos에서 실행되는 OpenBSD doas의 포트
+- [dotstate](/ko/dotstate): Rust로 만든 현대적이고 안전하며 사용하기 쉬운 dotfile 관리자
+- [durdraw](/ko/durdraw): Linux/Unix/macOS 터미널에서 그림을 그리는 범용 ASCII 및 ANSI 아트 텍스트 편집기로, 애니메이션, 256색과 16색, Unicode, CP437, 사용자 지정 테마를 지원
+- [dusage](/ko/dusage): 💾 디스크 사용량 정보를 알려 주는 명령줄 도구.
+- [easy-rsa](/ko/easy-rsa): Easy-rsa는 PKI CA를 구축하고 관리하는 CLI 유틸리티입니다
+- [ecscope](/ko/ecscope): 터미널에서 AWS ECS 리소스를 모니터링
+- [envdiff](/ko/envdiff): 환경을 스냅샷하고 비교하여 중요한 차이를 찾아주는 CLI 도구
+- [envfetch](/ko/envfetch): 환경 변수를 다루기 위한 가벼운 크로스 플랫폼 CLI 도구.
+- [erldash](/ko/erldash): Rust로 작성한 간단한 터미널 기반 Erlang 대시보드
+- [exosphere](/ko/exosphere): 원격 Unix 시스템에 패치 보고서를 제공하는 간단한 CLI 및 TUI 애플리케이션, Python으로 작성
+- [fastfetch](/ko/fastfetch): Fastfetch는 시스템 정보를 가져와 보기 좋게 표시하는 neofetch 유사 도구입니다
+- [fkill-cli](/ko/fkill-cli): 프로세스를 멋지게 종료합니다. 크로스 플랫폼.
+- [framework-tool-tui](/ko/framework-tool-tui): Rust로 작성된 Framework Computers 하드웨어 제어 및 모니터링용 TUI
+- [gama](/ko/gama): 멋진 UI로 터미널에서 GitHub Actions를 관리하세요 🧪
+- [ggh](/ko/ggh): SSH 세션을 다시 불러오세요 (SSH 설정 파일 검색도 가능)
+- [ghfetch](/ko/ghfetch): :octocat: ghfetch는 GitHub 사용자 정보를 가져와 neofetch처럼 보여주는 CLI 도구입니다.
+- [git-interactive-rebase-tool](/ko/git-interactive-rebase-tool): 네이티브 크로스 플랫폼 터미널 기반 전체 기능 git interactive rebase 시퀀스 편집기
+- [gittop](/ko/gittop): htop/btop에서 영감을 받은, Git 저장소 통계를 시각화하는 아름다운 터미널 UI
+- [gittype](/ko/gittype): 소스 코드를 타이핑 챌린지로 바꾸는 CLI 타이핑 게임
+- [gitv](/ko/gitv): gitv는 터미널 기반 GitHub issues 뷰어입니다. 터미널에서 바로 GitHub issues를 보고 관리할 수 있습니다.
+- [glances](/ko/glances): Glances는 오픈 소스 크로스 플랫폼 시스템 모니터링 도구입니다
+- [gotop](/ko/gotop): 터미널 기반 그래픽 인터페이스 시스템 모니터
+- [gtop](/ko/gtop): 터미널용 시스템 모니터링 대시보드
+- [gtrash](/ko/gtrash): 기능이 풍부한 CLI 휴지통 관리자: rm 및 trash-cli의 대안
+- [hapless](/ko/hapless): 백그라운드 프로세스 실행 및 관리
+- [hostctl](/ko/hostctl): /etc/hosts 관리를 위한 도구
+- [htop](/ko/htop): htop은(는) 크로스 플랫폼 대화형 프로세스 뷰어입니다.
+- [httm](/ko/httm): ZFS/btrfs/nilfs2를 위한 대화형 파일 수준 Time Machine 유사 도구 (Time Machine 및 Restic 백업도 지원)
+- [hwatch](/ko/hwatch): watch 명령의 현대적인 대안으로, 실행 결과의 차이를 기록하고 나중에 확인할 수 있습니다.
+- [iamlive](/ko/iamlive): 클라이언트 측 모니터링(CSM) 또는 내장 프록시를 사용하여 AWS, Azure, Google Cloud (GCP) 호출에서 IAM 정책을 생성합니다.
+- [impala](/ko/impala): Linux에서 wifi를 관리하기 위한 TUI입니다.
+- [isd](/ko/isd): isd (interactive systemd) - systemd 단위를 다루는 더 나은 방법
+- [ismc](/ko/ismc): 온도, 팬, 배터리, 전원, 전압 및 전류 정보를 해독하고 표시할 수 있는 Apple SMC CLI 도구
+- [joker](/ko/joker): Joker는 프로세스를 데몬으로 바꿀 수 있습니다
+- [jolt](/ko/jolt): ⚡️ macOS와 Linux를 위한 터미널 기반 배터리 및 에너지 소비 모니터.
+- [keep-alive](/ko/keep-alive): Keep-Alive는 시스템이 절전 모드로 들어가지 않도록 하는 가볍고 다중 플랫폼 유틸리티입니다. 중단 없는 다운로드, 지속적인 연결, 장시간 작업에 완벽합니다.
+- [killport](/ko/killport): killport는 특정 포트에서 대기 중인 프로세스를 종료하는 명령줄 유틸리티입니다
+- [kmon](/ko/kmon): Linux 커널 관리자이자 활동 모니터입니다.
+- [ktea](/ko/ktea): Kafka TUI 클라이언트
+- [labcoat](/ko/labcoat): NixOS 시스템 배포용 TUI
+- [lazyjj](/ko/lazyjj): Jujutsu/jj용 TUI
+- [lazyssh](/ko/lazyssh): lazydocker와 k9s에서 영감을 받은 터미널 기반 SSH 관리자 - Go로 작성됨
+- [macchina](/ko/macchina): 시스템 정보를 확인합니다
+- [macmon](/ko/macmon): Apple Silicon 프로세서를 위한 무음 성능 모니터링 CLI 도구
+- [mirrord](/ko/mirrord): 로컬 프로세스를 클라우드 환경에 연결하고 클라우드 조건에서 로컬 코드를 실행합니다
+- [mprocs](/ko/mprocs): Mprocs는 여러 명령을 병렬로 실행하고 각 명령의 출력을 각각 표시합니다
+- [mult](/ko/mult): 명령을 여러 번 실행하고 TUI로 출력을 한눈에 확인하세요
+- [musl](/ko/musl): musl은 Linux 시스템 호출 API 위에 구축된 C 표준 라이브러리 구현으로, 기본 언어 표준, POSIX, 널리 합의된 확장에서 정의된 인터페이스를 포함합니다
+- [neofetch](/ko/neofetch): bash 3.2+로 작성된 시스템 정보를 표시하는 명령줄 도구
+- [nerdctl](/ko/nerdctl): containerd용 Docker 호환 CLI
+- [nerdlog](/ko/nerdlog): Nerdlog: 타임라인 히스토그램과 중앙 서버 없이 동작하는 빠르고 원격 우선의 다중 호스트 TUI 로그 뷰어
+- [nethogs](/ko/nethogs): NetHogs는 프로세스별로 묶어 네트워크 대역폭 사용량을 보여주는 작은 "net top" 도구입니다.
+- [netop](/ko/netop): netop는 네트워크 트래픽 필터 규칙을 사용자 지정할 수 있는 터미널 명령줄 인터페이스입니다.
+- [nfpm](/ko/nfpm): nFPM은 deb, rpm, apk, Arch Linux를 위한 단순하고 의존성 없는 패커입니다.
+- [nmail](/ko/nmail): Linux와 macOS용 터미널 이메일 클라이언트
+- [nmon](/ko/nmon): nmon은 Nigel's Performance Monitor의 약자로, Linux의 POWER, x86, x86_64, Mainframe 및 이제는 ARM(Raspberry Pi)에서 동작합니다.
+- [nv-monitor](/ko/nv-monitor): 가벼운 nVidia 원격 측정 및 터미널 시스템 모니터 - 모든 아키텍처를 위해 설계됨 - Jetson, GB10, GB200, H100
+- [nvitop](/ko/nvitop): 대화형 NVIDIA GPU 프로세스 뷰어 그 외 더 많은 기능.
+- [nvtop](/ko/nvtop): NVTOP는 Neat Videocard TOP의 약자로, GPU와 가속기를 위한 htop과 유사한 작업 모니터입니다.
+- [octoscope](/ko/octoscope): GitHub용 터미널 대시보드 - 팔로워, 스타, PR, 이슈를 한눈에 확인하고 자동으로 갱신됩니다
+- [osquery](/ko/osquery): osquery는 SQL 기반 운영체제 계측, 모니터링 및 분석 프레임워크입니다
+- [otel-tui](/ko/otel-tui): otel-desktop-viewer에서 영감받은 터미널 OpenTelemetry 뷰어
+- [outside](/ko/outside): 터미널을 위한 다목적 날씨 클라이언트!
+- [pacsea](/ko/pacsea): pacman/AUR 패키지를 검색하고 살펴보고 대기열에 넣는 빠른 TUI.
+- [pass-cli](/ko/pass-cli): 1password, bitwarden 등의 안전하고, 크로스 플랫폼이며, 항상 무료이고 오픈소스인 대안. 커맨드 라인에서 일하는 사람들을 위한 비밀번호 및 API 키 관리자. (CLI + TUI)
+- [pathos](/ko/pathos): PATH 환경 변수를 편집하는 CLI.
+- [pctrl](/ko/pctrl): 프로세스를 관리하기 위한 사용자 친화적인 인터페이스를 제공하는 터미널 기반 프로세스 컨트롤러입니다.
+- [pgtree](/ko/pgtree): 특정 프로세스의 Unix 프로세스 계층 구조를 트리로 표시하는 도구입니다.
+- [pik](/ko/pik): Process Interactive Kill은 프로세스를 찾고 종료하는 데 도움을 주는 명령줄 도구입니다.
+- [pomo](/ko/pomo): ASCII 아트, 진행률 표시줄, 데스크톱 알림, 생산성 통계를 갖춘 사용자 정의 가능한 TUI 포모도로 타이머입니다.
+- [procs](/ko/procs): Rust로 작성된 ps의 현대적인 대체 도구입니다.
+- [proot](/ko/proot): PRoot의 Rust 구현으로, ptrace 기반 샌드박스입니다.
+- [pstree](/ko/pstree): pstree는 프로세스 목록(ps)을 트리로 표시하는 작은 프로그램입니다.
+- [psutilsql](/ko/psutilsql): gopsutil 라이브러리를 사용하여 정보를 가져오고 SQL로 처리합니다.
+- [pywal](/ko/pywal): Pywal은 이미지의 주된 색상으로부터 컬러 팔레트를 생성하는 도구입니다.
+- [qmassa](/ko/qmassa): Linux에서 GPU 통계를 모니터링하는 Rust 도구입니다.
+- [quokka](/ko/quokka): 터미널에서 USB로 연결된 기기를 검사하고 정리합니다: 저장소, 앱, 미디어, 실시간 로그 뷰어. 탈옥도 root도 필요 없습니다.
+- [roumon](/ko/roumon): pprof와 termui를 사용하는 범용 goroutine 모니터입니다.
+- [rovr](/ko/rovr): 필요한 기능이 모두 갖춰진 스타일리시한 터미널 파일 관리자.
+- [rtx-cli](/ko/rtx-cli): Rtx는 프로그래밍 언어와 도구 버전을 관리하는 도구입니다.
+- [s-tui](/ko/s-tui): 터미널 기반 CPU 스트레스 테스트 및 모니터링 도구입니다.
+- [saidar](/ko/saidar): libstatgrab는 실행 중인 시스템의 통계에 크로스 플랫폼으로 접근할 수 있게 하는 라이브러리입니다.
+- [sampler](/ko/sampler): 셸 명령 실행, 시각화 및 알림을 위한 도구
+- [sanitize](/ko/sanitize): 특정 화이트리스트에 따라 디렉터리를 정리하는 Rust로 작성된 간단한 명령줄 도구
+- [screenfetch](/ko/screenfetch): screenFetch는 [fastfetch](https://x-cmd.com/pkg/fastfetch) 및 [neofetch](https://x-cmd.com/install/neofetch)와 비슷하게, 터미널에서 시스템 정보를 빠르게 수집하고 표시하는 도구입니다.
+- [semverator](/ko/semverator): teaxyz/lib:semver.ts의 순수 Rust 구현으로, 명령줄에서 사용하기 위한 것입니다.
+- [sidecar](/ko/sidecar): sidecar를 CLI 에이전트와 함께 사용하면 diff, 파일 트리, 대화 기록, td를 통한 작업 관리를 할 수 있습니다.
+- [sigye](/ko/sigye): ASCII 아트 글꼴을 사용한 아름다운 터미널 시계
+- [snipt](/ko/snipt): Snipt는 강력한 텍스트 조각 확장 도구입니다!
+- [soundscope](/ko/soundscope): 주파수와 loudness(LUFS) 같은 오디오 데이터를 분석하는 TUI 앱
+- [ssm](/ko/ssm): 기존 ~/.ssh/config를 대규모 환경에서도 편안하게 사용할 수 있게 하는 빠른 키보드 기반 TUI입니다.
+- [strace-tui](/ko/strace-tui): strace 출력을 시각화하고 탐색하기 위한 터미널 사용자 인터페이스(TUI)
+- [stu](/ko/stu): Amazon S3 (AWS S3)를 탐색하는 TUI 탐색기 애플리케이션 🪣
+- [swaptop](/ko/swaptop): Rust로 작성된 swap 사용량 모니터
+- [systemctl-tui](/ko/systemctl-tui): systemd 서비스와 그 로그를 다루기 위한 빠르고 간단한 TUI
+- [systemctl](/ko/systemctl): systemd는 Linux 시스템을 위한 기본 구성 요소 모음입니다
+- [systemd-manager-tui](/ko/systemd-manager-tui): systemd 서비스를 관리하는 TUI 애플리케이션.
+- [taproom](/ko/taproom): Homebrew를 위한 대화형 TUI
+- [tasktimer](/ko/tasktimer): Task Timer (tt)는 매우 단순한 TUI 작업 타이머입니다
+- [tatuin](/ko/tatuin): Tatuin (N개 제공자를 위한 작업 집계 TUI)
+- [tegratop](/ko/tegratop): Nvidia Jetson 보드를 모니터링하는 TUI
+- [tempy](/ko/tempy): 터미널에서 보는 간결하고 보기 좋은 일기 예보
+- [termpicker](/ko/termpicker): termpicker는 truecolor 터미널에서 색상을 시각적으로 선택하고 미리 볼 수 있게 하는 색상 선택기입니다.
+- [threatdeck](/ko/threatdeck): 터미널 기반 위협 인텔리전스 모니터링 및 알림 플랫폼
+- [tiptop](/ko/tiptop): top 명령과 비슷한 방식의 명령줄 시스템 모니터링 도구.
+- [toast](/ko/toast): Toast는 컨테이너에서 작업하고 개발 및 지속적 통합 환경을 컨테이너화하는 도구입니다
+- [toktop](/ko/toktop): 터미널에서의 llm 사용량 모니터
+- [toofan](/ko/toofan): 터미널을 위한 간결하고 매우 빠른 타이핑 TUI
+- [tracexec](/ko/tracexec): execve{,at} 및 pre-exec 동작을 추적하는 소형 유틸리티.
+- [tracker](/ko/tracker): 터미널 기반 실시간 위성 추적 및 궤도 예측 애플리케이션.
+- [trashy](/ko/trashy): trashy는 Rust로 작성된 rm 및 trash-cli의 간단하고 빠르고 기능이 풍부한 대안입니다
+- [tredis](/ko/tredis): Redis용 터미널 UI (tredis) - 터미널 기반 Redis 데이터 뷰어 및 관리자
+- [ttop](/ko/ttop): 히스토리 데이터 서비스, 트리거, top과 유사한 TUI를 갖춘 시스템 모니터링 도구
+- [tuistash](/ko/tuistash): Logstash를 위한 터미널 사용자 인터페이스.
+- [turm](/ko/turm): Slurm Workload Manager용 TUI
+- [tz](/ko/tz): 시간대 도우미
+- [ugm](/ko/ugm): 기기의 UNIX 사용자와 그룹 정보를 확인하기 위한 TUI 인터페이스를 갖춘 CLI 도구
+- [viddy](/ko/viddy): watch 명령의 현대적인 대안
+- [vivid](/ko/vivid): vivid는 ls, tree, fd, bfs, dust 및 많은 다른 도구의 컬러 출력을 제어하는 환경 변수 LS_COLORS 생성기입니다
+- [vtop](/ko/vtop): 명령줄을 위한 그래픽 활동 모니터.
+- [wikiman](/ko/wikiman): Wikiman은 man 페이지, tldr-pages, ArchWiki, Gentoo Wiki, DevDocs 및 FreeBSD 문서를 위한 범용 오프라인 문서 검색 엔진입니다
+- [wiper](/ko/wiper): 디스크 분석 및 정리 도구
+- [witr](/ko/witr): 왜 이것이 실행 중인가? 프로세스, 포트, 컨테이너 또는 파일을 시작한 곳까지 추적합니다 (CLI 및 대화형 TUI)
+- [wtfutil](/ko/wtfutil): WTF는 터미널을 위한 개인 정보 대시보드입니다
+- [yr](/ko/yr): 터미널에서 바로 일기 예보를 확인할 수 있는 명령줄 도구.
+- [ytop](/ko/ytop): Rust로 작성된 TUI 시스템 모니터
+- [zenith](/ko/zenith): CPU, 메모리, 하드 디스크, 네트워크 등 시스템 자원을 감시하는 시스템 자원 모니터링 도구
+- [zigfetch](/ko/zigfetch): Zigfetch는 neofetch/fastfetch 스타일의 미니멀한 시스템 정보 도구입니다
+
+### 패키지 관리
+
+- [apt](/ko/apt): apt는 Debian과 그 파생 배포판을 위한 주요 명령줄 패키지 관리자입니다
+- [aptitude](/ko/aptitude): Aptitude는 Ncurses 및 명령줄 기반의 프런트엔드로, Debian 기본 패키지 관리자인 Apt에서도 사용되는 여러 Apt 라이브러리를 지원합니다
+- [arkade](/ko/arkade): arkade는 개발자가 좋아하는 CLI 도구와 Kubernetes 앱의 최신 버전을 설치하는 방법입니다
+- [asdf](/ko/asdf): asdf는 프로젝트별로 여러 언어 런타임 버전을 관리할 수 있는 CLI 도구입니다
+- [aura](/ko/aura): Aura는 Arch Linux용 패키지 관리자입니다
+- [aurman](/ko/aurman): AUR 도우미
+- [aurutils](/ko/aurutils): AUR용 도우미 도구
+- [brew](/ko/brew): macOS(또는 Linux)에 꼭 필요한 패키지 관리자
+- [cargo](/ko/cargo): Cargo는 Rust 패키지 관리자입니다
+- [cocoapods](/ko/cocoapods): CocoaPods는 Swift 및 Objective-C Cocoa 프로젝트의 의존성 관리자입니다
+- [conan](/ko/conan): Conan은 C 및 C++ 언어를 위한 의존성 및 패키지 관리자입니다
+- [conda](/ko/conda): 여러 언어와 플랫폼에서 패키지와 그 의존성을 설치, 실행, 업데이트하는 오픈 소스 패키지 및 환경 관리 시스템입니다. 과학 계산과 데이터 사이언스에서 널리 사용됩니다
+- [dnf](/ko/dnf): Dandified YUM (DNF)은(는) YUM의 다음 주요 버전입니다
+- [dra](/ko/dra): GitHub 릴리스 에셋을 다운로드하기 위한 명령줄 도구.
+- [eget](/ko/eget): GitHub 릴리스에서 미리 빌드된 바이너리를 쉽게 가져오고 압축 해제하는 명령줄 도구.
+- [flatpak](/ko/flatpak): Flatpak은(는) Linux에서 샌드박스된 데스크톱 애플리케이션을 빌드, 배포, 실행하기 위한 시스템입니다
+- [gust](/ko/gust): Rust로 작성된 매우 빠른 Swift 패키지 및 프로젝트 관리자.
+- [jenv](/ko/jenv): jEnv는 JAVA_HOME 환경 변수를 설정하는 방법을 잊도록 도와주는 명령줄 도구입니다
+- [jsonnet-bundler](/ko/jsonnet-bundler): jsonnet 패키지 관리자
+- [linglong-pica](/ko/linglong-pica): DEB 패키지를 linglong 패키지로 변환하는 기능을 제공하고, linglong 애플리케이션을 빌드하는 데 필요한 linglong.yaml 파일을 생성하며, 애플리케이션 빌드와 내보내기는 LL-Builder에 의존합니다.
+- [ll-cli](/ko/ll-cli): Linglong은(는) Fanxin Software가 자체 개발한 오픈 소스 소프트웨어 패키지 형식입니다. DEB, RPM 및 기타 패키지 관리 도구를 대체하는 데 사용되며, 애플리케이션 패키지 관리, 배포, 컨테이너, 통합 개발 도구 기능을 제공합니다.
+- [luarocks](/ko/luarocks): LuaRocks는(는) Lua 모듈의 패키지 관리자입니다
+- [macports](/ko/macports): MacPorts는 오픈 소스 소프트웨어를 컴파일, 설치 및 관리하기 위한 사용하기 쉬운 시스템입니다
+- [mise](/ko/mise): Mise (mise-en-place)는 asdf와 유사한 개발 환경 설정 도구로, 개발 도구/런타임(예: Node, Python, Terraform) 설치 및 관리, 환경 변수 관리, 프로젝트 작업 처리에 사용됩니다.
+- [msys2](/ko/msys2): MSYS2는 네이티브 Windows 소프트웨어를 빌드, 설치 및 실행하기 위한 사용하기 쉬운 환경을 제공하는 도구와 라이브러리 모음입니다
+- [nanobrew](/ko/nanobrew): Zig로 작성된 매우 빠른 macOS/Linux 패키지 관리자 — Homebrew 상위 100개 formulae과 cask를 네이티브로 설치하는 파이프라인(brew도 Ruby도 불필요)이며 웜 설치는 밀리초 단위입니다. 명령은 nb
+- [nix](/ko/nix): Nix는 패키지 관리 및 시스템 구성에 독특한 접근 방식을 취하는 도구입니다
+- [nvrs](/ko/nvrs): 소프트웨어의 새 버전을 빠르게 확인하는 도구 🚦 🦀
+- [oma](/ko/oma): oma (Oh My Ailurus)는 libapt-pkg의 패키지 관리자 프론트엔드입니다
+- [opam](/ko/opam): opam은 OCaml을 위한 소스 코드 기반 패키지 관리자입니다.
+- [pacaur](/ko/pacaur): 사용자 상호작용을 최소화하는 AUR 도우미
+- [pacman](/ko/pacman): Pacman은 Linux에서 소프트웨어 패키지를 관리하는 유틸리티입니다
+- [pacseek](/ko/pacseek): Arch Linux 패키지를 검색하고 설치하는 TUI입니다.
+- [pakku](/ko/pakku): AUR 지원과 같은 추가 기능을 갖춘 pacman 래퍼
+- [paru](/ko/paru): Paru는 pacman을 감싸는 표준 AUR 도우미로, 풍부한 기능과 최소한의 상호작용을 제공합니다
+- [pikaur](/ko/pikaur): 의존성이 가장 적은 AUR 도우미
+- [pipenv](/ko/pipenv): Pipenv는 다양한 시스템을 지원하는 Python 가상환경 관리 도구로, pip, python(시스템 python, pyenv 또는 asdf), virtualenv 사이의 간극을 매끄럽게 이어줍니다
+- [pixi](/ko/pixi): pixi는 conda 생태계를 기반으로 구축된 크로스 플랫폼 다국어 패키지 관리자이자 워크플로 도구입니다
+- [pkgtop](/ko/pkgtop): GNU/Linux 시스템을 위한 대화형 패키지 관리자이자 자원 모니터
+- [pkgx](/ko/pkgx): Pkgx은 무엇이든 실행할 수 있는 아주 빠른 독립형 크로스 플랫폼 바이너리입니다
+- [pnpm](/ko/pnpm): 빠르고 디스크 공간을 효율적으로 사용하는 패키지 관리자
+- [rbenv](/ko/rbenv): rbenv는 Unix 계열 시스템에서 Ruby 프로그래밍 언어의 버전을 관리하는 도구입니다
+- [rustup](/ko/rustup): rustup은 공식 릴리스 채널에서 Rust 프로그래밍 언어를 설치하여 stable, beta, nightly 컴파일러를 손쉽게 전환하고 최신 상태로 유지할 수 있게 합니다
+- [sdkman](/ko/sdkman): SDKMAN은 Unix 기반 시스템에서 여러 Software Development Kit의 병렬 버전을 관리하는 도구입니다
+- [snap-store](/ko/snap-store): Snap Store는 Linux에서 스냅을 검색, 설치 및 관리하는 그래픽 데스크톱 애플리케이션입니다
+- [snap](/ko/snap): Snaps는 데스크톱, 클라우드 및 IoT용 앱 패키지로, 설치가 쉽고 안전하며 크로스 플랫폼이고 의존성이 없습니다
+- [stew](/ko/stew): 컴파일된 바이너리를 위한 독립적인 패키지 관리자.
+- [topgrade](/ko/topgrade): 모든 것을 업그레이드
+- [trizen](/ko/trizen): 가벼운 AUR 패키지 관리자
+- [yarn](/ko/yarn): Yarn는 프로젝트 관리자 역할도 겸하는 패키지 관리자입니다
+- [yay](/ko/yay): Go로 작성된 AUR 도우미
+- [zerobrew](/ko/zerobrew): Homebrew의 실험적 대안으로 5~20배 더 빠르며, macOS와 Linux의 Homebrew 패키지에 uv풍 아키텍처를 도입합니다
+- [zypper](/ko/zypper): Zypper는 libzypp를 사용하는 명령줄 패키지 관리자입니다
+
+### 프로그래밍
+
+- [bacon](/ko/bacon): 백그라운드 코드 검사기
+- [bugstalker](/ko/bugstalker): Linux x86-64용 Rust 디버거
+- [cloc](/ko/cloc): cloc은 여러 프로그래밍 언어에서 빈 줄, 주석 줄, 소스 코드의 실제 줄 수를 셉니다.
+- [httpstat](/ko/httpstat): httpstat은 curl 요청 통계를 터미널에 시각적으로 표시하는 명령줄 도구입니다.
+- [nanoid](/ko/nanoid): JavaScript를 위한 작고 안전하며 URL 친화적인 고유 문자열 ID 생성기
+- [patch-hub](/ko/patch-hub): patch-hub는 lore.kernel.org에 보관된 패치와 Linux 개발자의 상호작용을 간소화하는 TUI입니다
+- [regname](/ko/regname): Rust로 작성된 일괄 이름 변경 TUI
+- [rexi](/ko/rexi): 정규식 테스트를 위한 터미널 UI
+- [runal](/ko/runal): 터미널을 위한 창의적 코딩 환경 :fireworks:
+- [scc](/ko/scc): 매우 빠르고 정확한 코드 카운터
+- [tofuref](/ko/tofuref): OpenTofu/Terraform 제공자 레지스트리를 위한 TUI
+- [tokei](/ko/tokei): Tokei는 Rust로 작성된 코드 줄 수 계산 도구입니다
+- [tokui](/ko/tokui): tokei의 코드 통계를 시각화하는 대화형 TUI, 선택적으로 scc 백엔드 지원
+
+### 리더
+
+- [bbcli](/ko/bbcli): 터미널에서 BBC News에 접속하기 위한 TUI입니다.
+- [bookokrat](/ko/bookokrat): EPUB, PDF, DJVU를 지원하는 터미널 전자책 리더입니다.
+- [circumflex](/ko/circumflex): circumflex는 터미널에서 Hacker News를 탐색하기 위한 명령줄 도구입니다
+- [comrak](/ko/comrak): CommonMark + GFM 호환 Markdown 파서 및 렌더러
+- [delta](/ko/delta): git, diff, grep 출력에 구문 강조를 적용하는 페이저
+- [doxx](/ko/doxx): 터미널을 벗어나지 않고 .docx 파일 내용을 확인하세요. 빠르고 안전하며 스마트합니다 — Office가 필요 없습니다!
+- [eilmeldung](/ko/eilmeldung): eilmeldung은 훌륭한 news-flash 라이브러리를 기반으로 한 TUI RSS 리더입니다.
+- [epr](/ko/epr): 명령줄용 Epub 리더
+- [glow](/ko/glow): glow는 터미널 기반 markdown 리더입니다
+- [haxor-news](/ko/haxor-news): 명령줄에서 Hacker News를 보고 필터링합니다: 게시물, 댓글, 링크된 웹 콘텐츠.
+- [hnterm](/ko/hnterm): HNTerm은 Hacker News를 탐색하기 위해 C++로 작성된 소형 콘솔 애플리케이션입니다.
+- [lue](/ko/lue): 오디오북 품질의 음성 합성을 갖춘 터미널 전자책 리더 — EPUB, PDF, DOCX, HTML, RTF, TXT, MD 지원.
+- [miniflux](/ko/miniflux): 미니멀한 셀프호스팅 RSS / Atom / JSON Feed 리더. Go 단일 바이너리 + PostgreSQL.
+- [navi](/ko/navi): 명령줄을 위한 대화형 치트시트 도구
+- [newsboat](/ko/newsboat): 텍스트 터미널을 위한 RSS/Atom 피드 리더
+- [nom](/ko/nom): 터미널용 RSS 리더
+- [patat](/ko/patat): Pandoc을 사용하는 터미널 기반 프레젠테이션
+- [pqviewer](/ko/pqviewer): pqviewer는 터미널에서 Apache Parquet 파일을 직접 볼 수 있는 TUI 도구입니다.
+- [qman](/ko/qman): 우리 터미널을 위한 더 현대적인 man 페이지 뷰어
+- [treemd](/ko/treemd): 트리 구조 탐색을 지원하는 (TUI/CLI) markdown 탐색기.
+- [wiki-tui](/ko/wiki-tui): wiki-tui는 Rust로 작성된 간단하고 사용하기 쉬운 Wikipedia 텍스트 사용자 인터페이스입니다
+
+### 과학 계산
+
+- [eb](/ko/eb): 지수 백오프로 명령을 실행하는 도구
+- [eva](/ko/eva): bc(1)과 유사한 계산기 REPL
+- [fftw](/ko/fftw): FFTW는 한 개 이상의 차원에서 이산 푸리에 변환 (DFT)을 계산하기 위한 C 서브루틴 라이브러리입니다
+- [kalker](/ko/kalker): 사용자 정의 변수와 함수, 복소수, 도함수와 적분의 추정을 지원하는 수학 구문을 갖춘 과학 계산기
+- [matplotlib](/ko/matplotlib): Matplotlib는 출판 품질의 그래프를 만들기 위한 Python 라이브러리입니다
+- [nnd](/ko/nnd): Linux용 디버거
+- [numpy](/ko/numpy): NumPy는 과학 계산을 위한 Python 라이브러리입니다
+- [scipy](/ko/scipy): SciPy는 오픈 소스 Python 라이브러리이자 수학 도구 모음입니다
+
+### SDKMAN
+
+- [activemq](/ko/activemq): 강력한 오픈 소스 메시징 서버
+- [ant](/ko/ant): Java 빌드 도구
+- [asciidoctorj](/ko/asciidoctorj): AsciidoctorJ는 JVM에서 Asciidoctor를 실행하기 위한 공식 라이브러리입니다
+- [avro](/ko/avro): Apache Avro™은 레코드 데이터의 주요 직렬화 형식이며 스트리밍 데이터 파이프라인의 첫 번째 선택입니다
+- [ballerina](/ko/ballerina): 네트워크 분산 애플리케이션을 위한 프로그래밍 언어
+- [bpipe](/ko/bpipe): 생물정보학 파이프라인을 실행하고 관리하는 도구
+- [btrace](/ko/btrace): Java 플랫폼을 위한 안전한 동적 추적 도구
+- [chromedriver](/ko/chromedriver): WebDriver는 여러 브라우저에서 웹앱을 자동 테스트하는 오픈 소스 도구입니다
+- [concurnas](/ko/concurnas): Concurnas는 신뢰할 수 있고 확장 가능하며 고성능인 동시, 분산 및 병렬 시스템을 구축하기 위해 설계된 오픈 소스 프로그래밍 언어입니다
+- [connor](/ko/connor): Kafka Connect 소스 커넥터 오프셋을 재설정하는 명령줄 도구
+- [coursier](/ko/coursier): Coursier는 Scala 애플리케이션 및 아티팩트 관리자입니다
+- [cxf](/ko/cxf): JAX-WS 및 JAX-RS와 같은 프런트엔드 프로그래밍 API를 사용하여 서비스를 구축하고 개발할 수 있게 해주는 오픈 소스 서비스 프레임워크
+- [doctoolchain](/ko/doctoolchain): docToolchain는 기술 문서 생성을 자동화하는 데 전념한 오픈 소스 프로젝트입니다
+- [flink](/ko/flink): Apache Flink는 무한 및 유한 데이터 스트림에 대한 상태 기반 계산을 위한 프레임워크이자 분산 처리 엔진입니다
+- [flutter](/ko/flutter): Flutter는 Google의 SDK로, 하나의 코드베이스에서 모바일, 웹, 데스크톱을 위한 아름답고 빠른 사용자 경험을 만들어 냅니다
+- [flyway](/ko/flyway): 자동화된 데이터베이스 마이그레이션
+- [gaiden](/ko/gaiden): Gaiden은 Markdown로 문서를 쉽게 작성할 수 있게 해 주는 도구입니다
+- [gradle](/ko/gradle): 자동화(빌드, 테스트 및 배포) 도구. Groovy 또는 Kotlin
+- [grails](/ko/grails): Spring Boot 위에 구축된 Groovy 기반의 강력한 JVM 웹 애플리케이션 프레임워크입니다
+- [groovyserv](/ko/groovyserv): Groovy의 시작 가속기.
+- [hadoop](/ko/hadoop): Apache Hadoop는 범용 하드웨어로 구성된 대규모 클러스터에서 애플리케이션을 실행하기 위한 프레임워크입니다
+- [infrastructor](/ko/infrastructor): Infrastructor는 Groovy 프로그래밍 언어로 작성된 서버 프로비저닝 및 구성 관리 도구입니다
+- [jbake](/ko/jbake): JBake는 개발자와 디자이너를 위한 Java 기반 오픈 소스 정적 사이트/블로그 생성기입니다
+- [jbang](/ko/jbang): 학생, 교육자, 전문 개발자가 소스만으로 된 독립형 Java 프로그램을 이전보다 훨씬 쉽게 만들고 편집하고 실행할 수 있게 합니다
+- [jmeter](/ko/jmeter): 부하 테스트 및 성능 측정 애플리케이션
+- [jreleaser](/ko/jreleaser): JReleaser는 Java 및 비 Java 프로젝트(Rust, Elixir, C# 등)를 위한 릴리스 자동화 도구입니다
+- [karaf](/ko/karaf): Karaf는 다양한 프레임워크와 기술을 지원하는 모듈형 런타임입니다
+- [ki](/ko/ki): Kotlin 언어용 대화형 셸
+- [kobweb](/ko/kobweb): Kobweb는 웹사이트와 웹 애플리케이션을 만들기 위한 Kotlin 기반 프레임워크입니다
+- [kscript](/ko/kscript): kscript는 표현력 있는 구문, 크로스 플랫폼 지원, 풍부한 표준 라이브러리를 갖춘 동적 프로그래밍 언어입니다. 주요 목표는 특정 플랫폼이나 운영 체제에 의존하는 코드가 필요하지 않고 어디에서나 실행할 수 있는 프로그램을 개발자가 작성할 수 있게 하는 것입니다.
+- [ktx](/ko/ktx): kotlin과 JVM을 위한 npx, 다른 모든 명령줄 유틸리티처럼 jar 또는 kotlin 스크립트를 설치하고 실행합니다
+- [layrry](/ko/layrry): 모듈화된 Java 애플리케이션을 위한 런처와 API
+- [maven](/ko/maven): Java 기반 프로젝트 관리
+- [mcs](/ko/mcs): Maven Central Search, 줄여서 mcs는 명령줄에서 Maven Central을 검색하기 위한 소형 CLI입니다
+- [micronaut](/ko/micronaut): micronaut는 가볍고 모듈화된 애플리케이션과 마이크로서비스를 구축하기 위한 JVM 기반 프레임워크입니다. Micronaut는 미리 컴파일(AOT) 기술을 사용하여 시작 속도를 높이고 메모리 사용량을 줄일 수 있습니다. 기존 JVM 프레임워크와 비교하여 더 효율적이고 사용하기 쉽습니다. micronaut는 Java, Kotlin, Groovy 등 여러 언어와 GraalVM, AWS Lambda, Google Cloud 등 여러 플랫폼을 지원합니다.
+- [mulefd](/ko/mulefd): Mule 플로우 호출 그래프 및 다이어그램
+- [mvnd](/ko/mvnd): Gradle과 Takari의 알려진 기법을 사용하여 더 빠른 Maven 빌드 제공
+- [mybatis_migrations](/ko/mybatis_migrations): MyBatis Migrations는 데이터베이스 마이그레이션을 위한 명령줄 도구입니다
+- [neo4j_migrations](/ko/neo4j_migrations): Neo4j-Migrations는 스키마 마이그레이션을 최대한 쉽게 만들도록 하는 도구 모음입니다
+- [pierrot](/ko/pierrot): 멀티 저장소 GitHub 거버넌스 도구
+- [pomchecker](/ko/pomchecker): Maven POM 구문 검사기
+- [quarkus](/ko/quarkus): Quarkus는 Java 애플리케이션을 작성하기 위한 클라우드 네이티브 (Linux) 컨테이너 우선 프레임워크입니다
+- [sbt](/ko/sbt): Scala 프로젝트를 위한 빌드 도구
+- [scala_cli](/ko/scala_cli): Scala CLI는 Scala 언어와 상호작용하기 위한 명령줄 도구입니다. Scala 코드를 컴파일, 실행, 테스트 및 패키징할 수 있습니다
+- [schemacrawler](/ko/schemacrawler): SchemaCrawler는 데이터베이스 스키마를 발견하고 이해하는 무료 도구입니다
+- [skeletal](/ko/skeletal): 미리 packaged된 템플릿을 사용하는 간단한 프로젝트 생성 도구입니다
+- [spark](/ko/spark): spark는 단일 노드 머신이나 클러스터에서 데이터 엔지니어링, 데이터 사이언스 및 머신러닝을 수행하는 다국어 엔진입니다
+- [toolkit](/ko/toolkit): toolkit은 여러 IoT 프로토콜을 지원하는 클라이언트 측 명령줄 도구입니다
+- [visualvm](/ko/visualvm): VisualVM은 JDK 명령줄 도구와 경량 프로파일링 기능을 통합한 시각적 도구입니다
+- [webtau](/ko/webtau): WebTau(웹 테스트 자동화)는 단위 테스트, 통합 테스트 및 엔드투엔드 테스트를 작성하기 위한 테스트 API, 명령줄 도구 및 프레임워크입니다
+- [znai](/ko/znai): 기능적이고 유지 관리하기 쉬우며 보기 좋은 사용자 가이드를 생성하는 도구입니다.
+- [zookeeper](/ko/zookeeper): ZooKeeper는 구성 정보 관리, 이름 지정, 분산 동기화 제공 및 그룹 서비스 제공을 위한 중앙 집중형 서비스입니다
+
+### 보안
+
+- [acme](/ko/acme): ACME 클라이언트 프로토콜을 구현한 순수 Unix 셸 스크립트
+- [age](/ko/age): age는 파일 암호화를 위한 간단하고 현대적인 도구이자 형식이며 Go 라이브러리입니다
+- [arctic](/ko/arctic): Arctic는 널리 쓰이는 제공업체용 OAuth 2.0 클라이언트 모음입니다. 인가 코드 플로우만 지원됩니다.
+- [bcrypt](/ko/bcrypt): Bcrypt는 크로스 플랫폼 파일 암호화 유틸리티입니다
+- [cariddi](/ko/cariddi): 도메인 목록을 가져와 URL을 크롤링하고 엔드포인트, 시크릿, API 키, 파일 확장자, 토큰 등을 검사합니다
+- [cfssl](/ko/cfssl): cfssl는 CloudFlare의 PKI/TLS 툴킷으로, TLS 인증서 서명, 검증 및 번들링을 위한 HTTP API 서버입니다
+- [checkov](/ko/checkov): Checkov는 Infrastructure as Code (IaC)를 위한 정적 코드 분석 도구이며, 동시에 이미지와 오픈 소스 패키지를 위한 소프트웨어 구성 분석 (SCA) 도구입니다
+- [chmod-cli](/ko/chmod-cli): 그래픽 터미널 인터페이스를 통해 chmod 명령 생성을 쉽게 만들어 주는 TUI 및 CLI 도구입니다
+- [cotp](/ko/cotp): 신뢰할 수 있고 암호화된 TOTP/HOTP 인증기이며 가져오기 기능을 지원합니다.
+- [dalfox](/ko/dalfox): Dalfox는 자동화에 중점을 둔 오픈 소스 XSS 스캐너로, 매개변수 분석과 취약점 탐지 및 검증을 위한 고급 테스트 엔진을 제공합니다.
+- [dexios](/ko/dexios): Dexios는 명령줄 파일 암호화 유틸리티로, 클라우드 서비스에 업로드하기 전에 파일을 암호화하는 데 적합합니다
+- [dirsearch](/ko/dirsearch): 웹 경로 스캐너
+- [dnstwist](/ko/dnstwist): 동형 문자 phishing 공격, 타이포스quatting, 브랜드 사칭을 탐지하는 도메인 이름 순열 엔진
+- [easyrsa](/ko/easyrsa): easy-rsa는 PKI CA를 구축하고 관리하는 CLI 유틸리티입니다
+- [eddy](/ko/eddy): 간단하고 빠른 CLI 파일 암호화 도구입니다.
+- [ezcheck](/ko/ezcheck): 해시 값을 계산하고 확인하는 간단한 도구
+- [flawz](/ko/flawz): flawz는 보안 취약점(또한 CVE로도 알려짐)을 탐색하기 위한 터미널 사용자 인터페이스(TUI)입니다.
+- [gnupg](/ko/gnupg): GnuPG는 RFC4880에 정의된 OpenPGP 표준(PGP로도 알려짐)의 완전하고 자유로운 구현입니다
+- [gobuster](/ko/gobuster): Gobuster는 무차별 대입 공격에 사용되는 도구입니다
+- [gopass](/ko/gopass): Unix 비밀번호 관리자
+- [gosop](/ko/gosop): GopenPGP용 무상태 CLI
+- [gpg-tui](/ko/gpg-tui): gpg-tui는 GnuPG용 터미널 사용자 인터페이스입니다
+- [grype](/ko/grype): 컨테이너 이미지와 파일 시스템의 취약점 스캐너
+- [h5i](/ko/h5i): h5i는 웹 개발, Lean 4 형식 검증, 레드티밍을 통합하는 Rust 웹 프레임워크입니다. CLI는 브라우저 자동화, HTTP 보안 테스트, 정찰 및 샌드박스 AI 에이전트를 구동합니다.
+- [haiti](/ko/haiti): :key: 해시 유형 식별 도구(CLI 및 라이브러리)
+- [heretek](/ko/heretek): 방대한 지식을 이해하기 위한 GDB TUI 대시보드
+- [horcrux](/ko/horcrux): 암호화된 파일을 생성하고 복구하는 도구
+- [inspect-cert-chain](/ko/inspect-cert-chain): TLS 인증서 체인을 검사하고 디버깅합니다(OpenSSL 불필요)
+- [intermodal](/ko/intermodal): BitTorrent 토렌트 파일 생성, 검증 등을 위한 명령줄 유틸리티
+- [kyanos](/ko/kyanos): 패킷이 커널에서 보내는 시간을 시각화하고 명령줄에서 관찰하고 분석합니다.
+- [lego](/ko/lego): Go로 작성된 Let's Encrypt/ACME 클라이언트
+- [lynis](/ko/lynis): lynis는 UNIX 기반 시스템용 보안 감사 도구입니다
+- [mc](/ko/mc): MinIO는 GNU AGPL v3 및 상업 라이선스 이중 라이선스를 따릅니다. 라이선스와 상표 지침에 대한 자세한 내용은 Compliance 페이지를 방문하세요
+- [ncat](/ko/ncat): ncat는 명령줄에서 네트워크 간 데이터를 읽고 쓰는 다기능 네트워크 유틸리티입니다
+- [nmap](/ko/nmap): 네트워크 탐지와 보안 감사를 위한 도구
+- [nping](/ko/nping): Nmap 도구 모음의 일부인 네트워크 탐지 및 분석 도구
+- [nuclei](/ko/nuclei): Nuclei는 현대적인 애플리케이션, 인프라, 클라우드 플랫폼 및 네트워크를 탐색하도록 설계된 빠른 취약점 스캐너로, 악용 가능한 취약점을 식별하고 완화하는 데 도움을 줍니다
+- [openssl](/ko/openssl): openssl는 현재 가장 널리 사용되는 SSL 암호화 라이브러리 도구로, 다목적적이고 견고하며 기능이 완전한 도구 모음을 제공합니다
+- [osv-scanner](/ko/osv-scanner): https://osv.dev에서 제공하는 데이터를 사용하는 Go로 작성된 취약점 스캐너
+- [otti](/ko/otti): 터미널용 일회용 TUI 비밀번호 관리자입니다.
+- [p11-kit](/ko/p11-kit): PKCS#11 모듈을 로드하고 열거하는 라이브러리
+- [pgen](/ko/pgen): 명령줄용 패스프레이즈 생성기
+- [pillager](/ko/pillager): 민감한 정보를 찾기 위해 파일 시스템을 검색합니다.
+- [pip-audit](/ko/pip-audit): 알려진 취약점을 찾기 위해 Python 환경을 검사하는 도구
+- [pwdsafety](/ko/pwdsafety): 비밀번호 안전성을 확인하는 CLI 도구
+- [pwndbg](/ko/pwndbg): GDB와 LLDB를 이용한 익스플로잇 개발과 리버스 엔지니어링을 더 쉽게
+- [rage](/ko/rage): rage는 간단하고 현대적이며 안전한 파일 암호화 도구입니다
+- [recoverpy](/ko/recoverpy): 터미널에서 대화형으로 삭제되었거나 덮어쓴 파일을 찾아 복구합니다
+- [rustscan](/ko/rustscan): 현대적인 포트 스캐너
+- [s3scanner](/ko/s3scanner): S3 호환 API 전반에서 잘못 구성된 S3 버킷을 검색합니다!
+- [scapy](/ko/scapy): Scapy는 Python으로 작성된 강력한 대화형 패킷 조작 라이브러리입니다
+- [scorecard](/ko/scorecard): OpenSSF Scorecard - 오픈 소스 보안 건강 지표
+- [skate](/ko/skate): skate는 개인용 키-값 저장 도구입니다
+- [sniffnet](/ko/sniffnet): 인터넷 트래픽을 편리하게 모니터링하는 애플리케이션
+- [snitch](/ko/snitch): 네트워크 연결을 확인하는 더 보기 좋은 방법
+- [snyk](/ko/snyk): Snyk는 개발자 우선의 클라우드 네이티브 보안 도구입니다
+- [sodium](/ko/sodium): Sodium는 암호화, 복호화, 서명, 비밀번호 해싱 등을 위한 현대적이고 사용하기 쉬운 소프트웨어 라이브러리입니다
+- [stegcloak](/ko/stegcloak): StegCloak는 JavaScript로 작성된 스테가노그래피 도구로, 일반 텍스트 안에 비밀 메시지를 숨겨 눈에 보이지 않게 만듭니다.
+- [tfsec](/ko/tfsec): tfsec는 Terraform 코드의 정적 분석을 수행하는 보안 스캐너입니다
+- [trivy](/ko/trivy): 컨테이너, Kubernetes, 코드 저장소, 클라우드에서 취약점, 보안 문제, 비밀 정보를 찾아냅니다
+- [tufw](/ko/tufw): ufw용 터미널 UI
+- [yubikey-agent](/ko/yubikey-agent): yubikey-agent는 YubiKey를 위한 원활한 ssh-agent입니다
+- [yubikey-manager](/ko/yubikey-manager): Yubico가 개발한 YubiKey 기기 설정 및 관리 도구입니다. PIN 관리, FIDO2, OTP, PIV 기능을 포함한 YubiKey 설정 변경 인터페이스를 제공합니다. 여러 운영 체제를 지원하므로 사용자는 특정 보안 요구사항에 맞게 YubiKey의 보안 기능을 사용자 지정할 수 있습니다.
+- [zizmor](/ko/zizmor): GitHub Actions를 위한 정적 분석
+
+### Shell
+
+- [ash](/ko/ash): Almquist shell(A Shell, ash, sh라고도 함)은 1980년대 후반에 Kenneth Almquist가 처음 작성한 가벼운 Unix 셸입니다
+- [atuin](/ko/atuin): Atuin은 기존 셸 기록을 SQLite 데이터베이스로 대체하고 명령에 대한 추가 컨텍스트를 기록합니다
+- [bash](/ko/bash): Bash는 GNU 프로젝트의 Bourne Again SHell입니다
+- [chsh](/ko/chsh): shadow-utils 패키지에는 UNIX 비밀번호 파일을 shadow 비밀번호 형식으로 변환하는 데 필요한 프로그램과 사용자 및 그룹 계정을 관리하는 프로그램이 포함됩니다
+- [cmdperf](/ko/cmdperf): 명령 성능 벤치마킹
+- [cy](/ko/cy): 🤖 터미널에서의 시간 여행
+- [dash](/ko/dash): DASH는 POSIX 호환 /bin/sh 구현으로, 가능한 한 작게 만들어지도록 합니다
+- [direnv](/ko/direnv): .profile을 깔끔하게 정리하세요. direnv는 셸을 위한 확장 기능으로, 현재 디렉터리에 따라 환경 변수를 불러오고 내릴 수 있는 새로운 기능을 기존 셸에 추가합니다.
+- [dotbins](/ko/dotbins): dotfiles의 바이너리를 최신 상태로 유지 🧰
+- [eg](/ko/eg): 명령줄에서 유용한 예시.
+- [elvish](/ko/elvish): Elvish는 표현력 있는 프로그래밍 언어와 다기능 대화형 셸을 하나로 매끄럽게 묶은 패키지입니다
+- [fish](/ko/fish): 사용자 친화적인 명령줄 셸
+- [gistui](/ko/gistui): GitHub Gist를 관리하는 터미널 UI
+- [gita](/ko/gita): 여러 git 저장소를 합리적으로 관리하세요
+- [goto](/ko/goto): 고급 기능을 갖춘 사용하기 쉬운 터미널 SSH 관리자. 바이너리 포함! 😉
+- [hishtory](/ko/hishtory): 셸 히스토리: 동기화, 검색, 맥락 제공
+- [hoard](/ko/hoard): 명령 정리 도구를 사용하면 자주 쓰는 명령을 저장할 수 있습니다. 다만 너무 복잡하거나 길어서 외우기 어려운 명령입니다.
+- [hstr](/ko/hstr): bash 및 zsh 명령 기록 제안 상자 — 명령 기록을 쉽게 보고, 탐색하고, 검색하며, 관리할 수 있습니다
+- [intelli-shell](/ko/intelli-shell): IntelliSense와 같지만, 셸을 위한 것
+- [jiratui](/ko/jiratui): 셸에서 Atlassian Jira와 상호작용하기 위한 텍스트 사용자 인터페이스
+- [jsongrep](/ko/jsongrep): JSON, YAML, TOML 및 기타 직렬화 형식을 위한 경로 질의 언어.
+- [lemurs](/ko/lemurs): Rust로 작성된 사용자 정의 가능한 TUI 표시/로그인 관리자 🐒
+- [lnko](/ko/lnko): 간단한 stow 스타일 dotfile 링커
+- [meteor](/ko/meteor): Conventional Commits 작성을 위한 매우 설정 가능한 CLI 도구
+- [murex](/ko/murex): 사용 편의성, 보안, 생산성을 위한 고급 기능이 있는 더 스마트한 셸 및 스크립팅 환경
+- [nushell](/ko/nushell): Nushell은 새로운 종류의 셸입니다
+- [omp-manager](/ko/omp-manager): Oh My Posh 설치 도구 및 관리자! 테마 둘러보기, 글꼴 설치, 셸 구성을 위한 모든 것을 제공합니다
+- [parllama](/ko/parllama): Ollama 및 기타 LLM 제공업체를 위한 TUI
+- [pathman](/ko/pathman): Windows 10, Mac, Linux에서 PATH를 관리하는 PATH 관리 도구
+- [percol](/ko/percol): UNIX 셸의 전통적인 파이프 개념에 대화형 필터링의 flavour를 더합니다
+- [pikpaktui](/ko/pikpaktui): PikPak 클라우드 스토리지용 TUI 및 CLI 클라이언트 — 순수 Rust로 작성되었습니다. OpenClaw 친화적입니다. 터미널에서 파일을 찾아보고, 다운로드하고, 업로드하고, 스트리밍하고, 관리하세요.
+- [powerline-go](/ko/powerline-go): go로 구현된 Powerline 스타일 프롬프트
+- [ralph-tui](/ko/ralph-tui): ralph-tui는 미리 정의된 작업 목록을 따라 동작하고 AI 에이전트를 조정하여 하나씩 처리하는 터미널 도구입니다.
+- [shellcheck](/ko/shellcheck): shell 스크립트를 위한 정적 분석 도구
+- [shellfirm](/ko/shellfirm): shellfirm는 터미널의 안전 가드레일로, 위험한 셸 명령을 실행 전에 짧은 확인으로 차단하며 git, Kubernetes, Terraform, Docker, 클라우드, 데이터베이스 등 100개 이상의 패턴을 다룹니다. AI 에이전트를 위한 MCP 도구로도 사용할 수 있으며, 셸 훅을 설치하려면 `shellfirm init`을 한 번 실행하세요.
+- [shfmt](/ko/shfmt): 셸을 위한 파서, 포매터, 인터프리터
+- [splashboard](/ko/splashboard): 플러그인 기반 데이터 소스를 갖춘 사용자 정의 가능한 터미널 스플래시 화면.
+- [thefuck](/ko/thefuck): 터미널 명령 디버깅 도구
+- [tio](/ko/tio): 직렬 장치용 I/O 도구
+- [tock](/ko/tock): Tock은 명령줄을 위한 강력한 시간 추적 도구입니다. 활동 로그를 평문 파일로 저장하고, 시간을 확인하기 위한 대화형 터미널 UI를 제공합니다.
+- [wizu](/ko/wizu): Rust로 작성된 빠르고 미니멀한 디렉터리 트리 뷰어.
+- [xonsh](/ko/xonsh): Python 기반 셸로, 명령줄에서 Python과 셸 명령을 자유롭게 섞어 쓸 수 있습니다
+- [zim](/ko/zim): Zim은 플러그인 관리자, 유용한 모듈, 다양한 테마를 한데 묶되 속도를 해치지 않는 Zsh 설정 프레임워크입니다
+- [zx](/ko/zx): JavaScript로 다양한 종류의 스크립트를 작성할 수 있게 해 주는 도구
+
+### SSH
+
+- [assh](/ko/assh): assh는 SSH를 밀착해 감싸고 강화하도록 설계된 스마트 도구로, 여러 가지 장치가 달린 슈퍼히어로복과 같습니다
+- [lssh](/ko/lssh): SSH, 클라우드 인벤토리, 제공업체 커넥터, 병렬 명령, mux 작업 공간, 파일 전송, 모니터링을 위한 터미널 네이티브 원격 액세스 도구 모음.
+- [mosh](/ko/mosh): Mosh는 대화형 SSH 터미널을 대체합니다. Wi-Fi, 셀룰러 네트워크, 장거리 연결에서 특히 더 안정적이고 반응이 빠릅니다.
+- [openssh-client](/ko/openssh-client): openssh-server는 OpenSSH 연결 도구의 클라이언트입니다
+- [openssh-server](/ko/openssh-server): openssh-server는 OpenSSH 연결 도구의 서버 측입니다
+- [openssh](/ko/openssh): OpenSSH는 SSH 프로토콜로 원격 로그인하는 대표적인 연결 도구입니다
+- [putty](/ko/putty): PuTTY는 Windows 및 Unix 플랫폼용 무료 SSH·Telnet 구현이며 xterm 터미널 에뮬레이터도 포함합니다
+- [sake](/ko/sake): sake는 로컬 및 원격 호스트에서 명령을 실행하는 도구입니다.
+- [ssh-audit](/ko/ssh-audit): ssh-audit는 ssh 서버 및 클라이언트 구성을 감사하는 도구입니다.
+- [ssh3](/ko/ssh3): SSH3는 SSH 프로토콜을 완전히 재검토하여 그 의미를 HTTP 메커니즘 위에 매핑한 것입니다
+- [sshclick](/ko/sshclick): Python과 Click 프레임워크를 기반으로 Rich 및 Textual UI를 갖춘 SSH 설정 터미널 관리자
+- [sshportal](/ko/sshportal): 간단하고 재미있으며 투명한 SSH(및 telnet) bastion입니다
+- [sshs](/ko/sshs): SSH 연결을 관리하는 TUI 도구
+- [sshx](/ko/sshx): 종단 간 암호화를 지원하는 빠른 웹 기반 협업형 라이브 터미널 공유 도구
+- [trzsz-ssh](/ko/trzsz-ssh): 로그인 프롬프트, trzsz( trz / tsz ), 일괄 로그인, 비밀번호 저장, zmodem( rz / sz ) 등 유용한 기능을 추가로 제공하는 ssh 클라이언트 대안입니다.
+- [xxh-xxh](/ko/xxh-xxh): xxh의 임무는 root 권한이나 시스템 설치 없이 ssh를 통해 어디서든 좋아하는 셸을 가져가는 것입니다. Xonsh shell, fish, zsh, osquery 등
+
+### 터미널/TUI
+
+- [adembc-lazyssh](/ko/adembc-lazyssh): lazydocker와 k9s에서 영감을 받은 터미널 기반 SSH 관리자 - Go로 작성되었습니다
+- [adguardian](/ko/adguardian): AdGuard Home 인스턴스를 모니터링하는 터미널 도구
+- [adsb-tui](/ko/adsb-tui): ADS-B 데이터를 이용해 항공기를 추적하는 현대적이고 빠르며 사용하기 쉬운 터미널 인터페이스. 나라 깃발, 항로 등을 포함된 보기 좋은 표 형식으로 실시간 항공 정보를 표시합니다.
+- [aic](/ko/aic): AI 코딩 어시스턴트의 최신 변경 로그를 가져오는 CLI — Claude Code, Codex, OpenCode, Gemini CLI, Openclaw 등
+- [alacritty](/ko/alacritty): Alacritty는 합리적인 기본값을 제공하는 현대적인 터미널 에뮬레이터로, 광범위한 구성이 가능합니다
+- [amux](/ko/amux): 여러 코딩 에이전트를 쉽게 병렬로 실행하기 위한 TUI
+- [ankitpokhrel-jira-cli](/ko/ankitpokhrel-jira-cli): 🔥 기능이 풍부한 대화형 Jira 명령줄.
+- [aptui](/ko/aptui): APT 기반 Linux 배포판을 위한 TUI 패키지 관리자
+- [asciigraph](/ko/asciigraph): 다른 의존성 없이 명령줄 앱에 가벼운 ASCII 선 그래프 ╭┈╯를 만드는 Go 패키지
+- [ashish0kumar-stormy](/ko/ashish0kumar-stormy): neofetch 스타일의 미니멀한 날씨 CLI
+- [bgreenwell-lstr](/ko/bgreenwell-lstr): Rust로 작성된 빠르고 미니멀한 디렉터리 트리 뷰어.
+- [bitchat-tui](/ko/bitchat-tui): 🔒 터미널에서 동작하는 보안·익명 P2P Bluetooth 채팅. Rust로 만든 오프라인 암호화 TUI 메신저.
+- [blink](/ko/blink): 가장 작은 x86-64-linux 에뮬레이터
+- [cfonts](/ko/cfonts): 콘솔용으로 보기 좋은 ANSI 글꼴
+- [chatuino](/ko/chatuino): 기능이 풍부한 TUI Twitch IRC 클라이언트
+- [cheznav](/ko/cheznav): chezmoi를 위한 TUI
+- [clin](/ko/clin): Obsidian에서 영감을 받은 TUI 노트 관리 앱
+- [coastalwhite-lemurs](/ko/coastalwhite-lemurs): Rust로 작성된 사용자 정의 가능한 TUI 디스플레이/로그인 관리자 🐒
+- [concord](/ko/concord): 기능이 풍부한 Discord TUI 클라이언트
+- [cowsay](/ko/cowsay): Neo Cowsay는 Go로 작성되었습니다. 이 cowsay는 원래 cowsay를 확장하여 더 재미있는 옵션을 추가했으며, 라이브러리로도 사용할 수 있습니다
+- [cretezy-lazyjj](/ko/cretezy-lazyjj): Jujutsu/jj를 위한 TUI
+- [cull](/ko/cull): 대화형 TUI 디스크 공간 분석기
+- [darya](/ko/darya): TUI와 실시간 트리맵을 갖춘 디스크 사용량 탐색기
+- [daylight](/ko/daylight): 일출과 일몰 시간을 추적하는 명령줄 프로그램
+- [ddworken-hishtory](/ko/ddworken-hishtory): 셸 히스토리: 동기화되고 검색 가능하며 컨텍스트를 제공합니다
+- [dealve-tui](/ko/dealve-tui): 터미널에서 게임 할인 정보를 탐색하세요 👾
+- [depsguard](/ko/depsguard): 패키지 관리자 구성을 공급망 공격에 대비해 강화하세요.
+- [dimonomid-nerdlog](/ko/dimonomid-nerdlog): Nerdlog: 빠른 원격 우선 멀티호스트 TUI 로그 뷰어, 타임라인 히스토그램 제공, 중앙 서버 불필요
+- [envx](/ko/envx): 개발자를 위한 강력하고 안전한 환경 변수 관리자, 직관적인 터미널 사용자 인터페이스(TUI)와 완전한 명령줄 인터페이스를 제공합니다.
+- [eugeny-tabby](/ko/eugeny-tabby): Tabby는 Windows 표준 터미널(conhost), PowerShell ISE, PuTTY, macOS Terminal.app, iTerm의 대체품입니다
+- [filessh](/ko/filessh): 원격 서버를 위한 빠르고 편리한 TUI 파일 브라우저
+- [fm](/ko/fm): 터미널 기반 파일 관리자
+- [fnug](/ko/fnug): 터미널에서 린트, 테스트 및 기타 명령을 동시에 실행하도록 설계된 TUI 및 멀티플렉서
+- [foot](/ko/foot): foot는 wlroots를 기반으로 한 가볍고 빠른 Wayland 터미널 에뮬레이터입니다.
+- [fztea](/ko/fztea): 🐬🧋 로컬 터미널 또는 SSH를 통해 flipper를 원격 제어하세요
+- [ghostty](/ko/ghostty): Ghostty는 빠르고 기능이 풍부하며 크로스 플랫폼인 터미널 에뮬레이터로, 플랫폼 네이티브 UI와 GPU 가속을 사용합니다.
+- [gitpane](/ko/gitpane): 터미널용 다중 저장소 Git 워크스페이스 대시보드
+- [gloomberb](/ko/gloomberb): 금융 터미널, 당신의 터미널에서.
+- [gnome-terminal](/ko/gnome-terminal): GNOME Terminal은 VTE 라이브러리를 기반으로 제작된 GNOME 데스크톱의 기본 터미널 에뮬레이터입니다.
+- [gocovsh](/ko/gocovsh): 터미널에서 Go Coverage를 확인: 명령줄에서 Go Coverage 보고서를 탐색하는 도구 💻
+- [gotz](/ko/gotz): 간단한 시간대 정보 CLI 도구.
+- [graph-tui](/ko/graph-tui): 터미널용 그래프 렌더러 및 편집기. 직교 상자 그리기 선, 무한 캔버스, 확대/이동을 지원하며 .gtui, .dot, JSON Canvas를 읽습니다.
+- [guake](/ko/guake): Guake는 GNOME 데스크톱 환경을 위해 만들어진 Python 기반 드롭다운 터미널입니다
+- [gum](/ko/gum): Gum은 Terminal UI 통합 command line 도구로, 사용자에게 친숙한 명령줄 인터페이스로 스크립트를 작성하도록 돕습니다
+- [hazelnut](/ko/hazelnut): 🌰 Hazel에서 영감을 받은 터미널 기반 자동 파일 정리 도구입니다. 폴더를 감시하고 규칙으로 파일을 정리합니다.
+- [herdr](/ko/herdr): 터미널에서 동작하는 에이전트 멀티플렉서.
+- [hyper](/ko/hyper): Hyper는 Electron 기반 터미널입니다
+- [hzfind](/ko/hzfind): Hetzner 전용 서버 경매에서 가장 좋은 딜을 찾는 TUI이며, PassMark CPU 벤치마크가 내장되어 있습니다
+- [jira-cli](/ko/jira-cli): 🔥 기능이 풍부한 대화형 Jira 명령줄 도구
+- [jonas-grgt-ktea](/ko/jonas-grgt-ktea): Kafka용 TUI 클라이언트
+- [jql](/ko/jql): JSON Query Language CLI 도구
+- [kanban-python](/ko/kanban-python): 생산성을 높여주는 Python으로 작성된 터미널 칸반 애플리케이션 🚀
+- [kaskade](/ko/kaskade): Kaskade는 Apache Kafka를 위한 텍스트 사용자 인터페이스(TUI)입니다
+- [keyb](/ko/keyb): 터미널에서 사용자 정의 단축키 치트시트를 만들고 확인합니다
+- [kitty](/ko/kitty): 빠르고 기능이 풍부한 GPU 기반 터미널 에뮬레이터
+- [konsole](/ko/konsole): Konsole은 KDE 데스크톱의 기본 터미널 에뮬레이터로, 분할, 탭, 프로필 등 풍부한 기능을 제공합니다.
+- [lazycut](/ko/lazycut): 동영상 자르기를 위한 간단한 터미널 UI
+- [lazyenv](/ko/lazyenv): .env 파일을 관리하기 위한 TUI
+- [logmerger](/ko/logmerger): 여러 로그 파일을 통합된 타임라인으로 확인하는 TUI 도구
+- [lsix](/ko/lsix): "ls"와 비슷하지만 이미지를 위한 도구입니다. sixel 그래픽으로 터미널에 썸네일을 표시합니다.
+- [lstr](/ko/lstr): Rust로 작성된 빠르고 미니멀한 디렉터리 트리 뷰어.
+- [mac-cleanup-go](/ko/mac-cleanup-go): 캐시와 로그를 스캔하고 크기와 경로를 표시하며, 휴지통으로 옮기기 전에 삭제할 항목을 선택할 수 있는 macOS용 정리 TUI.
+- [macmod-godap](/ko/macmod-godap): LDAP를 위한 완전한 터미널 사용자 인터페이스(TUI).
+- [manly](/ko/manly): 터미널에서 man 페이지를 보기 위한 TUI.
+- [matheus-git-systemd-manager-tui](/ko/matheus-git-systemd-manager-tui): systemd 서비스를 관리하기 위한 TUI 애플리케이션.
+- [mcp-probe](/ko/mcp-probe): Rust로 작성된 Model Context Protocol(MCP) 클라이언트 라이브러리 및 디버깅 도구 모음. MCP 통합 구축을 위한 프로덕션 준비 SDK와 인터랙티브 디버거의 핵심 아키텍처를 모두 제공합니다.
+- [models](/ko/models): AI 모델, 벤치마크, 코딩 에이전트와 AI 제공업체 상태를 둘러보기 위한 TUI 및 CLI.
+- [moribito](/ko/moribito): moribito는 디렉터리 트리, 레코드, 사용자 지정 LDAP 쿼리를 탐색하는 터미널 기반 LDAP 탐색기입니다.
+- [msgvault](/ko/msgvault): 평생의 이메일과 채팅을 보관하세요. 전체 메시지 기록에 대한 오프라인 검색, 분석, AI 쿼리를 지원합니다. DuckDB 기반
+- [mufetch](/ko/mufetch): neofetch 스타일의 음악 CLI
+- [numbat](/ko/numbat): 물리적 차원과 단위를 일급 지원하는 과학 계산을 위한 정적 타입 프로그래밍 언어
+- [oh-my-posh](/ko/oh-my-posh): Oh My Posh는 함수나 변수로 프롬프트 문자열을 조정할 수 있는 모든 셸을 위한 사용자 정의 프롬프트 엔진입니다
+- [otree](/ko/otree): TUI 트리 위젯에서 객체(JSON/YAML/TOML)를 확인하는 명령줄 도구
+- [oyo](/ko/oyo): 차이 비교 및 코드 검토 도구
+- [parqeye](/ko/parqeye): 터미널에서 바로 Parquet 파일 내용을 살펴보세요
+- [pproftui](/ko/pproftui): Go pprof 데이터를 위한 터미널 기반 진단 도구
+- [presenterm](/ko/presenterm): Markdown 기반 터미널 슬라이드쇼 도구
+- [procmux](/ko/procmux): 프로세스를 위한 터미널 멀티플렉서.
+- [puffin](/ko/puffin): hledger를 위한 아름다운 터미널 대시보드 💰
+- [reader](/ko/reader): reader는 현대 브라우저의 "가독성" 보기가 명령줄에서 하는 일을 하는 도구입니다: 웹 페이지(및 EML 파일!)를 CLI에서 더 쉽게 읽을 수 있게 해 주는 가벼운 도구입니다. (https://codeberg.org/mr...
+- [redthread](/ko/redthread): 터미널을 위한 메모 붙이는 말판 TUI — ASCII 코크보드에서 메모를 끌어다 옮기고, 빨간 실로 연결하며, 이름이 지정된 보드 사이를 오갈 수 있습니다. 마우스 우선, Go로 작성되었습니다.
+- [rio](/ko/rio): Rio는 어디서나 실행되도록 설계된 터미널로, Rust로 작성된 네이티브 데스크톱 애플리케이션이나 WebAssembly 기반 브라우저에서도 동작합니다.
+- [screen](/ko/screen): Screen은 하나의 물리적 터미널을 여러 프로세스(보통 대화형 셸) 사이에서 다중화하는 전체 화면 창 관리자입니다
+- [sdrtop](/ko/sdrtop): 소프트웨어 정의 라디오를 위한 터미널 모니터 및 측정 도구로, 실시간 스펙트럼, 워터폴, 복조, 측정 및 SigMF 녹화를 제공
+- [sharkdp-numbat](/ko/sharkdp-numbat): 물리적 차원과 단위를 일급 지원하는 과학 계산을 위한 정적 타입 프로그래밍 언어
+- [snowmachine](/ko/snowmachine): 터미널에서 눈을 내리게 하는 작고 즐겁고 쉬운 방법
+- [spiel](/ko/spiel): 풍부한 스타일의 터미널 프레젠테이션을 만들고 발표하기 위한 CLI 도구이자 프레임워크입니다.
+- [ssh-list](/ko/ssh-list): 🧑‍💻 TUI 인터페이스를 갖춘 SSH 연결 관리자
+- [st](/ko/st): st는 suckless.org의 미니멀한 X11 터미널 에뮬레이터 소스 코드로, 수동 빌드와 패치가 필요합니다.
+- [starship](/ko/starship): 어떤 셸에서도 사용할 수 있는 최소한의, 아주 빠른, 무한히 사용자 정의 가능한 프롬프트
+- [steamfetch](/ko/steamfetch): Steam용 neofetch - 터미널에서 Steam 통계를 표시합니다
+- [stormy](/ko/stormy): neofetch 스타일의 미니멀한 날씨 CLI
+- [t-rec](/ko/t-rec): Rust로 작성된 매우 빠른 터미널 레코더로 웹용 애니메이션 gif 이미지를 생성합니다
+- [tabby](/ko/tabby): Tabby는 SSH 연결 관리자, 시리얼 포트, 플러그인 시스템을 내장한 Electron 기반 크로스 플랫폼 터미널입니다.
+- [tele](/ko/tele): tele은 터미널용 키보드 우선 Telegram 클라이언트로, vim 스타일 탐색, 인라인 사진과 음성 메모, 반응과 채팅 폴더를 지원하며, 창을 열지 않고 계정을 계속 연결 상태로 유지하면서 데스크톱 알림을 전달하는 데몬 모드도 제공합니다.
+- [termframe](/ko/termframe): 📸 터미널 출력을 SVG 이미지로 캡처하는 도구
+- [terminaltexteffects](/ko/terminaltexteffects): TerminalTextEffects (TTE)는 터미널 시각 효과 엔진, 애플리케이션이자 Python 라이브러리입니다.
+- [terrascope](/ko/terrascope): Braille 문자로 국가, 도시 이름, 실시간 항공기, 날씨, 레이더, 지진까지 그려 내는 터미널용 인터랙티브 세계 지도
+- [tiki](/ko/tiki): 터미널용 Markdown 기반 형태 없는 워크플로 빌더
+- [tmux](/ko/tmux): tmux는 터미널 멀티플렉서입니다.
+- [tmuxp](/ko/tmuxp): tmux용 세션 관리자로, 간단한 설정 파일을 통해 tmux 세션을 저장하고 불러올 수 있습니다
+- [tortuise](/ko/tortuise): 터미널에서 Gaussian splats를 확인하세요.
+- [try-rs](/ko/try-rs): 임시 실험을 위한 blazing fast한 Rust 기반 워크스페이스 관리자.
+- [trzsz-go](/ko/trzsz-go): trzsz-go는 로컬 셸을 지원하는 모든 터미널에서 trzsz ( trz / tsz )를 사용할 수 있게 하며, ( rz / sz )와 유사하고 tmux와 호환됩니다
+- [ttyplot](/ko/ttyplot): stdin에서 데이터를 입력받는 터미널/콘솔용 실시간 그래프 도구
+- [tuime](/ko/tuime): Rust로 만든 간단한 터미널 시계.
+- [typtea](/ko/typtea): 미니멀한 터미널 타이핑 테스터
+- [ugdb](/ko/ugdb): gdb를 위한 대안적 TUI
+- [warp](/ko/warp): Warp은 AI가 내장된 현대적인 Rust 기반 터미널로, 당신과 팀이 더 훌륭한 소프트웨어를 더 빠르게 만들 수 있게 합니다.
+- [wezterm](/ko/wezterm): WezTerm은 @wez가 작성하고 Rust로 구현한 강력한 크로스 플랫폼 터미널 에뮬레이터 및 멀티플렉서입니다
+- [wintui](/ko/wintui): winget(Windows Package Manager)을 위한 Go TUI 프론트엔드 — Bubble Tea, Bubbles, Lip Gloss로 구축
+- [youplot](/ko/youplot): YouPlot은 터미널에서 그래프를 그리는 명령줄 도구입니다
+- [zellij](/ko/zellij): 개발자와 운영 담당자, 그리고 터미널을 좋아하는 모든 이를 위한 터미널 멀티플렉서
+- [zuse](/ko/zuse): ZUSE는 Go와 Bubbletea로 만든 터미널용 IRC 클라이언트입니다
+
+### 테스트
+
+- [ali](/ko/ali): 실시간 분석을 수행할 수 있는 부하 테스트 도구.
+- [cmocka](/ko/cmocka): C를 위한 단위 테스트 프레임워크
+- [conftest](/ko/conftest): Open Policy Agent Rego 쿼리 언어를 사용하여 구조화된 설정 데이터에 대해 테스트 작성
+- [fio](/ko/fio): fio(Flexible I/O Tester)는 Jens Axboe가 만든 Linux의 사실상 표준 유연 I/O 벤치마크로, 교체 가능한 I/O 엔진, 블록 크기, 큐 깊이, 읽기/쓰기 패턴을 지원하며 처리량과 지연 시간 히스토그램을 출력합니다. `ljh-sh/fio` 배포판은 5개 대상(x86_64/aarch64 Linux musl, aarch64/x86_64 macOS, x86_64 Windows)을 위한 정적 바이너리를 제공합니다).
+- [goss](/ko/goss): Goss는 서버 구성을 검증하기 위한 YAML 기반 도구로 serverspec의 대안입니다. 현재 시스템 상태에서 테스트를 생성할 수 있어 테스트 작성이 쉬워집니다
+- [hey](/ko/hey): HTTP 부하 생성기, ApacheBench (ab)의 대체
+- [hyperfine](/ko/hyperfine): 명령줄 벤치마킹 도구.
+- [lakefs](/ko/lakefs): 객체 저장소를 Git과 유사한 저장소로 변환하는 오픈 소스 도구.
+- [loadtest](/ko/loadtest): 선택한 HTTP 또는 WebSockets URL에서 부하 테스트를 실행합니다
+- [locust](/ko/locust): Locust는 HTTP 및 기타 프로토콜을 위한 오픈 소스 성능/부하 테스트 도구입니다
+- [octocov](/ko/octocov): 코드 메트릭(코드 커버리지, 코드 대 테스트 비율, 테스트 실행 시간 및 사용자 정의 메트릭)을 수집하는 도구 모음).
+- [oha](/ko/oha): HTTP 부하 생성기
+- [py-spy](/ko/py-spy): py-spy는 Python 프로그램을 위한 샘플링 프로파일러입니다
+- [siege](/ko/siege): Siege는 오픈 소스 회귀 테스트 및 벤치마크 유틸리티입니다
+- [wrk](/ko/wrk): 현대적인 HTTP 벤치마킹 도구
+
+### 소스 코드 관리
+
+- [changesets](/ko/changesets): 멀티 패키지 저장소에 초점을 맞춘 버전 관리 및 변경 로그 도구
+- [dvc](/ko/dvc): DVC는 기존 소프트웨어 엔지니어링 도구 세트를 활용하는 데이터 사이언스 도구입니다
+- [lore](/ko/lore): Lore는 데이터와 팀 모두에 대한 전례 없는 확장성을 위해 설계된 오픈 소스 버전 제어 시스템입니다.
+- [mercurial](/ko/mercurial): Mercurial은 무료 분산형 소스 코드 관리 도구입니다
+- [scm-workbench](/ko/scm-workbench): SCM Workbench는 PySVN WorkBench 스타일로 Git, Mercurial (hg), Subversion (svn) 저장소를 쉽게 다룰 수 있는 GUI입니다
+- [semantic-release](/ko/semantic-release): semantic-release은 다음 버전 번호 결정, 릴리스 노트 생성, 패키지 게시를 포함한 전체 패키지 릴리스 워크플로를 자동화합니다
+- [subversion](/ko/subversion): 일반인을 위한 엔터프라이즈급 중앙 집중식 버전 관리
+- [svn-workbench](/ko/svn-workbench): pysvn-workbench는 Python 언어로 작성된 Subversion 버전 관리 시스템의 워크벤치(그래픽 클라이언트)입니다
+
+### Git 서비스
+
+- [act](/ko/act): GitHub Actions를 로컬에서 실행합니다
+- [act3](/ko/act3): 최근 세 번의 Github Actions 실행 결과를 확인하는 명령줄 도구입니다.
+- [act_runner](/ko/act_runner): Gitea Actions 러너
+- [atomgit-cli](/ko/atomgit-cli): 저장소, 이슈, 풀 리퀘스트, 릴리스를 관리하기 위한 AtomGit용 명령줄 인터페이스
+- [gcli](/ko/gcli): 이식성 있는 Git(hub|lab|tea)/Forgejo/Bugzilla CLI 도구이며, 패치는 여기에 제출하세요: https://lists.sr.ht/~herrhotzenplotz/gcli-devel
+- [gh](/ko/gh): GitHub의 공식 명령줄 도구로, 명령줄 인터페이스에서 GitHub과 상호작용합니다
+- [gitea](/ko/gitea): Git 호스팅, 코드 리뷰, 팀 협업, 패키지 레지스트리, CI/CD를 포함하는 간편한 자체 호스팅 올인원 소프트웨어 개발 서비스
+- [gitsocial](/ko/gitsocial): 코드 포지 간 협업 플랫폼
+- [glab](/ko/glab): GitLab을 명령줄로 가져오는 GitLab CLI 도구
+- [goreleaser](/ko/goreleaser): goreleaser는 Go 프로젝트를 위한 릴리스 자동화 도구입니다
+- [octotype](/ko/octotype): monkeytype에서 영감을 받아 커스터마이징에 중점을 둔 개발 중인 TUI 타이핑 트레이너
+- [soft-serve](/ko/soft-serve): soft-serve는 명령줄을 위한 자체 호스팅 가능한 Git 서버입니다
+- [tea](/ko/tea): Gitea 서버와 상호작용하기 위한 Gitea 공식 CLI
+
+### Git 도구
+
+- [bit](/ko/bit): `bit`는 git 위에 구축된 실험적인 현대형 git CLI로, 합리적인 기본값을 제공합니다
+- [bpb](/ko/bpb): bpb는 git 커밋을 자동으로 서명하는 도구로, 그 목적에서는 gpg를 대체합니다
+- [branchlet](/ko/branchlet): Branchlet: 심플한 CLI Git worktree 관리자
+- [brows](/ko/brows): 터미널용 GitHub 릴리스 브라우저
+- [bzr](/ko/bzr): Bazaar (bzr)는 개발자와 최종 사용자에게 모두 쉽게 쓰이도록 설계된 분산형 버전 관리 시스템입니다
+- [clog-cli](/ko/clog-cli): clog는 로컬 git 메타데이터에서 변경 기록을 자동으로 생성합니다
+- [cocogitto](/ko/cocogitto): Cocogitto는 Conventional Commits 및 Semver 명세를 위한 CLI 및 GitOps 툴박스입니다
+- [commitlint](/ko/commitlint): git 커밋 메시지를 린트합니다
+- [convco](/ko/convco): 컨벤셔널 커밋, 체인지로그, 버전 관리, 검증
+- [critique](/ko/critique): git 변경 사항을 검토하기 위한 TUI
+- [czg](/ko/czg): 표준화된 git 커밋 메시지를 생성하는 대화형 CLI
+- [diffnav](/ko/diffnav): delta를 기반으로 한 git diff 페이지저, GitHub 스타일 파일 트리 제공
+- [eureka](/ko/eureka): eureka는 선호하는 편집기로 아이디어를 빠르게 기록한 뒤 해당 아이디어를 커밋하고 아이디어 git 저장소에 푸시할 수 있게 해 주는 CLI 도구입니다
+- [forgit](/ko/forgit): fzf로 구동되어 Git을 대화형으로 사용하기 위한 유틸리티 도구
+- [froggit](/ko/froggit): 시각적 피드백과 키보드 중심 조작, 간결한 경험으로 Git 워크플로를 단순화하세요
+- [gfold](/ko/gfold): 여러 Git 저장소를 관리하도록 돕는 CLI 도구
+- [gh-dash](/ko/gh-dash): 관심 있는 필터로 풀 리퀘스트와 이슈를 보여주는 대시보드를 제공하는 GitHub (gh) CLI 확장
+- [ghq](/ko/ghq): 원격 저장소를 쉽게 관리
+- [git-absorb](/ko/git-absorb): git absorb는 안전하게 수정할 수 있는 커밋과 각 커밋에 속하는 스테이징된 변경을 자동으로 식별한 뒤 fixup 커밋을 작성합니다
+- [git-annex](/ko/git-annex): git-annex는 git 사용자를 위한 명령줄 관리 도구입니다
+- [git-branchless](/ko/git-branchless): git-branchless는 여러 가지 방식으로 Git을 개선하는 도구 모음입니다
+- [git-cc](/ko/git-cc): 규약 커밋 작성을 도와주는 git 확장
+- [git-chglog](/ko/git-chglog): Go (Golang)로 구현된 CHANGELOG 생성기
+- [git-cinnabar](/ko/git-cinnabar): Git-cinnabar는 mercurial 저장소와 상호작용하기 위한 git 원격 헬퍼입니다
+- [git-commit-helper](/ko/git-commit-helper): AI로 git 메시지를 자동 생성하고 커밋합니다
+- [git-gone](/ko/git-gone): 풀 리퀘스트의 오래된 Git 브랜치를 정리합니다
+- [git-grab](/ko/git-grab): git 저장소를 도메인 이름과 경로에 따라 정리된 표준 위치로 클론하는 작은 도구입니다. BSD, Linux, macOS, Windows 등 다양한 OS에서 실행됩니다
+- [git-lfs](/ko/git-lfs): Git LFS는 Git로 대용량 파일을 관리하기 위한 명령줄 확장과 명세입니다.
+- [git-publish](/ko/git-publish): 패치 리비전을 준비하고 git 태그로 저장합니다
+- [git-sizer](/ko/git-sizer): Git 저장소의 다양한 크기 지표를 계산하고 문제가 될 수 있는 지표를 표시합니다
+- [git-split-diffs](/ko/git-split-diffs): 터미널에서 구문 강조가 적용된 GitHub 스타일 분할(나란히) diff를 제공합니다
+- [git-tidy](/ko/git-tidy): 오래된 git 브랜치를 정리합니다
+- [git-trim](/ko/git-trim): git-trim은 git fetch --prune에 없어서 필요한 도구이며, &lt;bash oneliner HERE>의 더 적절하고 안전하며 빠른 대안입니다
+- [git-who](/ko/git-who): 파일 트리를 위한 Git blame
+- [git](/ko/git): Git는 소규모부터 매우 큰 프로젝트까지 빠르고 효율적으로 처리하도록 설계된 무료 오픈 소스 분산 버전 관리 시스템입니다
+- [gitifyhg](/ko/gitifyhg): git을 mercurial 저장소의 클라이언트로 사용하기 위한 도구
+- [gitleaks](/ko/gitleaks): gitleaks는 git 저장소에서 비밀번호, api 키, 토큰 같은 하드코딩된 비밀을 감지하고 방지하는 SAST 도구입니다
+- [gitlogue](/ko/gitlogue): 터미널에서 Git 커밋을 영화처럼 재생해 Git 기록을 살아있는 애니메이션 이야기로 바꾸는 도구
+- [gitmoji-cli](/ko/gitmoji-cli): 커밋 메시지에서 이모지를 사용하기 위한 gitmoji 클라이언트
+- [gitnr](/ko/gitnr): 템플릿을 사용하여 .gitignore 파일을 만드는 크로스 플랫폼 CLI 유틸리티
+- [gitopolis](/ko/gitopolis): 여러 Git 저장소를 손쉽게 관리
+- [gitoxide](/ko/gitoxide): gitoxide는 Rust로 작성된 git 구현으로, 정확성과 성능을 추구하면서 동시에 놀랍지 않고 즐거운 개발자 경험을 제공하는 미래 지향적 애플리케이션 개발에 사용됩니다
+- [gitql](/ko/gitql): Git Query language는 .git 파일에 쿼리를 수행하는 SQL 유사 언어이며 그룹화, 정렬, 집계 함수 등 대부분의 SQL 기능을 지원합니다
+- [gitu](/ko/gitu): Magit에서 영감받은 TUI Git 클라이언트
+- [gitui](/ko/gitui): gitui는 터미널 기반 Git 사용자 인터페이스 도구입니다
+- [gitweb](/ko/gitweb): 현재 원격 저장소를 브라우저에서 열기
+- [gix](/ko/gix): 관용적이고 간결하며 빠르고 안전한 순수 Rust Git 구현
+- [gri](/ko/gri): Git/Gerrit Review Interface는 여러 서버에서 오는 변경 요청을 관리하도록 돕습니다.
+- [grv](/ko/grv): GRV는 Git 저장소를 확인하기 위한 터미널 기반 인터페이스입니다.
+- [husky](/ko/husky): Git 훅을 간단하게
+- [jj](/ko/jj): 단순하면서도 강력한 Git 호환 VCS
+- [jjui](/ko/jjui): jjui는 Jujutsu 버전 관리 시스템과 상호작용하기 위해 설계된 TUI입니다.
+- [koji](/ko/koji): convention commit 생성을 위한 대화형 CLI
+- [lazycelery](/ko/lazycelery): lazydocker와 lazygit에서 영감받은 Celery 워커와 작업 모니터링 및 관리용 터미널 UI
+- [lazygit](/ko/lazygit): `git` 명령을 위한 간단한 터미널 UI
+- [lazyjira](/ko/lazyjira): Jira를 위한 Lazygit
+- [lazyworktree](/ko/lazyworktree): 터미널에서 Git 워크트리를 편리하게 관리하는 CLI와 TUI.
+- [lefthook](/ko/lefthook): 모든 유형의 프로젝트에 맞는 빠르고 강력한 Git 훅 관리자
+- [mani](/ko/mani): mani는 여러 저장소를 관리하는 CLI 도구로, 마이크로서비스, 멀티 프로젝트 시스템, 여러 저장소 또는 모든 저장소 모음에서 중앙화된 pull과 저장소 간 명령 실행을 지원합니다.
+- [onefetch](/ko/onefetch): 명령줄 Git 정보 도구
+- [pre-commit](/ko/pre-commit): 다국어 pre-commit 훅을 관리하고 유지하는 프레임워크.
+- [prs](/ko/prs): prs를 사용하면 터미널에서 pull request 현황을 계속 확인할 수 있습니다.
+- [serie](/ko/serie): 터미널에서 풍부한 git 커밋 그래프를 렌더링하는 명령줄 도구
+- [tig](/ko/tig): tig는 ncurses 기반의 git 텍스트 모드 인터페이스입니다
+- [worktrunk](/ko/worktrunk): Worktrunk은 AI 에이전트를 병렬로 실행하기 위해 설계된 Git worktree 관리 CLI로, worktree를 브랜치만큼 쉽게 다룰 수 있게 하며 대화형 선택기, 훅, 셸 통합, copy-on-write 빌드 캐시를 제공합니다
+
+### 가상화
+
+- [cygwin](/ko/cygwin): Cygwin은 Windows에서 리눅스 배포판과 유사한 기능을 제공하는 GNU 및 오픈 소스 도구들의 대규모 모음입니다
+- [kvm](/ko/kvm): KVM(Kernel-based Virtual Machine)은 완전 가상화입니다
+- [microsandbox](/ko/microsandbox): 신뢰할 수 없는 워크로드 위한 간단하고 빠른 로컬 microVM
+- [mingw-w64](/ko/mingw-w64): Mingw-w64는 Windows 시스템에서 GCC 컴파일러를 지원하기 위해 만들어진 원본 mingw.org 프로젝트의 발전형입니다
+- [nemu](/ko/nemu): QEMU를 위한 Ncurses UI
+- [qemu](/ko/qemu): 범용 오픈 소스 머신 에뮬레이터 및 가상화 도구
+- [smolvm](/ko/smolvm): 하드웨어 격리로 로컬에서 Linux 워크로드를 실행하기 위한 이식성 있고 가벼우며 자체 완결적인 가상 머신
+- [vagrant](/ko/vagrant): Vagrant는 가상 머신의 수명 주기를 관리하는 명령줄 도구입니다
+- [virtualbox](/ko/virtualbox): VirtualBox는 오픈 소스 가상 머신 소프트웨어입니다
+
+### WebAssembly
+
+- [jco](/ko/jco): WebAssembly 컴포넌트를 다루기 위한 JavaScript 도구
+- [wabt](/ko/wabt): WABT(우리는 "wabbit"로 발음합니다)는 WebAssembly용 도구 모음입니다
+- [wasm-pack](/ko/wasm-pack): wasm-pack는 Rust로 생성된 WebAssembly를 빌드하고 사용하기 위한 도구로, JavaScript와 쉽게 통합할 수 있습니다.
+- [wasm-tools](/ko/wasm-tools): WebAssembly 모듈의 저수준 조작을 위한 CLI 및 Rust 라이브러리
+- [wasmedge](/ko/wasmedge): WasmEdge는 클라우드 네이티브, 엣지 및 분산형 애플리케이션을 위한 가볍고 고성능이며 확장 가능한 WebAssembly 런타임입니다
+- [wasmer](/ko/wasmer): Wasmer는 매우 빠르고 안전한 WebAssembly 런타임입니다
+- [wasmtime](/ko/wasmtime): WebAssembly를 위한 빠르고 안전한 런타임
+
+### Web
+
+- [blacksheep-cli](/ko/blacksheep-cli): BlackSheep 프로젝트를 시작하기 위한 CLI
+- [blacksheep](/ko/blacksheep): BlackSheep는 Python으로 이벤트 기반 웹 애플리케이션을 구축하기 위한 비동기 웹 프레임워크입니다
+- [buku](/ko/buku): buku는 강력한 북마크 관리자이자 개인용 텍스트 미니웹입니다
+- [coredns](/ko/coredns): CoreDNS는 Go로 작성된 DNS 서버/포워더로, 플러그인을 체인 방식으로 연결합니다. 각 플러그인은 (DNS) 기능을 수행합니다
+- [ddev](/ko/ddev): DDEV는 몇 분 안에 로컬 웹 개발 환경을 시작하는 오픈 소스 도구로, PHP와 Node.js를 지원합니다
+- [encore](/ko/encore): Encore는 타입 안전 인프라를 자동으로 프로비저닝하는 개발 플랫폼으로, 로컬 개발부터 AWS/GCP 클라우드에서의 프로덕션 확장까지 지원합니다
+- [google-indexing-script](/ko/google-indexing-script): 48시간 이내에 사이트를 Google에 색인하게 하세요
+- [nextjs](/ko/nextjs): Next.js는 풀스택 웹 애플리케이션을 구축하기 위한 React 프레임워크입니다.
+- [webtorrent-cli](/ko/webtorrent-cli): webtorrent-cli는 node.js에서 사용할 수 있는 간단한 torrent 클라이언트로, 명령줄 애플리케이션입니다
+
+### API 도구
+
+- [elements](/ko/elements): Elements는 OpenAPI와 Markdown(CommonMark)를 활용하여 아름답고 대화형인 API 참조 문서를 제공하며, 이를 기존 콘텐츠 관리 시스템이나 단일 페이지 애플리케이션에 통합할 수 있는 API 문서 도구 모음입니다
+- [httpie](/ko/httpie): HTTPie는 우리 시대의 도구를 만드는 사람들에게 API를 단순하고 직관적으로 만들어 줍니다
+- [httplab](/ko/httplab): 터미널에서 HTTP 요청을 검사하고 응답을 모킹하는 대화형 웹 서버.
+- [httpx](/ko/httpx): Python을 위한 차세대 HTTP 클라이언트
+- [httpyac](/ko/httpyac): *.http 및 *.rest 파일을 실행하기 위한 명령줄 인터페이스.
+- [hurl](/ko/hurl): 간단한 일반 텍스트 형식으로 정의된 HTTP 요청을 실행합니다
+- [posting](/ko/posting): Posting은 Postman 및 Insomnia와 유사한 HTTP 클라이언트입니다.
+- [wireman](/ko/wireman): WireMan은 사용자 친화적인 인터페이스를 갖춘 터미널 기반 gRPC 클라이언트입니다.
+
+### 웹 브라우저
+
+- [HolyClaude](/ko/holyclaude): AI 코딩 워크스테이션: Claude Code + 웹 UI + 7개 AI CLI + 헤드리스 브라우저 + 50개 이상의 도구
+- [agent-browser](/ko/agent-browser): AI 에이전트를 위한 브라우저 자동화 CLI
+- [amfora](/ko/amfora): Gemini 프로토콜을 위한 멋진 터미널 브라우저.
+- [arc](/ko/arc): Arc은 다중 스페이스/패널 생산성 워크플로에 초점을 맞춘 Chromium 브라우저입니다.
+- [brave](/ko/brave): Brave는 광고 차단, 안티 트래킹, 선택형 VPN이 내장된 개인정보 보호 중심의 Chromium 브라우저입니다.
+- [browser-run](/ko/browser-run): 명령줄에서 브라우저 안의 코드를 실행합니다
+- [browser-use](/ko/browser-use): 🌐 AI 에이전트가 웹사이트를 이용할 수 있게 하세요. 온라인 작업을 손쉽게 자동화할 수 있습니다.
+- [browsh](/ko/browsh): Browsh는 완전히 현대적인 텍스트 기반 브라우저입니다.
+- [capture-website-cli](/ko/capture-website-cli): 명령줄에서 웹사이트의 스크린샷을 캡처합니다
+- [chromium](/ko/chromium): Chromium은 Google Chrome의 오픈 소스 업스트림 프로젝트로, Google의 독점 서비스 없이 동일한 코드를 제공합니다.
+- [ddgr](/ko/ddgr): ddgr는 터미널에서 DuckDuckGo(html 버전)를 검색하는 명령줄 유틸리티입니다
+- [edge](/ko/edge): Microsoft Edge는 Microsoft의 Chromium 브라우저로, Windows와 깊게 통합되어 Copilot AI가 내장되어 있습니다.
+- [elinks](/ko/elinks): ELinks는 뛰어나고 성숙한 기능풍부 텍스트 모드 웹 브라우저(HTTP/FTP/..)입니다.
+- [firefox](/ko/firefox): Firefox는 Mozilla Foundation과 그 자회사 Mozilla Corporation이 개발한 자유 및 오픈 소스 웹 브라우저입니다
+- [google-chrome](/ko/google-chrome): Google Chrome는 Google이 만든 빠르고 안전한 웹 브라우저로, Blink 엔진을 사용합니다.
+- [gotty](/ko/gotty): 터미널을 웹 애플리케이션으로 공유하기
+- [jekyll](/ko/jekyll): Jekyll는 간단하고 블로그를 인식하는 정적 사이트 생성기로, 개인, 프로젝트 또는 조직 사이트에 이상적입니다.
+- [librewolf](/ko/librewolf): LibreWolf는 Mozilla의 모든 추적을 제거하고 개인정보 보호 기본값을 강화한 텔레메트리 없는 Firefox 포크입니다.
+- [links](/ko/links): Links는 그래픽 모드와 텍스트 모드를 지원하는 웹 브라우저입니다.
+- [lynx](/ko/lynx): Lynx는 커서로 주소를 지정할 수 있는 문자 셀 터미널이나 에뮬레이터를 통해 Unix 및 VMS 플랫폼에 연결된 사용자를 위한 완전한 기능을 갖춘 World-Wide Web 브라우저입니다.
+- [obscura](/ko/obscura): Obscura는 AI 에이전트와 웹 스크래핑을 위한 오픈 소스 헤드리스 브라우저 엔진으로, Rust와 내장 V8로 제작되었으며 CDP / Puppeteer / Playwright를 지원하고 안티 핑거프린팅과 트래커 차단이 내장되어 있습니다.
+- [ollama-client](/ko/ollama-client): Ollama Client – 브라우저 안에서 로컬 LLM과 대화 Ollama, LM Studio, llama.cpp를 통해 로컬 LLM과 대화할 수 있는 가볍고 개인정보 보호 우선의 Chrome 확장 프로그램입니다. 스트리밍, 중지/재생성을 지원...
+- [opera](/ko/opera): Opera는 광고 차단, VPN, 메시징 앱이 내장된 오래된 Chromium 브라우저입니다.
+- [playwright](/ko/playwright): Playwright는 웹 테스트 및 자동화를 위한 프레임워크입니다. 단일 API로 Chromium, Firefox, WebKit을 테스트할 수 있습니다
+- [safari](/ko/safari): Safari는 WebKit 엔진을 기반으로 하며 macOS / iOS / iPadOS와 깊이 통합된 Apple의 웹 브라우저입니다.
+- [tor-browser](/ko/tor-browser): Tor Browser는 트래픽을 Tor 네트워크를 통해 라우팅하며 익명 탐색을 위해 설계된 Firefox 파생 브라우저입니다.
+- [trafilatura](/ko/trafilatura): 웹에서 텍스트를 수집하는 Python 패키지 및 명령줄 도구
+- [ttyd](/ko/ttyd): ttyd는 웹을 통해 터미널을 공유하는 간단한 명령줄 도구입니다
+- [vivaldi](/ko/vivaldi): Vivaldi는 탭 타일링, 노트, 메일, RSS 리더기를 내장한 고도로 사용자 정의 가능한 Chromium 브라우저입니다.
+- [zen](/ko/zen): Zen Browser는 Firefox 기반의 현대적인 분할 보기 및 작업 공간 브라우저로, 개인정보 보호와 미니멀한 디자인에 중점을 둡니다.
+
+### 웹 인프라
+
+- [apache](/ko/apache): Apache HTTP Server Project는 UNIX와 Windows를 포함한 현대 운영 체제를 위한 오픈소스 HTTP 서버를 개발하고 유지하는 프로젝트입니다
+- [caddy](/ko/caddy): 자동 HTTPS를 지원하는 빠르고 여러 플랫폼에서 동작하는 웹 서버
+- [dufs](/ko/dufs): Dufs는 정적 서빙, 업로드, 검색, 접근 제어, webdav를 지원하는 독특한 실용 파일 서버입니다...
+- [hugo](/ko/hugo): Hugo는 Go로 작성된 정적 사이트 생성기입니다
+- [minio](/ko/minio): MinIO는 S3 호환 고성능 객체 스토리지입니다
+- [nginx](/ko/nginx): nginx는 HTTP 및 리버스 프록시 서버, 메일 프록시 서버, 범용 TCP/UDP 프록시 서버로, 원래 Igor Sysoev가 작성했습니다
+- [ngxtop](/ko/ngxtop): nginx 서버를 실시간으로 모니터링하는 도구
+- [rustfs-cli](/ko/rustfs-cli): Rust로 작성된 S3 호환 명령줄 클라이언트
+- [rustfs](/ko/rustfs): Rust로 구축된 고성능 분산 객체 스토리지 시스템
+- [serve](/ko/serve): 정적 사이트, 단일 페이지 애플리케이션, 자산(HTML, JavaScript, CSS, 이미지)을 제공합니다
+- [tomcat](/ko/tomcat): Apache Tomcat
+- [zola](/ko/zola): 모든 기능이 내장된 단일 바이너리 기반의 빠른 정적 사이트 생성기
+
+### 웹 템플릿
+
+- [htmx](/ko/htmx): htmx는 속성을 사용하여 HTML에서 AJAX, CSS Transitions, WebSocket, Server Sent Events에 직접 접근할 수 있게 해 주어, 하이퍼텍스트의 단순함과 강력함으로 현대적인 사용자 인터페이스를 만들 수 있습니다
+- [hygen](/ko/hygen): hygen은 프로젝트 안에서 동작하는 간단하고 빠르며 확장 가능한 코드 생성기입니다
+- [mako](/ko/mako): Jinja2나 Django 템플릿 엔진과 유사한 고성능 템플릿 엔진으로, Python 애플리케이션에서 동적 콘텐츠를 생성합니다
+- [mkdocs](/ko/mkdocs): MkDocs는 빠르고 단순하며, 실제로 아름다운 정적 사이트 생성기로 프로젝트 문서 작성에 맞춰져 있습니다
+- [yo](/ko/yo): Yeoman 생성기를 실행하기 위한 CLI 도구
+
+### 기타
+
+- [halp](/ko/halp): CLI 도구를 위한 도움을 제공하는 CLI 도구
+- [licensor](/ko/licensor): SPDX ID를 주면 표준 출력에 라이선스를 작성합니다
+- [wut](/ko/wut): 마지막 명령의 출력을 설명해 주는 CLI
+- [UxPlay](/ko/uxplay): Linux, macOS, Unix용 AirPlay 미러 및 AirPlay 오디오 서버
+- [aribb24](/ko/aribb24): ARIB STD-B24 지원, JIS 8비트 문자 디코딩 및 MPEG-TS 스트림 파싱을 위한 라이브러리
+- [bash-completion](/ko/bash-completion): bash-completion은 Bash 셸을 위한 명령줄 완성 모음입니다
+- [bash-preexec](/ko/bash-preexec): Zsh와 마찬가지로 Bash의 preexec 및 precmd 함수
+- [bcat](/ko/bcat): 출력을 브라우저로 파이프하는 유틸리티
+- [carapace-bin](/ko/carapace-bin): Carapace-bin은 여러 CLI 명령에 대한 인자 완성을 제공하고 POSIX 및 비-POSIX 셸에서 동작합니다
+- [cfn-lint](/ko/cfn-lint): AWS CloudFormation 리소스 사양과 추가 검사를 기준으로 AWS CloudFormation yaml/json 템플릿을 검증합니다
+- [coala](/ko/coala): coala는 사용하는 프로그래밍 언어와 관계없이 하나의 설정 파일로 코드를 린트하고 수정하는 통일된 인터페이스를 제공합니다
+- [concat-md](/ko/concat-md): markdown 파일을 이어 붙이고 필요에 따라 수정하는 CLI와 API
+- [coreutils](/ko/coreutils): GNU Core Utilities는 GNU 운영체제의 기본 파일, 셸 및 텍스트 처리 유틸리티입니다
+- [dav1d](/ko/dav1d): dav1d는 속도와 정확성에 집중한 오픈 소스 크로스 플랫폼 AV1 디코더입니다
+- [dbus](/ko/dbus): 애플리케이션 간 통신을 제공하는 메시지 버스 시스템
+- [digon](/ko/digon): Markdown 스타일 표현을 ASCII 아트 표현으로 변환합니다
+- [discordo](/ko/discordo): Discordo는 가볍고 안전하며 기능이 풍부한 Discord 터미널 클라이언트입니다. 개발이 진행 중이므로 호환성 깨지는 변경이 예상됩니다
+- [docbook-xsl](/ko/docbook-xsl): 표현에 중립적인 문서를 만들기 위한 XML 어휘
+- [docbook](/ko/docbook): DocBook은 RELAX NG, SGML, XML DTD, W3C XML Schema 등 여러 언어로 제공되는 스키마로 OASIS DocBook Technical Committee이 관리합니다
+- [dokuwiki](/ko/dokuwiki): DokuWiki는 데이터베이스가 필요 없는 사용하기 쉬운 다목적 오픈 소스 위키 소프트웨어입니다
+- [emoj](/ko/emoj): 명령 줄의 텍스트에서 관련 이모지를 찾습니다
+- [envsubst](/ko/envsubst): Go용 환경 변수 치환 도구
+- [firework-rs](/ko/firework-rs): 터미널에서 실행되는 크로스 플랫폼 ASCII 아트 폭죽 시뮬레이터
+- [flamelens](/ko/flamelens): 터미널의 대화형 프레임그래프 뷰어.
+- [flameshow](/ko/flameshow): 터미널의 프레임그래프 뷰어.
+- [funky](/ko/funky): Funky는 셸 함수를 한 단계 더 발전시켜 더 쉽게 정의하고, 더 유연하고, 더 대화형으로 만듭니다
+- [gdb-dashboard](/ko/gdb-dashboard): GDB dashboard는 Python API로 작성된 독립형 .gdbinit 파일로, 디버그 중인 프로그램에 관한 관련 정보를 보여주는 모듈형 인터페이스를 제공합니다
+- [gomuks](/ko/gomuks): Go로 작성된 Matrix 클라이언트.
+- [googler](/ko/googler): 터미널에서 Google Search, Google Site Search, Google News 사용하기 (보관됨)
+- [halibut](/ko/halibut): Halibut는 문서 생성 시스템입니다
+- [hicolor-icon-theme](/ko/hicolor-icon-theme): FreeDesktop.org 아이콘 테마의 대체 테마
+- [irssi](/ko/irssi): Irssi는 모듈식 텍스트 모드 채팅 클라이언트입니다. IRC 지원이 기본 내장되어 있습니다.
+- [iso-codes](/ko/iso-codes): 이 프로젝트는 다양한 ISO 표준(국가, 언어, 문자 체계, 통화 이름) 목록을 한곳에서 제공합니다
+- [jupyterlab](/ko/jupyterlab): JupyterLab 컴퓨팅 환경
+- [kb](/ko/kb): 미니멀한 명령줄 지식 베이스 관리자
+- [keep](/ko/keep): Meta CLI 툴킷: 개인 셸 명령 관리자 및 스니펫 관리자
+- [librist](/ko/librist): 애플리케이션에 RIST 프로토콜을 쉽게 추가할 수 있는 라이브러리
+- [libvdpau](/ko/libvdpau): 오픈 소스 비디오 디코딩 및 프레젠테이션 API 라이브러리
+- [lychee](/ko/lychee): Rust로 작성된 빠른 비동기 링크 검사기.
+- [mapscii](/ko/mapscii): ASCII 세계 지도 렌더러
+- [mcabber](/ko/mcabber): mcabber는 작은 XMPP(Jabber) 콘솔 클라이언트입니다.
+- [meli](/ko/meli): meli는 합리적인 기본값을 갖춘 설정 및 확장 가능한 이메일 클라이언트입니다.
+- [mesa-glu](/ko/mesa-glu): Mesa OpenGL 유틸리티 라이브러리
+- [mutt](/ko/mutt): Mutt는 Unix 운영 체제용으로 작지만 매우 강력한 텍스트 기반 메일 클라이언트입니다.
+- [nap](/ko/nap): 명령줄 인터페이스(CLI)와 텍스트 사용자 인터페이스(TUI)를 갖춘 터미널 기반 코드 스니펫 관리자
+- [nb.sh](/ko/nb.sh): 단일 휴대용 스크립트로 CLI와 로컬 웹을 통한 메모, 북마크, 보관 기능을 제공하고 암호화, 검색, Git 기반 버전 관리 및 동기화, 태그ging 등을 지원합니다.
+- [oh-my-bash](/ko/oh-my-bash): Oh-My-Bash는 BASH 설정을 관리하기 위한 오픈 소스 커뮤니티 중심 프레임워크입니다
+- [oh-my-fish](/ko/oh-my-fish): Fish Shell 프레임워크
+- [oh-my-zsh](/ko/oh-my-zsh): Oh My Zsh는 zsh 설정을 관리하기 위한 오픈 소스 커뮤니티 중심 프레임워크입니다
+- [omekasy](/ko/omekasy): omekasy는 입력의 영숫자를 Unicode에 정의된 다양한 스타일로 변환하는 명령줄 애플리케이션입니다
+- [pet](/ko/pet): pet은 간단한 명령줄 스니펫 관리자입니다
+- [qrcp](/ko/qrcp): 터미널을 벗어나지 않고 QR 코드를 스캔해 wifi로 컴퓨터에서 모바일 기기로 파일을 전송하세요
+- [qrencode](/ko/qrencode): 데이터를 QR 코드 심볼로 인코딩하는 오픈 소스 명령줄 도구 및 라이브러리
+- [qrtool](/ko/qrtool): QR 코드를 인코딩하거나 디코딩하는 유틸리티
+- [revive](/ko/revive): Go 언어 코드 품질 검사 도구(golint 대체)로, 구성 가능하고 더 보기 좋습니다
+- [rover](/ko/rover): Rover는 Apollo GraphOS로 그래프를 관리하고 유지 보수하는 명령줄 인터페이스입니다
+- [scli](/ko/scli): scli는 Signal을 위한 간단한 터미널 사용자 인터페이스입니다. signal-cli와 urwid 라이브러리를 사용합니다.
+- [shelljs](/ko/shelljs): Node.js를 위한 이식 가능한 Unix 셸 명령
+- [shx](/ko/shx): shx를 사용하면 Node.js 프로젝트에서 크로스 플랫폼 Unix 명령을 쉽게 사용할 수 있습니다.
+- [sncli](/ko/sncli): Simplenote CLI(Simplenote는 명확하고 직관적인 노트 관리 경험을 제공하도록 설계된 단순하고 가벼운 노트 애플리케이션입니다)
+- [sunbeam](/ko/sunbeam): Sunbeam은 범용 명령줄 런처입니다.
+- [sup](/ko/sup): Sup은 여러 호스트에서 주어진 명령 집합을 병렬로 실행하는 간단한 배포 도구입니다.
+- [terminal_velocity](/ko/terminal_velocity): (보관됨) UNIX 터미널을 위한 빠르고 크로스 플랫폼인 노트 작성 앱으로, Notational Velocity에서 영감을 받았습니다.
+- [tinboard](/ko/tinboard): 터미널용 pinboard.in 클라이언트
+- [tiny](/ko/tiny): tiny는 Rust로 작성된 IRC 클라이언트입니다
+- [toot](/ko/toot): Toot은(는) 명령줄에서 Mastodon(및 기타 호환 인스턴스)과 상호작용하기 위한 CLI 및 TUI 도구입니다.
+- [tsung](/ko/tsung): Tsung은(는) 다중 프로토콜 분산 부하 테스트 도구입니다
+- [tut](/ko/tut): tut는 Vim에서 영감을 받은 키 바인딩을 제공하는 Mastodon용 TUI입니다.
+- [twitch-tui](/ko/twitch-tui): twitch-tui는 Twitch 채팅 사용자를 읽고 상호작용하기 위한 터미널 사용자 인터페이스(TUI)입니다.
+- [typos](/ko/typos): 소스 코드 맞춤법 검사기
+- [ulp](/ko/ulp): Ulp은(는) 주어진 입력에서 URL을 찾고 상호작용하는 데 사용할 수 있는 명령줄 도구입니다.
+- [w3m](/ko/w3m): 텍스트 기반 웹 브라우저
+- [wait-on](/ko/wait-on): wait-on은(는) 파일, 포트, 소켓 및 http(s) 리소스를 사용할 수 있게 될 때까지 기다리는 크로스 플랫폼 명령줄 유틸리티이자 Node.js API입니다.
+- [watchexec](/ko/watchexec): watchexec는 경로를 감시하고 변경 사항을 감지할 때마다 명령을 실행하는 간단한 독립 실행 도구입니다.
+- [weechat](/ko/weechat): WeeChat은(는) 텍스트 기반 사용자 인터페이스를 갖춘 빠르고 가볍고 확장 가능한 채팅 클라이언트입니다.
+- [wego](/ko/wego): 터미널용 날씨 앱
+- [xlings](/ko/xlings): 프로그래밍, 학습, 튜토리얼 제작을 위한 개발자 도구 모음
+- [zrok](/ko/zrok): OpenZiti를 기반으로 구축된 지리적 규모 확장형 차세대 P2P 공유 플랫폼.
+- [zsh](/ko/zsh): Actually Portable Executables를 지원하도록 패치된 Zsh git://git.code.sf.net/p/zsh/code (업스트림 대기 중)
+
+### temp
+
+- [1panel](/ko/1panel): 1Panel은 현대적이고 오픈 소스인 linux 서버 운영 및 관리 패널입니다
+- [activerecord-migrations](/ko/activerecord-migrations): Rails가 아닌 프로젝트에서 ActiveRecord 마이그레이션을 단순화하는 gem입니다
+- [atac](/ko/atac): ATAC는 말할 만한 터미널 API 클라이언트입니다. Postman, Insomnia, 심지어 Bruno 같은 유명한 클라이언트를 바탕으로 하지만, 그래픽 환경 없이 터미널 안에서 동작합니다.
+- [atomicparsley](/ko/atomicparsley): AtomicParsley는 MPEG-4 파일의 메타데이터를 읽고, 파싱하고, 설정하는 가벼운 명령줄 프로그램으로, 특히 iTunes 스타일 메타데이터를 지원합니다
+- [awless](/ko/awless): awless는 Amazon Web Services를 관리하기 위한 강력하고 혁신적인 경량 명령줄 인터페이스 (CLI)입니다
+- [bingrep](/ko/bingrep): 다양한 운영체제와 아키텍처의 바이너리 파일을 검색하고 색상을 입혀 표시합니다
+- [bloaty](/ko/bloaty): Bloaty: 바이너리 파일용 크기 프로파일러
+- [bnfgen](/ko/bnfgen): BNFGen은 문맥 자유 문법에 기반한 무작위 텍스트 생성기입니다
+- [boxercrab](/ko/boxercrab): Rust로 구현된 MySQL binlog 파서
+- [chatbot-ui](/ko/chatbot-ui): 모든 모델을 위한 AI 채팅
+- [cidr-merge](/ko/cidr-merge): ip/ip cidr/ip 범위를 합치는 간단한 유틸리티로 IPv4/IPv6을 지원합니다
+- [coap-cli](/ko/coap-cli): CoAP-CLI는 node.js와 node-coap을 기반으로 만든 CoAP용 명령줄 인터페이스입니다
+- [gem-book](/ko/gem-book): Markdown 문서를 단일 페이지 애플리케이션(SPA)으로 변환합니다
+- [gifsicle](/ko/gifsicle): GIF 이미지와 애니메이션을 만들고, 조작하고, 최적화합니다
+- [glance](/ko/glance): Glance는 부팅 가능한 디스크 이미지, 컴퓨팅 리소스 초기화와 밀접하게 관련된 다른 데이터, 메타데이터 정의를 저장, 탐색, 공유, 배포, 관리할 수 있는 서비스와 관련 라이브러리를 제공하는 OpenStack 프로젝트입니다
+- [hancock](/ko/hancock): 여러 원격 서버를 관리하고 원격으로 명령을 실행합니다
+- [httpsever](/ko/httpsever): 매우 간단한 http 정적 서버로, 테스트할 때 필요할 때가 있습니다
+- [image2ascii](/ko/image2ascii): 이미지를 ASCII 이미지로 변환하고 편리한 사용을 위해 명령줄 도구를 제공하는 라이브러리
+- [jb](/ko/jb): jb = javascript + bash
+- [jilla](/ko/jilla): jilla는 게으른 사람들을 위한 Jira 클라이언트입니다
+- [jira-cmd](/ko/jira-cmd): jilla를 기반으로 한 Jira 명령줄 인터페이스
+- [jumpserver](/ko/jumpserver): JumpServer는 4A 사양을 준수하는 권한 있는 액세스 관리(PAM) 솔루션입니다
+- [keypairs](/ko/keypairs): RSA, ECDSA, PEM, DER, JWK 및 JOSE 스위트와 함께 작동하는 크로스 플랫폼 명령줄 도구이자 Golang 라이브러리
+- [kramdown](/ko/kramdown): kramdown은 무엇보다 Markdown의 상위 집합으로 작성된 텍스트를 HTML로 변환하는 라이브러리입니다
+- [liquibase](/ko/liquibase): Liquibase는 데이터베이스 스키마 변경 관리 솔루션으로, 개발부터 운영까지 데이터베이스 변경을 더 빠르고 안전하게 검토하고 릴리스할 수 있게 합니다
+- [mad](/ko/mad): 모든 도메인과 모든 IP에 대해 루트 CA와 파생 인증서를 발급합니다
+- [markdown](/ko/markdown): Markdown 변환기이자 문서 생성기
+- [markdownlint-cli](/ko/markdownlint-cli): MarkdownLint 명령줄 인터페이스
+- [markdownlint-cli2](/ko/markdownlint-cli2): markdownlint 라이브러리를 사용하여 Markdown/CommonMark 파일을 린팅하는 빠르고 유연한 구성 기반 명령줄 인터페이스
+- [markedpp](/ko/markedpp): markedpp는 markdown로 작성된 문서를 전처리하는 도구입니다
+- [md-fileserver](/ko/md-fileserver): 브라우저에서 markdown 파일을 로컬로 보기
+- [mdless](/ko/mdless): mdless는 터미널에서 Markdown 파일을 서식 지정하고 강조 표시된 보기를 제공하는 유틸리티입니다
+- [mdp](/ko/mdp): 명령줄 기반 Markdown 프레젠테이션 도구
+- [mindforger](/ko/mindforger): 노트북과 Markdown 편집기
+- [mongocli](/ko/mongocli): MongoDB CLI은 터미널에서 MongoDB 서비스를 관리할 수 있게 하는 현대적인 명령줄 인터페이스입니다
+- [mongodb-atlas](/ko/mongodb-atlas): 전체 소프트웨어 개발 생명주기(로컬 환경부터 클라우드까지)에 걸쳐 MongoDB Atlas를 관리하는 데 사용됩니다.
+- [mongosh](/ko/mongosh): MongoDB 데이터베이스와 상호작용하기 위한 CLI
+- [multitail](/ko/multitail): MultiTail은 터미널의 여러 창에서 로그 파일과 명령 출력을 모니터링하고 색칠하며 필터링하고 병합할 수 있습니다
+- [newman](/ko/newman): Newman은 Postman용 명령줄 컬렉션 러너입니다
+- [pacvim](/ko/pacvim): PacVim은 vim 명령어를 배우게 해주는 게임입니다
+- [pingora](/ko/pingora): Pingora는 빠르고 신뢰할 수 있으며 프로그래밍 가능한 네트워크 시스템을 구축하기 위한 Rust 프레임워크입니다
+- [postman](/ko/postman): Postman CLI는 Postman이 개발하고 지원하며 서명한 명령줄 보조 도구입니다
+- [protoc-gen-go](/ko/protoc-gen-go): protoc-gen-go 도구는 protocol buffer 컴파일러인 protoc의 컴파일러 플러그인입니다
+- [redis-commander](/ko/redis-commander): Redis-Commander는 Redis 데이터베이스를 조회, 편집, 관리하는 데 사용하는 Node.js 웹 애플리케이션입니다
+- [ru-cdc](/ko/ru-cdc): Rust로 작성된 또 다른 CDC 도구
+- [sclient](/ko/sclient): TLS(일명 SSL)로 보호된 서비스를 로컬에서 평문 연결로 공개하는 보안 클라이언트입니다
+- [scrapy](/ko/scrapy): Scrapy는 BSD 라이선스 기반의 빠르고 고수준인 웹 크롤링 및 웹 스크래핑 프레임워크로, 웹사이트를 크롤링하고 페이지에서 구조화된 데이터를 추출하는 데 사용됩니다. 데이터 마이닝부터 모니터링과 자동화된 테스트까지 다양한 용도로 사용할 수 있습니다
+- [sherlock](/ko/sherlock): Sherlock은 Sherlock Project에서 제공하는 강력한 명령줄 도구로, 여러 소셜 네트워크에서 사용자 이름을 찾을 수 있습니다
+- [simple-http-server](/ko/simple-http-server): Rust로 작성된 간단한 http 서버 (Windows/Mac/Linux)
+- [sqitch](/ko/sqitch): Sqitch는 데이터베이스 변경 관리 애플리케이션입니다
+- [stirling-pdf](/ko/stirling-pdf): 로컬에서 호스팅되는 웹 애플리케이션으로 PDF 파일에 다양한 작업을 수행할 수 있습니다
+- [tail](/ko/tail): BSD tail 프로그램의 기능을 모방하려는 Go 패키지
+- [tlrc](/ko/tlrc): tlrc는 Rust로 작성된 tldr 클라이언트입니다

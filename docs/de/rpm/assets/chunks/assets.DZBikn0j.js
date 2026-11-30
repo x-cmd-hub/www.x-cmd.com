@@ -1,0 +1,1 @@
+var e=`/de/rpm/assets/MiraclePlus.CRYx7NWd.webp`;export{e as t};

@@ -1,0 +1,2632 @@
+---
+url: /de/install.md
+---
+# `x install`
+
+Installing software across different systems is tedious. Homebrew on macOS, apt on Ubuntu, yum on CentOS—each has different commands, and some tools only provide a `curl | sh` script.
+
+`x install` hides all these complexities behind simple, consistent aliases:
+
+```bash
+x install <package>
+```
+
+## Supported packages
+
+### AI & LLM
+
+- [9router](/de/9router): Lokaler AI-Router, der 40+ Anbieter und 100+ Modelle mit automatischem Fallback und RTK-Tokenkomprimierung (20-40 % Einsparung) bündelt und Claude Code / Codex / Cursor sowie weitere Coding-Tools vereinheitlicht.
+- [AionUi](/de/aionui): Kostenlose, lokale Open-Source-24/7-Cowork-App für OpenClaw, Hermes Agent, Claude Code, Codex, OpenCode, Gemini CLI und 20+ weitere CLIs | Passen Sie Ihre Assistenten an | Gefällt Ihnen das, dann geben Sie einen Stern!
+- [Anthropic-Cybersecurity-Skills](/de/anthropic-cybersecurity-skills): Von der Community entwickelte Bibliothek für Cybersecurity-Skills von AI-Agenten · 817 strukturierte Skills, auf 6 Frameworks abgebildet (MITRE ATT&CK, NIST CSF 2.0, ATLAS, D3FEND, AI RMF, F3) · agentskills.io-Standard · funktioniert mit Claude Code, Codex, Cursor und 26+ Plattformen
+- [AstrBot](/de/astrbot): KI-Agent-Assistent und Entwicklungsframework, das zahlreiche IM-Plattformen, LLMs, Plugins und KI-Funktionen integriert und eine OpenClaw-Alternative sein kann. ✨
+- [BentoML](/de/bentoml): Der einfachste Weg, KI-Apps und Modelle bereitzustellen – APIs für Modellinferenz, Job-Warteschlangen, LLM-Apps, Multi-Modell-Pipelines und mehr erstellen!
+- [CLIProxyAPI](/de/cliproxyapi): Kapselt Gemini CLI, Antigravity, ChatGPT Codex, Claude Code und Grok Build in einen OpenAI/Gemini/Claude/Codex-kompatiblen API-Dienst, sodass Sie kostenloses Gemini 3.1 Pro, GPT 5.5, Grok 4.3, Claud... nutzen können.
+- [Chat2DB](/de/chat2db): KI-gesteuertes Datenbankwerkzeug und SQL-Client, der heißeste GUI-Client, unterstützt MySQL, Oracle, PostgreSQL, DB2, SQL Server, DB2, SQLite, H2, ClickHouse und mehr.
+- [CliRelay](/de/clirelay): Kapselt Gemini CLI, Antigravity, ChatGPT Codex, Claude Code, Qwen Code und iFlow in einen OpenAI/Gemini/Claude/Codex-kompatiblen API-Dienst, sodass Sie kostenloses Gemini 2.5 Pro, GPT 5, Claude, Qwe... nutzen können.
+- [ClickUi](/de/clickui): Der beste Weg, KI auf dem eigenen Rechner zu nutzen. Verwenden Sie lokale oder kostenpflichtige API-Modelle und ctrl+k zum Ein-/Ausblenden der Chat-Oberfläche. Erleben Sie die Zukunft der KI und helfen Sie mit, sie zu bauen!
+- [CodeGPT](/de/codegpt): Ein in Go geschriebenes CLI, das mit ChatGPT AI (gpt-4.1, gpt-4o) git-Commit-Nachrichten schreibt oder einen Code-Review-Überblick erstellt und automatisch einen git prepare-commit-msg-Hook installiert.
+- [ComfyUI](/de/comfyui): Die leistungsstärkste und modularste GUI, API und Backend für Diffusionsmodelle mit einer Graph-/Knoten-Oberfläche.
+- [ECC](/de/ecc): Optimierungssystem für die Leistung von KI-Agent-Harnesses. Skills, Instinkte, Speicher, Sicherheit und forschungsorientierte Entwicklung für Claude Code, Codex, Opencode, Cursor und darüber hinaus.
+- [Flowise](/de/flowise): KI-Agenten visuell erstellen
+- [Fooocus](/de/fooocus): Fokus auf Prompting und Generierung
+- [GhidraMCP](/de/ghidramcp): MCP-Server für Ghidra
+- [IRIS-Mini](/de/iris-mini): IRIS Mini ⚡ — der agentische CLI-Puls. Erzeugt Code-Gerüste 🏗️, steuert das lokale Dateisystem 📂 und automatisiert Ihren Entwickler-Workflow direkt aus dem Terminal 🚀. Reine Ausführung, null Reibung, lokal...
+- [KiroGate](/de/kirogate): API-Proxy-Gateway für Kiro IDE, kompatibel mit OpenAI und Anthropic, unterstützt Claude Code CLI
+- [KoboldAI-Client](/de/koboldai-client): Für GGUF-Unterstützung siehe KoboldCPP: https://github.com/LostRuins/koboldcpp
+- [LLM2CLIP](/de/llm2clip): LLM2CLIP verbessert bereits hochmoderne CLIP-Modelle deutlich.
+- [Langchain-Chatchat](/de/langchain-chatchat): Langchain-Chatchat (früher langchain-ChatGLM) ist eine RAG- und Agent-Anwendung auf Basis von Langchain und Sprachmodellen wie ChatGLM, Qwen und Llama für lokales Wissens-RAG
+- [LightRAG](/de/lightrag): [EMNLP2025] "LightRAG: Simple and Fast Retrieval-Augmented Generation"
+- [LlamaFactory](/de/llamafactory): Einheitliches effizientes Fine-Tuning von 100+ LLMs und VLMs (ACL 2024)
+- [MetaGPT](/de/metagpt): 🌟 Das Multi-Agent-Framework: Die erste KI-Softwarefirma, auf dem Weg zur Programmierung in natürlicher Sprache
+- [MoneyPrinterTurbo](/de/moneyprinterturbo): Erstellen Sie Kurzvideos mit einem Klick mithilfe von AI-LLMs.
+- [NextChat](/de/nextchat): ✨ Leichter und schneller KI-Assistent. Unterstützt: Web | iOS | MacOS | Android | Linux | Windows
+- [OfficeCLI](/de/officecli): OfficeCLI ist die erste und beste Office-Suite, die eigens für KI-Agenten entwickelt wurde, um Word-, Excel- und PowerPoint-Dateien zu lesen, zu bearbeiten und zu automatisieren. Kostenlos, quelloffen, einzelne Binärdatei, keine Office-Installation nötig
+- [Open-ClaudeCode](/de/open-claudecode): ClaudeCode-bezogenes Repository
+- [OpenAI-CLIP](/de/openai-clip): Einfache Implementierung des OpenAI-CLIP-Modells in PyTorch.
+- [OpenHands](/de/openhands): 🙌 OpenHands: KI-gesteuerte Entwicklung
+- [PDFMathTranslate](/de/pdfmathtranslate): [EMNLP 2025 Demo] Übersetzung wissenschaftlicher PDF-Publikationen mit erhaltenem Layout - KI-gestützte Übersetzung vollständiger PDF-Dokumente unter Erhalt des Layouts, unterstützt Google/DeepL/Ollama/OpenAI und bietet CLI/GUI/MCP/Docker/Zotero
+- [Windows-MCP](/de/windows-mcp): MCP-Server für Computer Use unter Windows
+- [abtop](/de/abtop): abtop ist ein CLI-Werkzeug ähnlich top zur Echtzeit-Überwachung mehrerer KI-Programmierassistenten und zeigt Tokenverbrauch, Kontextfenster und Ratenlimits an.
+- [adk-go](/de/adk-go): Das Agent Development Kit (ADK) ist ein flexibles und modulares Framework zur Entwicklung und Bereitstellung von KI-Agenten.
+- [agent-reach](/de/agent-reach): KI-Agenten Lese- und Suchzugriff auf Inhalte über mehrere Internetplattformen geben
+- [agents-cli](/de/agents-cli): Die CLI und Skills, die jeden Coding-Assistenten in einen Experten für das Erstellen, Bewerten und Bereitstellen von KI-Agenten auf Google Cloud verwandeln.
+- [agentsview](/de/agentsview): Sitzungen und Kosten aller KI-Coding-Agenten lokal durchsuchen, suchen und verfolgen.
+- [ai-renamer](/de/ai-renamer): Eine Node.js-CLI, die Ollama- und LM-Studio-Modelle (Llava, Gemma, Llama usw.) nutzt, um Dateien anhand ihres Inhalts intelligent umzubenennen
+- [ai-shell](/de/ai-shell): Ein CLI-Werkzeug, das natürliche Sprache in Shell-Befehle umwandelt.
+- [ai.cli](/de/ai.cli): 🤖 KI-gestützter CLI-Chatbot mit Unterstützung mehrerer Anbieter, Tool-Calling-Fähigkeiten, Streaming-Ausgabe und Vision-Eingabe. In C++20 gebaut.
+- [aichat](/de/aichat): All-in-One-LLM-CLI-Werkzeug mit Shell-Assistenten, Chat-REPL, RAG, KI-Werkzeugen und -Agenten, mit Zugriff auf OpenAI, Claude, Gemini, Ollama, Groq und mehr.
+- [aicommit2](/de/aicommit2): Ein reaktives CLI-Werkzeug, das Commit-Nachrichten für Git und Jujutsu mit Ollama, ChatGPT, Gemini, Claude, Mistral und anderen KIs erzeugt
+- [aicommits](/de/aicommits): Ein CLI-Werkzeug, das mit KI Ihre Git-Commit-Nachrichten für Sie schreibt
+- [aider](/de/aider): aider ist KI-Pair-Programming in Ihrem Terminal
+- [ainovel-cli](/de/ainovel-cli): Vollautomatisches KI-Roman-Generierungstool mit Multi-Agent-Architektur
+- [aiwitch](/de/aiwitch): Multi-Account-Manager für KI-CLIs (Codex, Claude Code)
+- [anthropic-cli](/de/anthropic-cli): Die CLI für die Claude API
+- [anything-llm](/de/anything-llm): Hören Sie auf, Ihre Intelligenz zu mieten. Besitzen Sie sie mit AnythingLLM. Alles, was Sie für eine leistungsstarke lokale Agentenerfahrung brauchen
+- [apm](/de/apm): APM (Agent Package Manager) ist ein quelloffener, Community-gesteuerter Abhängigkeitsmanager für KI-Coding-Agents. Agentische Abhängigkeiten einmal in apm.yml deklarieren und eine vollständig konfigurierte Einrichtung in GitHub Copilot, Claude Code, Cursor, OpenCode, Codex, Gemini, Windsurf, Kiro und mehr reproduzieren — mit transitiver Auflösung, Lockfile, Richtliniendurchsetzung und SBOM-Export.
+- [architecture-diagram-generator](/de/architecture-diagram-generator): Die quelloffene Claude Skill von Cocoon-AI, die Systembeschreibungen in normalem Englisch in professionelle Architekturdiagramme mit dunklem Design als eigenständige HTML-Datei verwandelt, mit integriertem Copy/PNG/PDF-Export und iterativer Verfeinerung im Chat.
+- [bark](/de/bark): iOS-Benachrichtigungs-App, die über eine einfache HTTP-API benutzerdefinierte Push-Benachrichtigungen an dein iPhone sendet, mit Benachrichtigungsgruppierung, eigenen Symbolen und Sounds, zeitkritischen Hinweisen, Verschlüsselung und Unterstützung für einen selbst gehosteten Server.
+- [beads](/de/beads): Ein Speicher-Upgrade für deinen Coding-Agent
+- [brabble](/de/brabble): "Hey, Computer" aus Star Trek. Sprechen Sie mit Ihrem Agenten. Hooks nach Auslösebefehlen ausführen. Läuft lokal, weil das Zeug gruselig ist.
+- [browser-use-py](/de/browser-use-py): Machen Sie Websites für KI-Agents zugänglich. Automatisieren Sie Aufgaben online ganz einfach.
+- [byterover-cli](/de/byterover-cli): ByteRover CLI (brv) – die portable Speicherebene für autonome Coding-Agents (zuvor Cipher)
+- [camsnap](/de/camsnap): CLI zum Aufnehmen von Schnappschüssen und kurzen Clips sowie zur Bewegungserkennung bei RTSP/ONVIF-Kameras
+- [canvas-cli](/de/canvas-cli): Reine Rust-Draw-Bibliothek (API wie Canvas), die es KI-Modellen ohne native Bildausgabe ermöglicht, Bilder zu erzeugen
+- [career-ops](/de/career-ops): KI-gestütztes Jobsuche-System auf Basis von Claude Code. 14 Skill-Modi, Go-Dashboard, PDF-Generierung, Batch-Verarbeitung.
+- [catai](/de/catai): Chat-UI und lokale API für die Llama-Modelle
+- [caveman](/de/caveman): 🪨 Warum viele Token nutzen, wenn wenige Token den Trick schaffen — Claude Code Skill, der durch Höhlenmenschen-Sprache 65 % der Tokens spart
+- [cc-connect](/de/cc-connect): Verbindet lokale KI-Coding-Agents (Claude Code, Cursor, Gemini CLI, Codex, Kimi CLI, OpenCode und 10+ weitere) mit Chat-Plattformen (Feishu/Lark, DingTalk, Slack, Telegram, Discord, WeChat Work, privates WeChat, QQ, LINE, Matrix, insgesamt 13). Steuern Sie Ihre lokalen Agents aus dem Chat heraus ferngesteuert für Code-Review, Debugging und Automatisierung — die meisten Plattformen brauchen keine öffentliche IP.
+- [cc-switch-cli](/de/cc-switch-cli): ⭐️ Ein plattformübergreifendes All-in-One-CLI-Assistentenwerkzeug für Claude Code, Codex und Gemini CLI.
+- [cc-switch](/de/cc-switch): CC-Switch ist eine plattformübergreifende Desktop-App für die einheitliche Verwaltung und das Ein-Klick-Wechseln von API-Konfigurationen, MCP-Servern und Skills über mehrere KI-CLI-Coding-Assistenten hinweg.
+- [ccmanager](/de/ccmanager): Session-Manager für Coding-Agenten für Claude Code / Gemini CLI / Codex CLI / Cursor Agent / Copilot CLI / Cline CLI / OpenCode / Kimi CLI
+- [ccstatusline](/de/ccstatusline): Ein hochgradig anpassbarer Statuszeilen-Formatter für Claude Code CLI mit Powerline-Unterstützung, Themes und Widgets für Modellinformationen, Git-Branch, Token-Verbrauch, Cache-Hit-Rate und mehr.
+- [ccxt](/de/ccxt): Eine Kryptowährungs-Handels-API mit über 100 Börsen in JavaScript, TypeScript, Python, PHP, C#, Go und Java.
+- [chatblade](/de/chatblade): Chatblade ist ein multifunktionales Kommandozeilen-Tool (CLI) zur Interaktion mit ChatGPT von OpenAI.
+- [chatbox](/de/chatbox): Leistungsstarker KI-Client
+- [chatgpt](/de/chatgpt): Kommandozeilenoberfläche für ChatGPT
+- [chroma](/de/chroma): Suchinfrastruktur für KI
+- [clanker](/de/clanker): Fragen Sie cloudbasierte Infrastruktur auf AWS, Kubernetes und mehr über natürliche Sprachbefehle aus Ihrem Terminal ab, erstellen und verwalten Sie sie.
+- [claude-code-router](/de/claude-code-router): Ein Router, der Claude Code die Arbeit mit mehreren Modell-Backends ermöglicht und flexible Umschaltung, automatisches Routing und reibungslose Multi-Modell-Zusammenarbeit unterstützt.
+- [claude-code](/de/claude-code): Claude Code ist ein agentisches Coding-Tool, das in Ihrem Terminal läuft, Ihre Codebasis versteht und Ihnen hilft, schneller zu programmieren, indem es Routineaufgaben ausführt, komplexen Code erklärt und git-Workflows übernimmt – alles über natürliche Sprachbefehle.
+- [claude-conversation-extractor](/de/claude-conversation-extractor): Extrahiert saubere Gesprächsprotokolle aus dem internen Speicher von Claude Code
+- [claude-gym](/de/claude-gym): Erinnert Entwickler, die Claude Code verwenden, während langer Aufgaben an Schreibtischübungen zu denken, indem lokale Protokolle überwacht werden.
+- [claude-hud](/de/claude-hud): Ein Claude Code-Plugin, das zeigt, was passiert - Kontextnutzung, aktive Tools, laufende Agenten und Fortschritt der Aufgaben
+- [claude-mem](/de/claude-mem): Persistenter Kontext über Sitzungen hinweg für jeden Agenten – erfasst alles, was dein Agent während der Sitzungen tut, komprimiert es mit KI und fügt relevanten Kontext in künftige Sitzungen wieder ein.
+- [claude-scholar](/de/claude-scholar): Halbautomatisierter Forschungassistent für akademische Forschung und Softwareentwicklung. Unterstützt Claude Code, Codex CLI, Kimi Code CLI und OpenCode bei Ideenfindung, Programmierung, Experimenten, Schreiben und Veröffentlichung.
+- [claude-squad](/de/claude-squad): Verwalten Sie mehrere KI-Terminal-Agents wie Claude Code, Codex, OpenCode und Amp.
+- [claude-tap](/de/claude-tap): Erfasst und inspiziert den API-Traffic von Coding-Agenten wie Claude Code, Codex CLI, Gemini CLI, Cursor CLI, OpenCode, Kimi/Kimi Code, Pi und Hermes in einem lokalen Trace-Viewer.
+- [claude-usage](/de/claude-usage): Visualisieren Sie die Token-Nutzung von Claude und schätzen Sie Kosten ab, indem lokale Protokolle gescannt und ein Dashboard im Browser oder in VS Code bereitgestellt werden.
+- [claude_code_src](/de/claude_code_src): Am 31.3.2026 hat Claude Code versehentlich Dateien mit Quellcode in das npm-Repository hochgeladen, Version 2.1.88, wobei die Datei cli.js.map 57 MB groß war und der Quellcode von Claude Code im Feld sourcesContent dieser Datei lag, nach dem Entpacken und Wiederherstellen rund 700.000 Codezeilen ergaben.
+- [claudecodeui](/de/claudecodeui): Verwenden Sie Claude Code, OpenCode, Cursor CLI und Codex auf Mobilgeräten und im Web mit CloudCLI (aka Claude Code UI). CloudCLI ist eine kostenlose Open-Source-Web-/GUI-Oberfläche, mit der Sie Ihre Claude-Code-Sitzungen und Projekte verwalten können.
+- [claudex](/de/claudex): Claude Code über einen lokalen Anthropic-kompatiblen Proxy mit ChatGPT Codex verbinden.
+- [claurst](/de/claurst): Agentisches Programmieren für Entwickler, die liefern.
+- [cli-anything](/de/cli-anything): Open-Source-Agent-native-Toolkit des HKU Data Science Lab, das über eine automatisierte Pipeline mit 7 Phasen strukturierte CLIs für beliebige Software (GIMP, Blender, LibreOffice, Draw.io usw.) erzeugt und so KI-Agenten echte professionelle Software ohne fragile GUI-Automatisierung oder eingeschränkte APIs steuern können.
+- [cli-pulse](/de/cli-pulse): Echtzeit-Tracking von Nutzung, Kosten und Kontingenten für über 50 KI-CLI-Tools (Claude Code, Codex, Gemini, Cursor, Copilot…) – plus Fernsteuerung deiner KI-Coding-Sitzungen auf dem Mac vom Handy aus. macOS-Menüleiste · iOS-App
+- [cli](/de/cli): Bito CLI (Command Line Interface) bietet eine Kommandozeilenschnittstelle für die Chat-Funktion von Bito AI. Im Laufe der Zeit wird CLI weitere Funktionen und neue Befehlsoptionen hinzufügen, um komplexe Automatisierung und Produktivität zu unterstützen.
+- [clickclickclick](/de/clickclickclick): Autonomer Android- und Computereinsatz mit jedem LLM (lokal oder remote)
+- [cline](/de/cline): Autonomer Coding-Agent als SDK, IDE-Erweiterung oder CLI-Assistent.
+- [clipsketch-ai](/de/clipsketch-ai): Video-Momente in handgezeichnete Geschichten verwandeln
+- [cloudflare-agents](/de/cloudflare-agents): Erstelle und deploye persistente, zustandsbehaftete KI-Agenten im Cloudflare-Netzwerk, mit integrierter Unterstützung für Zustandsverwaltung, Zeitplanung, Workflows und Echtzeitkommunikation.
+- [clypra](/de/clypra): Ein quelloffener Desktop-Videoeditor auf Basis von Tauri, React und TypeScript, mit Mehrspur-Timeline, framegenauem Zuschneiden, professionellen Audio-Wellenformen, FFmpeg-basiertem Export und nativer Leistung auf allen Plattformen.
+- [code2prompt](/de/code2prompt): Eine Rust-CLI, die eine Codebasis in einen einzigen LLM-Prompt umwandelt – mit Quellbaum, Handlebars-Templating, Tokenzählung und Git-Integration; liefert Python SDK und MCP Server mit.
+- [codegraph](/de/codegraph): Indiziert Ihre Codebasis in einen lokalen Wissensgraphen und macht KI-Coding-Agenten schneller und günstiger, indem Datei-Exploration durch effiziente Graphabfragen ersetzt wird.
+- [codewhale](/de/codewhale): Quelloffenes, community-getriebenes Agent-Harness
+- [codex](/de/codex): OpenAI Codex CLI - schlanker Coding-Agent, der in Ihrem Terminal läuft
+- [conductor](/de/conductor): Ein CLI-Werkzeug zum Definieren und Ausführen von Multi-Agent-Workflows mit dem GitHub Copilot SDK und dem Anthropic Agents SDK.
+- [confucius4-tts](/de/confucius4-tts): Die quelloffene, LLM-basierte mehrsprachige Zero-Shot-Voice-Cloning-TTS-Engine von Netease Youdao, die akzentfreien sprachübergreifenden Transfer und Emotionserhalt in 14 Sprachen ohne Referenztext unterstützt.
+- [context-mode](/de/context-mode): Kontext-Sandbox und Engine für Sitzungskontinuität von KI-Agenten, die große Tool-Ausgaben abfängt, 11 MCP-Tools bereitstellt, um Rohdaten aus dem Kontextfenster zu halten, und Sitzungsereignisse in SQLite + FTS5 verfolgt, sodass die Verdichtung keinen Zustand verliert.
+- [continue](/de/continue): Open-Source-Coding-Agent
+- [copilot](/de/copilot): Die GitHub Copilot CLI bringt die Leistung des Copilot Coding Agent direkt in Ihr Terminal.
+- [crawl4ai](/de/crawl4ai): Websites crawlen und scrapen, um Webinhalte in sauberes, LLM-fertiges Markdown für RAG, Agenten und Datenpipelines umzuwandeln.
+- [cross-platform-llm-client](/de/cross-platform-llm-client): Ein einheitlicher plattformübergreifender KI-Client, der nahtlose Übergänge zwischen Standard-Cloud-APIs und der Offline-Ausführung benutzerdefinierter und unzensierter Sprachmodelle auf dem Gerät unterstützt.
+- [crush](/de/crush): KI-Coding-Agent für Terminals vom Charm-Team
+- [ctx](/de/ctx): Open-Source-CLI für die schnelle lokale Suche in früheren Coding-Agent-Sitzungen. In Rust mit lokalem SQLite-Index geschrieben, entdeckt und importiert ctx automatisch Verläufe aus Claude Code, Codex, Cursor, Pi und über 40 weiteren Agenten, sodass aktuelle und zukünftige Agenten frühere Entscheidungen, Befehle und Fehler mit rund 50x weniger Tokens erneut nutzen können als bei einer Suche in Rohprotokollen.
+- [cursor](/de/cursor): Ein moderner Code-Editor mit tief integrierter KI-Unterstützung beim Programmieren
+- [deadend-cli](/de/deadend-cli): Agentische Pentest-Tools. Vollständig selbst gehostet. Jedes auf LiteLLM verfügbare Modell (Ollama, anthropic, openai...)
+- [deepseek-harness](/de/deepseek-harness): DeepSears quelloffener Agent-Harness (dsh) mit einer auf Cordis basierenden "alles ist ein Plugin"-Architektur. Vereint Profil-Start, Plugin-Verwaltung und eine Web-UI, die lokal über npx gestartet werden kann.
+- [deepseek-reasonix](/de/deepseek-reasonix): Führen Sie einen kosteneffizienten KI-Coding-Agenten in Ihrem Terminal aus, der speziell für das Prefix-Caching von DeepSeek entwickelt wurde, um API-Kosten zu minimieren.
+- [design-extract](/de/design-extract): Extrahiert umfassende Design-Sprache aus Live-Websites, erzeugt plattformübergreifenden Code und Design-Tokens und prüft die Systemkonsistenz.
+- [determined](/de/determined): Determined ist eine quelloffene Plattform für maschinelles Lernen, die verteiltes Training, Hyperparameter-Tuning, Experiment-Tracking und Ressourcenverwaltung vereinfacht. Funktioniert mit PyTorch und TensorFlow.
+- [dexter](/de/dexter): Autonomer Agent für tiefgreifende Finanzresearch – ein Claude Code für Finanzen. In TypeScript geschrieben und auf Bun ausgeführt, zerlegt Dexter komplexe Anfragen in schrittweise Pläne, wählt die passenden Finanzdaten-APIs (Gewinn- und Verlustrechnungen, Cashflow, Bilanzen in Echtzeit), validiert Ergebnisse selbst und verfeinert sie, bis eine selbstbewusste, datenbasierte Antwort entsteht.
+- [dify](/de/dify): Produktionsreife Plattform für die Entwicklung agentischer Workflows.
+- [easy-llm-cli](/de/easy-llm-cli): Ein quelloffener KI-Agent, der mit mehreren LLM-Modellen kompatibel ist
+- [eightctl](/de/eightctl): Eight Sleep CLI zum Abrufen von Daten und Steuern Ihrer Pods.
+- [elia](/de/elia): elia ist eine Anwendung zur Interaktion mit LLMs, die vollständig in Ihrem Terminal läuft und auf Tastaturfokus, Effizienz und Spaß bei der Nutzung ausgelegt ist!
+- [evo](/de/evo): Ein Autoresearch-Orchestrator, der parallele LLM-Subagenten startet, um Metriken zu entdecken, per Experimenten über Code zu iterieren und per Tree-Search den Score zu verbessern — erweitert Karpathys Autoresearch um geteilten Zustand, Gates und Remote-Sandboxes.
+- [excel-mcp-server](/de/excel-mcp-server): Ein Model-Context-Protocol-Server für die Bearbeitung von Excel-Dateien
+- [fara](/de/fara): Automatisiert Webaufgaben, indem er Webseiten visuell erfasst und Maus und Tastatur des Computers steuert, um mehrstufige Aktionen auszuführen.
+- [firecrawl-mcp-server](/de/firecrawl-mcp-server): Offizieller Firecrawl MCP Server – verleiht Cursor, Claude und anderen LLM-Clients leistungsstarkes Web-Scraping und -Suchfunktionen.
+- [firecrawl](/de/firecrawl): APIs und SDKs, um im großen Maßstab im Web zu suchen, zu scrapen und damit zu interagieren und Seiten in sauberes Markdown oder strukturierte Daten für KI-Agenten verwandeln
+- [fireworks-tech-graph](/de/fireworks-tech-graph): Open-Source-Claude-Code-Skill von yizhiyanhua-ai, der natürlichsprachliche Systembeschreibungen (Chinesisch/Englisch) in SVG- und 1920-px-PNG-Diagramme in 8 visuellen Stilen und 14 UML-/AI-Agent-Diagrammtypen verwandelt, mit eingebautem Domänenwissen für AI/RAG/Mem0/Multi-Agent-Muster — ohne DSL, ohne Drag-and-drop.
+- [flowtrace](/de/flowtrace): Führt KI-Agenten-Workflows als Reihe überprüfbarer Schritte aus und speichert jede Ausgabe in einem versionierten Repository zur Verifikation, Fehlersuche und Wiederverwendung.
+- [fox](/de/fox): Hochleistungs-Lokaler LLM-Inferenzserver und Drop-in-Ersatz für Ollama, mit niedrigerer TTFT und höherem Durchsatz durch Prefix-Caching und kontinuierliches Batching
+- [gastown](/de/gastown): Manager für Arbeitsbereiche mit mehreren Agenten
+- [gemini-cli](/de/gemini-cli): Gemini CLI ist ein offizielles Kommandozeilen-Tool von Google. Als KI-gestützter Assistent für Entwickler gedacht, verbindet es sich mit Ihren lokalen Tools, versteht Ihren Code und hilft, Ihre Arbeitsabläufe zu straffen.
+- [gemini-mcp-tool](/de/gemini-mcp-tool): MCP-Server, der KI-Assistenten die Interaktion mit Google Gemini CLI ermöglicht und das riesige Token-Fenster von Gemini für die Analyse großer Dateien und zum Verstehen von Codebasen nutzt
+- [gemini-web2api](/de/gemini-web2api): Verwandelt die Weboberfläche von Google Gemini in eine kostenlose, selbst gehostete, OpenAI-kompatible API für Entwicklung und Experimente.
+- [get-shit-done](/de/get-shit-done): Orchestriert KI-Agenten für die Steuerung der spezifikationsgetriebenen Softwareentwicklung – von Planung und Recherche über Codeausführung und Verifikation bis hin direkt aus Ihrer Kommandozeile.
+- [gifgrep](/de/gifgrep): Grep das GIF. Bleib am Boden.
+- [github-mcp-server](/de/github-mcp-server): Offizieller MCP-Server von GitHub
+- [gpt-cli](/de/gpt-cli): Kommandozeilenoberfläche für ChatGPT, Claude und Bard
+- [gpt-engineer](/de/gpt-engineer): gpt-engineer ist ein kommerzielles Projekt, das Webanwendungen automatisch erzeugt, indem es über natürliche Sprache mit KI interagiert
+- [gpt_academic](/de/gpt_academic): Bietet praktische Interaktionsschnittstellen für große Sprachmodelle wie GPT/GLM, optimiert insbesondere das Lesen, Überarbeiten und Schreiben von Fachpapieren, ist modular aufgebaut, unterstützt eigene Shortcut-Buttons und Funktions-Plugins, Projektanalyse und Selbstübersetzung in Python und C++, die Übersetzung und Zusammenfassung von PDF-/LaTeX-Papern, parallele Abfragen mehrerer LLM-Modelle sowie lokale Modelle wie chatglm3, und bindet Tongyi Qianwen, deepseekcoder, iFlytek Spark, Wenxin Yiyan, llama2, rwkv, claude2 und weitere ein.
+- [gptcommit](/de/gptcommit): Ein Git-Hook prepare-commit-msg zum Verfassen von Commit-Nachrichten mit LLMs.
+- [gptme](/de/gptme): Ihr Agent in Ihrem Terminal, ausgestattet mit lokalen Werkzeugen: schreibt Code, nutzt das Terminal, surft im Web. Bauen Sie Ihren eigenen dauerhaften autonomen Agenten!
+- [gptscript](/de/gptscript): GPTScript ist eine neue Skriptsprache, die Ihre Interaktion mit einem Large Language Model (LLM), nämlich OpenAI, automatisiert
+- [gptui](/de/gptui): GPTUI ist ein GPT-Konversations-TUI-Tool (Textual User Interface), das im Terminal läuft
+- [graphrag](/de/graphrag): Ein modulares, graphbasiertes Retrieval-Augmented Generation (RAG) System
+- [grok-cli](/de/grok-cli): Ein Open-Source-Coding-Agent für die Grok API
+- [gtt](/de/gtt): Google Translate TUI (Original). Unterstützt derzeit Apertium, Bing, ChatGPT, DeepL, DeepLX, Google, LibreTranslate und Reverso.
+- [guardian-cli](/de/guardian-cli): Guardian ist ein produktionsreifes CLI-Werkzeug zur Automatisierung von Penetrationstests mit KI, das Google Gemini und LangChain nutzt, um intelligente schrittweise Penetrationstest-Workflows zu orchestrieren...
+- [handler](/de/handler): A2A-Protokollclient für Ihr Terminal
+- [harbor](/de/harbor): ein Framework zum Ausführen von Agenten-Bewertungen sowie zum Erstellen und Nutzen von RL-Umgebungen (benötigt git und Docker)
+- [headroom-desktop](/de/headroom-desktop): Entsperren Sie die doppelte Nutzung von Claude Code und Codex
+- [headroom](/de/headroom): Komprimiert Tool-Ausgaben, Logs, Dateien und RAG-Chunks, bevor sie das LLM erreichen. 60-95 % weniger Tokens, gleiche Antworten. Bibliothek, Proxy, MCP-Server.
+- [hermes-agent](/de/hermes-agent): Der selbstverbessernde KI-Agent von Nous Research. Es ist der einzige Agent mit integrierter Lernschleife
+- [hermes-control-interface](/de/hermes-control-interface): Self-hosted Web-Dashboard für den Hermes KI-Agenten-Stack — Chat, Terminals, Dateien, Token-Analysen, MCP-Server und Multi-Agent-Workflows hinter einem Passwortschutz verwalten.
+- [hermes-web-ui](/de/hermes-web-ui): Deployen Sie ein Self-hosted Web-Dashboard, um Hermes-Agent-Chatsitzungen zu verwalten, Kanäle zu konfigurieren, die Nutzung zu überwachen und Jobs zu planen.
+- [hermes-webui](/de/hermes-webui): Bietet eine Self-hosted Weboberfläche zur Interaktion mit und Verwaltung des dauerhaften, selbstverbessernden KI-Agenten Hermes und ermöglicht kontinuierliches Lernen und Aufgabenautomatisierung.
+- [hermes-workspace](/de/hermes-workspace): Verwalte AI-Agenten mit einem einheitlichen Arbeitsbereich für Chat, Dateien, Speicher, Fähigkeiten und ein Terminal.
+- [hindsight](/de/hindsight): Open-Source-Speichersystem für Agenten, das das Langzeitgedächtnis in einer biomimetischen dreischichtigen Struktur (Welt / Erfahrungen / mentale Modelle) organisiert und die Primitiven retain/recall/reflect nutzt, sodass KI-Agenten wirklich lernen und nicht nur die Historie abrufen.
+- [horizon](/de/horizon): Selbst gehosteter KI-Nachrichtenradar: Aggregiert, ruft ab, bewertet, dedupliziert und fasst Hacker News, Reddit, RSS, Telegram, GitHub und mehr zu einem täglichen zweisprachigen Briefing zusammen — mit Pages-Veröffentlichung, E-Mail-Abonnement, Feishu/Slack/Webhook-Push und MCP-Integration.
+- [how2](/de/how2): Verwendet einen externen KI-Server, um die besten Vorschläge für Unix-Befehlszeilen zu finden
+- [huggingface](/de/huggingface): Der offizielle Python-Client für den Huggingface Hub
+- [hummingbot](/de/hummingbot): Entwickelt und deployt automatisierte Handelsbots für zentralisierte und dezentralisierte Kryptowährungsbörsen.
+- [hyperframes](/de/hyperframes): Rendert deterministische MP4-Videos aus HTML-, CSS- und JavaScript-Animationen mit einer CLI und einem agentenfreundlichen Framework.
+- [insforge](/de/insforge): Bietet eine agentenfreundliche Backend-Plattform, mit der KI Datenbanken, Authentifizierung, Speicher und Serverless-Funktionen direkt konfigurieren kann.
+- [inspector](/de/inspector): Visuelles Testwerkzeug für MCP-Server
+- [jcode](/de/jcode): Der RAM-effizienteste und intelligenteste KI-Coding-Agent für das Terminal, der Claude, OpenAI, Gemini, Copilot, Azure, MCP und TUI unterstützt.
+- [junie](/de/junie): KI-Coding-Assistent von JetBrains
+- [khoj](/de/khoj): Ihr zweites Gehirn mit KI. Selbst hostbar. Holen Sie Antworten aus dem Web oder Ihren Dokumenten. Bauen Sie eigene Agenten, planen Sie Automatisierungen, führen Sie tiefgehende Forschungen durch. Verwandeln Sie jedes Online- oder lokale LLM in Ihren persönlichen, autonomen ...
+- [kimi-cli](/de/kimi-cli): Ein von MoonshotAI veröffentlichter KI-Agent, der Ihnen bei Softwareentwicklungsaufgaben und Terminal-Operationen hilft.
+- [kimi-code](/de/kimi-code): Der Ausgangspunkt für Next-Gen-Agenten von MoonshotAI. Ein KI-Coding-Agent, der in Ihrem Terminal lebt und Ihnen hilft, Code zu lesen und zu bearbeiten, Shell-Befehle auszuführen, Dateien zu suchen und Softwareentwicklungsaufgaben schneller abzuschließen.
+- [kolosal-cli](/de/kolosal-cli): Extrem leichte Alternative zu Ollama und Qwen Code, um Llama 3.3, DeepSeek-R1, Phi-4, Gemma 3, Mistral Small 3.1 und andere große Sprachmodelle auszuführen.
+- [kuku](/de/kuku): Verwalten Sie einen lokalen Tresor mit Markdown-Notizen mit persönlichem Wiki, KI-gestützter Bearbeitung, Graphnavigation und optionaler verschlüsselter Synchronisierung unter macOS.
+- [lacy](/de/lacy): Sprechen Sie mit Ihrer Shell — Befehle werden ausgeführt, Fragen gehen an die KI. Ohne Präfixe.
+- [langchain](/de/langchain): Die Plattform für Agentenentwicklung.
+- [langflow](/de/langflow): Langflow ist ein leistungsstarkes Werkzeug zum Erstellen und Bereitstellen von KI-Agenten und Workflows.
+- [last30days-skill](/de/last30days-skill): KI-Agenten-Skill, der ein beliebiges Thema über Reddit, X, YouTube, HN, Polymarket und das Web recherchiert und anschließend eine belegte Zusammenfassung erstellt
+- [lightpanda](/de/lightpanda): der headless Browser, entwickelt für KI und Automatisierung
+- [lightweight-charts](/de/lightweight-charts): Leichte, leistungsstarke Finanzcharting-Bibliothek von TradingView für interaktive Kerzen-, Linien- und Flächendiagramme auf HTML5-Canvas.
+- [linkedin-cli](/de/linkedin-cli): KI-Agenten-freundliche CLI zur Steuerung von LinkedIn-Konten und Abruf von Echtzeitdaten.
+- [linkedin-mcp-server](/de/linkedin-mcp-server): Open-Source-MCP-Server für LinkedIn. Gib Claude und jedem MCP-kompatiblen KI-Agenten Zugriff auf Profile, Unternehmen, Jobs und Nachrichten.
+- [litecode](/de/litecode): CLI-Tool für KI-Modelle mit 8k Kontext
+- [litellm](/de/litellm): Rufen Sie alle LLM-APIs im OpenAI-Format auf. Nutzen Sie Bedrock, Azure, OpenAI, Cohere, Anthropic, Ollama, Sagemaker, HuggingFace, Replicate (100+ LLMs)
+- [llama.cpp](/de/llama.cpp): LLM-Inferenz in C/C++
+- [llamafile](/de/llamafile): LLMs mit einer einzigen Datei verteilen und ausführen.
+- [llm-checker](/de/llm-checker): Fortschrittliches CLI-Tool, das Ihre Hardware scannt und Ihnen genau sagt, welche LLM- oder sLLM-Modelle Sie lokal ausführen können, mit vollständiger Ollama-Integration.
+- [llm-course](/de/llm-course): Kurs für den Einstieg in Large Language Models (LLMs) mit Roadmaps und Colab-Notebooks.
+- [llm-pid-tuner](/de/llm-pid-tuner): Minimales, auf LLM basierendes PID-Autotuning-System (CLI-Version)
+- [llm-wiki-compiler](/de/llm-wiki-compiler): Der Wissenscompiler. Rohquellen rein, verlinktes Wiki raus. Inspiriert von Karpathys LLM-Wiki-Muster.
+- [llm-workflow-engine](/de/llm-workflow-engine): Leistungsstarke CLI und Workflow-Manager für LLMs (Kernpaket)
+- [llm](/de/llm): Von der Kommandozeile auf große Sprachmodelle zugreifen
+- [llm_client](/de/llm_client): Die einfachste Rust-Schnittstelle für lokale LLMs und eine Schnittstelle für deterministische Signale aus probabilistischen LLM-Vibes
+- [llmfit](/de/llmfit): Hunderte Modelle und Anbieter. Ein Befehl findet, was auf Ihrer Hardware läuft.
+- [lobehub](/de/lobehub): 🤯 LobeHub ist Ihr Chief Agent Operator, der Ihre Agenten durch Einstellung, Planung und Berichte über Ihr gesamtes KI-Team in 7×24-Betrieb organisiert.
+- [longcat-video](/de/longcat-video): Meituan's quelloffenes 13,6B-Modell zur Videogenerierung, das Text/Bild/Audio-zu-Video und Video-Fortsetzung mit minutenlanger Generierung und Multi-Reward-RLHF vereint.
+- [lottie](/de/lottie): Text-to-lottie ist ein Open-Source-Framework, das Coding-Agenten (Claude Code, Codex, Cursor usw.) erlaubt, produktionsreife Lottie-Animationen aus Text-Prompts zu erzeugen, mit Hot-Reload-Player für Live-Vorschau und Inspektion.
+- [maigret](/de/maigret): Finden Sie die Online-Konten einer Person anhand des Benutzernamens über 3000+ Websites hinweg und erstellen Sie detaillierte OSINT-Berichte.
+- [many-ai-cli](/de/many-ai-cli): Lokales Web-Dashboard zur Verwaltung von Freigaben und zur Überwachung paralleler KI-Coding-CLI-Sitzungen.
+- [markdansi](/de/markdansi): Markdown zu ANSI in TypeScript auf Basis von Micro-Mark, mit Unterstützung für URLs, Tabellen, Listen und mehr.
+- [mcp-atlassian](/de/mcp-atlassian): MCP-Server für Atlassian-Tools (Confluence, Jira)
+- [mcp-cli](/de/mcp-cli): Eine schlanke, auf Bun basierende CLI zur Interaktion mit MCP-Servern (Model Context Protocol).
+- [mcp-client-cli](/de/mcp-client-cli): Ein einfaches CLI zum Ausführen von LLM-Prompts und Implementieren eines MCP-Clients.
+- [mcp-client-for-ollama](/de/mcp-client-for-ollama): TUI-MCP-Client für Ollama, der die Leistung lokaler LLMs nutzt, mit allen Kern-MCP-Primitiven (Tools, Prompts, Ressourcen), Agentenmodus, Mehrfachserver, Modellwechsel und Streaming-Antworten.
+- [mcp-server-browserbase](/de/mcp-server-browserbase): MCP-Server, der LLMs erlaubt, einen Browser mit Browserbase und Stagehand zu steuern
+- [mcp-server](/de/mcp-server): Ein MCP-Server für die Interaktion mit der Financial-Datasets-Aktienmarkt-API.
+- [mcp](/de/mcp): Browser MCP ist ein Model Context Provider (MCP)-Server, mit dem KI-Anwendungen Ihren Browser steuern können
+- [mcphost](/de/mcphost): Eine CLI-Host-Anwendung, die es Large Language Models (LLMs) ermöglicht, über das Model Context Protocol (MCP) mit externen Tools zu interagieren.
+- [mcpm.sh](/de/mcpm.sh): MCPM ist ein Open-Source-Dienst und ein CLI-Paketverwaltungstool für MCP-Server.
+- [meetily](/de/meetily): Datenschutzorientierter KI-Meetingsassistent auf Basis von Rust. Komplett lokale Verarbeitung mit 4x schnellerer Live-Transkription durch Parakeet/Whisper, Sprecherdiarisierung und Ollama-Zusammenfassung. Ein-Klick-Installer für macOS und Windows; Linux-Builds aus dem Quellcode. Keine Cloud erforderlich.
+- [mempalace](/de/mempalace): Das am besten benchmarkierte Open-Source-KI-Gedächtnissystem. Und es ist kostenlos.
+- [mercury-agent](/de/mercury-agent): Seelengetriebener KI-Agent mit berechtigungsgehärteten Tools, Token-Budgets und Multi-Channel-Zugriff. Läuft rund um die Uhr über CLI oder Telegram.
+- [milvus](/de/milvus): Milvus ist eine leistungsstarke, cloud-native Vektordatenbank für skalierbare Vektor-ANN-Suche
+- [mission-control](/de/mission-control): Self-hosted Dashboard für die Orchestrierung von KI-Agentenflotten — Aufgabenverteilung, Kostenverfolgung, Sicherheitsaudit
+- [mistral-vibe](/de/mistral-vibe): Mistrals quelloffener CLI-Coding-Assistent.
+- [ml-intern](/de/ml-intern): Automatisiert die Entwicklung des maschinellen Lernens, indem es über eine Kommandozeile den Code mit der Hugging-Face-Ökosystem recherchiert, schreibt und ausliefert.
+- [mlx-knife](/de/mlx-knife): ollama-ähnliches CLI-Werkzeug für MLX-Modelle auf huggingface (pull, rm, list, show, serve usw.)
+- [mmx-cli](/de/mmx-cli): Die offizielle CLI für die MiniMax AI Platform, die Textchat, Bildgenerierung, Videogenerierung, Sprachsynthese, Musikerstellung, Bildverständnis und Websuche unterstützt
+- [mods](/de/mods): KI für die Kommandozeile, gebaut für Pipelines.
+- [moltbot](/de/moltbot): Moltbot ist ein persönlicher KI-Assistent, den Sie auf Ihren eigenen Geräten ausführen.
+- [moss-tts-nano](/de/moss-tts-nano): MOSS-TTS-Nano ist ein quelloffenes, mehrsprachiges Text-to-Speech-Modell mit 0,1B Parametern von MOSI.AI und dem OpenMOSS-Team, das eine rein autoregressive Pipeline (Audio Tokenizer + LLM) nutzt; 48 kHz Stereo, Streaming auf einer 4-Kern-CPU, 20 Sprachen und Zero-Shot-Voice-Cloning.
+- [motion-canvas](/de/motion-canvas): Erstellen Sie programmatisch Vektoranimationen und synchronisieren Sie sie mit Audio – mit einer TypeScript-Bibliothek und einem Editor mit Live-Vorschau.
+- [n8n-mcp](/de/n8n-mcp): MCP-Server, der AI-Assistenten die vollständige n8n-Knotenbibliothek (816 Kern- + 1029 Community-Knoten), Operationen, 2352 Vorlagen und die Workflow-Verwaltungs-API bereitstellt – zum Suchen, Validieren, Erzeugen und Deployen von n8n-Workflows.
+- [nanobot](/de/nanobot): Leichter, quelloffener KI-Agent für Ihre Tools, Chats und Workflows.
+- [new-api](/de/new-api): Ein einheitliches KI-Modell-Hub für Aggregation und Verteilung. Es unterstützt die Umwandlung verschiedener LLMs in OpenAI-, Claude- oder Gemini-kompatible Formate. Ein zentrales Gateway für p...
+- [next-ai-draw-io](/de/next-ai-draw-io): Erstellen und bearbeiten Sie draw.io-Diagramme – einschließlich komplexer Cloud-Architekturen und Flussdiagrammen – mit Befehlen in natürlicher Sprache in einer Web- oder Desktop-App.
+- [nika](/de/nika): Workflow-Engine für KI: ein einzelner .nika.yaml-DAG (LLM-Schritte, Shell-Schritte, Tool-Aufrufe), statisch geprüft, bevor ein einziges Token verbraucht wird (nika check: schema, permits, cost floor), und hinterlässt eine manipulationssichere Spur (nika trace verify). Local-first, Mock- und Ollama-Pfade brauchen keinen API-Schlüssel.
+- [no-mistakes](/de/no-mistakes): Lokaler git-Proxy, der vor Ihrem echten Remote sitzt. Ein Push an no-mistakes startet einen Wegwerf-Worktree, führt eine KI-gesteuerte Validierungspipeline aus (review → test → docs → lint → push → PR → CI) und leitet den Branch erst dann an das konfigurierte Push-Ziel weiter – und eröffnet einen sauberen PR –, wenn alle Gates grün sind.
+- [notebooklm-mcp-cli](/de/notebooklm-mcp-cli): Programmatischer Zugriff auf Google NotebookLM – über die Kommandozeile (CLI), einen Model Context Protocol (MCP)-Server und KI-Agent-Skills.
+- [notion-mcp-server](/de/notion-mcp-server): Offizieller Notion MCP Server
+- [oh-my-claudecode](/de/oh-my-claudecode): Teamorientierte Multi-Agent-Orchestrierung für Claude Code
+- [oh-my-openagent](/de/oh-my-openagent): omo/lazycodex: Der Coding-Agent für Tokenmaxxer; die einzige Agent-Harness für komplexe Codebasen. Für dein Codex, für dein OpenCode
+- [oh-my-pi](/de/oh-my-pi): Batteries-included-Fork des minimalistischen Pi-Coding-Agents – bringt LSP, Debug-Adapter, persistente Laufzeiten, Browser-/Desktop-Automatisierung und Subagents von Haus aus mit.
+- [ollama](/de/ollama): Mit Llama 2, Mistral und anderen großen Sprachmodellen schnell starten
+- [open-design](/de/open-design): Open-Source-Alternative zu Claude Design – verwandelt die Claude Code / Codex / Cursor CLI auf deinem Laptop in eine Design-Engine. Formuliere ein Briefing und streame UI-Prototypen, Decks, Videos und Marken-Artefakte; 150 DESIGN.md-Systeme, 100+ Skills und 261 Plugins sind ab Werk dabei.
+- [open-interpreter](/de/open-interpreter): Eine quelloffene, lokal ausgeführte Implementierung von OpenAIs Code Interpreter
+- [open-notebook](/de/open-notebook): Open-Source-Alternative zu Googles NotebookLM mit Fokus auf Privatsphäre. Hosten Sie eine private Wissensdatenbank mit 18+ KI-Anbietern, multimodaler Recherche, kontextbewusstem Chat und professioneller Erstellung von Podcasts mit mehreren Sprechern.
+- [open-webui](/de/open-webui): Benutzerfreundliche KI-Oberfläche (unterstützt Ollama, OpenAI API, ...)
+- [openagent](/de/openagent): Open-Source-Agentic-Coding-CLI für dein Terminal. Mehrere Anbieter (OpenAI, Anthropic, Gemini, Mistral, Groq, DeepSeek, xAI, Ollama, OpenRouter), tokeneffizient, mit Websuche und Unterstützung für MCP-Server...
+- [openai-cli](/de/openai-cli): Command-Line-Client für OpenAI-APIs
+- [openai_realtime_client](/de/openai_realtime_client): Ein einfacher Client und Utils für die Arbeit mit der Realtime API von OpenAI in Python
+- [openalice](/de/openalice): Ihre Ein-Personen-Wall-Street – ein KI-Handelsagent für Aktien, Krypto, Rohstoffe, Forex und Makro, durchgängig von der Recherche über den Positionseinstieg und das laufende Management bis zum Ausstieg. UTA isoliert Broker-Zugangsdaten, Trading-as-Git hinterlässt eine prüfbare Audit-Spur und jede Order erfordert eine ausdrückliche menschliche Freigabe.
+- [openapi-tui](/de/openapi-tui): Terminal-UI zum Auflisten, Durchsuchen und Ausführen von APIs, die mit OpenAPI v3.0 und v3.1 spezifiziert sind
+- [openclaude](/de/openclaude): läuft überall. nutzt alles
+- [openclaw](/de/openclaw): Ein persönlicher KI-Assistent, den Sie auf Ihren eigenen Geräten ausführen.
+- [opencli](/de/opencli): Verwandeln Sie jede Website in eine CLI und nutzen Sie Ihren angemeldeten Browser mit einem KI-Agenten.
+- [opencode-anthropic-login-via-cli](/de/opencode-anthropic-login-via-cli): OpenCode-Plugin zur Nutzung von Anthropic-Modellen mit Ihrem Claude Pro/Max-Abonnement
+- [opencode](/de/opencode): Der KI-Coding-Agent für das Terminal.
+- [openfang](/de/openfang): Führt autonome Agenten nach Zeitplan aus, um kontinuierliche Aufgaben wie Recherche, Lead-Generierung und Social-Media-Management zu erledigen.
+- [openharness](/de/openharness): Quelloffene lokale Terminal-cli mit beliebigem LLM
+- [openhuman](/de/openhuman): Führt auf Ihrem Desktop einen persönlichen KI-Agenten aus, der automatisch eine private Wissensdatenbank aus verbundenen Apps wie Gmail, Slack und Notion aufbaut.
+- [openspec](/de/openspec): KI-natives System für spec-getriebene Entwicklung
+- [openwolf](/de/openwolf): Schärferer Kontext. Weniger Token. Open-Source-Middleware für Claude Code.
+- [orca](/de/orca): Orca ist die ADE für die Arbeit mit einer Flotte paralleler Agenten. Führen Sie Codex, ClaudeCode, OpenCode oder Pi nebeneinander aus, jeder in seinem eigenen Worktree, an einem Ort verfolgt. Verfügbar für Desktop, Mobil und VPS.
+- [ordercli](/de/ordercli): CLI für Foodora und Deliveroo
+- [oterm](/de/oterm): Ein textbasierter Terminal-Client für ollama.
+- [paddleocr](/de/paddleocr): Extrahiert strukturierten Text, Tabellen und Formeln aus Bildern und PDF-Dokumenten, damit sie LLM-bereit sind.
+- [pal-mcp-server](/de/pal-mcp-server): Die Kraft von Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / eigenes Modell / alle genannten], die als eine Einheit arbeiten.
+- [patent](/de/patent): Durchsucht 19 Quellen nach bereits vorhandenen Umsetzungen von Entwicklertool-Ideen, bewertet sie nach lokaler semantischer Ähnlichkeit und schätzt die Marktsättigung optional mit einem LLM ein
+- [personal_ai_infrastructure](/de/personal_ai_infrastructure): Selbst gehostete persönliche KI-Infrastruktur: Bauen Sie einen langlebigen digitalen Assistenten auf Claude Code, mit dem Dateisystem als Kontext und Fähigkeiten und Gedächtnis als Grundlage, der Ihre Ziele und Ihren Idealzustand lernt.
+- [pi](/de/pi): KI-Agent-Toolkit: vereinheitlichte LLM-API, Agentenschleife, TUI und Coding-Agent-CLI
+- [pixel2motion](/de/pixel2motion): Die quelloffene Codex/Claude Skill von nolangz, die statische Rasterlogos in sauberes SVG umwandelt und prüfbare, abspielbare SVG-Animationen sowie HTML-Präsentationsseiten erzeugt.
+- [playwright-mcp](/de/playwright-mcp): Microsofts MCP-Server, der Playwright-Browser-Automatisierung über strukturierte Accessibility-Snapshots an LLMs bereitstellt
+- [pocketpaw](/de/pocketpaw): Ihr KI-Agent in 30 Sekunden. Nicht 30 Stunden. Selbst gehostete persönliche KI mit Desktop-Installer, Multi-Agenten Command Center (Deep Work) und 7-Schicht-Sicherheit. Anthropic, OpenAI oder Ollama.
+- [ponytail](/de/ponytail): Lässt deinen KI-Agenten denkfauler wie der faulste Senior-Entwickler im Raum. Der beste Code ist der Code, den du nie geschrieben hast.
+- [popnow-cli](/de/popnow-cli): Offizielles PopNow-CLI zur Generierung von Videos, Bildern, Musik und Sprache über die kommerzielle API, mit Preisbestätigung vor kostenpflichtigen Aufträgen. Benötigt Node.js 22.12 oder neuer.
+- [praisonai](/de/praisonai): Autonome, selbstverbessernde Multi-Agenten-KI-Systeme in 5 Zeilen Code bauen und bereitstellen; Python/YAML-Framework mit 100+ LLMs, MCP, Deep Research und visueller Orchestrierung.
+- [prime-agent](/de/prime-agent): Prime Agent ist ein RLM-Coding- und Forschungsagent mit selbstverbesserndem Verhalten, dauerhaftem IPython-Steuerungsumfeld und ständig verfeinertem Harness, gebaut für langlebige Aufgaben und Hintergrundarbeit.
+- [qdrant](/de/qdrant): Qdrant – hochleistungsfähige Vektor-Datenbank und Vektorsuchmaschine im großen Maßstab für die nächste Generation der KI. Auch in der Cloud verfügbar unter https://cloud.qdrant.io/
+- [quivr](/de/quivr): Meinungsstarkes RAG für die Integration von GenAI in Ihre Apps 🧠 Konzentrieren Sie sich auf Ihr Produkt statt auf das RAG. Einfache Integration in bestehende Produkte mit Anpassungsmöglichkeiten! Jedes LLM: GPT4, Groq, Llama. Jeder Vektorspeicher...
+- [rea](/de/rea): REA (Reverse Engineer Anything) ist eine MCP-Tooloberfläche, die KI-Coding-Agenten erlaubt, Software vollständig zu reverse-engineeren – native Binaries, Electron, .NET, APKs, Firmware, Websites – mit belastbaren Nachweisen und Angaben der Grenzen.
+- [remotion](/de/remotion): Erstelle MP4-Videos programmatisch mit React-Komponenten, CSS und anderen Webtechnologien.
+- [repomix](/de/repomix): 📦 Repomix ist ein leistungsfähiges Werkzeug, das dein gesamtes Repository in eine einzige, KI-freundliche Datei packt. Perfekt, wenn du deinen Codebasis an Large Language Models (LLMs) oder andere KI-Werkzeuge übergeben musst...
+- [repowise](/de/repowise): Indexiert die Abhängigkeiten, die Git-Historie und die Architektur einer Codebasis, um KI-Coding-Agenten tiefen Kontext zu liefern und damit Antwortqualität und Token-Effizienz zu verbessern.
+- [rtk](/de/rtk): CLI-Proxy, das den LLM-Token-Verbrauch bei gängigen Entwicklungsbefehlen um 60-90 % reduziert. Einzelne Rust-Binärdatei, keine Abhängigkeiten
+- [rust-anything](/de/rust-anything): Unterstützt Coding-Agenten beim schrittweisen Umschreiben von Anwendungen in Rust, indem das ursprüngliche Verhalten aufgezeichnet und erneut abgespielt wird, um gleiche Ausgaben zu verifizieren
+- [sag](/de/sag): Wie der macOS-Befehl say, aber mit einer modernen Stimme.
+- [semantica](/de/semantica): Fügt AI-Agentensystemen eine auditierbare Wissensgraph- und Decision-Intelligence-Schicht hinzu, für bessere Governance, Reasoning und Erklärbarkeit.
+- [semble](/de/semble): Schnelle und präzise Codesuche für KI-Coding-Agenten mit etwa 99 % weniger Tokenverbrauch als grep+read
+- [sentry-for-ai](/de/sentry-for-ai): Sentrys offizielle Skill-Bibliothek für KI-Coding-Assistenten - 35 Agent Skills, die Claude Code / Cursor / Codex / Grok beibringen, Sentry einzurichten, Produktionsprobleme zu triagieren und Reviews mit Sentry-Kontext durchzuführen.
+- [server](/de/server): Der Triton Inference Server bietet eine optimierte Inferencing-Lösung für Cloud und Edge.
+- [sgpt](/de/sgpt): SGPT (auch shell-gpt) ist ein leistungsfähiges Kommandozeilenwerkzeug (CLI), das für die nahtlose Interaktion mit OpenAI-Modellen direkt aus Ihrem Terminal entwickelt wurde.
+- [shell-ai](/de/shell-ai): CLI zum Generieren und Ausführen von Shell-Befehlen auf Basis von LangChain
+- [shell_gpt](/de/shell_gpt): Ein Kommandozeilen-Produktivitätstool, angetrieben von großen KI-Sprachmodellen wie GPT-5, das Ihnen hilft, Aufgaben schneller und effizienter zu erledigen.
+- [short-video-maker](/de/short-video-maker): Erzeugt Kurzvideos aus Text-Prompts mit automatischer Sprachaufnahme, Untertiteln, Stockmaterial und Hintergrundmusik.
+- [skill-seekers](/de/skill-seekers): Ein automatisiertes Tool, das Dokumentationswebsites, GitHub-Repositories und PDF-Dateien in produktionsreife Claude AI Skills umwandelt.
+- [skills-31](/de/skills-31): Führen Sie modulare KI-Skripte im Terminal aus, um Aufgaben der Softwareentwicklung wie Projektplanung, TDD, Code-Refactoring und Tool-Einrichtung zu automatisieren.
+- [skills](/de/skills): Stellt eine Sammlung quelloffener Plug-and-Play-Module bereit, um KI-Agenten zu entwickeln, die mit Blockchain-Protokollen und dezentralen Anwendungen interagieren.
+- [skillspector](/de/skillspector): NVIDIAs Sicherheitsscanner, der Schwachstellen, Schadcode und Sicherheitsrisiken in KI-Agent-Skills vor der Installation erkennt.
+- [snow-cli](/de/snow-cli): Agentisches Coding in Ihrem Terminal – gleichzeitig kompatibel mit DeepSeek, OpenAI, Gemini und Claude.
+- [sonoscli](/de/sonoscli): Steuern Sie SONOS-Lautsprecher von Ihrem Terminal aus.
+- [squeez](/de/squeez): Hook-basierter Token-Kompressor für Claude Code, Copilot CLI, OpenCode, Gemini CLI und Codex CLI. Bis zu 95 % Bash-Kompression ohne Laufzeitabhängigkeiten.
+- [stable-diffusion-webui](/de/stable-diffusion-webui): Web-Oberfläche für Stable Diffusion
+- [std-ai](/de/std-ai): Synchronisiert die AI-CLI-Konfiguration (rules / skills / commands / references / MCP) über 11 Werkzeuge hinweg — Claude Code, Codex, Cursor, Copilot, Windsurf, Gemini CLI, Aider, Cline, OpenCode, Continue.dev, An...
+- [sukgo](/de/sukgo): CLI der Entscheidungskunst: vereint Claude Pro, ChatGPT Plus und Gemini und hilft Ihnen mit Vergleich, Synthese und Roundtable-Diskussionen tiefer zu denken.
+- [superx](/de/superx): Fragt X/Twitter-Daten ab und cached Beiträge mithilfe der Grok Build CLI als Markdown-Dateien zur Nutzung durch KI-Agenten.
+- [sweet-cookie](/de/sweet-cookie): Browser-Cookie-Extraktionsbibliothek. Inline-first mit bestmöglichem lokalem Lesen. Keine nativen Node-Addons, TypeScript, plattformübergreifend (macOS/Windows/Linux).
+- [taste-skill](/de/taste-skill): Taste-Skill – verleiht deiner KI guten Geschmack und verhindert, dass sie langweilige, generische Inhalte erzeugt.
+- [tencentdb-agent-memory](/de/tencentdb-agent-memory): Fügt AI-Agenten hierarchische Langzeit- und symbolische Kurzzeitgedächtnisse hinzu, um den Token-Verbrauch zu senken und die Aufgabenerfolgsquote zu erhöhen.
+- [tenere](/de/tenere): TUI-Oberfläche für LLMs, geschrieben in Rust
+- [terminal-bench](/de/terminal-bench): Ein Benchmark für KI-Agenten in Terminalumgebungen (benötigt git und Docker)
+- [terminalGPT](/de/terminalgpt): Nutze GPT wie ChatGPT direkt in deinem Terminal
+- [tgpt](/de/tgpt): tgpt ist ein plattformübergreifendes Kommandozeilen-Tool (CLI), mit dem du einen KI-Chatbot in deinem Terminal nutzen kannst, ganz ohne API-Schlüssel.
+- [tlm](/de/tlm): Lokaler CLI-Copilot, angetrieben von Ollama. 💻🦙
+- [tmuxwatch](/de/tmuxwatch): Eine einfache TUI zum Beobachten von tmux-Sitzungen
+- [tokscale](/de/tokscale): tokscale erfasst Token-Verbrauch und Kosten über KI-Coding-Agenten hinweg – Claude Code, Codex, Cursor, Gemini CLI, OpenCode und Dutzende mehr – in einem Terminal-TUI, mit täglichen Kostenberichten und einer optionalen globalen Rangliste.
+- [tolaria](/de/tolaria): Eine quelloffene Desktop-App (macOS / Windows / Linux) auf Basis von Tauri + React + TypeScript zur Verwaltung persönlicher Markdown-Wissensdatenbanken – Notizen sind einfache .md-Dateien auf der Festplatte, der Arbeitsbereich ist ein natives Git-Repository und das Format ist für KI-Coding-Agenten geeignet.
+- [twitter-cli](/de/twitter-cli): Interagiere über die Kommandozeile mit Twitter/X – Zeitverläufe lesen, Tweets verwalten und Daten ohne API-Schlüssel exportieren.
+- [ui-tars-desktop](/de/ui-tars-desktop): ByteDances quelloffener Desktop-GUI-Agent, der ein Vision-Language-Modell mit natürlicher Sprache steuert, um lokale und entfernte Desktop- und Browser-Oberflächen zu automatisieren
+- [understand-anything](/de/understand-anything): Analysiert Codebasen oder Wikis und erzeugt einen interaktiven Wissensgraphen für visuelle Exploration, Suche und Auswirkungsanalyse.
+- [vercel-agent-browser](/de/vercel-agent-browser): Headless-Browser-Automatisierungs-CLI für KI-Agenten. Schnelle Rust-CLI mit Node.js-Fallback.
+- [vimax](/de/vimax): Das quelloffene Multi-Agent-Videogenerierungs-Framework der HKU Data Intelligence Lab (HKUDS), das Ideen, Skripte oder ganze Romane in fertige Multi-Shot-Videos verwandelt – Skript, Figuren, Storyboard, Einzelshot und Videoproduktion werden durchgängig automatisiert.
+- [vllm-cli](/de/vllm-cli): Ein Kommandozeilen-Tool zum Bereitstellen von LLM-Diensten mit vLLM.
+- [vllm](/de/vllm): Ein hochdurchsatzfähiger und speichereffizienter Inferenz- und Serving-Engine für LLMs
+- [voice-pro](/de/voice-pro): Audio- oder Videoinhalte mit Voice Cloning mithilfe einer kostenlosen, selbst gehosteten Webanwendung transkribieren, übersetzen und synchronisieren.
+- [voicebox](/de/voicebox): Klone Stimmen, erzeugen Sie mehrsprachige Sprache und diktieren Sie in jede App mit einer quelloffenen, lokal ausgerichteten KI-Voice-Studio, das auf Ihrem Rechner läuft.
+- [wandb](/de/wandb): Die KI-Entwicklerplattform. Nutzen Sie Weights & Biases, um Modelle zu trainieren und feinzustimmen und sie vom Experimentieren bis zur Produktion zu verwalten.
+- [weaviate](/de/weaviate): Weaviate ist eine quelloffene Vektordatenbank, die Objekte und Vektoren speichert und die Kombination von Vektorsuche mit strukturierter Filterung sowie Fehlertoleranz und Skalierbarkeit ermöglicht ...
+- [websum](/de/websum): Fassen Sie Webseiten und YouTube-Videos mit austauschbaren LLM-Backends (Ollama, OpenAI) zusammen. CLI, Bibliothek und Gradio-UI.
+- [wechat-cli](/de/wechat-cli): Ein CLI-Tool zum Abfragen Ihrer lokalen WeChat-Daten — Chatverlauf, Kontakte, Sitzungen, Favoriten und mehr. Für die LLM-Integration entwickelt.
+- [whatsapp-mcp](/de/whatsapp-mcp): WhatsApp-MCP-Server
+- [whatsapp](/de/whatsapp): Eine eigenständige Kommandozeilen-Schnittstelle für WhatsApp auf Basis des WhatsApp-Web-Multidevice-Protokolls.
+- [whichllm](/de/whichllm): Finden Sie das beste lokale LLM, das auf Ihrer Hardware läuft, indem HuggingFace-Modelle anhand von Benchmarks und Systemspezifikationen bewertet werden.
+- [whisper.cpp](/de/whisper.cpp): Portierung des Whisper-Modells von OpenAI in C/C++
+- [whispercpp](/de/whispercpp): Portierung des Whisper-Modells von OpenAI nach C/C++
+- [whisperlivekit](/de/whisperlivekit): Spracherkennung mit äußerst niedriger Latenz, selbst gehostet, mit Sprecheridentifikation
+- [yai](/de/yai): Ein Assistent für Ihr Terminal, der mit OpenAI ChatGPT Befehle für Sie erstellt und ausführt.
+
+### GUI-Anwendungen
+
+- [7-Zip](/de/7-zip): 7-Zip ist ein Dateiarchivierer mit hohem Kompressionsverhältnis
+- [BaiduNetdisk](/de/baidunetdisk): Baidu Netdisk ist ein Cloud-Service von Baidu, mit dem Nutzer Fotos, Dokumente, Musik und Kontakte auf verschiedenen Geräten nutzen und mit Freunden teilen können
+- [CPU-X](/de/cpu-x): CPU-X ist eine Anwendung zur Systemanalyse und -überwachung (ähnlich CPU-Z für Windows), wobei CPU-X freie und quelloffene Software für GNU/Linux und FreeBSD ist
+- [CapCut](/de/capcut): CapCut, ein vielseitiges und einfach zu bedienendes Video-Bearbeitungswerkzeug
+- [Chrome](/de/chrome): Google Chrome ist ein Webbrowser, entwickelt von Google Inc
+- [Discord](/de/discord): Discord ist eine Chat-Software
+- [Geeknote](/de/geeknote): Geeknote ist ein Kommandozeilen-Client für Evernote, der unter Linux, FreeBSD und OS X verwendet werden kann
+- [GitHub-Desktop](/de/github-desktop): GitHub Desktop ist eine quelloffene, auf Electron basierende GitHub-App
+- [Krita](/de/krita): Krita ist eine kostenlose quelloffene Anwendung für digitales Malen
+- [Microsoft-Office](/de/microsoft-office): Microsoft Office ist eine Bürosoftware-Suite für das Windows-Betriebssystem von Microsoft
+- [OBS-Studio](/de/obs-studio): Kostenlose und quelloffene Software für Videoaufnahme und Live-Streaming
+- [Obsidian-CLI](/de/obsidian-cli): Obsidian ist eine leistungsstarke und erweiterbare Wissensdatenbank-Anwendung, die auf einem lokalen Ordner mit reinen Textnotizen arbeitet
+- [PowerToys](/de/powertoys): Microsoft PowerToys ist eine Sammlung von Dienstprogrammen für Power-User, mit denen sie ihre Windows-Erfahrung für mehr Produktivität anpassen und straffen können
+- [Raspberry-Pi-Imager](/de/raspberry-pi-imager): Raspberry Pi Imager ist der schnelle und einfache Weg, Raspberry Pi OS und andere Betriebssysteme auf eine microSD-Karte zu installieren, die sofort mit Ihrem Raspberry Pi einsatzbereit ist
+- [Slack](/de/slack): Slack ist eine Plattform für Produktivitätsmanagement, die jedem No-Code-Automatisierung und KI-Funktionen an die Hand gibt, Suche und Wissensaustausch nahtlos verbindet und Teams verbunden und engagiert hält
+- [Steam](/de/steam): Steam ist die digitale Distributionsplattform von Valve für Videospiele
+- [Telegram](/de/telegram): Telegram ist eine Instant-Messaging-Anwendung, mit der Benutzer Nachrichten, Fotos, Audio, Videos und andere Dateitypen über das Internet senden und empfangen können
+- [Tencent_QQ](/de/tencent_qq): QQ (Tencent QQ) ist eine auf ICQ basierende Instant-Messaging-Software, die von Tencent entwickelt wurde
+- [ToDesk](/de/todesk): ToDesk, die sichere und schnelle Software für Fernzugriff
+- [VLC](/de/vlc): VLC ist ein freier und quelloffener plattformübergreifender Multimedia-Player und ein Framework, der die meisten Multimediadateien sowie DVDs, Audio-CDs, VCDs und verschiedene Streaming-Protokolle abspielt
+- [VSCodium](/de/vscodium): VSCodium ist eine von der Community getragene, frei lizenzierte Binärdistribution des Microsoft-Editors VS Code
+- [Visual-Studio-2022](/de/visual-studio-2022): Die umfassendste IDE für .NET- und C++-Entwickler unter Windows
+- [Visual-Studio-Code](/de/visual-studio-code): Visual Studio Code ist ein schlanker, aber leistungsstarker Quellcode-Editor, der auf Ihrem Desktop läuft und für Windows, macOS und Linux verfügbar ist
+- [WPS-Office](/de/wps-office): WPS Office ist eine schlanke, funktionsreiche und hochkompatible Office-Suite
+- [WeChat-Work](/de/wechat-work): WeChat Work ist eine effiziente Unternehmens-Plattform für das Office-Management, entwickelt von Tencent
+- [WeChat](/de/wechat): WeChat ist eine kostenlose Anwendung von Tencent, die Instant-Messaging-Dienste für Smart-Terminals bereitstellt
+- [aDrive](/de/adrive): Alibaba Cloud Disk ist ein schnelles, unaufdringliches, ausreichend sicheres und leicht teilbares Netzlaufwerk
+- [aliyundrive-webdav](/de/aliyundrive-webdav): WebDAV-Dienst für Alibaba Cloud Disk
+- [aliyunpan](/de/aliyunpan): Die Kommandozeilenanwendung von Alibaba Cloud Disk unterstützt JavaScript-Plugins und synchrone Backups
+- [bilibili](/de/bilibili): Offizieller Bilibili-Client
+- [blender](/de/blender): Freie, quelloffene, plattformübergreifende professionelle 3D-Erstellungssoftware.
+- [bottles](/de/bottles): Bottles ist eine Anwendung, mit der Sie Windows-Prefixe auf Ihrer bevorzugten Linux-Distribution einfach verwalten können.
+- [chrome-cli](/de/chrome-cli): Google Chrome über die Kommandozeile steuern
+- [darktable](/de/darktable): darktable ist eine quelloffene Anwendung für den fotografischen Workflow und die RAW-Entwicklung.
+- [duck](/de/duck): Ein freier Dateiübertragungs-Client für macOS und Windows.
+- [flameshot](/de/flameshot): Leistungsstarke, dennoch einfach zu bedienende Screenshot-Software
+- [immich](/de/immich): Hochleistungsfähige Self-Hosted-Lösung zur Verwaltung von Fotos und Videos
+- [iterm2](/de/iterm2): iTerm2 ist ein Terminalemulator für Mac OS X, der erstaunliche Dinge kann.
+- [lunacy](/de/lunacy): Kostenlose Designsoftware, die Ihren Flow mit KI-Werkzeugen und integrierter Grafik am Laufen hält
+- [onedrive-cli](/de/onedrive-cli): Plattformübergreifende Kommandozeilenschnittstelle für OneDrive (Persönlich)
+- [qtcreator](/de/qtcreator): Qt Creator ist eine plattformübergreifende integrierte Entwicklungsumgebung (IDE), mit der Anwendungsentwickler Apps für mehrere Desktop-, Embedded- und Mobilgeräteplattformen erstellen
+- [seelen-ui](/de/seelen-ui): Seelen UI ist ein Werkzeug, das Ihre Windows-Desktop-Erfahrung mit Fokus auf Anpassung und Produktivität verbessert
+- [sunlogin-cli](/de/sunlogin-cli): sunlogin Remote-Control-Software, das die Fernsteuerung von Mobilgeräten sowie Windows-, Mac-, Linux- und anderen Systemen unterstützt.(GUI-Version)
+- [telegram-cli](/de/telegram-cli): Kommandozeilenschnittstelle für Telegram
+- [tgt](/de/tgt): Eine Terminal-Benutzeroberfläche für Telegram
+- [vc-redist](/de/vc-redist): Visual C++ Redistributable installiert die Laufzeitbibliotheken von Microsoft C und C++ (MSVC)
+- [zen-browser](/de/zen-browser): Ein Arc-ähnlicher quelloffener Browser auf Basis der Firefox-Engine
+
+### asdf
+
+- [clusterawsadm](/de/clusterawsadm): Clusterawsadm-Plugin für den Versionsmanager asdf
+- [conduit](/de/conduit): Conduit ist ein Dataintegrationswerkzeug für Softwareentwickler
+- [copper](/de/copper): Copper ist ein einfaches Werkzeug zum Validieren Ihrer Konfigurationsdateien
+- [critest](/de/critest): CLI- und Validierungswerkzeuge für das Kubelet Container Runtime Interface (CRI)
+- [crossplane-cli](/de/crossplane-cli): Crossplane ist ein Framework zum Erstellen cloudnativer Steuerungsebenen, ohne Code schreiben zu müssen
+- [gator](/de/gator): Gatekeeper ist ein validierender und mutierender Webhook, der CRD-basierte Richtlinien durchsetzt, ausgeführt von Open Policy Agent, einer Richtlinien-Engine für Cloud-Native-Umgebungen, die von CNCF als Graduiertes Projekt gehostet wird
+- [kcctl](/de/kcctl): Ein moderner und intuitiver Kommandozeilen-Client für Kafka Connect
+- [kubeval](/de/kubeval): kubeval ist ein Werkzeug zum Validieren von Kubernetes-YAML- oder JSON-Konfigurationsdateien
+- [kubevela](/de/kubevela): KubeVela ist eine moderne Softwarebereitstellungsplattform, die das Bereitstellen und Betreiben von Anwendungen in heutigen hybriden Multi-Cloud-Umgebungen einfacher, schneller und zuverlässiger macht
+- [kubie](/de/kubie): kubie ist eine Alternative zu kubectx, kubens und dem Skript zur Änderung der k-Prompt
+- [kustomize](/de/kustomize): kustomize ermöglicht es Ihnen, rohe, vorlagenlose YAML-Dateien für mehrere Zwecke anzupassen, wobei das ursprüngliche YAML unverändert und einsatzbereit bleibt
+- [kuttl](/de/kuttl): Das KUbernetes Test TooL (KUTTL) ist ein Toolkit, das das Testen von Kubernetes-Operatoren (öffnet neues Fenster) ganz einfach mit YAML ermöglicht
+- [kwt](/de/kwt): Die CLI kwt (Kubernetes Workstation Tools) bietet einen hilfreichen Satz an Befehlen für Anwendungsentwickler, die Anwendungen mit Kubernetes entwickeln
+- [linkerd](/de/linkerd): Linkerd ist ein Service Mesh für Kubernetes
+- [liqoctl](/de/liqoctl): Liqo ist ein Open-Source-Projekt, das dynamische und nahtlose Multi-Cluster-Topologien für Kubernetes ermöglicht und heterogene On-Premise-, Cloud- und Edge-Infrastrukturen unterstützt
+- [oc](/de/oc): Die OpenShift Command Line, Teil von OKD
+- [odo](/de/odo): odo ist ein schnelles, iteratives und unkompliziertes CLI-Tool für Entwickler, die Anwendungen auf Kubernetes schreiben, bauen und bereitstellen
+- [okteto](/de/okteto): Okteto ist eine Plattform, die das Starten von Cloud-Entwicklungsumgebungen vereinfacht, ohne dass man dafür selbst Expertenwissen braucht
+- [operator-sdk](/de/operator-sdk): Ein Open-Source-Toolkit zum effektiven, automatisierten Verwalten nativer Kubernetes-Anwendungen, sogenannter Operators
+- [pipectl](/de/pipectl): Eine Continuous-Delivery-Plattform im GitOps-Stil, die ein konsistentes Deployment- und Betriebserlebnis für beliebige Anwendungen bietet
+- [polaris](/de/polaris): Polaris ist eine Open-Source-Policy-Engine für Kubernetes, die Ressourcenkonfigurationen validiert und behebt
+- [popeye](/de/popeye): Popeye ist ein Werkzeug, das einen laufenden Kubernetes-Cluster scannt und mögliche Probleme mit bereitgestellten Ressourcen und Konfigurationen meldet
+- [rbac-lookup](/de/rbac-lookup): RBAC Lookup ist eine CLI, mit der Sie ganz einfach Kubernetes-Rollen und Clusterrollen finden, die an einen beliebigen Benutzer, ein Servicekonto oder einen Gruppennamen gebunden sind. Binaries werden mit goreleaser für jede Version zur einfachen Installation erzeugt
+- [rke](/de/rke): Rancher Kubernetes Engine (RKE), eine äußerst einfache, blitzschnelle Kubernetes-Distribution, die vollständig in Containern läuft
+- [skaffold](/de/skaffold): Skaffold ist ein Kommandozeilenwerkzeug, das die kontinuierliche Entwicklung für containerbasierte und Kubernetes-Anwendungen erleichtert
+- [sonobuoy](/de/sonobuoy): Sonobuoy ist ein Diagnosewerkzeug, das den Zustand eines Kubernetes-Clusters verständlicher macht, indem es eine Auswahl von Konfigurationstests zugänglich und nicht-destruktiv ausführt
+- [starboard](/de/starboard): Kubernetes-native Security-Toolkit
+- [steampipe](/de/steampipe): Steampipe ist die Zero-ETL-Lösung, um Daten direkt aus APIs und Diensten zu gewinnen
+- [stern](/de/stern): Stern ermöglicht es, mehrere Pods in Kubernetes und mehrere Container innerhalb des Pods zu tailen
+- [talhelper](/de/talhelper): talhelper ist ein Werkzeug, das dabei hilft, Talos-Konfigurationsdateien deklarativ zu erstellen
+- [talos](/de/talos): Talos Linux ist ein für Kubernetes konzipiertes Linux – sicher, unveränderlich und minimalistisch
+- [talosctl](/de/talosctl): Das Design und die Verwendung der Talos Linux Steuerungsanwendung
+- [tanka](/de/tanka): Grafana Tanka ist das robuste Konfigurationswerkzeug für Ihren Kubernetes-Cluster, angetrieben von der einzigartigen Jsonnet-Sprache
+- [tekton-cli](/de/tekton-cli): Eine CLI zur Interaktion mit Tekton
+- [teleport-community](/de/teleport-community): Die Teleport-Community besteht aus Menschen, die Teleport bei der Arbeit, zu Hause oder in jeder Situation verwenden, in der ein sicherer Infrastrukturzugriff erforderlich ist
+- [telepresence](/de/telepresence): Telepresence ist ein Open-Source-Werkzeug für Kubernetes-Anwendungsentwickler, mit dem Sie einen einzelnen Dienst lokal ausführen und gleichzeitig mit einem entfernten Kubernetes-Cluster verbinden können
+- [teller](/de/teller): Teller ist ein produktiver Secret-Manager für Entwickler, die Cloud-Native-Apps und mehrere Cloud-Anbieter unterstützen
+- [tfctl](/de/tfctl): Der Terraform Controller von Weave GitOps (auch Weave TF-Controller genannt) ist ein Controller für Flux, der Terraform-Ressourcen auf GitOps-Art reconciliert
+- [tilt](/de/tilt): Ein Toolkit, das die Qualen der Microservice-Entwicklung behebt
+- [timoni](/de/timoni): Timoni ist ein Paketmanager für Kubernetes, angetrieben von CUE und inspiriert von Helm
+- [tonnage](/de/tonnage): Tonnage ist ein kleines Werkzeug, das die Ressourcenkapazität und -zuweisung eines Kubernetes-Clusters zusammenfasst
+- [tridentctl](/de/tridentctl): Speicher-Orchestrator für Container
+- [vcluster](/de/vcluster): Virtuelle Cluster sind voll funktionsfähige Kubernetes-Cluster, die auf anderen Kubernetes-Clustern laufen
+- [vela](/de/vela): KubeVela ist eine moderne Software-Delivery-Plattform, die das Bereitstellen und Betreiben von Anwendungen in heutigen hybriden Multi-Cloud-Umgebungen einfacher, schneller und zuverlässiger macht
+- [velad](/de/velad): VelaD ist ein leichtgewichtiges Deployment-Tool zum Einrichten von KubeVela
+- [velero](/de/velero): Velero ist ein Open-Source-Tool zum sicheren Sichern und Wiederherstellen, für Katastrophenschutz und zum Migrieren von Kubernetes-Cluster-Ressourcen und persistenten Volumes
+- [weave-gitops](/de/weave-gitops): Weave GitOps ist eine leistungsstarke Erweiterung für Flux, eine führende GitOps-Engine und ein CNCF-Projekt
+
+### AWK
+
+- [dpkg-awk](/de/dpkg-awk): Gawk-Skript zum Parsen von /var/lib/dpkg/{status,available} und Packages
+- [gawk](/de/gawk): Das awk-Werkzeug interpretiert eine spezialisierte Programmiersprache, die es ermöglicht, einfache Aufgaben zur Umformatierung von Daten mit nur wenigen Codezeilen zu erledigen
+- [nawk](/de/nawk): "The one true awk", abgeleitet von UNIX V7
+- [original-awk](/de/original-awk): Das ursprüngliche awk, beschrieben in "The AWK Programming Language"
+
+### Blockchain
+
+- [bitcoin](/de/bitcoin): Bitcoin Core verbindet sich mit dem Peer-to-Peer-Netzwerk von Bitcoin, um Blöcke und Transaktionen herunterzuladen und vollständig zu validieren
+- [cointop](/de/cointop): cointop ist eine schnelle und leichte interaktive Terminal-UI-Anwendung zum Verfolgen und Überwachen von Kryptowährungsstatistiken in Echtzeit
+- [kaspa-miner](/de/kaspa-miner): Ein schneller CPU-Miner für Kaspa
+- [lighthouse](/de/lighthouse): Ein Open-Source-Ethereum-Konsensclient, geschrieben in Rust und gepflegt von Sigma Prime
+- [ord](/de/ord): ord ist ein Index, ein Block-Explorer und eine Kommandozeilen-Wallet
+
+### Build
+
+- [appium](/de/appium): Appium ist ein quelloffenes, plattformübergreifendes Testautomatisierungswerkzeug für native, hybride, mobile Web- und Desktop-Apps
+- [bazel](/de/bazel): Bazel ist ein quelloffenes Build- und Testwerkzeug ähnlich wie Make, Maven und Gradle
+- [ccache](/de/ccache): Ccache ist ein Compiler-Cache.
+- [cmake](/de/cmake): CMake ist ein Werkzeug zur Verwaltung des Build-Prozesses von Quellcode. ursprünglich wurde CMake als Generator für verschiedene Makefile-Dialekte entworfen, heute erzeugt CMake moderne Build-Systeme wie Ninja sowie Projektdateien für IDEs wie Visual Studio und Xcode.
+- [esbuild](/de/esbuild): Extrem schneller JavaScript-Bundler und Minifier
+- [fastlane](/de/fastlane): Fastlane ist ein Werkzeug für iOS- und Android-Entwickler, das langweilige Aufgaben wie das Erzeugen von Screenshots, den Umgang mit Bereitstellungsprofilen und die Veröffentlichung deiner App automatisiert
+- [jake](/de/jake): JavaScript-Build-Tool, ähnlich wie Make oder Rake. Entwickelt für die Arbeit mit Node.js
+- [just](/de/just): just ist ein praktischer Weg, projektspezifische Befehle zu speichern und auszuführen
+- [llvm](/de/llvm): Das LLVM-Projekt ist eine Sammlung modularer und wiederverwendbarer Compiler- und Toolchain-Technologien
+- [meson](/de/meson): Meson ist ein Open-Source-Buildsystem, das sowohl äußerst schnell als auch, noch wichtiger, so benutzerfreundlich wie möglich sein soll
+- [ninja](/de/ninja): Ninja ist ein kleines Buildsystem mit Fokus auf Geschwindigkeit
+- [pkg](/de/pkg): Verpacke dein Node.js-Projekt in eine ausführbare Datei, die auch auf Geräten ohne installiertes Node.js laufen kann
+- [pkgconf](/de/pkgconf): pkgconf ist ein Programm, das dabei hilft, Compiler- und Linker-Flags für Entwicklungslibraries einzurichten
+- [rollup](/de/rollup): Verpackung mehrerer kleiner JavaScript-Module in eine große Anwendung oder Bibliothek
+- [rspack](/de/rspack): Ein schneller, auf Rust basierender Web-Bundler
+- [tsup](/de/tsup): Bundler für deine TypeScript-Bibliothek, angetrieben von esbuild
+- [vite](/de/vite): Vite ist eine neue Art von Frontend-Build-Tools, die die Entwicklungserfahrung im Frontend erheblich verbessert
+- [webpack](/de/webpack): Webpack ist ein Bundler für JavaScript und verwandte Sprachen, der viele Module in wenige gebündelte Assets packt.
+- [xmake](/de/xmake): Xmake ist ein plattformübergreifendes Build-Werkzeug auf Basis der Skriptsprache Lua
+
+### C/C++
+
+- [abseil](/de/abseil): Abseil ist eine quelloffene Sammlung von C++-Code (C++14-konform), die die C++-Standardbibliothek erweitern soll
+- [assimp](/de/assimp): Open Asset Import Library ist eine Bibliothek, die verschiedene 3D-Dateiformate in ein gemeinsames In-Memory-Format lädt
+- [ceres-solver](/de/ceres-solver): Ceres Solver ist eine quelloffene C++-Bibliothek zum Modellieren und Lösen großer, komplizierter Optimierungsprobleme
+- [cgal](/de/cgal): Die Computational Geometry Algorithms Library (CGAL) ist eine C++-Bibliothek, die einfachen Zugang zu effizienten und zuverlässigen Algorithmen der Computergometrie bieten soll
+- [cppman](/de/cppman): C++ 98/11/14/17/20 man page for Linux
+- [cppunit](/de/cppunit): CppUnit ist die C++-Portierung des berühmten JUnit-Frameworks für Unit-Tests
+- [doxygen](/de/doxygen): Doxygen ist das de facto Standardwerkzeug zur Erzeugung von Dokumentation aus kommentierten C++-Quellen
+- [fmt](/de/fmt): {fmt} ist eine quelloffene Formatierungsbibliothek, die eine schnelle und sichere Alternative zu C stdio und C++ iostreams bietet
+- [gcc](/de/gcc): Die GNU Compiler Collection umfasst Frontends für C, C++, Objective-C, Fortran, Ada, Go und D sowie Bibliotheken für diese Sprachen (libstdc++,...)
+- [thrift](/de/thrift): Thrift ist ein leichter, sprachunabhängiger Software-Stack zur Implementierung von Point-to-Point-RPC
+- [uchardet](/de/uchardet): Bibliothek zur Erkennung der Zeichencodierung
+
+### CI/CD
+
+- [circleci](/de/circleci): circleci ist die Kommandozeilenanwendung von CircleCI
+- [fluentci](/de/fluentci): Fluent CI ist ein CI/CD-Werkzeug, mit dem Sie Ihren Code bauen, testen und bereitstellen können
+- [jx](/de/jx): Jenkins X automatisiert und beschleunigt Continuous Integration und Continuous Delivery für Entwickler in der Cloud, damit sie sich auf die Entwicklung ausgezeichneter Software konzentrieren können
+- [wrkflw](/de/wrkflw): GitHub Actions lokal validieren und ausführen.
+
+### Öffentliche Cloud-Ressourcen
+
+- [aliyun](/de/aliyun): Die Alibaba Cloud CLI ist ein Tool zum Verwalten und Nutzen von Alibaba Cloud-Ressourcen über eine Kommandozeile
+- [athenacli](/de/athenacli): AthenaCLI ist ein CLI-Werkzeug für den AWS Athena-Dienst mit automatischer Vervollständigung und Syntaxhervorhebung.
+- [aws-cdk](/de/aws-cdk): Das AWS Cloud Development Kit ist ein Framework zum Definieren von Cloud-Infrastruktur in Code
+- [awscli](/de/awscli): Universelle Kommandozeile für Amazon Web Services
+- [azure-cli](/de/azure-cli): Die Azure-Befehlszeilenschnittstelle zum Verbinden mit Azure und zum Ausführen von Verwaltungsbefehlen auf Azure-Ressourcen
+- [cf-cli](/de/cf-cli): Der offizielle Kommandozeilen-Client für Cloud Foundry
+- [create-cloudflare](/de/create-cloudflare): die CLI für Cloudflare Workers
+- [doctl](/de/doctl): Die offizielle Kommandozeile für die DigitalOcean-API.
+- [drive](/de/drive): Google Drive-Client für die Kommandozeile
+- [eas-cli](/de/eas-cli): Expo Application Services (EAS) sind tief integrierte Cloud-Dienste für Expo- und React-Native-Apps vom Team hinter Expo
+- [fastly](/de/fastly): fastly ist ein Open-Source-Kommandozeilenwerkzeug für die Interaktion mit der Fastly-API. Damit erstellen Sie Services, verwalten Backends und Domains, laden VCL hoch oder bauen und deployen Compute-Pakete
+- [firebase-tools](/de/firebase-tools): Mit den Firebase Command Line Interface (CLI) Tools können Sie Ihr Firebase-Projekt über die Kommandozeile testen, verwalten und bereitstellen
+- [flarectl](/de/flarectl): Eine CLI-Anwendung zur Interaktion mit einem Cloudflare-Konto
+- [gcloud](/de/gcloud): Google Cloud Befehlszeilen-Tools zum Verwalten von Ressourcen und Anwendungen, die in Google Cloud gehostet sind
+- [hcloud](/de/hcloud): hcloud ist eine Befehlszeilenschnittstelle zur Interaktion mit Hetzner Cloud.
+- [heroku](/de/heroku): Heroku CLI zum Verwalten von Heroku-Anwendungen über die Befehlszeile
+- [ibmcloud](/de/ibmcloud): Dies ist der Befehlszeilen-Client für IBM Cloud
+- [influx](/de/influx): CLI zur Verwaltung von Ressourcen in InfluxDB v2
+- [jdcloud_cli](/de/jdcloud_cli): CLI für JD Cloud
+- [koocli](/de/koocli): Das HUAWEI Cloud Command Line Tool bietet eine Möglichkeit, Cloud-Service-APIs über die CLI aufzurufen
+- [ksyun](/de/ksyun): ksyun — Software-Installation
+- [linode-cli](/de/linode-cli): Die Linode Command Line Interface
+- [oci-cli](/de/oci-cli): Befehlszeilenschnittstelle für Oracle Cloud Infrastructure
+- [ovhcli](/de/ovhcli): OVH Befehlszeilenschnittstelle
+- [qingcloud-cli](/de/qingcloud-cli): qingcloud-cli ist eine Befehlszeilenschnittstelle zur Verwaltung von qingcloud-Ressourcen
+- [qshell](/de/qshell): Shell-Werkzeuge für Qiniu Cloud
+- [scw](/de/scw): Die Scaleway CLI ist ein Werkzeug, mit dem Sie Ihre Scaleway-Infrastruktur direkt vom Terminal aus steuern können
+- [tccli](/de/tccli): tccli ist ein Befehlszeilenwerkzeug zur Verwaltung von Tencent Cloud-Ressourcen
+- [ucloud](/de/ucloud): UCloud Command Line Interface
+- [vultr-cli](/de/vultr-cli): Offizielles Kommandozeilen-Werkzeug für Vultr-Dienste
+- [wrangler](/de/wrangler): Die CLI für Cloudflare Workers
+
+### Werkzeuge zur Cloud-Verwaltung
+
+- [ansible](/de/ansible): Ansible ist eine radikal einfache IT-Automatisierungsplattform, die das Bereitstellen und Warten Ihrer Anwendungen und Systeme erleichtert
+- [awsesh](/de/awsesh): AWS-Sitzungs- und Anmeldeinformationsverwaltung und SDK
+- [cloudlist](/de/cloudlist): Cloudlist ist ein Multi-Cloud-Werkzeug, das Assets von Cloud-Anbietern abruft und mit sehr geringem Konfigurationsaufwand eine zentrale Asset-Liste über mehrere Clouds hinweg verwaltet
+- [cueitup](/de/cueitup): Nachrichten in einer AWS SQS-Warteschlange auf einfache und durchdachte Weise inspizieren
+- [gws](/de/gws): Google Workspace CLI — ein Kommandozeilen-Werkzeug für Drive, Gmail, Kalender, Tabellen, Docs, Chat, Admin und mehr. Dynamisch aus dem Google Discovery Service erzeugt. Enthält KI-Agenten-Skills.
+- [opentofu](/de/opentofu): OpenTofu ist ein Infrastructure-as-Code-Werkzeug, mit dem Sie Cloud-Ressourcen und lokale Ressourcen in lesbaren Konfigurationsdateien definieren können, die Sie versionieren, wiederverwenden und teilen können. Es ist ein Fork von Terraform 0.11.14 und wird von der Linux Foundation unterstützt.
+- [planor](/de/planor): Planor ist eine textbasierte Benutzeroberfläche für Cloud-Dienste.
+- [pyinfra](/de/pyinfra): pyinfra automatisiert Infrastruktur mit Python. Es ist schnell und skaliert von einem Server bis zu Tausenden
+- [rclone](/de/rclone): Ein Kommandozeilen-Werkzeug zur Verwaltung von Dateien im Cloud-Speicher
+- [s3cmd](/de/s3cmd): Kommandozeilen-S3-Client und Backup für Linux und Mac
+- [s4cmd](/de/s4cmd): Super S3-Kommandozeilen-Werkzeug
+- [s5cmd](/de/s5cmd): Ein sehr schnelles Werkzeug zur Ausführung von Operationen auf S3 und lokalen Dateisystemen.
+- [saws](/de/saws): Ein aufgemitteltes Kommandozeilen-Interface (CLI) für AWS
+- [terraform](/de/terraform): Infrastruktur auf jeder Cloud mit Terraform automatisieren
+- [vscli](/de/vscli): Eine CLI/TUI, die das Starten von VSCode-Projekten vereinfacht, mit Fokus auf Dev-Container
+
+### Allgemein
+
+- [7za](/de/7za): 7za ist ein Open-Source-Tool zum Komprimieren und Entpacken von Dateien, die Kommandozeilenversion von 7-Zip
+- [7zz](/de/7zz): 7-Zip ist ein Dateiarchivierer mit hohem Kompressionsverhältnis
+- [ack](/de/ack): ack ist ein grep-ähnliches Quellcode-Suchwerkzeug
+- [archiver](/de/archiver): Ein plattformübergreifendes Archivierungswerkzeug für mehrere Formate und eine Go-Bibliothek
+- [busybox](/de/busybox): Eine schlanke Werkzeugsammlung, die mehrere gängige Befehle und Tools integriert
+- [chsrc](/de/chsrc): Kommandozeilen-Tool zum Wechseln der Paketquellen auf allen Plattformen
+- [dnote](/de/dnote): Dnote ist ein einfaches Kommandozeilen-Notizbuch für Programmierer
+- [has](/de/has): has prüft das Vorhandensein verschiedener Kommandozeilenwerkzeuge im PATH und meldet deren installierte Version
+- [jrnl](/de/jrnl): Sammeln Sie Ihre Gedanken und Notizen, ohne die Kommandozeile zu verlassen
+- [lha](/de/lha): lha ist das klassische LZH-Kompressionswerkzeug jca02266/lha (LHa for UNIX 1.14i). Die Upstream-Lizenz schränkt die Weitergabe von Binärdateien ein, daher paketieren große Distributionen keine weiterverbreitbaren Binärdateien mehr; verwenden Sie stattdessen lhasa (`x install lhasa`) oder bauen Sie aus dem Upstream-Quellcode.
+- [lhasa](/de/lhasa): Lhasa ist eine Bibliothek und CLI zum Parsen von LHA- (.lzh), LArc- (.lzs) und PMarc- (.pma)-Archiven — ein reiner FOSS-(ISC-)Ersatz für das unfreie Unix-LHA-Werkzeug. Die CLI-Binärdatei ist absichtlich `lha` benannt (upstream Makefile.am `bin_PROGRAMS=lha`), um das ursprüngliche LHa-for-UNIX-Kommando nachzubilden; führen Sie nach der Installation `lha` aus, nicht `lhasa`.
+- [ouch](/de/ouch): Ein CLI-Werkzeug zum Komprimieren und Entpacken verschiedener Formate
+- [reviewdog](/de/reviewdog): reviewdog bietet eine Möglichkeit, Review-Kommentare automatisch an Code-Hosting-Dienste wie GitHub zu senden, indem es sich ganz einfach in beliebige Linter-Tools integrieren lässt
+- [tealdeer](/de/tealdeer): Eine sehr schnelle Implementierung von tldr in Rust
+- [unzip](/de/unzip): UnZip ist ein Entpackwerkzeug für Archive im .zip-Format (auch "zipfiles" genannt)
+- [zip](/de/zip): Zip ist ein Komprimierungs- und Dateiverpackungs-/Archivierungswerkzeug
+- [zstd](/de/zstd): Ein effizientes Dateikomprimierungswerkzeug auf Basis des ZStandard-Algorithmus
+
+### Container
+
+- [argocd](/de/argocd): Argo CD ist ein deklaratives GitOps-Continuous-Delivery-Werkzeug für Kubernetes
+- [bwrap](/de/bwrap): bwrap ist ein Low-Level-Sandboxing-Werkzeug ohne Root-Rechte, das von Flatpak und ähnlichen Projekten verwendet wird
+- [colima](/de/colima): Container-Laufzeitumgebungen unter macOS (und Linux) mit minimaler Einrichtung
+- [container](/de/container): Apples Tool zum Erstellen und Ausführen von Linux-Containern mit leichten virtuellen Maschinen unter macOS, optimiert für Apple Silicon
+- [copacetic](/de/copacetic): copa ist ein in Go geschriebenes CLI-Tool auf Basis von buildkit, das Container-Images anhand der Schwachstellen-Scanergebnisse von Tools wie Trivy direkt patchen kann
+- [cosign](/de/cosign): Cosign wird als Teil des sigstore-Projekts entwickelt
+- [ctop](/de/ctop): Kompaktes Kommandozeilen-Monitoring für Container
+- [dcv](/de/dcv): TUI-Viewer für docker-compose
+- [devcontainer-features](/de/devcontainer-features): Anthropic Dev Container Features einschließlich Claude Code CLI
+- [dive](/de/dive): Ein Werkzeug zum Erkunden eines Docker-Images, seiner Layer-Inhalte und zum Finden von Möglichkeiten, die Größe Ihres Docker/OCI-Images zu verkleinern
+- [dockbridge](/de/dockbridge): DockBridge ist ein auf Go basierendes Client-Server-System, das Hetzner Cloud-Server für Docker-Container bereitstellt, mit Laptop-Sperrerkennung und Keep-Alive-Funktionen.
+- [docker-compose-v2](/de/docker-compose-v2): Compose ist ein Werkzeug zum Definieren und Ausführen von Multi-Container-Docker-Anwendungen.
+- [docker-desktop](/de/docker-desktop): Die Nr. 1 Containerisierungs-Software für Entwickler und Teams
+- [docker-machine](/de/docker-machine): Maschinenverwaltung für eine containerzentrierte Welt
+- [docker-slim](/de/docker-slim): Optimieren Sie Ihr Erlebnis mit Containern. Machen Sie Ihre Container besser, kleiner und sicherer und sparen Sie sich Arbeit
+- [docker-test](/de/docker-test): Docker-Installationsskript
+- [docker](/de/docker): Verpacken, verteilen und ausführen beliebiger Anwendungen als schlanken Container
+- [dockle](/de/dockle): Container-Image-Linter für Sicherheit, das beim Erstellen bester-practice Docker-Images hilft, einfach zu starten
+- [docuum](/de/docuum): Docuum eignet sich ideal für Anwendungsfälle wie Continuous-Integration-(CI)-Worker, Entwicklerarbeitsplätze oder jede andere Umgebung, in der sich Docker-Images im Laufe der Zeit auf der Festplatte ansammeln
+- [dry](/de/dry): Dry ist eine Terminal-Anwendung zur Verwaltung von Docker und Docker Swarm
+- [dtop](/de/dtop): Eine leistungsstarke Terminal-UI für die Docker-Container-Verwaltung mit Echtzeit-Überwachung, erweiterter Log-Ansicht und umfassenden Container-Operationen.
+- [ducker](/de/ducker): Eine Terminal-App zur Verwaltung von Docker-Containern, inspiriert von K9s
+- [e1s](/de/e1s): E1S - AWS ECS-Ressourcen ganz einfach im Terminal verwalten (wie k9s für ECS) 🐱
+- [envd](/de/envd): envd ist eine reproduzierbare, containerbasierte Entwicklungsumgebung für KI/ML — Abhängigkeiten werden in build.envd deklariert und `envd up` baut mit BuildKit eine isolierte Umgebung, die als OCI-kompatibles Image exportiert wird; führen Sie nach der Installation einmal `envd bootstrap` aus.
+- [firejail](/de/firejail): Firejail ist ein SUID-Sandbox-Program, das das Risiko von Sicherheitslücken verringert, indem es die Laufzeitumgebung nicht vertrauenswürdiger Anwendungen mittels Linux-Namespaces, seccomp-bpf und Linux-Capabilities einschränkt
+- [gollama](/de/gollama): Go-Tool zum Verwalten deiner Ollama-Modelle
+- [hadolint](/de/hadolint): Dockerfile-Linter, der Dockerfile analysieren und Vorschläge geben kann (prüft den Bash-Code in RUN-Anweisungen auf Basis von shellcheck)
+- [landrun](/de/landrun): Ein leichter, sicherer Sandbox zum Ausführen von Linux-Prozessen mit Landlock. Wie firejail, aber mit Sicherheit auf Kernel-Ebene und minimalem Overhead.
+- [lazydocker](/de/lazydocker): Eine einfache Terminal-UI für docker und docker-compose
+- [lima](/de/lima): Lima startet Linux-Virtualmachines mit automatischer Dateifreigabe und Portweiterleitung (ähnlich WSL2)
+- [nono](/de/nono): Sichere, vom Kernel durchgesetzte Sandbox für KI-Agenten, MCP und LLM-Workloads.
+- [nvidia-container-toolkit](/de/nvidia-container-toolkit): Das NVIDIA Container Toolkit ist eine Sammlung von Bibliotheken und Werkzeugen, die es Benutzern ermöglichen, GPU-beschleunigte Container zu erstellen und auszuführen.
+- [one-api](/de/one-api): LLM-API-Management- und Verteilungsystem für gängige Modelle wie OpenAI, Azure, Anthropic und Gemini, Installation aus einer einzelnen Datei
+- [orbstack](/de/orbstack): OrbStack ist die schnelle, leichte und einfache Möglichkeit, Docker-Container und Linux auszuführen. Entwickeln Sie blitzschnell mit unserer Alternative zu Docker Desktop.
+- [oxker](/de/oxker): Ein einfaches TUI zum Anzeigen und Steuern von Docker-Containern
+- [pocker](/de/pocker): Ein TUI-Werkzeug zur Verwaltung von Docker-Aufgaben.
+- [podman](/de/podman): Podman ist eine Open-Source-Engine zur Verwaltung von Containern, Pods und Container-Images
+- [process-compose](/de/process-compose): Process Compose ist ein einfacher und flexibler Scheduler und Orchestrator zur Verwaltung von Anwendungen ohne Container.
+- [purple](/de/purple): Kostenloser Open-Source-Terminal-SSH-Manager und SSH-Konfigurationseditor in Rust für macOS und Linux, der ~/.ssh/config mit 16 Cloud-Anbietern synchron hält, aktive SSH-Tunnel überwacht und Docker und P... verwaltet
+- [pvetui](/de/pvetui): Terminal-UI für Proxmox VE
+- [reqlog](/de/reqlog): Schnelle CLI zum Suchen, Verfolgen und Streamen von Protokollen in Dateien, Docker-Containern und Remote-Hosts anhand von Request-IDs, Trace-IDs und Schlüssel-Wert-Suche.
+- [sandbox-runtime](/de/sandbox-runtime): Ein leichtgewichtiges Sandbox-Werkzeug, das Dateisystem- und Netzwerkbeschränkungen für beliebige Prozesse auf Betriebssystemebene durchsetzt, ohne dass ein Container erforderlich ist.
+- [sen](/de/sen): Terminal-Benutzeroberfläche für Container
+- [skopeo](/de/skopeo): skopeo ist ein Kommandozeilen-Dienstprogramm, das verschiedene Vorgänge auf Container-Images und Image-Repositories ausführt
+- [slick](/de/slick): CLI-Werkzeug zum deklarativen Bereitstellen von Containern mit Caddy
+- [slim](/de/slim): Slim(toolkit): Ändern Sie nichts an Ihrem Container-Image und verkleinern Sie es um bis zu 30-fach (bei kompilierten Sprachen noch mehr), wodurch es auch sicherer wird! (kostenlos und Open Source)
+- [sou](/de/sou): Modernes TUI-Werkzeug zum Erkunden von Container-Image-Ebenen mit intuitiver Benutzeroberfläche
+- [superseedr](/de/superseedr): Ein BitTorrent-Client in Ihrem Terminal
+- [sydbox](/de/sydbox): Ein robustes Anwendungskernel, um Anwendungen unter Linux>=5.19 zu sandboxen.
+- [syft](/de/syft): Ein CLI-Werkzeug und eine Go-Bibliothek zum Erzeugen einer Software Bill of Materials (SBOM) aus Container-Images und Dateisystemen.
+- [tinifier](/de/tinifier): CLI-Werkzeug zum Komprimieren von Bildern mit TinyPNG
+- [tori](/de/tori): Docker-Server-Überwachung ohne den Stack. Metriken, Logs und Warnungen aus Ihrem Terminal. Einzelne Binärdatei, keine freigelegten Ports, nur SSH.
+- [wine](/de/wine): Wine ist ein Programm, das es ermöglicht, Microsoft Windows-Programme (einschließlich DOS-, Windows 3.x-, Win32- und Win64-Programmen) unter Unix auszuführen
+
+### Kubernetes
+
+- [aks-engine](/de/aks-engine): altes Tool für Kubernetes auf Azure (Status ansehen)
+- [argo-rollouts](/de/argo-rollouts): Argo Rollouts ist ein Kubernetes-Controller und ein Satz von CRDs, die erweiterte Deployment-Funktionen wie Blue-Green, Canary, Canary-Analyse, Experimente und progressive Bereitstellung für Kubernetes bieten
+- [argo-workflows](/de/argo-workflows): Argo Workflows ist eine quelloffene container-native Workflow-Engine zur Orchestrierung paralleler Jobs auf Kubernetes
+- [argo](/de/argo): Quelloffene Tools für Kubernetes, um Workflows auszuführen, Cluster zu verwalten und GitOps richtig zu machen
+- [aws-iam-authenticator](/de/aws-iam-authenticator): Ein Werkzeug, um AWS-IAM-Anmeldedaten zur Authentifizierung bei einem Kubernetes-Cluster zu verwenden
+- [b4n](/de/b4n): Terminal-Benutzeroberfläche (TUI) für die Kubernetes-API, geschrieben in Rust
+- [brig](/de/brig): Brigade ist eine voll ausgestattete, ereignisgesteuerte Skripting-Plattform auf Basis von Kubernetes
+- [calicoctl](/de/calicoctl): Calico ist eine Netzwerk- und Sicherheitslösung, die es Kubernetes-Workloads und Nicht-Kubernetes-/Legacy-Workloads ermöglicht, nahtlos und sicher zu kommunizieren
+- [carvel](/de/carvel): Carvel bietet eine Reihe zuverlässiger, zweckbestimmter und kombinierbarer Werkzeuge, die beim Erstellen, Konfigurieren und Bereitstellen von Anwendungen in Kubernetes helfen
+- [click](/de/click): Click ist der interaktive Command-Line-Controller für Kubernetes. Sein Zweck ist, eine große Anzahl von Kubernetes-Clustern/Objekten schnell und effizient zu verwalten
+- [clusterctl](/de/clusterctl): Cluster API ist ein Kubernetes-Subprojekt, das deklarative APIs und Werkzeuge bereitstellt, um die Bereitstellung, Aktualisierung und den Betrieb mehrerer Kubernetes-Cluster zu vereinfachen
+- [cmctl](/de/cmctl): Stellt TLS-Zertifikate in Kubernetes automatisch bereit und verwaltet sie
+- [crictl](/de/crictl): CLI- und Validierungstools für das Kubelet Container Runtime Interface (CRI)
+- [ctlptl](/de/ctlptl): ctlptl ist eine CLI zum deklarativen Einrichten lokaler Kubernetes-Cluster
+- [datree](/de/datree): Datree schützt Ihren Kubernetes, indem es die Bereitstellung fehlerhaft konfigurierter Ressourcen blockiert
+- [devspace](/de/devspace): DevSpace ist ein quelloffenes Entwicklerwerkzeug für Kubernetes, mit dem Sie Cloud-native Software schneller entwickeln und bereitstellen können
+- [draft](/de/draft): Draft ist ein Werkzeug für Nutzer, die gerade mit Kubernetes beginnen, oder die ihre Arbeit mit Kubernetes vereinfachen möchten
+- [e2c](/de/e2c): Eine terminalbasierte UI-Anwendung zur Verwaltung von AWS EC2-Instanzen.
+- [eksctl](/de/eksctl): eksctl ist ein einfaches CLI-Werkzeug zum Erstellen von Clustern auf EKS - Amazons neuem verwaltetem Kubernetes-Service für EC2
+- [fission](/de/fission): Fission ist ein Framework für Serverless-Funktionen auf Kubernetes
+- [flux](/de/flux): Flux ist eine Sammlung offener und erweiterbarer kontinuierlicher und progressiver Lösungen für die Bereitstellung auf Kubernetes
+- [flux2](/de/flux2): Flux ist eine Sammlung offener und erweiterbarer kontinuierlicher und progressiver Lösungen für die Bereitstellung auf Kubernetes
+- [furyctl](/de/furyctl): furyctl ist der Kommandozeilen-Begleiter für die Kubernetes Fury Distribution, um den gesamten Lebenszyklus Ihrer Kubernetes-Fury-Cluster zu verwalten
+- [helm](/de/helm): helm ist der Paketmanager für Kubernetes
+- [k2tf](/de/k2tf): Ein Werkzeug zum Konvertieren von Kubernetes-API-Objekten (im YAML-Format) in die Terraform-Konfigurationssprache von HashiCorp
+- [k3d](/de/k3d): k3d ist ein schlanker Wrapper, um k3s (die minimale Kubernetes-Distribution von Rancher Labs) in Docker auszuführen
+- [k3s](/de/k3s): K3s ist leichtgewichtiges Kubernetes
+- [k3sup](/de/k3sup): k3sup ist ein schlankes Werkzeug, das auf jedem lokalen oder entfernten VM in einem Schritt von null zu KUBECONFIG mit k3s führt
+- [k8s](/de/k8s): Kubernetes ist eine quelloffene Container-Orchestrierungs-Engine zur Automatisierung von Bereitstellung, Skalierung und Verwaltung containerisierter Anwendungen
+- [k9s](/de/k9s): K9s ist eine terminalbasierte Benutzeroberfläche zur Interaktion mit Ihren Kubernetes-Clustern
+- [kapp](/de/kapp): kapp ist ein einfaches Deployment-Werkzeug, das sich auf das Konzept der "Kubernetes-Anwendung" konzentriert — eine Reihe von Ressourcen mit demselben Label
+- [kardinal](/de/kardinal): Kardinal ist ein Framework zum Erstellen äußerst leichter kurzlebiger Entwicklungsumgebungen in einem gemeinsam genutzten Kubernetes-Cluster
+- [kat](/de/kat): TUI und regelbasierte Rendering-Engine für Kubernetes-Manifeste
+- [kcl](/de/kcl): KCL ist eine quelloffene, einschränkungsbasierte Record- und Funktionssprache, die hauptsächlich in Konfigurations- und Policy-Szenarien eingesetzt wird
+- [kconf](/de/kconf): Ein Meinungsfreudiges Kommandozeilenwerkzeug zum Verwalten mehrerer kubeconfigs
+- [kctx](/de/kctx): Werkzeug für Kubernetes-Kontexte
+- [kdash](/de/kdash): Ein einfaches Terminal-Dashboard für Kubernetes, geschrieben in Rust
+- [kind](/de/kind): kind ist ein Werkzeug zum Ausführen lokaler Kubernetes-Cluster mit Docker-Container-"Knoten"
+- [kl](/de/kl): Ein interaktiver Kubernetes-Log-Viewer für Ihr Terminal
+- [kli](/de/kli): Ein schnelles, tastaturgesteuertes Kubernetes-TUI. Durchsuchen Sie Ressourcen, bearbeiten Sie Objekte, verfolgen Sie Logs und öffnen Sie eine Shell in Pods.
+- [ko](/de/ko): ko ist ein einfaches, schnelles Container-Image-Erstellungswerkzeug für Go-Anwendungen.
+- [kompose](/de/kompose): Kompose ist ein Konvertierungstool von Docker Compose zu Container-Orchestrierern wie Kubernetes (oder OpenShift)
+- [kops](/de/kops): Kubernetes Operations (kOps) – Installation, Upgrades und Management von k8s auf Produktionsniveau
+- [kpt](/de/kpt): Bearbeitung der Kubernetes-Konfiguration automatisieren
+- [krew](/de/krew): Krew ist der Plugin-Manager für das Kommandozeilenwerkzeug kubectl
+- [ksonnet](/de/ksonnet): Ein CLI-gestütztes Framework, das das Schreiben und Bereitstellen von Kubernetes-Konfigurationen in mehreren Clustern vereinfacht
+- [ktop](/de/ktop): Ein top-ähnliches Werkzeug für die Metriken Ihres Kubernetes-Clusters
+- [kube-capacity](/de/kube-capacity): Ein einfaches CLI mit einer Übersicht über Ressourcenanforderungen, Limits und Auslastung in einem Kubernetes-Cluster
+- [kube-code-generator](/de/kube-code-generator): Ein Container mit einem Kubernetes-Codegenerator, der das Erzeugen von CRD-Manifesten und ihrer Go-Clients vereinfacht
+- [kube-controller-tools](/de/kube-controller-tools): Das Kubernetes-Projekt controller-tools ist eine Sammlung von Go-Bibliotheken zum Erstellen von Controllern
+- [kube-credential-cache](/de/kube-credential-cache): Beschleunigender Cache für den Zugriff auf kubernetes
+- [kube-linter](/de/kube-linter): Werkzeug zur statischen Analyse für Kubernetes-YAML-Dateien und Helm-Charts
+- [kube-score](/de/kube-score): kube-score ist ein Werkzeug, das eine statische Codeanalyse Ihrer Kubernetes-Objektdefinitionen durchführt
+- [kube-shell](/de/kube-shell): Eine integrierte Shell für die Arbeit mit der Kubernetes-CLI
+- [kubebuilder](/de/kubebuilder): Kubebuilder ist ein Framework zum Erstellen von Kubernetes-APIs mithilfe benutzerdefinierter Ressourcendefinitionen (CRDs)
+- [kubecm](/de/kubecm): Auflisten, Wechseln, Hinzufügen, Löschen und weitere interaktive Operationen zur Verwaltung der kubeconfig
+- [kubecolor](/de/kubecolor): kubecolor färbt die Ausgabe Ihrer kubectl-Befehle ein und tut sonst nichts
+- [kubeconform](/de/kubeconform): Kubeconform ist ein Kubernetes-Manifestvalidierungswerkzeug
+- [kubectl-ai](/de/kubectl-ai): KI-gestützter Kubernetes-Assistent
+- [kubectl-bindrole](/de/kubectl-bindrole): RBAC-Rollen für das angegebene Subjekt (ServiceAccount, Benutzer und Gruppe) zusammenfassen
+- [kubectl-buildkit](/de/kubectl-buildkit): Die BuildKit CLI für kubectl ist ein Werkzeug zum Erstellen von OCI- und Docker-Images mit Ihrem Kubernetes-Cluster
+- [kubectl-convert](/de/kubectl-convert): Konfigurationsdateien zwischen verschiedenen API-Versionen konvertieren
+- [kubectl-kots](/de/kubectl-kots): KOTS ist ein kubectl-Plugin und eine Administrationskonsole zur Verwaltung von Kubernetes-Off-The-Shelf-Software
+- [kubectl](/de/kubectl): kubectl ist das Kommandozeilenwerkzeug für Kubernetes
+- [kubectx](/de/kubectx): Werkzeug zum einfachen Wechseln zwischen kubectl-Kontexten und zum Erstellen von Aliasen
+- [kubefedctl](/de/kubefedctl): Federation zum Verwalten und Koordinieren mehrerer Kubernetes-Cluster
+- [kubefirst](/de/kubefirst): kubefirst ist eine kostenlose, vollständig automatisierte und sofort einsatzbereite Open-Source-Plattform, die einige der beliebtesten Open-Source-Werkzeuge im Kubernetes-Umfeld enthält und die alle mit einem Klick zusammenarbeiten
+- [kubelogin](/de/kubelogin): kubelogin ist ein client-go-Anmeldeinformations-Plugin (exec), das die Azure-Authentifizierung implementiert
+- [kubemqctl](/de/kubemqctl): KubeMQ ist ein Message-Queue-Broker für Kubernetes
+- [kubent](/de/kubent): Einfach prüfen, ob Ihre Cluster veraltete APIs verwenden
+- [kubergrunt](/de/kubergrunt): Kubergrunt ist eine eigenständige Go-Binärdatei mit einer Sammlung von Befehlen, die die Lücken zwischen Terraform, Helm und Kubectl füllen
+- [kubeseal](/de/kubeseal): Ein Kubernetes-Controller und Werkzeug für einseitig verschlüsselte Secrets
+- [kubesec](/de/kubesec): Sichere Secret-Verwaltung für Kubernetes (mit gpg-, Google Cloud KMS- und AWS KMS-Backends)
+- [kubeshark](/de/kubeshark): Der Kubernetes-API-Traffic-Analyzer
+- [kubespy](/de/kubespy): kubespy ist ein kleines Werkzeug, mit dem sich ganz leicht beobachten lässt, wie sich Kubernetes-Ressourcen in Echtzeit ändern, hervorgegangen aus unserer Arbeit, um Kubernetes-Bereitstellungen in der Pulumi-CLI vorhersagbar zu machen
+- [lfk](/de/lfk): ⚡ LFK ist eine blitzschnelle, tastaturorientierte, yazi-inspirierte Terminal-Benutzeroberfläche zum Navigieren und Verwalten von Kubernetes-Clustern, gebaut für Geschwindigkeit und Effizienz mit einem dreispaltigen Miller-Layout
+- [minikube](/de/minikube): minikube ist ein Werkzeug zum Ausführen von Single-Node-Kubernetes-Clustern auf dem lokalen Rechner
+- [nless](/de/nless): Ein TUI-Pager mit fortgeschrittener Unterstützung für tabellarische Daten, dem Erraten und Austauschen von Trennzeichen und der Echtzeit-Ereignisverarbeitung
+- [pluto](/de/pluto): Pluto ist ein Werkzeug, das Benutzern hilft, veraltete Kubernetes-apiVersionen in ihren Code-Repositories und ihren Helm-Releases zu finden
+- [podman-desktop](/de/podman-desktop): Podman Desktop ist das beste kostenlose Open-Source-Werkzeug für Entwickler zur Arbeit mit Containern und Kubernetes
+- [resterm](/de/resterm): Terminal-API-Client für HTTP/GraphQL/gRPC mit Unterstützung für SSH-Tunnel, WebSockets, SSE, Workflows, Profiling, OpenAPI, Kubernetes-Port-Forwarding und Headless-API
+- [skypilot](/de/skypilot): KI-Workloads auf beliebiger KI-Infrastruktur ausführen, verwalten und skalieren. Ein einziges System für den Zugriff und die Verwaltung aller KI-Rechenressourcen (Kubernetes, Slurm, 20+ Clouds, On-Prem).
+- [xpdig](/de/xpdig): 🧰 Mit dem TUI in Crossplane-Traces graben (à la k9s)
+
+### Binärdaten
+
+- [bcal](/de/bcal): bcal (Byte CALculator) ist ein REPL-CLI-Dienstprogramm zur Auswertung von Speicherausdrücken (z. B. "(2GiB * 2) / (2KiB >> 2)"), SI/IEC-Umrechnung, Berechnung von Byte-Adressen, Basisumwandlung und LBA/CHS-Berechnung.
+- [bed](/de/bed): In Go geschriebener Binäreditor
+- [binsider](/de/binsider): Binsider kann statische und dynamische Analysen durchführen, Strings untersuchen, verknüpfte Bibliotheken prüfen und Hexdumps erstellen – alles in einer benutzerfreundlichen Terminaloberfläche!
+- [cargo-selector](/de/cargo-selector): Cargo-Unterbefehl zum Auswählen und Ausführen von Binär- und Beispiel-Zielen
+- [elfutils](/de/elfutils): elfutils ist eine Sammlung von Werkzeugen und Bibliotheken zum Lesen, Erstellen und Ändern von ELF-Binärdateien sowie zum Finden und Behandeln von DWARF-Debugdaten, Symbolen, Thread-Zustand und Stacktraces für Prozesse und Core-Dateien unter GNU/Linux
+- [fq](/de/fq): jq für Binärformate - Werkzeug, Sprache und Decoder zum Arbeiten mit Binär- und Textformaten
+- [hevi](/de/hevi): Ein einfacher Hex-Viewer.
+- [hexabyte](/de/hexabyte): Ein moderner, modularer und robuster TUI-Hex-Editor.
+- [hexowl](/de/hexowl): Leichter, flexibler Programmierer-Rechner mit Variablen und Funktionen
+- [hexpatch](/de/hexpatch): Ein in Rust geschriebener Binär-Patcher und -Editor mit Terminal-Benutzeroberfläche (TUI).
+- [hexyl](/de/hexyl): Ein Hex-Betrachter für die Befehlszeile
+- [ktool](/de/ktool): MachO/ObjC-Analyse- und Bearbeitungs-Toolkit.
+- [protobuf](/de/protobuf): Protocol Buffers sind sprachneutrale, plattformneutrale, erweiterbare Mechanismen zum Serialisieren strukturierter Daten
+- [qrc](/de/qrc): QR-Code-Generator für Textterminals (ANSI-Farben, Unicode, Sixel)
+- [sq](/de/sq): Ein Befehlszeilen-Tool, das jq-artige Abfragen für strukturierte Datenquellen bringt, darunter SQL-Datenbanken und Dokumentformate wie CSV oder Excel.
+- [tone](/de/tone): tone ist ein plattformübergreifender Audio-Tagger und Metadaten-Editor zum Ausgeben und Ändern von Metadaten für eine Vielzahl von Formaten, darunter mp3, m4b, flac und mehr
+- [tran](/de/tran): Ein Befehlszeilen-Tool und TUI, das die sichere Übertragung und das Senden von Dateien und Verzeichnissen zwischen Computern ermöglicht.
+- [upx](/de/upx): UPX ist ein kostenloser, sicherer, portabler, erweiterbarer und hochleistungsfähiger Packer für ausführbare Dateien in mehreren Formaten.
+- [xxd](/de/xxd): Hex-Dump-Utility xxd
+
+### CSV/TSV
+
+- [csview](/de/csview): Ein hochleistungsfähiger CSV-Betrachter mit cjk/emoji-Unterstützung
+- [csvkit](/de/csvkit): csvkit ist eine Sammlung von Befehlszeilenwerkzeugen zur Konvertierung nach CSV und zum Arbeiten mit CSV ("der König der tabellarischen Dateiformate")
+- [csvlens](/de/csvlens): csvlens ist ein CSV-Dateibetrachter für die Befehlszeile
+- [miller](/de/miller): Miller ist ein Befehlszeilen-Tool zum Abfragen, Formen und Neuk formatieren von Datendateien in verschiedenen Formaten, darunter CSV, TSV, JSON und JSON Lines
+- [qsv](/de/qsv): Blitzschnelles Data-Wrangling-Toolkit
+- [sc-im](/de/sc-im): sc-im - improvisierte Tabellenkalkulation -- ein ncurses-Tabellenprogramm für das Terminal.
+- [sqly](/de/sqly): sqly ist ein leistungsfähiges Kommandozeilenwerkzeug, das SQL-Abfragen auf CSV-, TSV-, LTSV-, JSON- und sogar Microsoft Excel™-Dateien ausführen kann.
+- [tabiew](/de/tabiew): Tabiew ist eine schlanke terminalbasierte Anwendung zum Anzeigen und Abfragen von Dokumenten mit Trennzeichen, etwa CSV- oder TSV-Dateien.
+- [textql](/de/textql): SQL-Abfragen auf strukturiertem Text wie CSV oder TSV ausführen.
+- [tidy-viewer](/de/tidy-viewer): Tidy Viewer (tv) ist ein plattformübergreifender CSV-Pretty-Printer, der durch Spaltenformatierung das Leseerlebnis maximiert.
+- [trdsql](/de/trdsql): trdsql ist ein Kommandozeilenwerkzeug, das SQL-Abfragen auf CSV-, LTSV-, JSON-, YAML- und TBLN-Dateien ausführen kann.
+- [visidata](/de/visidata): VisiData ist ein Terminalwerkzeug zum Erkunden und Ordnen von Daten und unterstützt verschiedene Datenformate.
+- [xan](/de/xan): ein Kommandozeilenwerkzeug, mit dem CSV-Dateien direkt aus der Shell verarbeitet werden können.
+- [xled](/de/xled): sed und awk für tabellarische Daten: CSV bereinigen und umwandeln, ohne Werte zu beschädigen.
+- [xsv](/de/xsv): xsv ist ein Kommandozeilenprogramm zum Indizieren, Aufteilen, Analysieren, Zerlegen und Zusammenführen von CSV-Dateien.
+
+### JSON/YML
+
+- [dasel](/de/dasel): Daten aus JSON-, TOML-, YAML-, XML- und CSV-Dateien mit einem einzigen Werkzeug auswählen, einfügen und löschen. Unterstützt die Konvertierung zwischen Formaten und kann als Go-Paket verwendet werden.
+- [domain-check](/de/domain-check): Schneller, universeller Domain-Verfügbarkeitsprüfer - über 1.200 TLDs, Mustererzeugung, RDAP mit WHOIS-Fallback. CLI + Rust-Bibliothek + MCP-Server für KI-Agenten.
+- [drivel](/de/drivel): drivel ist ein in Rust geschriebenes Kommandozeilenwerkzeug, das ein Schema aus einer Beispiel-JSON- (oder JSON-Lines-) Datei ableitet und auf Basis des abgeleiteten Schemas synthetische Daten erzeugt.
+- [dyff](/de/dyff): Ein Diff-Werkzeug für YAML-Dateien und manchmal auch JSON.
+- [fx](/de/fx): Fx ist ein doppelt zweckbestimmtes Kommandozeilenwerkzeug für JSON und bietet sowohl einen terminalbasierten JSON-Betrachter als auch ein JSON-Verarbeitungswerkzeug.
+- [goji](/de/goji): Emoji-Commit-Tool im Stil von Commitizen, in Go geschrieben, und KI-Commit-Nachrichtengenerator (denke cz-emoji und andere Commitizen-Adapter, aber in Go) 🚀
+- [gojo](/de/gojo): Noch eine weitere Go-Implementierung von jo
+- [gojq](/de/gojq): Reine Go-Implementierung von jq
+- [gron](/de/gron): gron verwandelt JSON in einzelne Zuweisungen, damit man leichter mit `grep` nach dem Gewünschten suchen und dessen absoluten 'Pfad' sehen kann. Es erleichtert das Erkunden von APIs, die große JSON-Datenmengen zurückgeben, aber eine schreckliche Dokumentation haben
+- [hcl2json](/de/hcl2json): Konvertiert hcl2 in json
+- [jc](/de/jc): Konvertiert die Ausgabe gängiger Kommandozeilen-Tools, Dateitypen und Zeichenketten in JSON, YAML oder Dictionaries
+- [jellex](/de/jellex): Eine TUI zum Filtern von JSON- und JSON-Lines-Daten mit Python-Syntax.
+- [jiq](/de/jiq): Interaktives JSON-Abfragewerkzeug mit jq-Ausdrücken
+- [jless](/de/jless): jless ist ein JSON-Viewer für die Kommandozeile, der zum Lesen, Erkunden und Durchsuchen von JSON-Daten entwickelt wurde
+- [jnv](/de/jnv): jnv ist zum Navigieren in JSON konzipiert und bietet einen interaktiven JSON-Viewer und einen jq-Filtereditor
+- [jq](/de/jq): jq ist ein leichtgewichtiger und flexibler JSON-Prozessor für die Kommandozeile
+- [jqp](/de/jqp): Eine TUI-Spielwiese zum Experimentieren mit jq
+- [jwt-ui](/de/jwt-ui): Eine Terminal-Benutzeroberfläche zum Dekodieren und Kodieren von JSON Web Tokens
+- [motus](/de/motus): Ein denkbar einfacher Passwortgenerator
+- [qq](/de/qq): jq, aber mit vielen interoperablen Konfigurationsformat-Umwandlungen und interaktiven Abfragen.
+- [strip-json-comments-cli](/de/strip-json-comments-cli): Entfernt Kommentare aus JSON. Ermöglicht die Verwendung von Kommentaren in JSON-Dateien
+- [tv-cli](/de/tv-cli): Formatiert JSON als Tabellenansicht
+- [yq](/de/yq): yq ist ein portables Kommandozeilen-Tool zur Verarbeitung von YAML, JSON, XML, CSV, TOML und Properties
+- [ytt](/de/ytt): ytt (buchstabiert ausgesprochen) ist ein Template-Werkzeug, das die YAML-Struktur versteht
+
+### Zeilendaten
+
+- [docfd](/de/docfd): TUI-mehrzeiliger unscharfer Dokumentensucher
+- [fsrx](/de/fsrx): (f)low (s)tate (r)eading e(x)change – Flusszustandsablesen im Terminal
+- [fzf](/de/fzf): Universeller unscharfer Suchfinder für die Kommandozeile
+- [huniq](/de/huniq): Filtert Duplikate in der Kommandozeile heraus
+- [igrep](/de/igrep): Interaktives Grep
+- [peco](/de/peco): Einfaches interaktives Filterwerkzeug
+- [rg](/de/rg): rg ist ein zeilenorientiertes Suchwerkzeug, das das aktuelle Verzeichnis rekursiv nach einem Regex-Muster durchsucht
+- [serpl](/de/serpl): Eine einfache Terminal-Benutzeroberfläche zum Suchen und Ersetzen, à la VS Code.
+- [skim](/de/skim): Unscharfer Suchfinder für Rust
+- [television](/de/television): Ein plattformübergreifendes, schnelles und erweiterbares fuzzy TUI-Suchwerkzeug
+
+### Textdaten
+
+- [arrow](/de/arrow): Apache Arrow ist eine mehrsprachige Toolbox für beschleunigten Datenaustausch und die Verarbeitung im Arbeitsspeicher
+- [asciidoctor](/de/asciidoctor): Asciidoctor ist ein schneller, quelloffener Textprozessor auf Basis von Ruby
+- [chardet](/de/chardet): Textdatei-Kodierung mit chardetng erkennen — BOM-bewusstes Rust-CLI in einer einzigen Binärdatei; gibt Kodierung, Konfidenz und Pfad aus
+- [countryfetch](/de/countryfetch): Ein Kommandozeilenwerkzeug wie Neofetch zum Abrufen von Informationen über Ihr Land
+- [difftastic](/de/difftastic): Struktureller Diff, der die Syntax versteht 🟥🟩
+- [docutils](/de/docutils): Docutils ist ein quelloffenes Textverarbeitungssystem, das Klartextdokumentation in nützliche Formate umwandelt
+- [feluda](/de/feluda): Nutzungsbeschränkungen der Lizenz in Ihrem Projekt erkennen!
+- [gomplate](/de/gomplate): gomplate ist ein flexibles Kommandozeilenwerkzeug zum Rendern von Templates. Unterstützt viele lokale und entfernte Datenquellen
+- [goose3](/de/goose3): Artikel-Extraktor, vollständig in Python neu geschrieben
+- [grex](/de/grex): Ein Kommandozeilenwerkzeug und eine Rust-Bibliothek zum Generieren von regulären Ausdrücken aus vom Benutzer bereitgestellten Testfällen
+- [incplot](/de/incplot): CLI-Werkzeug zum Zeichnen ansprechender Diagramme im Terminal und in HTML, ausgerichtet auf Benutzerkomfort und Einfachheit
+- [mcat](/de/mcat): Bild-, Video- und Markdown-Betrachter für das Terminal
+- [pandoc](/de/pandoc): Ein quelloffenes Dokumentkonvertierungswerkzeug, das die Umwandlung zwischen mehreren Dokumentformaten unterstützt, darunter Markdown, HTML, PDF, DOCX und mehr
+- [pastel](/de/pastel): Ein Kommandozeilenwerkzeug zum Erzeugen, Analysieren, Konvertieren und Bearbeiten von Farben
+- [rga](/de/rga): rga ist ein zeilenorientiertes Suchwerkzeug, mit dem Sie in einer Vielzahl von Dateitypen nach einem regulären Ausdruck suchen können.
+- [roff](/de/roff): Unix-Man-Seiten (roff/mdoc) in strukturiertes JSON oder lesbares Markdown umwandeln — für Dokumentations-Pipelines, LLM-Kontext oder schnelles Nachschlagen ohne Pager
+- [sd](/de/sd): sd ist ein intuitives CLI zum Suchen und Ersetzen
+- [sig](/de/sig): Interaktives grep (für Streaming)
+- [srgn](/de/srgn): Ein grep-ähnliches Werkzeug, das die Syntax von Quellcode versteht und neben dem Suchen auch Bearbeiten erlaubt
+- [sttr](/de/sttr): sttr ist Kommandozeilen-Software, mit der sich schnell verschiedene Transformationsoperationen auf Zeichenketten ausführen lassen.
+- [the_silver_searcher](/de/the_silver_searcher): Ein Code-Suchwerkzeug ähnlich ack, aber schneller
+- [trzsz](/de/trzsz): trzsz ist ein einfaches Dateiübertragungswerkzeug, ähnlich lrzsz (rz / sz), und kompatibel mit tmux
+- [typst](/de/typst): Die CLI von Typst (Typst ist ein neues Markup-Satzsystem, das so leistungsfähig wie LaTeX, aber leichter zu erlernen und zu bedienen ist)
+- [ugrep](/de/ugrep): ugrep ist ein benutzerfreundlicher, schnellerer und leistungsfähigerer grep-Ersatz mit TUI, Google-ähnlichen Booleschen Abfragen, Fuzzy-Suche, Hexdumps sowie der Suche in Archiven, komprimierten Dateien, PDFs und Dokumenten.
+- [unidecode](/de/unidecode): ASCII-Transliterationen von Unicode-Text
+- [xlsxsql](/de/xlsxsql): Ein CLI-Werkzeug, das SQL-Abfragen auf verschiedenen Dateien einschließlich xlsx-Dateien ausführt und die Ergebnisse in verschiedene Dateien schreibt
+
+### Allgemeine Datenbankwerkzeuge
+
+- [atlasgo](/de/atlasgo): Atlas ist ein sprachunabhängiges Werkzeug zur Verwaltung und Migration von Datenbankschemata nach modernen DevOps-Prinzipien
+- [bibiman](/de/bibiman): Ein einfaches TUI zur Verwaltung Ihrer BibLaTeX-Datenbank.
+- [datarig](/de/datarig): Ein Datenbankclient und SQL-Editor für das Terminal (TUI): Datenbanken durchsuchen, abfragen, bearbeiten und überwachen
+- [datasette](/de/datasette): Datasette ist ein Werkzeug zum Erkunden und Veröffentlichen von Daten. Es hilft Menschen, Daten jeder Form zu erfassen, zu analysieren und zu erkunden und sie als interaktive Website mit begleitender API zu veröffentlichen.
+- [datui](/de/datui): Datenexploration im Terminal
+- [dblab](/de/dblab): Dblab ist eine schnelle, leichtgewichtige interaktive Terminal-UI-Anwendung für PostgreSQL, MySQL und SQLite3, die in Go geschrieben ist und auf OSX-, Linux- und Windows-Maschinen läuft
+- [dbx](/de/dbx): DBX ist ein leichtgewichtiges, plattformübergreifendes Datenbankverwaltungstool — eine einzelne ~20 MB große Binärdatei, die 80+ Datenbanken unterstützt (MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, Dameng und mehr), mit integrierter KI, MCP Server, CLI, Desktop- und Docker-Bereitstellung
+- [ddh](/de/ddh): DDH ist ein schneller Datei-Duplikat-Sucher
+- [ddv](/de/ddv): DDV ist eine TUI-Anwendung zur Anzeige von Amazon DynamoDB im Terminal.
+- [dolphie](/de/dolphie): Ein einziges Fenster für Echtzeitanalysen von MySQL/MariaDB und ProxySQL.
+- [duckdb](/de/duckdb): DuckDB ist ein In-Process-SQL-OLAP-Datenbankmanagementsystem
+- [edgedb](/de/edgedb): EdgeDB ist eine Open-Source-Datenbank, die als geistiger Nachfolger von SQL und dem relationalen Paradigma konzipiert wurde
+- [elasticsearch](/de/elasticsearch): Elasticsearch ist eine verteilte, RESTful Such- und Analyse-Engine, ein skalierbarer Datenspeicher und eine Vektordatenbank, die eine wachsende Zahl von Anwendungsfällen bewältigen kann
+- [etcd](/de/etcd): etcd ist ein stark konsistenter, verteilter Schlüssel-Wert-Speicher, der eine zuverlässige Möglichkeit bietet, Daten abzulegen, auf die ein verteiltes System oder ein Rechnercluster zugreifen muss
+- [glues](/de/glues): Eine von Vim inspirierte TUI-Notiz-App mit Multi-Backend-Speicherung — auf Privatsphäre ausgerichtet
+- [gobackup](/de/gobackup): GoBackup ist ein Backup-Tool, das speziell für Anwendungsserver entwickelt wurde und mit dem regelmäßigen Sichern Ihrer Datenbanken (MySQL, PostgreSQL, Redis, MongoDB, SQLite, Microsoft SQL Server, InfluxDB, MariaDB, etcd) und Dateien in einen Cloud-Speicher (FTP, SCP, S3, GCS, Alibaba Cloud OSS usw.) verwendet wird.
+- [gomigrate](/de/gomigrate): Datenbankmigrationen. CLI und Golang-Bibliothek
+- [harlequin](/de/harlequin): Harlequin ist eine SQL-IDE für DuckDB, SQLite und andere Datenbanken, die in Ihrem Terminal läuft
+- [hbase](/de/hbase): Apache HBase™ ist die Hadoop-Datenbank, ein verteilter, skalierbarer Big-Data-Speicher
+- [holo](/de/holo): Eine Terminal-UI für Android-Entwickler. Leistung überwachen, Logs durchsuchen, Datenbanken abfragen, Traces aufzeichnen und Geräte steuern — ohne das Terminal zu verlassen.
+- [houseplant](/de/houseplant): Houseplant ist ein CLI-Tool, das Ihnen bei der Verwaltung von Datenbankmigrationen für ClickHouse hilft.
+- [influxdb](/de/influxdb): Skalierbarer Datenspeicher für Metriken, Ereignisse und Echtzeitanalyse
+- [iredis](/de/iredis): IRedis ist ein Terminal-Client für redis mit Autovervollständigung und Syntaxhervorhebung.
+- [kure](/de/kure): CLI-Passwortmanager mit Sitzungen
+- [lazysql](/de/lazysql): Ein plattformübergreifendes TUI-Datenbankverwaltungstool, geschrieben in Go
+- [libsql](/de/libsql): libsql — Softwareinstallation
+- [marchat](/de/marchat): Terminal-Chat für Entwickler: Go-WebSocket-Server + Bubble-Tea-TUI-Client, optional E2E, Reaktionen, DMs, Kanäle, Plugins, Dateien, Code-Snippets, Admin-UI. Backends: SQLite, PostgreSQL oder MySQL. S...
+- [micasa](/de/micasa): Ein modales TUI zur Verfolgung von Heimprojekten, Wartungsplänen, Geräten und Anbieterangeboten.
+- [migrate](/de/migrate): Datenbankmigrationen, geschrieben in Go, als CLI nutzbar oder als Bibliothek importierbar
+- [mssql-cli](/de/mssql-cli): Ein Kommandozeilen-Client für SQL Server mit Autovervollständigung und Syntaxhervorhebung
+- [oxigraph](/de/oxigraph): SPARQL-Grafdatenbank in Rust geschrieben, mit RDF-Parsing/Serialisierung, HTTP-Server und CLI
+- [perch](/de/perch): Ein schöner Social-Client im Terminal für Mastodon und Bluesky 🐦
+- [pspg](/de/pspg): Unix-Pager (mit sehr reichhaltiger Funktionalität), entwickelt für die Arbeit mit Tabellen. Für PostgreSQL entworfen, aber MySQL wird ebenfalls unterstützt. Funktioniert auch gut mit pgcli. Kann auch als CSV- oder TSV-Viewer verwendet werden. Unterst...
+- [qo](/de/qo): qo ist eine interaktive minimalistische TUI, um JSON und CSV mit SQL abzufragen.
+- [rainfrog](/de/rainfrog): 🐸 ein Datenbanktool für das Terminal
+- [redis](/de/redis): Redis ist ein quelloffenes (BSD-lizenziertes) In-Memory-Datenstrukturspeicher, der als Datenbank, Cache, Message-Broker und Stream-Engine dient
+- [rustormy](/de/rustormy): 🌦️ minimalistische Wetter-CLI im Stil von neofetch
+- [scap-workbench](/de/scap-workbench): SCAP Workbench ist ein grafisches Dienstprogramm, das eine einfache Möglichkeit bietet, gängige oscap-Aufgaben auszuführen
+- [simtool](/de/simtool): Ein schönes und leistungsstarkes TUI zur Verwaltung von iOS-Simulatoren
+- [sleek](/de/sleek): Sleek ist ein CLI-Werkzeug zum Formatieren von SQL. Es hilft Ihnen, einen einheitlichen Stil in Ihrem SQL-Code beizubehalten und verbessert Lesbarkeit und Produktivität
+- [sqlfluff](/de/sqlfluff): Ein modularer SQL-Linter und Auto-Formatter mit Unterstützung für mehrere Dialekte und Template-Code
+- [squall](/de/squall): Ein TUI-Viewer und -Editor für SQLite
+- [squix](/de/squix): Ein minimales CLI-Werkzeug zum Verwalten und Ausführen von SQL-Abfragen über mehrere Datenbanken hinweg. In Go geschrieben, schön mit BubbleTea
+- [superdb](/de/superdb): SuperDB ist eine neue analytische Datenbank, die relationale Tabellen und JSON gleichwertig unterstützt.
+- [taskdog](/de/taskdog): Terminal-Aufgabenmanager mit intelligenter Zeitplanoptimierung. Nur Tastatur. Kein Ziehen, kein Mikromanagement.
+- [termdbms](/de/termdbms): Ein TUI zum Anzeigen und Bearbeiten von Datenbanken
+- [twig](/de/twig): Terminalbasierter JSON- und YAML-Viewer (TUI) zum Durchsuchen großer Dateien — schnell, interaktiv und datenschutzfreundlich.
+- [usql](/de/usql): Universelle Kommandozeilenschnittstelle für SQL-Datenbanken
+- [uuinfo](/de/uuinfo): Ein Werkzeug zum Debuggen eindeutiger Kennungen (UUID, ULID, Snowflake usw.)
+- [vi-mongo](/de/vi-mongo): Ein MongoDB-TUI-Manager, der die Datenvisualisierung und schnelle Bearbeitung vereinfacht
+- [yozefu](/de/yozefu): Eine interaktive Terminal-Benutzeroberfläche (TUI) zum Erkunden der Daten eines Kafka-Clusters.
+
+### MySQL-Datenbank
+
+- [mycli](/de/mycli): MyCLI ist eine Kommandozeilenschnittstelle für MySQL, MariaDB und Percona mit Autovervollständigung und Syntaxhervorhebung.
+- [mysql-workbench](/de/mysql-workbench): Workbench ist ein visuelles Werkzeug für Datenbankmodellierung, -verwaltung und Warteschlangen
+- [mysql](/de/mysql): Open-Source-System zur Verwaltung relationaler Datenbanken
+
+### PostgreSQL-Datenbank
+
+- [backupdrill](/de/backupdrill): Sichert die Postgres-Datenbank eines Supabase-Projekts (nach Hinterlegen der S3-Schlüssel auch die Storage-Dateien) in deinen eigenen S3-kompatiblen Bucket und führt Wiederherstellungsübungen in einem temporären Docker-Postgres aus, um zu prüfen, ob sich das Backup wiederherstellen lässt.
+- [pgcli](/de/pgcli): CLI für postgres mit Autovervollständigung und Syntaxhervorhebung
+- [pigsty](/de/pigsty): Pigsty ist die bessere quelloffene RDS-Alternative
+- [postgresql](/de/postgresql): PostgreSQL ist ein leistungsfähiges Open-Source-Objekt-Relational-Datenbanksystem
+- [supabase](/de/supabase): Postgres-Migrationen verwalten, Supabase lokal ausführen, Edge Functions bereitstellen. Postgres-Backups. Typen aus dem Datenbankschema generieren
+- [vcli](/de/vcli): Ein Vertica-Client mit Autovervollständigung und Syntaxhervorhebung, basierend auf pgcli
+
+### SQLite-Datenbank
+
+- [goose](/de/goose): goose ist ein Datenbank-Migrationstool. Verwalten Sie Ihr Datenbankschema, indem Sie inkrementelle SQL-Änderungen und/oder Go-Funktionen erstellen
+- [litecli](/de/litecli): CLI für SQLite-Datenbanken mit Autovervollständigung und Syntaxhervorhebung
+- [litestream](/de/litestream): Litestream ist ein eigenständiges Disaster-Recovery-Tool für SQLite
+- [sqlean](/de/sqlean): sqlean ist eine erweiterte Sammlung von sqlite
+- [sqlit](/de/sqlit): Ein benutzerfreundliches TUI für SQL-Datenbanken. In Python geschrieben. Unterstützt SQL Server, MySQL, PostreSQL, SQLite, Turso und mehr.
+- [sqlite3](/de/sqlite3): SQLite ist eine C-Bibliothek, die eine kleine, schnelle, eigenständige, highly zuverlässige und voll ausgestattete SQL-Datenbank-Engine implementiert
+- [sqlpkg](/de/sqlpkg): sqlpkg verwaltet SQLite-Erweiterungen, genau wie pip es mit Python-Paketen oder brew es mit macOS-Programmen tut
+- [ws4sqlite](/de/ws4sqlite): ws4sqlite ist eine serverseitige Anwendung, die auf eine oder mehrere SQLite-Dateien angewendet werden kann und erlaubt, SQL-Abfragen und -Anweisungen über REST (besser: JSON über HTTP) darauf auszuführen
+
+### Editoren
+
+- [1j01-textual-paint](/de/1j01-textual-paint): :art: MS Paint in Ihrem Terminal.
+- [amp](/de/amp): Ein vollständiger Texteditor für Ihr Terminal
+- [blesh](/de/blesh): Ein Zeileneditor in reinem Bash mit Syntaxhervorhebung, automatischen Vorschlägen, vim-Modi und mehr.
+- [caps-log](/de/caps-log): Ein kleines TUI-Journal-Tool. 📖
+- [cgdb](/de/cgdb): cgdb ist eine leichte Curses-(Terminal-)Oberfläche für den GNU Debugger (GDB).
+- [context7](/de/context7): Context7 Platform -- aktuelle Code-Dokumentation für LLMs und KI-Code-Editoren
+- [csvi](/de/csvi): Csvi - ein CSV-Editor für das Terminal
+- [dasht](/de/dasht): dasht ist eine Sammlung von Shell-Skripten zum Suchen, Durchsuchen und Verwalten von API-Dokumentation (in Form von über 200 Offline-Dokumentationssets, courtesy of Dash für macOS), alles bequem aus Ihrem eigenen Terminal!
+- [dawn](/de/dawn): Eine ablenkungsfreie Schreibumgebung; alles entwerfen, jetzt schreiben.
+- [desed](/de/desed): Debugger für Sed: Entwirren und debuggen Sie Ihre sed-Skripte bequem aus Ihrem Terminal.
+- [docsify-cli](/de/docsify-cli): Dokumentationsgenerator mit Unterstützung für Hot-Reload
+- [druk](/de/druk): Ein Code-Editor für das Terminal – ein eigenständiges Binary mit tree-sitter-Syntax, Language-Servern, Git-Markierungen, Dateibaum und Tabs
+- [dte](/de/dte): Ein kleiner, konfigurierbarer Texteditor für das Terminal
+- [ec](/de/ec): Einfaches, terminal-eigenes 3-Wege-git-Mergewerkzeug mit vim-ähnlichem Workflow
+- [edamame](/de/edamame): Terminal-Markdown-Editor, der während der Bearbeitung gerendert bleibt und nur in der aktuellen Zeile den Quelltext zeigt, mit Tabellen, Bildern, Mermaid und LaTeX-Mathematik
+- [edit](/de/edit): Ein leichter quelloffener Texteditor für die Kommandozeile von Microsoft, eine Hommage an den MS-DOS-Editor mit einer VS Code-ähnlichen Oberfläche
+- [ekphos](/de/ekphos): Ein leichtes, schnelles, terminalbasiertes Markdown-Recherchewerkzeug, inspiriert von Obsidian
+- [elio](/de/elio): Ein flinker Terminal-Dateimanager mit reichhaltigen Vorschauen, Inline-Bildern, Massenaktionen und Papierkorb-Unterstützung
+- [emacs](/de/emacs): GNU Emacs ist ein erweiterbarer, anpassbarer freier/libre Texteditor
+- [epiq](/de/epiq): Local-first, CLI-nativer Issue-Tracker – verteilt und git-gestützt
+- [euporie](/de/euporie): Jupyter-Notebooks im Terminal
+- [fend](/de/fend): Rechner mit beliebiger Genauigkeit und Einheitenumrechnung
+- [fex](/de/fex): Ein Datei-Explorer für die Kommandozeile, der auf schnelle Navigation Wert legt.
+- [flow-control](/de/flow-control): Ein Texteditor für Programmierer
+- [flowcontrol](/de/flowcontrol): Flow Control: ein Texteditor für Programmierer
+- [fresh](/de/fresh): Ein moderner, voll ausgestatteter Terminal-Texteditor und IDE, der einfach, leistungsstark und schnell ist
+- [gaze](/de/gaze): Den relevanten Befehl sofort nach dem Speichern der Datei ausführen.
+- [genji](/de/genji): Markdown Genji ist die Markdown-Erweiterung zum Authoring interaktiver Dokumente
+- [gorae](/de/gorae): gorae ist ein Terminal-TUI-Programm zum Organisieren von PDF-/EPUB-Dokumenten mit vim-ähnlicher Navigation, Metadatenverwaltung und Volltextsuche.
+- [gotip](/de/gotip): Interaktiver Go-Test-Auswähler 🧪
+- [hackernews-tui](/de/hackernews-tui): Ein Terminal-UI zum Browsen von Hacker News
+- [heh](/de/heh): Ein Terminal-UI zum Bearbeiten von Bytes nach Nibble.
+- [helix](/de/helix): Ein postmoderner multimodaler Texteditor, der die Bearbeitung in mehreren Fenstern unterstützt
+- [hexapoda](/de/hexapoda): ein farbenfroher modaler Hex-Editor
+- [hexhog](/de/hexhog): Hex-Betrachter/Editor
+- [hygg](/de/hygg): 📚 Vereinfacht das Lesen. Minimalistischer TUI-Dokumentenleser im Vim-Stil.
+- [iamb](/de/iamb): Ein Matrix-Client für Vim-Enthusiasten
+- [kakoune](/de/kakoune): mawwws Experiment für einen besseren Code-Editor
+- [kibi](/de/kibi): Ein Texteditor in ≤1024 Codezeilen, geschrieben in Rust
+- [kite-tui](/de/kite-tui): Ein Terminal-Leser für Kagi News.
+- [lazykiq](/de/lazykiq): Reichhaltiges Terminal-UI für Sidekiq
+- [mandown](/de/mandown): Ein Markdown-Betrachter im Stil von man-Seiten
+- [micro](/de/micro): Ein moderner und intuitiver terminalbasierter Texteditor
+- [moe](/de/moe): Ein auf der Befehlszeile basierender Editor, inspiriert von Vim, geschrieben in Nim
+- [nano](/de/nano): Nano ist ein kleiner und einfacher Texteditor für das Terminal
+- [neovide](/de/neovide): No-Nonsense-Neovim-Client in Rust – ein einfaches grafisches Benutzerinterface für Neovim, das funktional nah am TUI bleibt, aber schönere Grafik bietet
+- [nvim](/de/nvim): Neovim ist eine Refaktorisierung und manchmal ein Rewrite in der Tradition von Vim (das selbst von Stevie stammt). Es ist kein Rewrite, sondern eine Fortführung und Erweiterung von Vim.
+- [obs](/de/obs): Arbeite mit Obsidian im Terminal. Notizen öffnen, suchen, erstellen, aktualisieren, verschieben und löschen
+- [orbiton](/de/orbiton): Orbiton ist ein Texteditor und eine einfache IDE
+- [ov](/de/ov): Funktionsreicher Textviewer für das Terminal
+- [ox](/de/ox): Ox ist ein Texteditor, mit dem alles vom Text bis zum Code geschrieben werden kann
+- [oyui](/de/oyui): Modernes TUI-Merge-Tool und interaktiver Diff-Editor für Jujutsu (jj) und Git
+- [podliner](/de/podliner): Podcasts in jedem Terminal. Schnell, sauber, offline.
+- [reddix](/de/reddix): Reddix – Reddit, für das Terminal verfeinert.
+- [rgx](/de/rgx): regex101 für das Terminal – Echtzeit-Matching, 3 Engines, Capture-Gruppen, Ersetzungsmodus, Syntaxhervorhebung, Erklärungen in einfachem Englisch, Undo/Redo, Mausunterstützung. Geschrieben in Rust.
+- [rura](/de/rura): Interaktives TUI-Scratchpad zum Bauen von Shell-Pipelines
+- [rusticon](/de/rusticon): Mit der Maus bedienbarer SVG-Favicon-Editor für dein Terminal (geschrieben in Rust)
+- [rustlens](/de/rustlens): Deine Rust-Codebasis enthüllt. Es parst deine Rust-Quelltextdateien und bietet eine interaktive Oberfläche zum Durchsuchen von Funktionen, Structs, Enums, Traits und mehr – alles direkt im Terminal.
+- [see-tui](/de/see-tui): see (Service Event Extraction) ist ein TUI-basiertes Werkzeug zum Abrufen von Protokollen von Diensten (systemd)
+- [sheets](/de/sheets): Tabellenkalkulations-Tool auf Terminalbasis
+- [siggy](/de/siggy): Terminalbasierter Signal-Messenger-Client mit vim-Tastenkürzeln
+- [sops](/de/sops): Editor für verschlüsselte Dateien
+- [sphinx](/de/sphinx): Sphinx erleichtert das Erstellen intelligenter und schöner Dokumentation.
+- [taws](/de/taws): Terminal-UI für AWS (taws) - ein terminalbasierter Betrachter und Verwalter von AWS-Ressourcen
+- [textual-paint](/de/textual-paint): :art: MS Paint in deinem Terminal.
+- [tuios](/de/tuios): Terminal-UI-Betriebssystem (Terminal-Multiplexer)
+- [vim](/de/vim): Vim ist eine stark verbesserte Version des guten alten UNIX-Editors Vi
+- [wordgrinder](/de/wordgrinder): Ein Textverarbeitungsprogramm, das Ihnen aus dem Weg geht und Sie arbeiten lässt.
+- [ytm-player](/de/ytm-player): YouTube-Music-TUI-Client mit vim-Tastenkürzeln, synchronisierten Lyrics und plattformübergreifenden Mediensteuerungstasten
+- [zf](/de/zf): Ein Kommandozeilen-Fuzzy-Finder und zig-Modul zum Filtern von Dateipfaden
+
+### E-Mail
+
+- [himalaya](/de/himalaya): Eine Kommandozeilen-Oberfläche zur Verwaltung von E-Mails auf Basis von email-lib
+- [lark-cli](/de/lark-cli): Ein Kommandozeilenwerkzeug für die Lark/Feishu Open Platform
+- [matcha](/de/matcha): Ein wunderschöner und funktionaler E-Mail-Client für dein Terminal, gebaut mit Go und der charmanten Bubble Tea TUI-Bibliothek. Verlasse deine Kommandozeile nie wieder, um den Posteingang zu prüfen oder eine E-Mail zu senden!
+- [neomutt](/de/neomutt): ✉️ Dem alten Hund neue Tricks beibringen -- IRC: #neomutt auf irc.libera.chat
+- [pop](/de/pop): Senden Sie E-Mails aus Ihrem Terminal
+- [rail](/de/rail): Ein Terminal-E-Mail-Client für Gmail und Microsoft 365; bewahrt E-Mails in einem lokalen SQLite-Speicher auf, der von einem Hintergrund-Daemon synchronisiert wird, mit MCP-Server für KI-Agenten
+- [wecom-cli](/de/wecom-cli): Ein Befehlszeilenwerkzeug für die WeCom Open Platform
+
+### Unterhaltung
+
+- [anidbcli](/de/anidbcli): Anidbcli ist eine einfache Kommandozeilenschnittstelle zur Verwaltung deiner Anime-Sammlung auf dem lokalen Rechner oder NAS (nur über ssh)
+- [astroterm](/de/astroterm): Ein Planetarium für dein Terminal! Erkunde Sterne, Planeten, Sternbilder und mehr – alles direkt in der Befehlszeile dargestellt, ganz ohne Teleskop. ✨🪐
+- [chess-tui](/de/chess-tui): Spiele Schach in jedem Terminal. Rust TUI, Stockfish, Lichess.
+- [dwarf-fortress](/de/dwarf-fortress): Dwarf Fortress ist ein tiefgreifend komplexes Bau- und Simulationsspiel, das für seine intricaten Systeme und die hohe Freiheit der Spieler bekannt ist.
+- [frotz](/de/frotz): Ein Interpreter für Infocom-Spiele und andere Z-machine-Spiele.
+- [genact](/de/genact): Ein Generator für sinnlose Aktivitäten
+- [golazo](/de/golazo): Das schöne Spiel in deinem Terminal. Minimale TUI-App in Go, um Live- und kürzlich stattgefundene Fußballspiele zu verfolgen.
+- [lutris](/de/lutris): Lutris ist eine Plattform zur Bewahrung von Videospielen, die darauf abzielt, deine Spielesammlung über die kommenden Jahre hinweg am Laufen zu halten
+- [nethack](/de/nethack): Ein klassisches Open-Source-Roguelike-Dungeon-Erkundungsspiel, bekannt für seine Tiefe, Komplexität und immense Wiederholbarkeit.
+- [pokete](/de/pokete): Ein Terminalspiel wie Pokémon
+- [poketex](/de/poketex): Ein einfaches Pokédex auf Basis von TUI (Terminal User Interface)
+- [rebels-in-the-sky](/de/rebels-in-the-sky): Ein P2P-Terminalspiel über kosmische Piraten, die Basketball über die ganze Galaxis spielen
+- [shtris](/de/shtris): Ein Tetris-Spiel, in Shell implementiert
+- [tetrigo](/de/tetrigo): Eine Golang-Implementierung von Tetris, die dem offiziellen Tetris Design Guideline von 2009 folgt.
+- [ttyper](/de/ttyper): ttyper ist ein terminalbasierter Tipp-Test, entwickelt mit Rust und Ratatui
+- [tukai](/de/tukai): Terminalbasierte Touch-Typing-Anwendung.
+- [typeinc](/de/typeinc): Typeinc ist ein cooler, auf ncurses basierender Tippgeschwindigkeitstest, mit dem Sie im Terminal tippen und verschiedene Schwierigkeitsgrade genießen können.
+- [typioca](/de/typioca): Gemütlicher Tippgeschwindigkeitstest im Terminal.
+- [wumpus](/de/wumpus): Exakter Klon des alten BASIC-Spiels Hunt the Wumpus
+
+### Dateisystem
+
+- [bat](/de/bat): Ein Klon von `cat` mit git-Integration und Unterstützung für Syntaxhervorhebung
+- [bfs](/de/bfs): Eine Breitensuche-Version des UNIX-Befehls find
+- [ca-certificates](/de/ca-certificates): Ein Cloud-Native-Buildpack, das benutzerdefinierte CA-Zertifikate zu einem Build und dem erzeugten Image hinzufügt
+- [chezmoi](/de/chezmoi): Verwalten Sie Ihre Dotfiles sicher auf mehreren unterschiedlichen Rechnern
+- [croc](/de/croc): Ein Werkzeug, das es beliebigen zwei Computern ermöglicht, Dateien und Ordner einfach und sicher zu übertragen
+- [cscope](/de/cscope): Cscope ist ein Entwicklerwerkzeug zum Browsen im Quellcode
+- [diffoscope](/de/diffoscope): Tiefgehender Vergleich von Dateien, Archiven und Verzeichnissen.
+- [difft](/de/difft): Difftastic ist ein strukturelles Diff-Werkzeug, das Dateien anhand ihrer Syntax vergleicht.
+- [drft](/de/drft): Ein Diff-Betrachter, der wie ein Baum nach Dateien navigiert, sodass größere Patches nicht mehr mühsam zu lesen sind.
+- [dskditto](/de/dskditto): Extrem schneller und einfacher Duplicate-File-Finder. Tolles TUI/GUI zum Verwalten der Ergebnisse.
+- [dysk](/de/dysk): Ein Linux-Werkzeug zum Abrufen von Informationen über Dateisysteme, wie df, aber besser
+- [fclones](/de/fclones): Effizienter Duplicate-File-Finder und -Entferner
+- [fd](/de/fd): Eine moderne Alternative zum Befehl `find` zum schnellen Suchen von Dateien und Verzeichnissen im Dateisystem
+- [ffsend](/de/ffsend): Ein voll ausgestatteter Firefox Send-Client, der das einfache, sichere und verschlüsselte Teilen von Dateien und Verzeichnissen über sichere, private Links von der Kommandozeile ermöglicht
+- [fselect](/de/fselect): Ein moderner Ersatz für den Befehl find zum schnellen Finden von Dateien und Verzeichnissen in einem Dateisystem
+- [gomi](/de/gomi): Ein einfaches CLI-Tool in Go, das die Papierkorb-Funktion für die Kommandozeile hinzufügt.
+- [hf](/de/hf): Plattformübergreifende Bibliothek und Werkzeug für versteckte Dateien
+- [magika](/de/magika): Magika ist ein Werkzeug zur Erkennung gängiger Dateiinhalte, das Deep Learning nutzt
+- [ncp](/de/ncp): Asynchrones rekursives Dateikopierwerkzeug.
+- [pathpicker](/de/pathpicker): Facebook PathPicker ist ein einfaches Kommandozeilenwerkzeug, das das ewige Problem löst, Dateien aus der bash-Ausgabe auszuwählen
+- [renux](/de/renux): Ein Terminal-basiertes Massenumbenennungswerkzeug mit TUI
+- [rsync](/de/rsync): Rsync ist ein schnelles und außergewöhnlich vielseitiges Dateikopierwerkzeug für entfernte und lokale Dateien
+- [rsyncy](/de/rsyncy): Eine Status-/Fortschrittsanzeige für rsync.
+- [scooter](/de/scooter): Interaktives Suchen und Ersetzen im Terminal
+- [smartcat](/de/smartcat): Ein Gehirn hinter `cat` Integriert Sprachmodelle über Textströme in das Ökosystem der Unix-Befehle
+- [syncthing](/de/syncthing): Syncthing ist ein Programm zur fortlaufenden Dateisynchronisation
+- [systeroid](/de/systeroid): systeroid ist mit procfs implementiert, dem virtuellen Dateisystem, das beim Booten typischerweise auf den Mountpoint /proc abgebildet wird
+- [tere](/de/tere): tere ist ein Datei-Explorer für das Terminal. Eine schnellere Alternative zu cd und ls zum Durchsuchen von Ordnern im Terminal.
+- [termscp](/de/termscp): Termscp ist ein funktionsreiches Terminal-Programm zur Dateiübertragung und zum Durchsuchen mit Unterstützung für SCP/SFTP/FTP/S3
+- [trash-cli](/de/trash-cli): trash-cli verschiebt Dateien in den Papierkorb und speichert den ursprünglichen Pfad und das Löschdatum
+- [tre](/de/tre): Eine moderne Alternative zum tree-Befehl
+- [tree](/de/tree): Zeigt den Inhalt des aktuellen Verzeichnisses als Baum an
+- [unoconv](/de/unoconv): Konvertiert zwischen allen von LibreOffice/OpenOffice unterstützten Dokumentformaten
+- [vignore](/de/vignore): Ein leistungsstarkes Werkzeug zur Visualisierung ignorierter Dateien
+- [walk](/de/walk): Walk ist ein Terminal-Navigator, der eine Alternative zu den traditionellen Befehlen ls und cd darstellt
+- [zfs](/de/zfs): OpenZFS ist ein fortschrittliches Dateisystem und Volume-Manager, der ursprünglich für Solaris entwickelt wurde und heute von der OpenZFS-Community gepflegt wird.
+- [zoxide](/de/zoxide): Ein intelligenterer cd-Befehl. Unterstützt alle gängigen Shells.
+
+### Datenträger
+
+- [bkp](/de/bkp): Ein Werkzeug, das Backups Ihrer Dateien und Verzeichnisse erstellt.
+- [borg](/de/borg): BorgBackup (kurz: Borg) ist ein deduplizierendes Backup-Programm. Optional unterstützt es Komprimierung und authentifizierte Verschlüsselung
+- [caligula](/de/caligula): Ein benutzerfreundliches, leichtgewichtiges TUI zum Erstellen von Disk-Abbildern
+- [cfdisk](/de/cfdisk): Ein Programm zur Verwaltung von Partitionstabellen und Partitionen auf einer Festplatte mit einer curses-Oberfläche
+- [diskonaut](/de/diskonaut): Terminalbasierter Navigator für den Speicherplatz auf der Festplatte
+- [diskus](/de/diskus): Diskus ist ein sehr einfaches Programm, das die Gesamtgröße des aktuellen Verzeichnisses berechnet
+- [diskusage](/de/diskusage): Ein Werkzeug zur Anzeige der Datenträgernutzung (Linux, MacOS und Windows), ein sehr schnelles Hilfsmittel zum Finden der größten Verzeichnisse oder Dateien
+- [diskwatch](/de/diskwatch): diskwatch ist eine schreibgeschützte TUI zur Festplattendiagnose auf einem einzelnen Host – sie untersucht Plattenaktivität, Kapazität, SMART-Zustand und belegte Dateien mit Anomaliekarten über 8 Tabs (Übersicht, Geräte, Volumes, FS, IO, SMART, heiße Dateien, Erkenntnisse).
+- [dua](/de/dua): dua (-> Disk Usage Analyzer) ist ein Werkzeug, das bequem Aufschluss über die Belegung des Datenträgers eines Verzeichnisses gibt
+- [duc](/de/duc): Duc ist eine Sammlung von Werkzeugen zum Indizieren, Prüfen und Visualisieren der Datenträgernutzung.
+- [duf](/de/duf): Eine moderne Alternative zum Befehl `df`, die zum Anzeigen des Datenträgerplatzbedarfs und der Dateisysteminformationen des Datenträgers verwendet wird
+- [dust](/de/dust): Eine moderne Alternative zum Befehl `du`, die zum Anzeigen des Datenträgerplatzbedarfs verwendet wird
+- [excise](/de/excise): excise ist ein chirurgischer Speicher-Navigator im Terminal – interaktive Speicherkarten-TUI plus JSON-/Tabellenausgabe, mit exakter Platzberechnung, Hardlink-Behandlung, eingeschränktem Scannen und einem bewussten Prüfschritt vor dem endgültigen Löschen.
+- [gdu](/de/gdu): Ziemlich schneller, in Go geschriebener Datenträgernutzungs-Analysator
+- [godu](/de/godu): Einfaches Go-Dienstprogramm zum Auffinden großer Dateien und Ordner
+- [kopia](/de/kopia): Plattformübergreifendes Backup-Werkzeug für Windows, macOS und Linux mit schnellen inkrementellen Backups, clientseitiger Ende-zu-Ende-Verschlüsselung, Komprimierung und Deduplizierung
+- [ncdu](/de/ncdu): Ncdu ist ein Datenträgernutzungs-Analysator mit einer ncurses-Oberfläche
+- [pdu](/de/pdu): pdu ist ein Kommandozeilenprogramm, das ein Diagramm zur Plattennutzung von Dateien und Verzeichnissen darstellt, und ist eine Alternative zu dust und dutree.
+- [redu](/de/redu): es ist ncdu für Ihr restic-Repository
+- [restic](/de/restic): Restic ist ein Backup-Programm, das schnell, effizient und sicher ist
+- [rmlint](/de/rmlint): Extrem schnelles Kommandozeilenwerkzeug zum Finden doppelter Dateien und anderem Dateisystemballast wie leeren Verzeichnissen und defekten Symlinks sowie zum Erzeugen prüfbarer Bereinigungsskripte
+- [smartctl](/de/smartctl): smartctl ist eine Kommandozeilen-Suite bzw. ein Werkzeug, das SMART-Aufgaben unter Unix-ähnlichen Systemen ausführt
+- [unar](/de/unar): unar ist die Kommandozeilen-Entpack-Engine von The Unarchiver und unterstützt Dutzende Archivformate mit automatischer Erkennung der Dateinamen-Kodierung.
+
+### Dateimanager
+
+- [broot](/de/broot): `broot` ist ein Terminal-Dateimanager, der schnell das Auffinden und Bearbeiten von Dateien und Verzeichnissen ermöglicht. Er erlaubt das Sortieren, Filtern und Bearbeiten von Dateien und Verzeichnissen nach verschiedenen Kriterien
+- [bt](/de/bt): Interaktiver, baumartiger Terminal-Dateimanager
+- [clifm](/de/clifm): Clifm ist ein textbasierter, shell-ähnlicher Terminal-Dateimanager, der in der Kommandozeile läuft.
+- [exa](/de/exa): Eine moderne Alternative zum Befehl `ls`, markanter und benutzerfreundlicher
+- [eza](/de/eza): Ein moderner, gepflegter Ersatz für ls
+- [felix](/de/felix): Ein TUI-Dateimanager mit Vim-ähnlicher Tastenbelegung, geschrieben in Rust.
+- [fman](/de/fman): TUI-Dateimanager
+- [g](/de/g): Ein moderner Ersatz für ls
+- [joshuto](/de/joshuto): Terminal-Dateimanager, inspiriert von ranger
+- [kondo](/de/kondo): Ein Kommandozeilenwerkzeug, um node_modules, target, build und Ähnliches aus Ihren Projekten zu entfernen.
+- [laser](/de/laser): Im Grunde `ls`, aber `lsr`, und mit lua konfigurierbar!
+- [lf](/de/lf): Terminal-Dateimanager
+- [lfm](/de/lfm): Last File Manager ist ein leistungsstarker Dateimanager für die UNIX-Konsole. Er verfügt über eine Curses-Oberfläche und ist in Python v3.4+ geschrieben
+- [lla](/de/lla): Ein blitzschneller ls-Ersatz mit Superkräften.
+- [lsd](/de/lsd): Der ls-Befehl der nächsten Generation
+- [midnight-commander](/de/midnight-commander): Ein visueller Dateimanager mit einer Norton Commander-artigen Oberfläche und Funktionalität, der verschiedene Verzeichnisse des Dateisystems links und rechts anzeigt, verschiedene Dateioperationen unterstützt und integrierte Texteditoren und Dateibetrachter enthält. Es ist ein plattformübergreifendes Werkzeug, das mehrere Betriebssysteme einschließlich Linux und macOS unterstützt.
+- [nnn](/de/nnn): Voll ausgestatteter Terminal-Dateimanager
+- [ranger](/de/ranger): Ein von Vim inspirierter Dateimanager für die Konsole
+- [superfile](/de/superfile): Ein schicker und moderner Terminal-Dateimanager
+- [vifm](/de/vifm): Vifm ist ein Dateimanager mit Curses-Oberfläche, der eine Vim-ähnliche Umgebung zum Verwalten von Objekten in Dateisystemen bietet, ergänzt um einige nützliche Ideen von mutt
+- [xplr](/de/xplr): xplr ist ein Datei-Explorer mit Terminal-UI, der unsere Terminal-Produktivität steigern soll, indem er ein flexibler, interaktiver Orchestrator für die stetig wachsende Zahl großartiger Kommandozeilen-Werkzeuge ist, die mit dem Dateisystem arbeiten
+- [yazi](/de/yazi): Blitzschneller Terminal-Dateimanager
+
+### Finanzen
+
+- [alphai-tui](/de/alphai-tui): Open-Source-Aktien-Dashboard im Bloomberg-Stil für das Terminal: Live-Kurse und Kerzendiagramme neben KI-bewerteten Nachrichten, SEC-Form-4-Meldungen von Insidern und Ergebnisanalysen. Eine Rust-Binärdatei auf Basis von ratatui.
+- [bagels](/de/bagels): Ein leistungsstarker Ausgaben-Tracker, der direkt in Ihrem Terminal läuft.
+- [cashd](/de/cashd): Ein schnelles und angenehmes TUI für das persönliche Finanzmanagement.
+- [finceptterminal](/de/finceptterminal): Analysieren Sie Finanzmärkte mit einem quelloffenen Desktop-Terminal mit CFA-Niveau-Analysen, über 100 Datenkonnektoren und KI-gestützten Research-Agenten.
+- [freqtrade](/de/freqtrade): Entwickeln, backtesten und deployen Sie automatisierte Kryptowährungs-Trading-Bots mit Python und Machine Learning.
+- [hledger-ui](/de/hledger-ui): Robustes, schnelles, intuitives Text-Accounting-Werkzeug mit CLI-, TUI- und Web-Oberflächen.
+- [hledger](/de/hledger): Ein Text-Accounting-Werkzeug mit CLI-, TUI- und Web-Oberflächen.
+- [invoice](/de/invoice): Rechnungen über die Kommandozeile erzeugen
+- [lean](/de/lean): Entwickeln, backtesten und deployen Sie algorithmische Handelsstrategien lokal mit einer quelloffenen Engine, die C# und Python unterstützt.
+- [moneyterm](/de/moneyterm): Ein umfassendes TUI-Werkzeug zur Verwaltung von Ausgaben und Budgetüberwachung im Terminal.
+- [mop](/de/mop): Ein Kommandozeilenwerkzeug, das im Terminal Informationen zu Märkten und einzelnen Aktien anzeigt.
+- [openbb](/de/openbb): Integrieren Sie Finanzdaten aus öffentlichen, privaten und lizenzierten Quellen über eine einheitliche API in Python, Excel oder eigene Anwendungen.
+- [portfolio_rs](/de/portfolio_rs): Ein in Rust geschriebenes Kommandozeilenwerkzeug zur Verwaltung von Finanzinvestmentportfolios
+- [ticker](/de/ticker): Verfolgen Sie Aktien-, Krypto- und Derivatkurse sowie Positionen in Echtzeit direkt aus Ihrem Terminal
+- [tickrs](/de/tickrs): Kursdaten in Echtzeit in Ihrem Terminal 📈
+
+### Schriften
+
+- [0xProto-Nerd-Font](/de/0xproto-nerd-font): 0xProto-Schriftart
+- [3270-Nerd-Font](/de/3270-nerd-font): 3270 Schrift
+- [Agave-Nerd-Font](/de/agave-nerd-font): Agave Schrift
+- [AnonymousPro-Nerd-Font](/de/anonymouspro-nerd-font): AnonymousPro Schrift
+- [Arimo-Nerd-Font](/de/arimo-nerd-font): Arimo Schrift
+- [AurulentSansMono-Nerd-Font](/de/aurulentsansmono-nerd-font): AurulentSansMono Schrift
+- [BigBlueTerminal-Nerd-Font](/de/bigblueterminal-nerd-font): BigBlueTerminal Schrift
+- [BitstreamVeraSansMono-Nerd-Font](/de/bitstreamverasansmono-nerd-font): BitstreamVeraSansMono Schrift
+- [CascadiaCode-Nerd-Font](/de/cascadiacode-nerd-font): CascadiaCode Schrift
+- [CascadiaMono-Nerd-Font](/de/cascadiamono-nerd-font): CascadiaMono Schrift
+- [CodeNewRoman-Nerd-Font](/de/codenewroman-nerd-font): CodeNewRoman Schrift
+- [ComicShannsMono-Nerd-Font](/de/comicshannsmono-nerd-font): ComicShannsMono Schrift
+- [CommitMono-Nerd-Font](/de/commitmono-nerd-font): CommitMono Schrift
+- [Cousine-Nerd-Font](/de/cousine-nerd-font): Cousine Schrift
+- [D2Coding-Nerd-Font](/de/d2coding-nerd-font): D2Coding Schrift
+- [DaddyTimeMono-Nerd-Font](/de/daddytimemono-nerd-font): DaddyTimeMono Schrift
+- [DejaVuSansMono-Nerd-Font](/de/dejavusansmono-nerd-font): Schriftart DejaVuSansMono
+- [EnvyCodeR-Nerd-Font](/de/envycoder-nerd-font): Schriftart EnvyCodeR
+- [FantasqueSansMono-Nerd-Font](/de/fantasquesansmono-nerd-font): Schriftart FantasqueSansMono
+- [FiraCode-Nerd-Font](/de/firacode-nerd-font): Schriftart FiraCode
+- [FiraMono-Nerd-Font](/de/firamono-nerd-font): Schriftart FiraMono
+- [GeistMono-Nerd-Font](/de/geistmono-nerd-font): Schriftart GeistMono
+- [Go-Mono-Nerd-Font](/de/go-mono-nerd-font): Schriftart Go-Mono
+- [Gohu-Nerd-Font](/de/gohu-nerd-font): Schriftart Gohu
+- [Hack-Nerd-Font](/de/hack-nerd-font): Schriftart Hack
+- [Hasklig-Nerd-Font](/de/hasklig-nerd-font): Schriftart Hasklig
+- [HeavyDataMono-Nerd-Font](/de/heavydatamono-nerd-font): Schriftart HeavyData
+- [Hermit-Nerd-Font](/de/hermit-nerd-font): Schriftart Hermit
+- [IBMPlexMono-Nerd-Font](/de/ibmplexmono-nerd-font): Schriftart IBMPlexMono
+- [Inconsolata-Nerd-Font](/de/inconsolata-nerd-font): Schriftart Inconsolata
+- [InconsolataGo-Nerd-Font](/de/inconsolatago-nerd-font): Schriftart InconsolataGo
+- [InconsolataLGC-Nerd-Font](/de/inconsolatalgc-nerd-font): Schrift InconsolataLGC
+- [IntelOneMono-Nerd-Font](/de/intelonemono-nerd-font): Schrift IntelOneMono
+- [Iosevka-Nerd-Font](/de/iosevka-nerd-font): Schrift Iosevka
+- [IosevkaTerm-Nerd-Font](/de/iosevkaterm-nerd-font): Schrift IosevkaTerm
+- [IosevkaTermSlab-Nerd-Font](/de/iosevkatermslab-nerd-font): Schrift IosevkaTermSlab
+- [JetBrainsMono-Nerd-Font](/de/jetbrainsmono-nerd-font): Schrift JetBrainsMono
+- [Lekton-Nerd-Font](/de/lekton-nerd-font): Schrift Lekton
+- [LiberationMono-Nerd-Font](/de/liberationmono-nerd-font): Schrift LiberationMono
+- [Lilex-Nerd-Font](/de/lilex-nerd-font): Schrift Lilex
+- [MPlus-Nerd-Font](/de/mplus-nerd-font): Schrift MPlus
+- [MartianMono-Nerd-Font](/de/martianmono-nerd-font): Schrift MartianMono
+- [Meslo-Nerd-Font](/de/meslo-nerd-font): Schrift Meslo
+- [Monaspace-Nerd-Font](/de/monaspace-nerd-font): Schrift Monaspace
+- [Monocraft-Nerd-Font](/de/monocraft-nerd-font): Monocraft ist eine Schrift für Entwickler, die Minecraft ein bisschen zu mögen lieben
+- [Monofur-Nerd-Font](/de/monofur-nerd-font): Schrift Monofur
+- [Monoid-Nerd-Font](/de/monoid-nerd-font): Monoid Schrift
+- [Mononoki-Nerd-Font](/de/mononoki-nerd-font): Mononoki Schrift
+- [NerdFontsSymbolsOnly-Nerd-Font](/de/nerdfontssymbolsonly-nerd-font): NerdFontsSymbolsOnly Schrift
+- [Noto-Nerd-Font](/de/noto-nerd-font): Noto Schrift
+- [OpenDyslexic-Nerd-Font](/de/opendyslexic-nerd-font): OpenDyslexic Schrift
+- [Overpass-Nerd-Font](/de/overpass-nerd-font): Overpass Schrift
+- [ProFont-Nerd-Font](/de/profont-nerd-font): ProFont Schrift
+- [ProggyClean-Nerd-Font](/de/proggyclean-nerd-font): ProggyClean Schrift
+- [RobotoMono-Nerd-Font](/de/robotomono-nerd-font): RobotoMono Schrift
+- [ShareTechMono-Nerd-Font](/de/sharetechmono-nerd-font): ShareTechMono Schrift
+- [SourceCodePro-Nerd-Font](/de/sourcecodepro-nerd-font): SourceCodePro Schrift
+- [SpaceMono-Nerd-Font](/de/spacemono-nerd-font): SpaceMono Schrift
+- [Terminus-Nerd-Font](/de/terminus-nerd-font): Terminus Schrift
+- [Tinos-Nerd-Font](/de/tinos-nerd-font): Tinos Schrift
+- [Ubuntu-Nerd-Font](/de/ubuntu-nerd-font): Ubuntu Schrift
+- [UbuntuMono-Nerd-Font](/de/ubuntumono-nerd-font): UbuntuMono-Schriftart
+- [VictorMono-Nerd-Font](/de/victormono-nerd-font): VictorMono-Schriftart
+- [fnt](/de/fnt): apt für Schriften, der fehlende Schriftmanager für macOS/Linux
+- [font-patcher](/de/font-patcher): FontForge ist ein kostenloser (libre) Schrifteditor für Windows, Mac OS X und GNU+Linux
+- [fontconfig](/de/fontconfig): Fontconfig ist eine Bibliothek zum Konfigurieren und Anpassen des Schriftzugriffs
+- [fonttools](/de/fonttools): fontTools ist eine in Python geschriebene Bibliothek zur Manipulation von Schriften
+- [homebrew-cask-fonts](/de/homebrew-cask-fonts): Casks mit Schriften
+- [iA-Writer-Nerd-Font](/de/ia-writer-nerd-font): iA-Writer-Schriftart
+
+### IaC
+
+- [arduino-cli](/de/arduino-cli): Arduino CLI ist eine Komplettlösung, die Board-/Library-Manager, Sketch-Builder, Board-Erkennung, Uploader und viele weitere Werkzeuge bereitstellt, die benötigt werden, um jede Arduino-kompatible Karte und Plattform über die Kommandozeile oder Maschinenschnittstellen zu nutzen
+- [augeas](/de/augeas): Augeas ist ein Konfigurations-Editor
+- [chef](/de/chef): Chef Infra ist eine leistungsstarke Automatisierungsplattform, die Infrastruktur in Code umwandelt
+- [dagger](/de/dagger): Dagger ist eine integrierte Plattform, die die Bereitstellung von Anwendungen in die Cloud von Anfang bis Ende orchestriert
+- [digger](/de/digger): Digger ist eine quelloffene IaC-Automatisierungs- und Zusammenarbeitssoftware für Terraform und OpenTofu
+- [flowrs](/de/flowrs): Flowrs ist eine TUI-Anwendung für Apache Airflow, mit der Sie Airflow-DAGs bequem aus Ihrem Terminal überwachen, inspizieren und auslösen können.
+- [flyctl](/de/flyctl): flyctl ist eine Kommandozeilenschnittstelle für fly.io
+- [pipeform](/de/pipeform): Eine TUI für den Fortschritt der Terraform-Laufzeit.
+- [pug](/de/pug): Eine Terminal-Benutzeroberfläche für erfahrene Terraform-Nutzer.
+- [puppet](/de/puppet): Puppet ist das leistungsfähigste Konfigurationsmanagement-Tool der Welt
+- [python-openstackclient](/de/python-openstackclient): OpenStackClient (alias OSC) ist ein Kommandozeilen-Client für OpenStack
+- [saltstack](/de/saltstack): Salt ist die schnellste, intelligenteste und skalierbarste Automatisierungs-Engine der Welt
+- [tiron](/de/tiron): Tiron ist ein Automatisierungstool, das einfach zu bedienen ist und so schnell wie möglich sein will
+- [tuisky](/de/tuisky): TUI-Client für Bluesky.
+
+### Eingabemethoden
+
+- [fcitx5](/de/fcitx5): Fcitx ist ein Eingabemethoden-Framework mit Unterstützung für Erweiterungen
+- [ibus](/de/ibus): IBus ist ein Open-Source-Eingabe-Framework für Linux/Unix-Betriebssysteme
+- [im-select](/de/im-select): Ein Kommandozeilen-Tool zum Umschalten der Eingabemethode unter macOS
+
+### Kalender und Notizen
+
+- [artui](/de/artui): Eine kleine TUI zum Lesen und Verfolgen aktueller arXiv-Publikationen
+- [basalt](/de/basalt): Eine TUI-Anwendung zum Verwalten von Obsidian-Notizen direkt aus dem Terminal
+- [basilk](/de/basilk): Eine TUI zur Aufgabenverwaltung mit minimalistischer Kanban-Logik.
+- [bmm](/de/bmm): Ein CLI-Bookmark-Manager, der Ihre Links lokal speichert.
+- [braindrop](/de/braindrop): Braindrop ist eine terminalbasierte Client-Anwendung für den Bookmarking-Dienst raindrop.io.
+- [calcure](/de/calcure): Modernes TUI- Kalender und Aufgabenmanager mit anpassbarer Oberfläche
+- [calcurse](/de/calcurse): Ein Kalender- und Planungsprogram für die Befehlszeile. Es hilft, Termine, Verabredungen und alltägliche Aufgaben im Blick zu behalten.
+- [calendar-cli](/de/calendar-cli): Einfacher CalDav-Befehlszeilen-Client zum Hinzufügen und Durchsuchen von Kalender- und Aufgabeneinträgen
+- [dooit](/de/dooit): Ein toller TUI-Aufgabenmanager
+- [dstask](/de/dstask): Dstask ist ein persönlicher Aufgabenverfolger, der Ihnen hilft, sich zu konzentrieren. Es ähnelt Taskwarrior, verwendet aber git zur Synchronisierung statt eines speziellen Protokolls.
+- [fuzpad](/de/fuzpad): Eine minimalistische Lösung zur Notizverwaltung.
+- [gcalcli](/de/gcalcli): Kommandozeilen-Schnittstelle für Google Calendar
+- [hours](/de/hours): hours ist eine unkomplizierte Zeiterfassungstoolbox für die Befehlszeile.
+- [kanban-tui](/de/kanban-tui): Aufgabenmanager mit TUI, in Python geschrieben
+- [khal](/de/khal): Khal ist ein standardbasiertes CLI-(Konsolen-)Kalenderprogramm, das über vdirsyncer mit CalDAV-Servern synchronisieren kann
+- [nkt](/de/nkt): nkt ist ein Befehlszeilenwerkzeug, das Ihnen hilft, Notizen, Aufgabenlisten, Gewohnheiten und mehr zu verfolgen und aufzubauen.
+- [omm](/de/omm): Ein tastaturgesteuerter Aufgabenmanager für das Terminal.
+- [papis](/de/papis): Papis ist ein leistungsstarkes und hoch erweiterbares CLI-Werkzeug zur Dokumenten- und Literaturverwaltung
+- [plann](/de/plann): Einfacher CalDav-Befehlszeilen-Client, mit dem Kalendereinträge hinzugefügt, eine Agenda durchsucht und Aufgaben verwaltet werden können
+- [pueue](/de/pueue): Pueue ist ein Befehlszeilen-Tool zur Aufgabenverwaltung, das die sequentielle und parallele Ausführung von langlebigen Aufgaben ermöglicht
+- [taskbook](/de/taskbook): Aufgaben, Boards und Notizen für die Kommandozeile
+- [taskwarrior-tui](/de/taskwarrior-tui): Eine Terminal-Benutzeroberfläche für taskwarrior
+- [taskwarrior](/de/taskwarrior): Taskwarrior ist ein Kommandozeilen-Tasklistenverwaltungsprogram mit zahlreichen Funktionen
+- [td-cli](/de/td-cli): Ein Aufgabenverwalter für die Kommandozeile
+- [tui-journal](/de/tui-journal): Ein Tool zum Schreiben, Verwalten und Organisieren Ihrer Notizen im Terminal.
+- [yatto](/de/yatto): Interaktive, versionskontrollierte Aufgabenliste für die Kommandozeile
+- [zeit](/de/zeit): Ein Kommandozeilen-Tool zum Erfassen der Zeit, die für Aufgaben und Projekte aufgewendet wird.
+
+### Programmiersprachen
+
+- [amber](/de/amber): Programmiersprache, die zu Bash kompiliert wird
+- [arturo](/de/arturo): Die Programmiersprache arturo
+- [bestline](/de/bestline): ANSI-Standard-X3.64-Teletypewriter-Befehlssitzungsbibliothek
+- [cedar](/de/cedar): Cedar ist eine Sprache zur Definition von Berechtigungen als Richtlinien, die beschreiben, wer auf was zugreifen sollte. Sie ist außerdem eine Spezifikation zur Auswertung dieser Richtlinien
+- [cosmopolitan](/de/cosmopolitan): Build-once-run-anywhere-C-Bibliothek
+- [crates-tui](/de/crates-tui): crates-tui ist ein einfacher Terminal-Benutzeroberflächen-Explorer für crates.io auf Basis von Ratatui
+- [crystal](/de/crystal): Crystal ist eine Sprache für Menschen und Computer
+- [cue](/de/cue): CUE ist eine quelloffene Sprache mit reichhaltigen APIs und Werkzeugen zum Definieren, Erzeugen und Validieren aller Art von Daten: Konfigurationen, APIs, Datenbankschemata, Code und mehr
+- [d2](/de/d2): D2 ist eine Diagramm-Skriptsprache, die Text in Diagramme umwandelt. D steht für Declarative Diagramming
+- [dart-sass](/de/dart-sass): Sass zu CSS kompilieren
+- [dart-sdk](/de/dart-sdk): Dart ist eine clientoptimierte Sprache zur Entwicklung schneller Apps auf jeder Plattform
+- [duktape](/de/duktape): Duktape ist eine einbettbare Javascript-Engine mit Fokus auf Portabilität und kompakten Speicherbedarf
+- [erlang](/de/erlang): Erlang ist eine Programmiersprache zum Bauen von massiv skalierbaren Soft-Real-Time-Systemen mit hohen Anforderungen an die Verfügbarkeit
+- [go](/de/go): Go ist eine quelloffene Programmiersprache, die es einfach macht, einfache, zuverlässige und effiziente Software zu bauen.
+- [gop](/de/gop): Die Programmiersprache Go+ ist für Ingenieurwesen, STEM-Bildung und Datenwissenschaft konzipiert.
+- [groovy](/de/groovy): Groovy ist eine leistungsfähige, vielseitige Programmiersprache für die JVM-Plattform
+- [haskell-language-server](/de/haskell-language-server): Offizielle haskell-IDE-Unterstützung über den Language Server (LSP). Nachfolger von ghcide und haskell-ide-engine
+- [haskell-stack](/de/haskell-stack): Stack ist ein plattformübergreifendes Programm zur Entwicklung von Haskell-Projekten. Es richtet sich an neue und erfahrene Haskell-Programmierer
+- [jart-zsh](/de/jart-zsh): Zsh, gepatcht zur Unterstützung von Actually Portable Executables git://git.code.sf.net/p/zsh/code (Upstream ausstehend)
+- [java](/de/java): Java ist eine Programmiersprache und Rechenplattform, die erstmals 1995 von Sun Microsystems veröffentlicht wurde
+- [julia](/de/julia): Julia ist eine dynamische Sprache auf hohem Niveau mit hoher Performance für technische Berechnungen
+- [kaitai](/de/kaitai): Kaitai Struct ist eine domänenspezifische Sprache (DSL), die mit einem bestimmten Ziel entworfen wurde: den Umgang mit beliebigen Binärformaten
+- [kotlin](/de/kotlin): Kotlin ist eine moderne, bereits ausgereifte Programmiersprache, die entwickelt wurde, um Entwickler glücklicher zu machen
+- [libc-test](/de/libc-test): Testsuite für musl libc — Regressionstests zur Überprüfung der Korrektheit der C-Bibliothek.
+- [lua](/de/lua): Lua ist eine mächtige, effiziente, leichtgewichtige, einbettbare Skriptsprache. Sie unterstützt prozedurale, objektorientierte, funktionale, datengetriebene Programmierparadigmen und Datenbeschreibungen.
+- [mawk](/de/mawk): mawk ist ein Interpreter für die AWK-Programmiersprache.
+- [melt](/de/melt): Sichern und Wiederherstellen privater SSH-Schlüssel mit memoriierbaren Seed-Phrasen
+- [moonbit](/de/moonbit): MoonBit ist eine durchgängige Programiersprache-Toolchain für Cloud- und Edge-Computing mit WebAssembly
+- [morton](/de/morton): Bibliothek für Morton-Kodierung (Z-Order-Kurve) — bildet mehrdimensionale Koordinaten auf eine Dimension ab, für schnellere räumliche Indizierung und Bereichsabfragen.
+- [php](/de/php): Eine beliebte universale Skriptsprache, die sich besonders für die Webentwicklung eignet
+- [pledge](/de/pledge): OpenBSD-APIs mithilfe von SECCOMP BPF und Landlock LSM in den Benutzerbereich von Linux portiert
+- [python](/de/python): Python ist eine Skriptsprache, die Interpretierbarkeit, Kompilierung, Interaktivität und Objektorientierung vereint
+- [python3-venv](/de/python3-venv): venv-Modul für python3 (Standardversion von python3)
+- [python3](/de/python3): Python ist eine Skriptsprache, die Interpretierbarkeit, Kompilierung, Interaktivität und Objektorientierung vereint
+- [ruby](/de/ruby): Ruby ist eine interpretierte objektorientierte Programmiersprache, die häufig für die Webentwicklung verwendet wird.
+- [rust](/de/rust): Eine Sprache, die allen ermöglicht, zuverlässige und effiziente Software zu entwickeln
+- [scala](/de/scala): eine starke, statisch typisierte, High-Level-Programmiersprache, die sowohl objektorientierte als auch funktionale Programmierung unterstützt.
+- [sectorlisp](/de/sectorlisp): LISP in einem Bootsektor bootstrappen
+- [tinygo](/de/tinygo): Go-Compiler für kleine Geräte
+- [wakatime-cli](/de/wakatime-cli): WakaTime setzt sich dafür ein, die Zeiterfassung für jeden Programmierer vollständig automatisch zu machen
+- [wolfram](/de/wolfram): Wolfram Language ist eine symbolische Sprache, die bewusst mit der Breite und Einheitlichkeit entworfen wurde, die zur schnellen Entwicklung leistungsfähiger Programme nötig sind.
+- [xgo](/de/xgo): XGo ist die erste KI-native Programmiersprache, die Software-Engineering in ein einheitliches Ganzes integriert.
+- [zig](/de/zig): Zig ist eine allgemeine Programmiersprache und Toolchain für die Wartung robuster, optimaler und wiederverwendbarer Software
+- [blink-isystem](/de/blink-isystem): Eine Teilmenge der Musl-Libc- und Linux-Kernel-Header für die Blink Virtual Machine, mit nicht mit Blink kompatiblen APIs auskommentiert.
+- [chessy](/de/chessy): Ein fröhlicher Spielzeug-Schachengine, nur zum Spaß :) Wenn Sie eine richtige Schachengine wollen, schauen Sie sich Stockfish an.
+- [hiptext](/de/hiptext): Verwandelt Bilder besser als caca/aalib in Text
+- [json.cpp](/de/json.cpp): JSON für klassisches C++
+- [jtckdint](/de/jtckdint): C23 Geprüfte Arithmetik
+- [landlock-make](/de/landlock-make): Sandboxing für GNU Make war noch nie einfacher
+- [tensorflow-makefile](/de/tensorflow-makefile): TensorFlow 1.10 als statische Bibliothek mit reinem Makefile (ohne Bazel) bauen, zum Einbetten und Cross-Kompilieren.
+- [gosip](/de/gosip): Das öffentliche Telefonnetz, entfesselt
+- [fabulous](/de/fabulous): Drucke farbigen Text, stilisierte ASCII-Kunst und Bitmap-Bilder aus Python — plus ein Handler für temporäres Logging, der verhindert, dass ausführliche Ausgaben Warnungen überdecken.
+
+### JavaScript/TypeScript
+
+- [angular](/de/angular): CLI zum Initialisieren, Entwickeln, Bauen und Warten von Angular-Anwendungen direkt aus der Kommandozeile
+- [biome](/de/biome): Biome ist eine leistungsstarke Toolchain für Webprojekte und bietet Entwicklerwerkzeuge zur Pflege deren Zustand
+- [bun](/de/bun): Eine schnelle All-in-One-JavaScript-Laufzeitumgebung
+- [concurrently](/de/concurrently): npm-Befehle parallel ausführen
+- [deno](/de/deno): Deno ist eine JavaScript-, TypeScript- und WebAssembly-Laufzeitumgebung mit sicheren Standardeinstellungen und hervorragender Entwicklererfahrung
+- [eslint](/de/eslint): ESLint ist ein Werkzeug zum Erkennen und Melden von Mustern in ECMAScript-/JavaScript-Code
+- [fnm](/de/fnm): Schneller und einfacher Node.js-Versionsmanager, in Rust geschrieben
+- [hint](/de/hint): Ein anpassbares Linting-Werkzeug, das durch die Prüfung Ihres Codes auf bewährte Praktiken und häufige Fehler die Barrierefreiheit, Geschwindigkeit und Browserkompatibilität Ihrer Website verbessert
+- [lazynpm](/de/lazynpm): Ein einfaches TUI für npm-Befehle.
+- [lynx-cli](/de/lynx-cli): Lynx ist ein Framework, das JavaScript verwendet, um native Android- und iOS-Anwendungen zu erstellen.
+- [node](/de/node): Eine asynchrone, ereignisgesteuerte JavaScript-Laufzeitumgebung
+- [nodemon](/de/nodemon): nodemon ist ein Entwicklungstool für Node.js, das Ihre Node.js-Anwendung bei jeder Änderung Ihrer Code-Dateien automatisch neu startet und Ihnen so während der Entwicklung Zeit und Mühe spart.
+- [np](/de/np): Besseres npm-Publishing
+- [nvm](/de/nvm): nvm ist ein Versionsmanager für node.js, der pro Benutzer installiert und pro Shell aufgerufen wird
+- [parcel](/de/parcel): Parcel ist ein Build-Tool für das Web, das ohne Konfiguration auskommt
+- [pm2](/de/pm2): Node.js Production Process Manager mit integriertem Load Balancer
+- [release-it](/de/release-it): Versionierung und Paketveröffentlichung automatisieren
+- [taze](/de/taze): npm-Abhängigkeits-Upgrade-Manager
+- [ts-node](/de/ts-node): TypeScript-Ausführung und REPL für node.js
+- [tsx](/de/tsx): CLI zum nahtlosen Ausführen von TypeScript und ESM (tsx ist eine eigenständige Binärdatei, die node ersetzen soll)
+- [volta](/de/volta): Volta ist eine unkomplizierte Art, Ihre JavaScript-Befehlszeilenwerkzeuge zu verwalten
+
+### Perl/Raku
+
+- [cpan](/de/cpan): Eine kostenlose, offene API für alles, was Sie über CPAN wissen wollen
+- [cpanminus](/de/cpanminus): Module aus CPAN holen, entpacken, bauen und installieren
+- [exiftool](/de/exiftool): Perl-Bibliothek zum Lesen und Schreiben von EXIF-Metadaten
+- [perl](/de/perl): Eine allgemeine Skriptsprache mit leistungsstarker Textverarbeitung und regulären Ausdrücken
+- [podlators](/de/podlators): podlators installieren
+- [raku](/de/raku): Eine allgemeine, fortschreitend typisierte Programmiersprache, die mehrere Programmierparadigmen unterstützt
+
+### Python
+
+- [black](/de/black): Black ist ein PEP-8-konformer, eigenwilliger Formatierer mit eigenem Stil
+- [bowler](/de/bowler): Bowler ist ein Refactoring-Werkzeug zur Manipulation von Python auf Ebene des Syntaxbaums
+- [cask](/de/cask): Projektmanagement-Werkzeug für Emacs
+- [click-man](/de/click-man): Automatisiert die Erstellung von Manpages für Python-Click-Anwendungen
+- [co-op-translator](/de/co-op-translator): Co-op Translator ist ein Python-Paket, das mit fortgeschrittener Large-Language-Model-(LLM)-Technologie und Azure AI Services automatisierte Übersetzungen in mehrere Sprachen für Ihre Projekte ermöglicht.
+- [cookiecutter](/de/cookiecutter): Erstellen Sie mit diesem Kommandozeilenwerkzeug schnell Projekte aus Cookiecutters (Projektvorlagen)
+- [copier](/de/copier): Eine Bibliothek und CLI-App zum Rendern von Projektvorlagen
+- [cruft](/de/cruft): Ermöglicht die Pflege aller für das Packen und Bauen von Projekten nötigen Bestandteile getrennt vom bewusst geschriebenen Code. Aufgebaut auf CookieCutter.
+- [doit](/de/doit): Tool für Aufgabenmanagement und Automatisierung
+- [edencommon](/de/edencommon): Edencommon ist eine gemeinsam genutzte Bibliothek für Metas Dateisystem-Werkzeuge der Quellcodeverwaltung (EdenFS und Watchman)
+- [face_recognition](/de/face_recognition): Die einfachste Gesichtserkennungs-API der Welt für Python und die Kommandozeile
+- [flit](/de/flit): Flit ist eine einfache Möglichkeit, Python-Pakete und -Module auf PyPI zu veröffentlichen.
+- [hatch](/de/hatch): Moderne, erweiterbare Python-Projektverwaltung
+- [howdoi](/de/howdoi): Sofortige Coding-Antworten über die Kommandozeile
+- [invoke](/de/invoke): Invoke ist eine Python-Bibliothek (2.7 und 3.4+) zur Verwaltung von shell-orientierten Subprozessen und zur Organisation von ausführbarem Python-Code in CLI-invokierbare Aufgaben
+- [isort](/de/isort): isort ist ein Python-Dienstprogramm / eine Bibliothek, um Importe alphabetisch zu sortieren und automatisch in Abschnitte und nach Typ zu trennen
+- [marimo](/de/marimo): marimo ist ein reaktives Python-Notebook: Führen Sie eine Zelle aus oder interagieren Sie mit einem UI-Element, und marimo führt automatisch abhängige Zellen aus (oder markiert sie als veraltet), sodass Code und Ausgaben konsistent bleiben
+- [miniconda](/de/miniconda): Eine schlankere Version von Anaconda Distribution mit `conda`, `Python` und einer kuratierten Auswahl an Paketen, speziell für Datenwissenschaft und maschinelles Lernen entwickelt.
+- [monkeytype](/de/monkeytype): Eine Python-Bibliothek, die statische Typannotationen durch das Erfassen von Laufzeittypen erzeugt
+- [mypy](/de/mypy): Ein optionaler statischer Typprüfer für Python, der die Vorteile dynamischer (oder „Duck“-) Typisierung und statischer Typisierung verbindet
+- [norwegianblue](/de/norwegianblue): CLI zum Anzeigen des End-of-Life-Datums einer Reihe von Produkten wie Python, Ubuntu, Centos.
+- [pdm](/de/pdm): pdm ist ein Python-Abhängigkeitsmanager, der die Datei pyproject.toml zur Verwaltung von Projektabhängigkeiten und -paketen verwendet. Er unterstützt mehrere Python-Versionen, virtuelle Umgebungen, ein Plugin-System und mehr. (Python-Version 3.7 oder höher)
+- [pipx](/de/pipx): Python-Anwendungen in isolierten Umgebungen installieren und ausführen
+- [poetry](/de/poetry): Python-Paket- und Abhängigkeitsverwaltungstool (Python 3.8+)
+- [poppler-qt5](/de/poppler-qt5): Eine Python-Anbindung für libpoppler-qt5, die auf Vollständigkeit und aktive Wartung abzielt
+- [prospector](/de/prospector): Prospector ist ein Werkzeug zum Analysieren von Python-Code und Ausgeben von Informationen über Fehler, potenzielle Probleme, Konventionsverstöße und Komplexität
+- [pycairo](/de/pycairo): Pycairo ist ein Python-Modul, das Bindungen für die Grafikbibliothek cairo bereitstellt
+- [pyenv](/de/pyenv): pyenv wird verwendet, um pyenv und seine Freunde zu installieren
+- [pygments](/de/pygments): Pygments ist ein universeller Syntaxhervorhebungs-Tool, geschrieben in Python
+- [pylint](/de/pylint): Pylint ist ein statischer Code-Analysator für Python 2 oder 3
+- [pyqt-builder](/de/pyqt-builder): PyQt-builder ist das PEP 517-konforme Buildsystem für PyQt und Projekte, die PyQt erweitern
+- [pyre-check](/de/pyre-check): Pyre ist ein leistungsfähiger Typprüfer für Python, der PEP 484 entspricht
+- [pyspark](/de/pyspark): Spark ist eine einheitliche Analyse-Engine für die Verarbeitung großer Datenmengen
+- [pytest](/de/pytest): Das pytest-Framework erleichtert das Schreiben kleiner, lesbarer Tests und lässt sich für komplexe Funktionstests von Anwendungen und Bibliotheken skalieren.
+- [python-lsp-server](/de/python-lsp-server): Eine Python-3.8+-Implementierung des Language Server Protocol
+- [pytype](/de/pytype): Ein statischer Typanalysator für Python-Code, der Typen in Ihrem Python-Code prüft und ableitet, ohne Typannotationen zu erfordern
+- [rebound-cli](/de/rebound-cli): Ein Kommandozeilen-Tool, das sofort Stack-Overflow-Ergebnisse abruft, wenn eine Ausnahme ausgelöst wird
+- [rebound](/de/rebound): REBOUND ist ein N-Body-Integrator, also ein Softwarepaket, das die Bewegung von Teilchen unter dem Einfluss der Schwerkraft integrieren kann.
+- [rye](/de/rye): Eine umfassende Lösung für die Verwaltung von Python-Projekten und -Paketen.
+- [scons](/de/scons): SCons ist ein Open-Source-Software-Bautool
+- [sip](/de/sip): SIP ist ein Werkzeug, das das Erstellen von Python-Bindings für C- und C++-Bibliotheken sehr einfach macht
+- [try](/de/try): try ist ein einfach zu verwendendes CLI-Werkzeug zum Ausprobieren von Python-Paketen
+- [twine](/de/twine): Twine ist ein Werkzeug zum Veröffentlichen von Python-Paketen auf PyPI und anderen Repositories
+- [uv](/de/uv): Ein äußerst schneller Python-Paket- und Projektmanager, geschrieben in Rust.
+- [virtualenv](/de/virtualenv): virtualenv ist ein Werkzeug zum Erstellen isolierter Python-Umgebungen
+- [vulture](/de/vulture): Toten Python-Code finden
+- [wemake-python-styleguide](/de/wemake-python-styleguide): wemake-python-styleguide ist eigentlich ein flake8-Plugin, das einige andere Plugins als Abhängigkeiten hat
+
+### Bibliotheken
+
+- [apr-util](/de/apr-util): Begleitbibliothek zu apr, der Apache Portable Runtime-Bibliothek
+- [apr](/de/apr): Das Ziel des Apache Portable Runtime (APR)-Projekts ist es, Softwarebibliotheken zu erstellen und zu pflegen, die eine vorhersehbare und konsistente Schnittstelle zu den plattformspezifischen Implementierungen bereitstellen
+- [at-spi2-atk](/de/at-spi2-atk): Implementierung der ATK-Schnittstellen auf Basis der libatspi2-API
+- [at-spi2-core](/de/at-spi2-core): at-spi2-core ist die Schnittstelle für Assistive-Technology-Dienstanbieter und bietet zwei Dinge: eine Reihe von DBus-Schnittstellen für Barrierefreiheit sowie eine C-Sprachbindung zur Nutzung dieser Schnittstellen
+- [c-ares](/de/c-ares): c-ares ist eine C-Bibliothek für asynchrone DNS-Anfragen (einschließlich Namensauflösung)
+- [capstone](/de/capstone): Capstone ist ein leichtgewichtiges Disassembly-Framework für mehrere Plattformen und Architekturen
+- [dotnet-sdk](/de/dotnet-sdk): .NET ist das kostenlose, quelloffene, plattformübergreifende Framework zum Erstellen moderner Apps und leistungsfähiger Cloud-Dienste
+- [eigen](/de/eigen): Eigen ist eine C++-Template-Bibliothek für lineare Algebra: Matrizen, Vektoren, numerische Löser und verwandte Algorithmen
+- [fbthrift](/de/fbthrift): Thrift ist ein Serialisierungs- und RPC-Framework für die Kommunikation zwischen Diensten
+- [folly](/de/folly): Folly ist eine Bibliothek aus C++14-Komponenten, die mit Blick auf Praktikabilität und Effizienz entworfen wurde
+- [graphene](/de/graphene): Eine dünne Schicht aus Grafik-Datentypen
+- [iconv](/de/iconv): Schnelle Bibliothek zur Encoding-Konvertierung für Erlang / Elixir
+- [jansson](/de/jansson): Jansson ist eine C-Bibliothek zum Kodieren, Dekodieren und Manipulieren von JSON-Daten
+- [libaec](/de/libaec): Bibliothek für adaptive Entropiekodierung
+- [libb2](/de/libb2): C-Bibliothek, die BLAKE2b, BLAKE2s, BLAKE2bp und BLAKE2sp bereitstellt
+- [libbsd](/de/libbsd): Hilfsfunktionen aus BSD-Systemen
+- [libdrm](/de/libdrm): libdrm ist eine Userspace-Bibliothek für den Zugriff auf den DRM (Direct Rendering Manager) unter Linux, BSD und anderen Betriebssystemen, die die ioctl-Schnittstelle unterstützen
+- [libfido2](/de/libfido2): libfido2 bietet Bibliotheksfunktionen und Kommandozeilenwerkzeuge zur Kommunikation mit einem FIDO-Gerät über USB oder NFC sowie zur Überprüfung von Attestations- und Assertion-Signaturen
+- [liblinear](/de/liblinear): LIBLINEAR ist ein linearer Klassifikator für Daten mit Millionen von Instanzen und Merkmalen
+- [libslirp](/de/libslirp): libslirp ist eine Benutzermodus-Netzwerkbibliothek, die von virtuellen Maschinen, Containern oder verschiedenen Werkzeugen verwendet wird
+- [libsrtp](/de/libsrtp): libSRTP stellt eine Implementierung des Secure Real-time Transport Protocol (SRTP), des Universal Security Transform (UST) und einer unterstützenden kryptografischen Kernel bereit. Die SRTP-API ist in include/srtp.h dokumentiert, und die Bibliothek befindet sich in libsrtp2.a (nach der Kompilierung)
+- [mpdecimal](/de/mpdecimal): mpdecimal ist ein Paket für korrekt gerundete Gleitkomma-Arithmetik mit beliebiger Genauigkeit
+- [mvfst](/de/mvfst): mvfst ist eine Client- und Server-Implementierung des IETF-QUIC-Protokolls in C++ von Facebook
+- [rasti](/de/rasti): Rasti ist eine schlanke MVC-Bibliothek zum Erstellen schneller, reaktiver Benutzeroberflächen.
+- [rome](/de/rome): Rome ist ein Formatter, Linter, Bundler und mehr für JavaScript, TypeScript, JSON, HTML, Markdown und CSS
+- [shared-mime-info](/de/shared-mime-info): Share-MIME-info ist eine reine Ruby-Bibliothek für den Zugriff auf die von Freedesktop bereitgestellte MIME-Informationsdatenbank im Standard Standards/shared-mime-info-spec
+- [wangle](/de/wangle): Wangle ist eine Bibliothek, die das Erstellen von Protokollen, Anwendung-Clients und Anwendung-Servern erleichtert
+
+### Linter
+
+- [alex](/de/alex): alex hilft Ihnen, Formulierungen zu finden, die Geschlecht bevorzugen, polarisieren, mit Rasse zu tun haben, Religion missachten oder sonst ungleich sind
+- [aspell](/de/aspell): GNU Aspell ist ein freier und quelloffener Rechtschreibprüfer, der darauf abzielt, Ispell langfristig zu ersetzen
+- [ast-grep](/de/ast-grep): ast-grep(sg) ist ein schnelles, mehrsprachiges Werkzeug für strukturelle Code-Suche, Linting und großmaßstäbliches Umschreiben
+- [cspell](/de/cspell): CSpell ist ein Rechtschreibprüfer für Code
+- [didyoumean](/de/didyoumean): DidYouMean (oder dym) ist ein in Rust geschriebenes Kommandozeilen-Wortkorrekturprogramm, das eine vereinfachte Version der Damerau-Levenshtein-Distanz verwendet
+- [dotenv-linter](/de/dotenv-linter): dotenv-linter kann .env-Dateien auf Probleme prüfen, beheben und vergleichen, die dazu führen können, dass die Anwendung fehlerhaft funktioniert
+- [dprint](/de/dprint): Erweiterbare und konfigurierbare Codeformatierungsplattform, geschrieben in Rust
+- [emmyluacodestyle](/de/emmyluacodestyle): Schnelles, leistungsstarkes und funktionsreiches Formatierungs- und Prüfwerkzeug für Lua
+- [flake8](/de/flake8): flake8 ist ein Python-Tool, das pycodestyle, pyflakes, mccabe und Plugins von Drittanbietern zusammenführt, um Stil und Qualität von Python-Code zu prüfen
+- [gofumpt](/de/gofumpt): Ein strengeres gofmt
+- [golangci-lint](/de/golangci-lint): golangci-lint ist ein schneller Runner für Go-Linter
+- [lint-staged](/de/lint-staged): Führt Linter über in Git bereitgestellte Dateien aus
+- [oxlint](/de/oxlint): Oxlint ist darauf ausgelegt, fehlerhaften oder nutzlosen Code zu erkennen, ohne standardmäßig Konfigurationen zu benötigen
+- [prettier](/de/prettier): Prettier ist ein opinionierter Codeformatter
+- [ruff](/de/ruff): Ein sehr schneller Python-Linter und Codeformatter
+- [rum](/de/rum): TUI zum Auflisten, Suchen und Ausführen von package.json-Skripten
+- [sqlfmt](/de/sqlfmt): SQL-Formatierungswerkzeug
+- [stylua](/de/stylua): Ein opinionierter Codeformatter für Lua 5.1, 5.2, 5.3, 5.4 und Luau, erstellt mit full-moon
+- [vale](/de/vale): Ein markupbewusster Linter für Prosa, gebaut mit Blick auf Geschwindigkeit und Erweiterbarkeit
+- [yapf](/de/yapf): Ein Formatter für Python-Dateien
+
+### Protokolle
+
+- [bartib](/de/bartib): Bartib ist ein leicht zu bedienendes Zeit-tracking-Tool für die Kommandozeile
+- [fblog](/de/fblog): Ein kleines Tool zum Ansehen von json-Protokolldateien
+- [goaccess](/de/goaccess): GoAccess ist ein quelloffener Echtzeit-Web-Log-Analyzer und interaktiver Betrachter, der in einem Terminal auf *nix-Systemen oder über den Browser läuft
+- [hl](/de/hl): Ein schneller und leistungsstarker Log-Viewer und -Prozessor, der JSON- oder logfmt-Logs in ein klares, menschenlesbares Format umwandelt.
+- [lazyjournal](/de/lazyjournal): TUI für Protokolle aus journalctl, Dateisystem, Docker, Podman und Kubernetes-Pods.
+- [lnav](/de/lnav): Der Log File Navigator, lnav, ist ein fortgeschrittener Log-Dateibetrachter für das Terminal
+- [loggo](/de/loggo): l'oGGo oder Log & Go ist eine reichhaltige Terminal-User-Interface-App in golang, die die Leistungsfähigkeit Ihres Terminals nutzt, um JSON-basierte Log-Streams zu verarbeiten.
+- [logria](/de/logria): Ein leistungsstarkes CLI-Tool, das die Log-Aggregation an Ihre Fingerspitzen bringt.
+- [logss](/de/logss): Ein einfaches CLI zum Aufteilen von Logs
+- [rhit](/de/rhit): Ein nginx-Log-Explorer.
+- [tailspin](/de/tailspin): Ein Log-Dateihighlighter
+- [toolong](/de/toolong): Eine Terminal-Anwendung zum Ansehen, Verfolgen, Zusammenführen und Durchsuchen von Logdateien (sowie JSONL).
+
+### Mac
+
+- [mackup](/de/mackup): Halten Sie Ihre Anwendungseinstellungen synchron (OS X/Linux)
+- [macli](/de/macli): macOS-Systemwerkzeuge für KI-Agenten. Native Apple Frameworks mit JSON/TSV-Ausgabe — SMC-Sensoren, Streaming-Monitor, EventKit-Kalender/Erinnerungen, TTS/Benachrichtigungen
+- [maclisten](/de/maclisten): Leichtgewichtige macOS-CLI für Speech-to-Text (ASR) — die „Hör“-Schicht des ljh-sh-Agent-IO-Stacks. Nativer Speech-Framework, automatische Mehrsprachauswahl, Streaming- und Dateitranskription, kompakte JSON-Ausgabe
+- [macmlx](/de/macmlx): macOS-CLI für lokale LLMs auf dem Gerät — die "Denk"-Schicht des ljh-sh Agent-IO-Stacks. Führt MLX-Modelle und LoRA-Adapter lokal über das Apple-MLX-Framework aus; ein FIFO-Daemon hält das Modell resident; kompakte JSON-Ausgabe. Privat, keine API-Kosten
+- [macvision](/de/macvision): macOS Vision-CLI für KI-Agenten — die "Sicht"-Schicht des ljh-sh Agent-IO-Stacks. Verwandelt jedes Bild in agentenfreundliches JSON: mehrsprachiges OCR, Gesichts-/Barcode-/Dokumentenerkennung, Klassifikation, Salienz, Merkmals-Fingerprints. Auf dem Gerät, privat, kein Upload
+- [mas](/de/mas): eine Kommandozeilenschnittstelle für den Mac App Store, die für Skripting und Automatisierung entwickelt wurde.
+- [mole](/de/mole): Bereinigt gründlich, deinstalliert Apps, optimiert, analysiert den Speicher und überwacht euren Mac direkt vom Terminal aus.
+- [pumas](/de/pumas): Ein TUI-Werkzeug zur Überwachung des Stromverbrauchs auf Apple-Silicon-Macs
+
+### Markdown/HTML
+
+- [decktape](/de/decktape): DeckTape ist ein hochwertiger PDF-Exporter für HTML-Präsentationsframeworks
+- [doctave](/de/doctave): Doctave ist ein prinzipientester Dokumentations-Website-Generator, der Ihre Markdown-Dateien in eine schöne Entwickler-Dokumentationssite umwandelt
+- [frogmouth](/de/frogmouth): Ein Markdown-Betrachter/-Browser für dein Terminal, gebaut mit Textual
+- [hike](/de/hike): Hike ist ein Markdown-Browser für das Terminal.
+- [marked](/de/marked): Ein Markdown-Parser und -Compiler
+- [markitdown](/de/markitdown): Python-Tool zum Konvertieren von Dateien und Office-Dokumenten in Markdown.
+- [marp-cli](/de/marp-cli): Eine CLI-Schnittstelle für Marp- und Marpit-basierte Konverter
+- [mdcat](/de/mdcat): Markdown-Dokumente in Terminals anzeigen
+- [mdfried](/de/mdfried): Ein Markdown-Betrachter für das Terminal, der Bilder und große Überschriften™ rendert
+- [mdtsql](/de/mdtsql): Ein CLI-Werkzeug, das SQL-Abfragen ausführt und die Ergebnisse in eine Markdown-Tabelle umwandelt
+- [mdtt](/de/mdtt): Eine TUI zum Bearbeiten von Markdown-Tabellen
+- [mermaid-ascii](/de/mermaid-ascii): Mermaid-Diagramme im Terminal darstellen
+- [minify](/de/minify): Minify ist ein in Go geschriebenes Minifier-Paket. Es bietet Minifier für HTML5, CSS3, JS, JSON, SVG und XML sowie eine Schnittstelle zur Implementierung beliebiger anderer Minifier
+- [monolith](/de/monolith): CLI-Tool zum Speichern vollständiger Webseiten als einzelne HTML-Datei
+- [readability-cli](/de/readability-cli): Firefox-Lesemodus im Terminal - holen Sie nützlichen Text aus einer Webseite mit Mozillas Readability-Bibliothek
+- [rucola](/de/rucola): Ein terminalbasierter Markdown-Notizmanager, entwickelt für Zettelkasten-artige Notizsysteme.
+- [rumdl](/de/rumdl): rumdl ist ein in Rust geschriebener Markdown-Linter und -Formatter, der Ihnen hilft, Dokumentprobleme automatisch zu erkennen und zu beheben. Installieren Sie es über x-cmd für sauberere Dokumente.
+- [stylelint](/de/stylelint): CSS-Code-Analysewerkzeug zum Finden und Beheben von Problemen im CSS-Code
+- [zoetic](/de/zoetic): Markdown-Präsentationen mit Ihrer Webcam
+
+### Multimedia
+
+- [BBDown](/de/bbdown): Ein Kommandozeilen-Downloader für Bilibili
+- [LocalAI](/de/localai): LocalAI ist die quelloffene KI-Engine. Führen Sie jedes Modell aus - LLMs, Vision, Sprache, Bild, Video - auf beliebiger Hardware. Keine GPU erforderlich.
+- [agg](/de/agg): asciinema gif-Generator
+- [alsa-lib](/de/alsa-lib): Bietet Audio- und MIDI-Funktionalität für das Linux-Betriebssystem
+- [aom](/de/aom): Codec-Bibliothek zum Kodieren und Dekodieren von AV1-Videostreams
+- [asak](/de/asak): Ein plattformübergreifendes CLI-Tool zur Audioaufnahme und -wiedergabe mit TUI, geschrieben in Rust.
+- [ascii-image-converter](/de/ascii-image-converter): Ein plattformübergreifendes Kommandozeilen-Tool, das Bilder in ASCII Art umwandelt und in der Konsole ausgibt
+- [asciinema](/de/asciinema): Terminal-Sitzungsrekorder, Streamer und Player
+- [beets](/de/beets): Beets ist das Mediathek-Verwaltungssystem für zwanghafte Musikfans
+- [bili_douyin_xhs_uploader](/de/bili_douyin_xhs_uploader): Der Uploader für heimische Video-Websites, zum Massenupload von Videos
+- [cairo](/de/cairo): Cairo ist eine 2D-Grafikbibliothek mit Unterstützung für mehrere Ausgabegeräte
+- [carbon-now-cli](/de/carbon-now-cli): Carbon ermöglicht es Ihnen, schöne Bilder Ihres Quellcodes zu erstellen und zu teilen
+- [carbonyl](/de/carbonyl): Carbonyl ist ein auf Chromium basierender Browser, der für den Betrieb im Terminal entwickelt wurde
+- [castero](/de/castero): castero ist ein TUI-Podcast-Client für das Terminal.
+- [cava](/de/cava): Cava ist ein Balkenspektrum-Audiovisualizer für Terminal oder Desktop (SDL).
+- [cavif](/de/cavif): Encoder/Konverter für AVIF-Bilder
+- [chafa](/de/chafa): Chafa ist ein Kommandozeilenwerkzeug, das Bilddaten einschließlich animierter GIFs in Grafikformate oder ANSI/Unicode-Zeichenkunst umwandelt, die für die Anzeige im Terminal geeignet ist.
+- [cmus](/de/cmus): cmus ist ein kleiner, schneller und leistungsstarker Konsolen-Musikplayer für Unix-ähnliche Betriebssysteme.
+- [code2flow](/de/code2flow): Code2flow erzeugt Aufrufgraphen für dynamische Programmiersprachen
+- [cwebp](/de/cwebp): WebP-Encoder-Werkzeug
+- [diagon](/de/diagon): Interaktive ASCII-Kunst-Diagrammgeneratoren
+- [doitlive](/de/doitlive): doitlive ist ein Werkzeug für Live-Präsentationen im Terminal
+- [draw](/de/draw): SVG-Diagrammdarstellung als Dienst, Bibliothek und CLI — pie/bar/hbar/line/area/radar/gauge/scatter/combo/sankey/qr, überall dieselben Parameter
+- [editly](/de/editly): Editly ist ein Werkzeug und Framework für deklaratives NLE (nichtlineares Video-Editing) mit Node.js und ffmpeg. Editly ermöglicht es, ganz einfach programmatisch ein Video aus Clips, Bildern, Audio und Titel mit weichen Übergängen und unterlegter Musik zu erstellen
+- [epsilon](/de/epsilon): EPSILON ist ein leistungsstarker quelloffener Wavelet-Bildkompressor
+- [feh](/de/feh): Bildbetrachter und Katalogisierer
+- [ffmpeg](/de/ffmpeg): ffmpeg ist eine Sammlung von Bibliotheken und Werkzeugen für die Arbeit mit Multimedia-Inhalten wie Audio, Video, Untertiteln und zugehörigen Metadaten
+- [gallery-dl](/de/gallery-dl): Kommandozeilenprogramm zum Herunterladen von Bildergalerien und Sammlungen von mehreren Bild-Hosts
+- [gifski](/de/gifski): GIF-Encoder auf Basis von libimagequant (pngquant)
+- [gowall](/de/gowall): Ein Werkzeug, um ein Bild in ein beliebiges Farbschema / eine beliebige Palette umzuwandeln.
+- [graniet-llm](/de/graniet-llm): Eine leistungsstarke Rust-Bibliothek und ein CLI-Werkzeug, um mehrere LLM-, Agent- und Sprach-Backends (OpenAI, Claude, Gemini, Ollama, ElevenLabs...) mit einer einzigen, erweiterbaren API zu vereinheitlichen und zu orchestrieren. Erstellen, verketten, auswerten...
+- [icloudpd](/de/icloudpd): iCloud Photos Downloader ist ein Kommandozeilenwerkzeug zum Herunterladen von Fotos aus iCloud
+- [imgcat](/de/imgcat): Zeigt Bilder und GIFs in Ihrem Terminal an.
+- [imgp](/de/imgp): Ein Kommandozeilen-Tool zum Skalieren und Drehen von JPEG- und PNG-Bildern
+- [jLink](/de/jlink): jLink ist die ultimative Lösung zur Verwaltung von Jabra-Headsets und Dongles unter Linux.
+- [kbt](/de/kbt): Tastaturtester im Terminal
+- [kew](/de/kew): Musikplayer für die Kommandozeile
+- [magick](/de/magick): magick wird zum Anzeigen, Konvertieren und Bearbeiten von Raster- und Vektorbilddateien verwendet
+- [mermaid-cli](/de/mermaid-cli): Das Kommandozeilenwerkzeug der Mermaid-Bibliothek wird verwendet, um im Terminal verschiedene Diagrammtypen wie Flussdiagramme, Sequenzdiagramme und Gantt-Diagramme zu erzeugen.
+- [mlbt](/de/mlbt): Eine Terminal-Benutzeroberfläche für die MLB Stats API. Prüfen Sie Ergebnisse, Tabellen und Statistiken. Schauen Sie sich sogar ein Baseballspiel in Ihrem Terminal an! ⚾
+- [musikcube](/de/musikcube): Ein plattformübergreifender, terminalbasierter Musikplayer, Audio-Engine, Metadaten-Indexer und Server in C++
+- [mystmd](/de/mystmd): MyST ist ein Ökosystem aus quelloffenen, gemeinschaftlich getriebenen Werkzeugen, das die wissenschaftliche Kommunikation revolutionieren soll
+- [nasa-cli](/de/nasa-cli): Ein CLI für das NASA-Astronomiebild des Tages
+- [ncspot](/de/ncspot): ncspot ist ein ncurses-basierter Spotify-Client, der in Rust unter Verwendung von librespot geschrieben wurde.
+- [ocrmypdf](/de/ocrmypdf): Open-Source-Werkzeug zum Umwandeln von Bildtext in PDF-Dokumenten in durchsuchbaren Text (OCR)
+- [pageres-cli](/de/pageres-cli): Aufnahmen von Webseiten in verschiedenen Auflösungen erstellen
+- [pdfcpu](/de/pdfcpu): pdfcpu ist eine in Go geschriebene PDF-Verarbeitungsbibliothek, die Verschlüsselung unterstützt
+- [pdfminer](/de/pdfminer): PDFMiner ist ein Werkzeug zur Textextraktion aus PDF-Dokumenten
+- [pls](/de/pls): pls ist ein schöneres und mächtigeres ls(1) für Profis.
+- [powersession](/de/powersession): Eine Portierung von asciinema für Windows, basierend auf der Windows Pseudo Console (ConPTY)
+- [pspdfutils](/de/pspdfutils): PSUtils ist eine Sammlung von Werkzeugen zum Bearbeiten von PDF- und PostScript-Dokumenten
+- [pysentation](/de/pysentation): pysentation ist eine CLI zum Anzeigen von Python-Präsentationen.
+- [qpdf](/de/qpdf): Werkzeuge zum Umwandeln und Prüfen von PDF-Dateien
+- [rustel](/de/rustel): Eine native Rust-Engine für die Strudel-Pattern-Sprache: Live-Coding-Musik in deinem Terminal
+- [silicon](/de/silicon): Erstellen Sie ein schönes Bild Ihres Quellcodes.
+- [silk](/de/silk): WeChat-SILK-Audiokonverter — einzelne Rust-Binärdatei ohne Python-Abhängigkeiten; SILK dekodieren und in WAV/MP3/Opus/AAC kodieren und umgekehrt, Format erkennen, Stapelverarbeitung
+- [slides](/de/slides): Terminalbasiertes Präsentationswerkzeug
+- [spotify-tui](/de/spotify-tui): Ein in Rust geschriebener Spotify-Client für das Terminal.
+- [spotui](/de/spotui): spotui ist Spotify im Terminal.
+- [stego](/de/stego): stego ist ein universeller Steganografie-Schweizerklingenzähler
+- [streamtop](/de/streamtop): streamtop ist eine TUI/CLI in Rust zur Überwachung von HLS-, DASH-, IPTV- und WHEP-Streams — Kabelproben, TR 101 290, SCTE-35, Linter-Score, Prometheus-Metriken und CI-freundliche Zusammenfassungs-JSON.
+- [terminal-image-cli](/de/terminal-image-cli): Bilder im Terminal anzeigen
+- [termsvg](/de/termsvg): Terminal als animiertes SVG-Bild aufzeichnen, teilen und exportieren
+- [themer](/de/themer): Anpassbarer Themengenerator für Editoren, Terminals, Hintergrundbilder und mehr.
+- [tinify](/de/tinify): Node.js-Client für die Tinify (Bildkomprimierung) API.
+- [tintin](/de/tintin): TinTin++ (auch tt++) ist ein kostenloser MUD-Client für Android, iOS, Linux, Mac OS X und Windows.
+- [vhs](/de/vhs): Kommandozeilen-Aufzeichnungswerkzeug, das Terminaloperationen in Videodateien aufzeichnet
+- [video-to-ascii](/de/video-to-ascii): Ein einfaches Python-Paket zum Abspielen von Videos im Terminal mit ASCII-Zeichen
+- [whisper](/de/whisper): Robuste Spracherkennung durch großskalige schwache Überwachung
+- [wiremix](/de/wiremix): Einfacher TUI-Audiomixer für PipeWire
+- [yewtube](/de/yewtube): yewtube ist ein Terminal-basierter YouTube-Player und Downloader.
+
+### Natürliche Sprache
+
+- [deepl](/de/deepl): Offizielle Python-Bibliothek für die DeepL-Sprachübersetzungs-API
+- [fanyi](/de/fanyi): Chinesisch-Englisch-Übersetzungswerkzeug, unterstützt von youDao/iciba/ChatGPT
+- [franc-cli](/de/franc-cli): CLI zur Erkennung der Sprache von Text
+- [jieba](/de/jieba): Jieba chinesische Wortsegmentierung, entwickelt als beste Komponente zur chinesischen Wortsegmentierung in Python
+- [nltk](/de/nltk): NLTK -- das Natural Language Toolkit -- ist eine Sammlung quelloffener Python-Module, Datensätze und Tutorials zur Unterstützung von Forschung und Entwicklung im Bereich der Verarbeitung natürlicher Sprache.
+- [pypinyin](/de/pypinyin): Wandelt chinesische Zeichen in Pinyin um. Kann für phonetische Notation, Sortierung und Abruf chinesischer Zeichen verwendet werden
+
+### Netzwerk
+
+- [adguardian-term](/de/adguardian-term): 🛡️ Terminalbasierte Echtzeit-Überwachung und Statistik für Ihre AdGuard Home-Instanz
+- [aim](/de/aim): Ein Kommandozeilen-Download-/Upload-Tool mit Fortsetzung.
+- [aria2](/de/aria2): Ein effizienter Kompressionsalgorithmus und ein Werkzeug, das für schnelle Komprimierung und Dekomprimierung bei hohem Kompressionsverhältnis sorgt
+- [asn](/de/asn): ASN-Lookup-Tool und Traceroute-Server
+- [bandwhich](/de/bandwhich): bandwhich ist ein CLI-Dienstprogramm zur Anzeige der aktuellen Netzwerkauslastung nach Prozess, Verbindung und entfernter IP-Adresse/Hostname
+- [benthos](/de/benthos): Benthos ist ein deklarativer Daten-Streaming-Dienst, der mit einfachen, verketteten, zustandslosen Verarbeitungsschritten eine breite Palette von Data-Engineering-Problemen löst.
+- [bmon](/de/bmon): Bandbreitenmonitor und Geschwindigkeitsschätzer
+- [bore-cli](/de/bore-cli): Ein moderner, einfacher TCP-Tunnel in Rust
+- [bore](/de/bore): Ein einfaches CLI-Werkzeug zum Herstellen eines Tunnels zu localhost
+- [brook](/de/brook): Ein plattformübergreifendes, programmierbares Netzwerkwerkzeug
+- [buf](/de/buf): Das buf CLI ist ein Werkzeug für den Umgang mit Protocol Buffers
+- [certbot](/de/certbot): Certbot ist das Werkzeug von EFF zum Beziehen von Zertifikaten von Let's Encrypt und zum optionalen automatischen Aktivieren von HTTPS auf Ihrem Server.
+- [chiko](/de/chiko): Der ultimativ schöne gRPC-Client in Ihrem Terminal!
+- [chisel](/de/chisel): Schneller TCP/UDP-Tunnel über HTTP
+- [cidr](/de/cidr): Vereinfacht die Verwaltung von IPv4/IPv6-CIDR-Netzwerkpräfixen mit Zählung, Überlappungsprüfung, Erläuterung und Unterteilung.
+- [cloudflare-speed-cli](/de/cloudflare-speed-cli): CLI für einen Internetgeschwindigkeitstest über cloudflare
+- [copyparty](/de/copyparty): Tragbarer Dateiserver mit beschleunigten fortsetzbaren Uploads, Deduplizierung, WebDAV, FTP, TFTP, Zeroconf, Medienindexer, Miniaturbilder und mehr – alles in einer Datei, ohne Abhängigkeiten
+- [craftql](/de/craftql): Ein CLI-Tool zum Visualisieren von GraphQL-Schemata und zum Ausgeben einer Graphdatenstruktur im Graphviz-.dot-Format
+- [curl](/de/curl): Ein Kommandozeilen-Tool zur Datenübertragung mit URL-Syntax
+- [curlie](/de/curlie): Curlie ist ein Frontend für curl, das die Benutzerfreundlichkeit von httpie hinzufügt, ohne bei Funktionen und Leistung Abstriche zu machen
+- [devzat](/de/devzat): Die Entwickler sind hier bei devzat, chatten Sie über SSH!
+- [dig](/de/dig): Knot DNS ist ein leistungsstarker autoritativer DNS-Server
+- [dns53](/de/dns53): Dynamisches DNS innerhalb von Amazon Route53. Machen Sie Ihre EC2 schnell, einfach und privat zugänglich.
+- [dnsglobe](/de/dnsglobe): dnsglobe ist eine TUI, die die Verbreitung von DNS-Einträgen über 34 öffentliche Resolver weltweit prüft, mit NSID, EDNS Client Subnet, Beobachtungsmodus und einer Weltkarte / rotierendem Globus im Terminal.
+- [dnspyre](/de/dnspyre): CLI-Tool für einen DNS-Benchmark mit hoher QPS
+- [dog](/de/dog): dog ist ein quelloffener DNS-Client für die Kommandozeile
+- [doggo](/de/doggo): doggo ist ein moderner DNS-Client für die Kommandozeile (wie dig), geschrieben in Golang
+- [dstp](/de/dstp): führt gängige Netzwerktests gegen Ihre Website aus
+- [duckdns.sh](/de/duckdns.sh): Ein Posix-Shell-Skript (Bash-kompatibel) zum Verfolgen Ihrer IP-Adresse (zu Hause oder auf Geräten)
+- [duckduckgo_search](/de/duckduckgo_search): Suche nach Wörtern, Dokumenten, Bildern, Nachrichten, Karten und Textübersetzung mit der Suchmaschine DuckDuckGo.com. Herunterladen von Dateien und Bildern auf die lokale Festplatte.
+- [dug](/de/dug): Ein CLI-basierter DNS-Propagation-Checker mit ansprechender Ausgabe.
+- [easy-sharing](/de/easy-sharing): Sharing ist ein Kommandozeilen-Tool, um Verzeichnisse und Dateien aus der CLI an iOS- und Android-Geräte zu teilen, ohne dass eine zusätzliche Client-App nötig ist
+- [endcord](/de/endcord): Feature-reicher Discord-TUI-Client.
+- [enola](/de/enola): Modernes, glänzendes CLI-Tool in Golang, das Ihnen hilft: 🔎 Konten in sozialen Netzwerken anhand des Benutzernamens aufzuspüren
+- [fast-cli](/de/fast-cli): Download- und Upload-Geschwindigkeit mit fast.com testen
+- [fli](/de/fli): ⚙️ FLI ist ein leistungsfähiges Kommandozeilen-Tool, das die Analyse von AWS VPC Flow Logs mit intuitiven Befehlen, intelligenter Filterung und automatischen Anmerkungen vereinfacht und Rohdaten in verwertbare Erkenntnisse verwandelt...
+- [frp](/de/frp): frp ist ein schneller Reverse Proxy, mit dem Sie einen lokalen Server hinter NAT oder Firewall im Internet veröffentlichen können
+- [globalping](/de/globalping): Globalping CLI ist ein unverzichtbares All-in-One-Tool zur Netzwerkoptimierung
+- [godap](/de/godap): Ein vollständiges Terminal-Benutzerinterface (TUI) für LDAP.
+- [google-hosts](/de/google-hosts): Google-Hosts-Generator
+- [gost](/de/gost): Ein einfacher Sicherheitstunnel, geschrieben in Golang
+- [gping](/de/gping): Ping, aber mit Diagrammen
+- [grpcurl](/de/grpcurl): grpcurl ist ein Kommandozeilen-Tool, mit dem Sie mit gRPC-Servern interagieren können
+- [gruyere](/de/gruyere): ✨ Ein kleines (und hübsches) Programm zum Anzeigen und Beenden lauschender Ports
+- [gurk](/de/gurk): Signal Messenger-Client für das Terminal
+- [har-viewer](/de/har-viewer): Ein Terminal-UI zum Untersuchen von HAR-Dateien (HTTP Archive)
+- [havn](/de/havn): Ein schneller, konfigurierbarer Portscanner mit sinnvollen Standardwerten.
+- [httpmonitor](/de/httpmonitor): Eine kleine TUI-Anwendung zur Überwachung eines oder mehrerer Ziele
+- [httpserver](/de/httpserver): httpserver — Softwareinstallation
+- [hulak](/de/hulak): Leichter dateibasierter CLI-API-Client mit age-verschlüsselten Geheimnissen und erstklassiger GraphQL-Unterstützung.
+- [hylafax](/de/hylafax): HylaFAX™ ist ein quelloffenes System der Enterprise-Klasse zum Senden und Empfangen von Faxnachrichten sowie zum Senden alphanumerischer Paging-Nachrichten.
+- [iftop](/de/iftop): iftop ist ein Werkzeug zur Anzeige der Bandbreitennutzung einer Schnittstelle nach Host
+- [ipatool](/de/ipatool): Kommandozeilen-Tool zum Suchen und Herunterladen von App-Paketen (bekannt als ipa-Dateien) aus dem iOS App Store
+- [iperf3](/de/iperf3): iperf3 ist ein Werkzeug zur aktiven Messung der maximal erreichbaren Bandbreite in IP-Netzwerken und unterstützt TCP, UDP und SCTP.
+- [ipfs](/de/ipfs): IPFS ist ein offenes System zur Verwaltung von Daten ohne zentralen Server. Die Vielseitigkeit von IPFS zeigt sich in verschiedenen Branchen – und macht es zum Allzweckwerkzeug des dezentralen Zeitalters.
+- [iptraf-ng](/de/iptraf-ng): IPTraf-ng ist ein konsolenbasiertes Netzwerküberwachungsprogramm für Linux, das Informationen über IP-Verkehr anzeigt.
+- [is-online-cli](/de/is-online-cli): Prüfen, ob die Internetverbindung aktiv ist
+- [is-up-cli](/de/is-up-cli): Prüfen, ob eine Website online oder offline ist
+- [jfrog](/de/jfrog): JFrog CLI ist ein kompakter und intelligenter Client, der eine einfache Schnittstelle bietet, die den Zugriff auf JFrog-Produkte automatisiert, Ihre Automatisierungsskripte vereinfacht und sie lesbarer und leichter wartbar macht
+- [json-server](/de/json-server): Erhalten Sie eine vollständige gefälschte REST-API in weniger als 30 Sekunden ganz ohne Programmierung
+- [justray](/de/justray): justray ist ein moderner VPN-Client für dein Terminal — TUI-Frontend plus headless-Daemon mit eingebettetem sing-box-Kern, der VMess, VLESS, Trojan, WireGuard, Hysteria 1/2, TUIC, Shadowsocks, SOCKS5 und mehr unterstützt.
+- [jwt-cli](/de/jwt-cli): jwt-cli ist ein Kommandozeilen-Tool, das Ihnen beim Umgang mit JSON Web Tokens (JWTs) hilft
+- [kanha](/de/kanha): Eine in Rust geschriebene Pentesting-Suite für Webanwendungen.
+- [kplay](/de/kplay): Nachrichten in einem Kafka-Topic auf einfache und gezielte Weise inspizieren
+- [lexy](/de/lexy): Lexy ist ein leichtgewichtiges CLI-Werkzeug, das Programmier-Tutorials aus "Learn X in Y Minutes" direkt in Ihr Terminal lädt. Durchsuchen, lernen und nachschlagen Sie Codebeispiele, ohne Ihre Arbeitsumgebung zu verlassen.
+- [lftp](/de/lftp): LFTP ist ein ausgefeiltes Dateiübertragungsprogramm, das mehrere Netzwerkprotokolle unterstützt (ftp, http, sftp, fish, torrent)
+- [localtunnel](/de/localtunnel): Localtunnel ermöglicht es Ihnen, einen Webdienst auf Ihrem lokalen Entwicklungsrechner einfach zu teilen, ohne DNS- und Firewall-Einstellungen anzufassen
+- [ltunify](/de/ltunify): Werkzeug für den Umgang mit Logitech Unifying-Empfängern und -Geräten (Mirror)
+- [magic-wormhole](/de/magic-wormhole): wormhole ermöglicht es, Dateien und Verzeichnisse beliebiger Größe (oder kurze Textstücke) von einem Rechner auf einen anderen zu übertragen
+- [mastui](/de/mastui): Ein in Python geschriebener TUI-Client für Mastodon
+- [mdns-scanner](/de/mdns-scanner): Ein Netzwerk scannen und eine Liste von IPs und zugehörigen Hostnamen erstellen, einschließlich mDNS-Hostnamen und anderen Aliasen.
+- [microbin](/de/microbin): Microbin ist ein selbstgehosteter, voll funktionsfähiger Pastebin- und Datei-Freigabe-Server, geschrieben in Rust — unterstützt Snippets, Uploads, URL-Shortener, Verschlüsselung und Ablauf.
+- [miniserve](/de/miniserve): Ein CLI-Werkzeug zum Bereitstellen von Dateien und Verzeichnissen über HTTP
+- [mitmproxy](/de/mitmproxy): mitmproxy ist ein kostenloser, quelloffener interaktiver HTTPS-Proxy
+- [mkcert](/de/mkcert): mkcert ist ein einfaches Werkzeug zum Erstellen lokal vertrauenswürdiger Entwicklungszertifikate
+- [mosquitto](/de/mosquitto): Message-Broker, der das MQTT-Protokoll implementiert
+- [mq](/de/mq): Eine jq-ähnliche Markdown-Abfragesprache für die Verarbeitung auf der Kommandozeile
+- [mqttui](/de/mqttui): Abonniere schnell auf ein MQTT-Topic oder veröffentliche Nachrichten aus dem Terminal
+- [mtr](/de/mtr): mtr kombiniert die Funktionen der Programme 'traceroute' und 'ping' in einem einzigen Netzwerkdiagnosewerkzeug
+- [nali](/de/nali): Ein Offline-Tool zum Abfragen geografischer IP-Informationen und CDN-Anbieter
+- [neoss](/de/neoss): Tool zum Anzeigen von Netzwerkverbindungen
+- [netscanner](/de/netscanner): Netzwerkscan- und Diagnosewerkzeug
+- [netshow](/de/netshow): Leichtgewichtiger, leistungsstarker interaktiver Monitor für Netzwerkverbindungen mit lesbaren Dienstnamen
+- [netventory](/de/netventory): NetVentory ist ein schnelles, schönes Netzwerk-Discovery-Tool mit Terminal- und Weboberfläche.
+- [netwatch](/de/netwatch): Netzwerkdiagnose in Echtzeit im Terminal. Ein Befehl, keine Konfiguration, sofortige Transparenz.
+- [nexttrace](/de/nexttrace): NextTrace, ein quelloffenes CLI-Werkzeug zur visuellen Routenverfolgung
+- [nexus](/de/nexus): Ein Terminal-HTTP-Client für REST- und gRPC-APIs
+- [ngrok](/de/ngrok): ngrok ist ein global verteilter Reverse Proxy, der Ihre Anwendungen und Netzwerkdienste absichert, schützt und beschleunigt, egal wo Sie sie ausführen.
+- [nico](/de/nico): Ein HTTP3-Webserver für Reverse Proxy und Single-Page-Anwendungen
+- [nload](/de/nload): nload ist eine Konsolenanwendung, die Netzwerkverkehr und Bandbreitennutzung in Echtzeit überwacht.
+- [nmtui](/de/nmtui): NetworkManager ist die Standard-Toolsuite zur Linux-Netzwerkkonfiguration.
+- [oq](/de/oq): Terminal-Viewer für OpenAPI Specs
+- [oryx](/de/oryx): Ein Netzwerk-Sniffer auf Basis von eBPF (extended Berkeley Packet Filter).
+- [packemon](/de/packemon): TUI-Tool zum Senden von Paketen beliebiger Eingabe und zur Überwachung von Paketen auf beliebigen Netzwerkschnittstellen (Standard: eth0). Windows/macOS/Linux
+- [pingtop](/de/pingtop): Ein TUI-Tool zum Pingen mehrerer Server und Anzeigen des Ergebnisses in einer top-ähnlichen Terminal-Benutzeroberfläche.
+- [prettyping](/de/prettyping): Prettyping ist ein Wrapper für das Standardwerkzeug ping, der die Ausgabe hübscher, farbiger, kompakter und leichter lesbar macht
+- [public-ip-cli](/de/public-ip-cli): Ermitteln Sie Ihre öffentliche IP-Adresse
+- [q](/de/q): Ein winziger DNS-Client für die Kommandozeile mit Unterstützung für UDP, TCP, DoT, DoH, DoQ und ODoH
+- [qdns](/de/qdns): Ein winziger, funktionsreicher DNS-Client für die Kommandozeile mit Unterstützung für UDP, TCP, DoT, DoH, DoQ und ODoH
+- [quien](/de/quien): Ein besseres Toolkit für whois und Domain-Intelligence
+- [rustnet](/de/rustnet): Prozessbezogenes Netzwerk-Monitoring für Ihr Terminal mit Deep Packet Inspection. Plattformübergreifend, sandboxed.
+- [serviceman](/de/serviceman): Plattformübergreifende Dienstverwaltung für Mac, Linux und Windows
+- [shadowsocks-rust](/de/shadowsocks-rust): Shadowsocks ist ein schneller Tunnel-Proxy, mit dem Sie Firewalls umgehen können
+- [shodan](/de/shodan): Shodan ist eine Suchmaschine für internetverbundene Geräte
+- [sing-box](/de/sing-box): Die universelle Proxy-Plattform
+- [slumber](/de/slumber): Slumber ist ein TUI- (Terminal-Benutzeroberfläche) HTTP-Client.
+- [smassh](/de/smassh): Smassh deine Tastatur, TUI-Ausgabe
+- [so](/de/so): Ein Terminal-Interface für Stack Overflow
+- [socat](/de/socat): Ein vielseitiges Netzwerkwerkzeug
+- [somo](/de/somo): Eine benutzerfreundliche Alternative zu netstat zur Überwachung von Sockets und Ports unter Linux und macOS.
+- [sot](/de/sot): Kommandozeilen-Tool zur Systemüberwachung
+- [speedtest-cli](/de/speedtest-cli): Kommandozeilenoberfläche zum Testen der Internetbandbreite mit speedtest.net
+- [sprofile](/de/sprofile): ⚡ Unglaublich schnelle TUI-Anwendung zur Anzeige Ihrer Spotify-Wiedergabeaktivität.
+- [surge](/de/surge): Blitzschneller TUI-Downloadmanager in Go für Poweruser
+- [syswatch](/de/syswatch): TUI zur Systemdiagnose eines einzelnen Hosts. Geschwister von netwatch. Zwölf Tabs, Erkenntnisse in Klartext, Sitzungsfilter. macOS + Linux.
+- [t-get](/de/t-get): tget ist wget für Torrents
+- [tcping](/de/tcping): Ein Tool zum Pingen über eine TCP-Verbindung
+- [tcpterm](/de/tcpterm): tcpterm ist ein Paketvisualisierer in TUI.
+- [tcptrack](/de/tcptrack): tcptrack ist ein Sniffer, der Informationen über TCP-Verbindungen anzeigt, die er auf einer Netzwerkschnittstelle sieht.
+- [termshark](/de/termshark): Eine Terminal-Oberfläche für tshark, inspiriert von Wireshark
+- [tewi](/de/tewi): Textbasierte Oberfläche für den Transmission-BitTorrent-Daemon.
+- [tldx](/de/tldx): Tool zur Recherche der Domainverfügbarkeit
+- [torra](/de/torra): Ein Python-Tool, mit dem Sie Torrents suchen und herunterladen können, ohne Ihr CLI zu verlassen.
+- [tproxy](/de/tproxy): Ein CLI-Tool zum Proxyen und Analysieren von TCP-Verbindungen
+- [traceroute](/de/traceroute): Ein Netzwerkdiagnosewerkzeug zum Verfolgen des Datenpfads vom Quellhost zum Zielhost
+- [trippy](/de/trippy): Trippy kombiniert die Funktionen von traceroute und ping und soll bei der Analyse von Netzwerkproblemen helfen
+- [trurl](/de/trurl): trurl ist ein Werkzeug im Geiste von tr, aber für URLs
+- [tun2brook](/de/tun2brook): Die CLI-Version von Brook GUI
+- [tunasync](/de/tunasync): Werkzeug zur Verwaltung von Mirror-Jobs
+- [unifly](/de/unifly): 🌐 Elegante CLI & TUI zur UniFi-Netzwerkverwaltung – für Menschen und Agenten
+- [updo](/de/updo): Updo ist ein Kommandozeilenwerkzeug zur Überwachung der Verfügbarkeit und Leistung von Websites.
+- [vegeta](/de/vegeta): Vegeta ist ein vielseitiges HTTP-Lasttestwerkzeug, das aus dem Bedarf entstand, HTTP-Dienste mit konstanter Anfragerate zu testen
+- [vortix](/de/vortix): Terminal-UI für WireGuard und OpenVPN mit Echtzeit-Telemetrie und Schutz vor Datenlecks.
+- [wakey](/de/wakey): Eine TUI zur Verwaltung und zum Aufwachen deiner Geräte mit Wake-on-LAN.
+- [wavemon](/de/wavemon): wavemon ist eine ncurses-basierte Monitoring-Anwendung für drahtlose Netzwerkgeräte unter Linux.
+- [websocat](/de/websocat): Netcat, curl und socat für WebSockets
+- [wetty](/de/wetty): WeTTY = Web + TTY. Terminalzugriff im Browser über http/https
+- [wg-cmd](/de/wg-cmd): TUI zur Verwaltung von WireGuard-Konfigurationsdateien
+- [whosthere](/de/whosthere): LAN-Erkennungstool mit interaktiver Terminal User Interface (TUI), geschrieben in Go. Entdecken, erkunden und verstehen Sie Ihr LAN auf intuitive Weise. Knock Knock.. wer ist da? 🚪
+- [wifitui](/de/wifitui): Schnelle, funktionsreiche und freundliche Terminal-UI für WLAN
+- [wtfis](/de/wtfis): Passives Werkzeug zur Suche nach Hostname, Domain und IP-Adresse, für Menschen statt für Bots
+- [wuzz](/de/wuzz): Ein interaktives CLI-Werkzeug zur HTTP-Inspektion
+- [xfr](/de/xfr): Eine moderne iperf3-Alternative mit Live-TUI, Multi-Client-Server und QUIC-Unterstützung, in Rust geschrieben
+- [xh](/de/xh): xh ist ein freundliches und schnelles Werkzeug zum Senden von HTTP-Anfragen
+- [you-get](/de/you-get): You-Get ist ein kleines Kommandozeilenwerkzeug zum Herunterladen von Medieninhalten (Videos, Audiodateien, Bildern) aus dem Web
+- [yt-x](/de/yt-x): POSIX-Skript zum Browsen von YouTube und anderen von yt-dlp unterstützten Websites im Terminal (fzf) oder App-Launcher (rofi), mit optionalen Vorschauen (unterstützt bash, zsh und dash)
+- [zigpy-cli](/de/zigpy-cli): Kommandozeilenoberfläche für zigpy
+- [zoomeye](/de/zoomeye): Eine Cyberspace-Suchmaschine, mit der Benutzer über den Browser nach Netzwerkgeräten suchen können
+- [zoro](/de/zoro): zoro kann Ihnen helfen, einen lokalen Server ins externe Netzwerk freizugeben
+
+### OS-Verwaltung
+
+- [CoreFreq](/de/corefreq): Software zur CPU-Überwachung und -Optimierung, entwickelt für 64-Bit-Prozessoren.
+- [ad](/de/ad): ein anpassbarer Texteditor
+- [apw](/de/apw): Ein CLI für Apple Passwords (auch als iCloud Keychain bekannt)
+- [atop](/de/atop): Atop ist ein textbasierter Vollbild-Performance-Monitor für Linux
+- [austin-tui](/de/austin-tui): Die top-artige textbasierte Benutzeroberfläche für Austin
+- [bbrew](/de/bbrew): Bold Brew (bbrew) - Ein Homebrew-TUI-Manager
+- [bh](/de/bh): Bashhub speichert jeden Terminalbefehl aus allen Sitzungen und Systemen und bietet leistungsstarke Abfragen über alle Befehle
+- [bluetui](/de/bluetui): TUI zur Bluetooth-Verwaltung unter Linux.
+- [bluetuith](/de/bluetuith): bluetuith ist ein TUI-basierter Bluetooth-Verbindungsmanager, der mit Bluetooth-Adaptern und -Geräten interagieren kann.
+- [bottom](/de/bottom): Ein anpassbarer plattformübergreifender grafischer Prozess-/Systemmonitor für das Terminal
+- [bpftop](/de/bpftop): bpftop bietet eine dynamische Echtzeitansicht der laufenden eBPF-Programme
+- [bpytop](/de/bpytop): Ressourcenmonitor für Linux/OSX/FreeBSD
+- [browsr](/de/browsr): 🗂️ Ein angenehmer Dateiexplorer in Ihrem Terminal, der alle Dateisysteme unterstützt
+- [btop](/de/btop): Ressourcenmonitor, der Auslastung und Statistiken für Prozessor, Arbeitsspeicher, Datenträger, Netzwerk und Prozesse anzeigt
+- [bttf](/de/bttf): Ein Kommandozeilenwerkzeug für Datums- und Zeit-Arithmetik, Parsing, Formatierung und mehr.
+- [cargo-seek](/de/cargo-seek): Eine textbasierte Benutzeroberfläche für das Suchen, Hinzufügen und Installieren von Cargo-Crates.
+- [chdig](/de/chdig): Mit der TUI-Oberfläche in ClickHouse herumstöbern.
+- [claws](/de/claws): Eine von k9s inspirierte TUI zur AWS-Ressourcenverwaltung mit Navigation im vim-Stil
+- [cliamp](/de/cliamp): cliamp - Terminal-Musikplayer, inspiriert von Winamp
+- [clipboard](/de/clipboard): Ein plattformübergreifendes Kommandozeilen-Zwischenablagewerkzeug.
+- [clipse](/de/clipse): Konfigurierbarer TUI-Zwischenablage-Manager für Unix
+- [comchan](/de/comchan): Ein blitzschneller, minimalistischer Serial Monitor mit Serial-Plottter-TUI und mehr
+- [cpufetch](/de/cpufetch): Ein Kommandozeilen-Tool zum Abrufen und Anzeigen der CPU-Architekturinformationen Ihres Computers oder Servers im Terminal.
+- [cronboard](/de/cronboard): Ein Terminal-basiertes Dashboard zur Verwaltung von Cron-Jobs lokal und auf Servern.
+- [cyme](/de/cyme): Ein plattformübergreifendes CLI-Tool zum Auflisten von USB-Bussen und -Geräten des Systems.
+- [daemontools](/de/daemontools): Daemontools ist eine Sammlung von Werkzeugen zur Verwaltung von UNIX-Diensten
+- [deletor](/de/deletor): Dateien effizient mit interaktiver TUI und skriptbarem CLI verwalten und löschen.
+- [doas](/de/doas): Ein Port von OpenBSD doas, der auf FreeBSD, Linux, NetBSD und illumos läuft
+- [dotstate](/de/dotstate): Ein moderner, sicherer und benutzerfreundlicher Dotfile-Manager, geschrieben in Rust
+- [durdraw](/de/durdraw): Vielseitiger ASCII- und ANSI-Art-Texteditor zum Zeichnen im Linux/Unix/macOS-Terminal, mit Animation, 256 und 16 Farben, Unicode und CP437 sowie anpassbaren Themes
+- [dusage](/de/dusage): 💾 Ein Kommandozeilen-Tool für Informationen zur Datenträgernutzung.
+- [easy-rsa](/de/easy-rsa): Easy-rsa ist ein CLI-Werkzeug zum Aufbau und Verwalten einer PKI-CA
+- [ecscope](/de/ecscope): Überwachung von AWS ECS-Ressourcen aus dem Terminal
+- [envdiff](/de/envdiff): CLI-Werkzeug zum Erstellen von Snapshots und zum Vergleich von Umgebungen, das hilft, die entscheidenden Unterschiede zu finden
+- [envfetch](/de/envfetch): Leichtgewichtiges plattformübergreifendes Kommandozeilenwerkzeug für den Umgang mit Umgebungsvariablen.
+- [erldash](/de/erldash): Ein einfaches, terminalbasiertes Erlang-Dashboard, geschrieben in Rust
+- [exosphere](/de/exosphere): Eine einfache CLI- und TUI-Anwendung, die Patch-Berichte für entfernte Unix-Systeme bietet, geschrieben in Python
+- [fastfetch](/de/fastfetch): Fastfetch ist ein neofetch-ähnliches Werkzeug zum Abrufen von Systeminformationen und deren ansprechender Anzeige
+- [fkill-cli](/de/fkill-cli): Prozesse einfach beenden. Plattformübergreifend.
+- [framework-tool-tui](/de/framework-tool-tui): Eine TUI zur Steuerung und Überwachung von Framework Computers-Hardware, geschrieben in Rust
+- [gama](/de/gama): Verwalten Sie Ihre GitHub Actions vom Terminal mit einer tollen UI 🧪
+- [ggh](/de/ggh): SSH-Sitzungen abrufen (auch in der SSH-Konfigurationsdatei suchen)
+- [ghfetch](/de/ghfetch): :octocat: ghfetch ist ein CLI-Werkzeug zum Abrufen von GitHub-Benutzerinformationen und zur Anzeige im neofetch-Stil.
+- [git-interactive-rebase-tool](/de/git-interactive-rebase-tool): Nativer, plattformübergreifender, terminalbasierter Sequenzeditor für interaktives git rebase mit vollem Funktionsumfang.
+- [gittop](/de/gittop): Eine schöne Terminal-Oberfläche zur Visualisierung von Git-Repository-Statistiken, inspiriert von htop/btop.
+- [gittype](/de/gittype): Ein CLI-Tipp-Spiel, das Ihren Quellcode in Schreibherausforderungen verwandelt
+- [gitv](/de/gitv): gitv ist ein terminalbasierter Betrachter für GitHub Issues. Erlaubt Ihnen, Ihre GitHub Issues direkt im Terminal anzuzeigen und zu verwalten.
+- [glances](/de/glances): Glances ist ein quelloffenes, plattformübergreifendes Systemüberwachungswerkzeug
+- [gotop](/de/gotop): Terminalbasiertes grafisches Systemmonitoring
+- [gtop](/de/gtop): Systemüberwachungs-Dashboard für das Terminal
+- [gtrash](/de/gtrash): Funktionsreicher CLI-Korb-Manager: eine Alternative zu rm und trash-cli
+- [hapless](/de/hapless): Hintergrundprozesse ausführen und verwalten
+- [hostctl](/de/hostctl): Werkzeuge zur Verwaltung von /etc/hosts
+- [htop](/de/htop): htop ist ein plattformübergreifender interaktiver Prozessbetrachter.
+- [httm](/de/httm): Interaktives, dateibasiertes Time-Machine-ähnliches Werkzeug für ZFS/btrfs/nilfs2 (und sogar für Time-Machine- und Restic-Backups)
+- [hwatch](/de/hwatch): Eine moderne Alternative zum Befehl watch, die Unterschiede in den Ausführungsergebnissen aufzeichnet und später überprüft werden können.
+- [iamlive](/de/iamlive): Erzeugt eine IAM-Richtlinie aus AWS-, Azure- oder Google-Cloud-(GCP-)-Aufrufen mittels clientseitiger Überwachung (CSM) oder eingebettetem Proxy
+- [impala](/de/impala): TUI zur Verwaltung von WLAN auf Linux.
+- [isd](/de/isd): isd (interactive systemd) – ein besserer Weg, mit systemd-Units zu arbeiten
+- [ismc](/de/ismc): Apple-SMC-CLI-Tool, das Temperatur-, Lüfter-, Akku-, Strom-, Spannungs- und Strominformationen dekodieren und anzeigen kann
+- [joker](/de/joker): Joker kann einen Prozess in einen Daemon verwandeln
+- [jolt](/de/jolt): ⚡️ Ein terminalbasierter Batterie- und Energieverbrauchsmonitor für macOS und Linux.
+- [keep-alive](/de/keep-alive): Keep-Alive ist ein leichtgewichtiges, plattformübergreifendes Werkzeug, das verhindert, dass Ihr System in den Ruhezustand geht. Perfekt für unterbrechungsfreie Downloads, aktive Verbindungen oder lang laufende Aufgaben.
+- [killport](/de/killport): killport ist ein Kommandozeilen-Dienstprogram zum Beenden von Prozessen, die auf bestimmten Ports lauschen
+- [kmon](/de/kmon): Linux-Kernel-Manager und Aktivitätsmonitor.
+- [ktea](/de/ktea): Kafka-TUI-Client
+- [labcoat](/de/labcoat): TUI für die Bereitstellung von NixOS-Systemen
+- [lazyjj](/de/lazyjj): TUI für Jujutsu/jj
+- [lazyssh](/de/lazyssh): Ein terminalbasierter SSH-Manager, inspiriert von lazydocker und k9s - in Go geschrieben
+- [macchina](/de/macchina): Systeminformationen anzeigen
+- [macmon](/de/macmon): Soundloses Kommandozeilen-Tool zur Leistungsüberwachung für Apple-Silicon-Prozessoren
+- [mirrord](/de/mirrord): Verbinden Sie Ihren lokalen Prozess mit Ihrer Cloud-Umgebung und führen Sie lokalen Code unter Cloud-Bedingungen aus
+- [mprocs](/de/mprocs): Mprocs führt mehrere Befehle parallel aus und zeigt die Ausgabe jedes Befehls getrennt an
+- [mult](/de/mult): Führen Sie einen Befehl mehrmals aus und werfen Sie einen Blick auf die Ausgaben über eine TUI
+- [musl](/de/musl): musl ist eine Implementierung der C-Standardbibliothek auf Basis der Linux-Systemaufruf-API, einschließlich der in der Basis-Sprachstandard, POSIX und weithin akzeptierten Erweiterungen definierten Schnittstellen
+- [neofetch](/de/neofetch): Ein Kommandozeilen-Werkzeug zur Anzeige von Systeminformationen, geschrieben in bash 3.2+
+- [nerdctl](/de/nerdctl): Docker-kompatible CLI für containerd
+- [nerdlog](/de/nerdlog): Nerdlog: schneller, Remote-First-TUI-Logviewer für mehrere Hosts mit Zeitachsen-Histogramm und ohne zentralen Server
+- [nethogs](/de/nethogs): NetHogs ist ein kleines "net top"-Tool, das die Netzwerkbandbreitennutzung nach Prozessen gruppiert anzeigt.
+- [netop](/de/netop): netop ist eine Terminal-Kommandozeilenoberfläche, mit der die Filterregeln für Netzwerkverkehr angepasst werden können.
+- [nfpm](/de/nfpm): nFPM ist ein einfacher, abhängigkeitsfreier Packer für deb, rpm, apk und Arch Linux.
+- [nmail](/de/nmail): Terminal-E-Mail-Client für Linux und macOS
+- [nmon](/de/nmon): nmon steht für Nigel's Performance Monitor für Linux auf POWER, x86, x86_64, Mainframe und inzwischen auch ARM (Raspberry Pi).
+- [nv-monitor](/de/nv-monitor): Leichter nVidia-Telemetrie- und Terminal-Systemmonitor – gebaut für jede Architektur – Jetson, GB10, GB200, H100
+- [nvitop](/de/nvitop): Ein interaktiver NVIDIA-GPU-Prozessbetrachter und mehr.
+- [nvtop](/de/nvtop): NVTOP steht für Neat Videocard TOP, einen (h)top-ähnlichen Task-Monitor für GPUs und Beschleuniger.
+- [octoscope](/de/octoscope): Terminal-Dashboard für GitHub — Follower, Sterne, PRs und Issues auf einen Blick, automatisch aktualisiert
+- [osquery](/de/osquery): osquery ist ein SQL-basiertes Instrumentierungs-, Monitoring- und Analyse-Framework für Betriebssysteme
+- [otel-tui](/de/otel-tui): Ein Terminal-OpenTelemetry-Viewer, inspiriert von otel-desktop-viewer
+- [outside](/de/outside): Ein vielseitiger Wetter-Client für dein Terminal!
+- [pacsea](/de/pacsea): Schnelle TUI zum Suchen, Prüfen und Einreihen von pacman/AUR-Paketen.
+- [pass-cli](/de/pass-cli): Eine sichere, plattformübergreifende, immer kostenlose und quelloffene Alternative zu 1password, bitwarden usw. – Passwort- und API-Key-Manager für Menschen, die in der Kommandozeile leben. (CLI + TUI)
+- [pathos](/de/pathos): CLI zum Bearbeiten der PATH-Umgebungsvariablen.
+- [pctrl](/de/pctrl): Ein terminalbasierter Prozesscontroller mit einer benutzerfreundlichen Oberfläche zur Prozessverwaltung.
+- [pgtree](/de/pgtree): Ein Werkzeug zur Anzeige der Unix-Prozesshierarchie als Baum für bestimmte Prozesse.
+- [pik](/de/pik): Process Interactive Kill ist ein Kommandozeilenwerkzeug, das dabei hilft, Prozesse zu finden und zu beenden.
+- [pomo](/de/pomo): Anpassbarer Pomodoro-Timer mit TUI, ASCII-Grafik, Fortschrittsbalken, Desktop-Benachrichtigungen und Produktivitätsstatistiken.
+- [procs](/de/procs): Ein moderner, in Rust geschriebener Ersatz für ps
+- [proot](/de/proot): Rust-Implementierung von PRoot, einer ptrace-basierten Sandbox
+- [pstree](/de/pstree): pstree ist ein kleines Programm, das die Prozessliste (ps) als Baum anzeigt
+- [psutilsql](/de/psutilsql): Verwenden Sie die gopsutil-Bibliothek, um Informationen abzurufen und mit SQL zu verarbeiten
+- [pywal](/de/pywal): Pywal ist ein Werkzeug, das eine Farbpalette aus den dominanten Farben eines Bildes erzeugt
+- [qmassa](/de/qmassa): Rust-Werkzeuge zur Überwachung von GPU-Statistiken unter Linux
+- [quokka](/de/quokka): Ein per USB angeschlossenes Gerät vom Terminal aus überprüfen und bereinigen: Speicher, Apps, Medien und ein Live-Protokollbetrachter. Kein Jailbreak, kein Root.
+- [roumon](/de/roumon): Universeller Goroutine-Monitor mit pprof und termui
+- [rovr](/de/rovr): Ein stilvoller Terminal-Dateimanager mit allem, was dazugehört.
+- [rtx-cli](/de/rtx-cli): Rtx ist ein Werkzeug zur Verwaltung von Versionen von Programmiersprachen und Tools
+- [s-tui](/de/s-tui): Ein Werkzeug für CPU-Stresstests und -Überwachung im Terminal
+- [saidar](/de/saidar): libstatgrab ist eine Bibliothek, die plattformübergreifenden Zugriff auf Statistiken des Systems, auf dem sie läuft, ermöglicht.
+- [sampler](/de/sampler): Ein Werkzeug zum Ausführen von Shell-Befehlen, zur Visualisierung und für Alarme
+- [sanitize](/de/sanitize): Ein einfaches Kommandozeilen-Tool in Rust, um ein Verzeichnis anhand einer bestimmten Whitelist zu bereinigen
+- [screenfetch](/de/screenfetch): screenFetch, ähnlich wie [fastfetch](https://x-cmd.com/pkg/fastfetch) und [neofetch](https://x-cmd.com/install/neofetch), ist ein Werkzeug, das Systeminformationen schnell im Terminal sammelt und anzeigt.
+- [semverator](/de/semverator): Reine Rust-Implementierung von teaxyz/lib:semver.ts für die Nutzung in der Kommandozeile
+- [sidecar](/de/sidecar): Verwenden Sie sidecar neben CLI-Agenten für Diffs, Dateibäume, Gesprächsverlauf und Aufgabenverwaltung mit td
+- [sigye](/de/sigye): Eine schöne Terminaluhr mit ASCII-Art-Schriften
+- [snipt](/de/snipt): Snipt ist ein leistungsstarkes Werkzeug zum Erweitern von Textausschnitten!
+- [soundscope](/de/soundscope): Eine TUI-App zur Analyse von Audiodaten wie Frequenzen und Lautstärke (LUFS)
+- [ssm](/de/ssm): Eine schnelle, tastaturgesteuerte TUI, die die Nutzung einer vorhandenen ~/.ssh/config im großen Maßstab angenehm macht.
+- [strace-tui](/de/strace-tui): Eine Terminal-Benutzeroberfläche (TUI) zum Visualisieren und Erkunden der strace-Ausgabe
+- [stu](/de/stu): TUI-Explorer-Anwendung für Amazon S3 (AWS S3) 🪣
+- [swaptop](/de/swaptop): In Rust geschriebener Swap-Nutzungsmonitor
+- [systemctl-tui](/de/systemctl-tui): Ein schnelles, einfaches TUI zur Interaktion mit systemd-Diensten und deren Protokollen
+- [systemctl](/de/systemctl): systemd ist eine Suite grundlegender Bausteine für ein Linux-System
+- [systemd-manager-tui](/de/systemd-manager-tui): Eine TUI-Anwendung zur Verwaltung von systemd-Diensten.
+- [taproom](/de/taproom): Ein interaktives TUI für Homebrew
+- [tasktimer](/de/tasktimer): Task Timer (tt) ist ein äußerst einfacher TUI-Aufgaben-Timer
+- [tatuin](/de/tatuin): Tatuin (TUI-Aufgabenaggregator für N Anbieter)
+- [tegratop](/de/tegratop): TUI zur Überwachung von Nvidia-Jetson-Boards
+- [tempy](/de/tempy): Ein einfacher, optisch ansprechender Wetterbericht in Ihrem Terminal
+- [termpicker](/de/termpicker): termpicker ist ein Farbwähler, mit dem Benutzer Farben in einem Truecolor-Terminal visuell auswählen und ansehen können.
+- [threatdeck](/de/threatdeck): Terminalbasierte Plattform zur Bedrohungsüberwachung und Alarmierung
+- [tiptop](/de/tiptop): Ein Kommandozeilen-Tool zur Systemüberwachung im Stil von top.
+- [toast](/de/toast): Toast ist ein Werkzeug für die Arbeit in Containern, das Ihre Entwicklungs- und CI-Umgebungen containerisiert
+- [toktop](/de/toktop): llm-Nutzungsmonitor im Terminal
+- [toofan](/de/toofan): Ein minimales, blitzschnelles TUI zum Tippen im Terminal
+- [tracexec](/de/tracexec): Ein kleines Werkzeug zum Verfolgen von execve{,at} und pre-exec-Verhalten.
+- [tracker](/de/tracker): Eine terminalbasierte Echtzeit-Satellitenverfolgung und Orbitvorhersage-Anwendung.
+- [trashy](/de/trashy): trashy ist eine einfache, schnelle und funktionsreiche Alternative zu rm und trash-cli, geschrieben in Rust
+- [tredis](/de/tredis): Terminal-UI für Redis (tredis) - ein Terminal-basierter Redis-Datenbetrachter und -Verwalter
+- [ttop](/de/ttop): Systemüberwachungstool mit Verlaufsdatendienst, Triggern und top-ähnlicher TUI
+- [tuistash](/de/tuistash): Eine Terminal-Benutzeroberfläche für Logstash.
+- [turm](/de/turm): TUI für den Slurm Workload Manager
+- [tz](/de/tz): Ein Zeitzonen-Helfer
+- [ugm](/de/ugm): Ein CLI-Werkzeug mit TUI-Oberfläche zur Anzeige von Informationen über UNIX-Benutzer und -Gruppen auf Ihrem Rechner
+- [viddy](/de/viddy): Moderner Ersatz für den Befehl watch
+- [vivid](/de/vivid): vivid ist ein Generator für die Umgebungsvariable LS_COLORS, die die farbige Ausgabe von ls, tree, fd, bfs, dust und vielen anderen Werkzeugen steuert
+- [vtop](/de/vtop): Ein grafischer Aktivitätsmonitor für die Kommandozeile.
+- [wikiman](/de/wikiman): Wikiman ist eine universelle Offline-Dokumentationssuche für man-Seiten, tldr-pages, ArchWiki, Gentoo Wiki, DevDocs und FreeBSD-Dokumentation
+- [wiper](/de/wiper): Datenträger-Analyse- und Aufräumwerkzeug
+- [witr](/de/witr): Warum läuft das? Jeden Prozess, Port, Container oder jede Datei bis zu ihrem Auslöser zurückverfolgen (CLI und interaktive TUI)
+- [wtfutil](/de/wtfutil): WTF ist das persönliche Info-Dashboard für Ihr Terminal
+- [yr](/de/yr): Ein Kommandozeilenwerkzeug zur direkten Prüfung der Wettervorhersage im Terminal.
+- [ytop](/de/ytop): Ein in Rust geschriebener TUI-Systemmonitor
+- [zenith](/de/zenith): Ein Systemressourcen-Überwachungstool, das Systemressourcen wie CPU, Arbeitsspeicher, Festplatte, Netzwerk usw. überwacht
+- [zigfetch](/de/zigfetch): Zigfetch ist ein minimalistisches Systeminformationswerkzeug im Stil von neofetch/fastfetch
+
+### Paketverwaltung
+
+- [apt](/de/apt): apt ist der wichtigste Paketmanager für Debian und seine Derivate
+- [aptitude](/de/aptitude): Aptitude ist eine Ncurses-basierte Frontend-Anwendung für zahlreiche Apt-Bibliotheken, die auch von Apt, dem Standard-Paketmanager von Debian, genutzt werden
+- [arkade](/de/arkade): arkade ist der Weg, wie Entwickler die neuesten Versionen ihrer bevorzugten CLI-Tools und Kubernetes-Apps installieren
+- [asdf](/de/asdf): asdf ist ein CLI-Tool, das mehrere Sprach-Laufzeitversionen pro jedes Projekt einzeln verwalten kann
+- [aura](/de/aura): Aura ist ein Paketmanager für Arch Linux
+- [aurman](/de/aurman): AUR-Hilfsprogramm
+- [aurutils](/de/aurutils): Hilfswerkzeuge für das AUR
+- [brew](/de/brew): Der fehlende Paketmanager für macOS (oder Linux)
+- [cargo](/de/cargo): Cargo ist der Paketmanager von Rust
+- [cocoapods](/de/cocoapods): CocoaPods ist ein Abhängigkeitsmanager für Swift- und Objective-C-Cocoa-Projekte
+- [conan](/de/conan): Conan ist ein Abhängigkeits- und Paketmanager für die Sprachen C und C++
+- [conda](/de/conda): Ein quelloffenes Paket- und Umgebungsverwaltungssystem zum Installieren, Ausführen und Aktualisieren von Paketen und ihren Abhängigkeiten über mehrere Sprachen und Plattformen hinweg. Weit verbreitet in Wissenschaft und Datenanalyse
+- [dnf](/de/dnf): Dandified YUM (DNF) ist die nächste kommende Hauptversion von YUM
+- [dra](/de/dra): Ein Kommandozeilenwerkzeug zum Herunterladen von Release-Assets von GitHub.
+- [eget](/de/eget): Ein Kommandozeilenwerkzeug zum einfachen Abrufen und Entpacken vorkompilierter Binärdateien aus GitHub-Releases.
+- [flatpak](/de/flatpak): Flatpak ist ein System zum Erstellen, Verteilen und Ausführen von sandboxierten Desktop-Anwendungen unter Linux
+- [gust](/de/gust): Ein äußerst schneller Swift-Paket- und Projektmanager, geschrieben in Rust.
+- [jenv](/de/jenv): jEnv ist ein Kommandozeilenwerkzeug, mit dem Sie vergessen können, wie die Umgebungsvariable JAVA_HOME gesetzt wird
+- [jsonnet-bundler](/de/jsonnet-bundler): Ein jsonnet-Paketmanager
+- [linglong-pica](/de/linglong-pica): Bietet die Fähigkeit, das DEB-Paket in das Linglong-Paket umzuwandeln, erzeugt die zum Bauen der Linglong-Anwendung benötigte Datei linglong.yaml und stützt sich für den Bau und Export der Anwendung auf LL-Builder.
+- [ll-cli](/de/ll-cli): Linglong ist ein selbst entwickeltes Open-Source-Softwarepaketformat von Fanxin Software. Es ersetzt DEB, RPM und andere Paketverwaltungstools und ermöglicht Funktionen wie Anwendungspaketverwaltung, -verteilung, Container und integrierte Entwicklungstools.
+- [luarocks](/de/luarocks): LuaRocks ist der Paketmanager für Lua-Module
+- [macports](/de/macports): MacPorts ist ein leicht zu verwendendes System zum Kompilieren, Installieren und Verwalten von Open-Source-Software
+- [mise](/de/mise): Mise (mise-en-place) ist ein Einrichtungstool für Entwicklungsumgebungen, ähnlich wie asdf, das zum Installieren und Verwalten von Entwicklungstools und Laufzeiten (wie Node, Python oder Terraform), zum Verwalten von Umgebungsvariablen und für die Abwicklung von Projektaufgaben verwendet wird.
+- [msys2](/de/msys2): MSYS2 ist eine Sammlung von Werkzeugen und Bibliotheken, die Ihnen eine leicht zu verwendende Umgebung zum Erstellen, Installieren und Ausführen nativer Windows-Software bietet
+- [nanobrew](/de/nanobrew): Ein blitzschneller Paketmanager für macOS/Linux, geschrieben in Zig — native Installationspipeline für die Top-100-Homebrew-Formeln und Casks (kein brew, kein Ruby) mit Installationen im Millisekundenbereich; der Befehl lautet nb
+- [nix](/de/nix): Nix ist ein Werkzeug, das einen einzigartigen Ansatz für Paketverwaltung und Systemkonfiguration verfolgt
+- [nvrs](/de/nvrs): Schneller Prüfer für neue Software-Versionen 🚦 🦀
+- [oma](/de/oma): oma (Oh My Ailurus) ist ein Frontend für den Paketmanager libapt-pkg
+- [opam](/de/opam): opam ist ein quellcodebasierter Paketmanager für OCaml.
+- [pacaur](/de/pacaur): Ein AUR-Helfer, der die Benutzerinteraktion minimiert
+- [pacman](/de/pacman): Pacman ist ein Werkzeug, das Softwarepakete unter Linux verwaltet
+- [pacseek](/de/pacseek): Ein TUI zum Suchen und Installieren von Arch-Linux-Paketen.
+- [pakku](/de/pakku): Ein Wrapper für pacman mit zusätzlichen Funktionen, etwa AUR-Unterstützung
+- [paru](/de/paru): Paru ist der standardmäßige AUR-Helfer mit pacman-Wrapper, voller Funktionen und minimaler Interaktion
+- [pikaur](/de/pikaur): AUR-Helfer mit minimalen Abhängigkeiten
+- [pipenv](/de/pipenv): Pipenv ist ein Python-virtualenv-Verwaltungstool, das viele Systeme unterstützt und die Lücken zwischen pip, python (mit System-Python, pyenv oder asdf) und virtualenv elegant schließt
+- [pixi](/de/pixi): pixi ist ein plattformübergreifender, mehrsprachiger Paketmanager und Workflow-Tool auf Basis des conda-Ökosystems
+- [pkgtop](/de/pkgtop): Ein interaktiver Paketmanager und Ressourcenmonitor für GNU/Linux-Systeme
+- [pkgx](/de/pkgx): Pkgx ist ein blitzschnelles, eigenständiges plattformübergreifendes Binary, das alles ausführt
+- [pnpm](/de/pnpm): Schneller, platzsparender Paketmanager
+- [rbenv](/de/rbenv): rbenv ist ein Versionsverwaltungstool für die Programmiersprache Ruby auf Unix-ähnlichen Systemen
+- [rustup](/de/rustup): rustup installiert die Programmiersprache Rust aus den offiziellen Release-Kanälen, sodass Sie einfach zwischen Stable-, Beta- und Nightly-Compilern wechseln und sie aktuell halten können
+- [sdkman](/de/sdkman): SDKMAN ist ein Werkzeug zur Verwaltung paralleler Versionen mehrerer Software Development Kits auf jedem Unix-basierten System
+- [snap-store](/de/snap-store): Snap Store ist eine grafische Desktop-Anwendung zum Entdecken, Installieren und Verwalten von Snaps unter Linux
+- [snap](/de/snap): Snaps sind App-Pakete für Desktop, Cloud und IoT, die einfach zu installieren, sicher, plattformübergreifend und abhängigkeitsfrei sind
+- [stew](/de/stew): Ein unabhängiger Paketmanager für kompilierte Binärdateien.
+- [topgrade](/de/topgrade): Alles aktualisieren
+- [trizen](/de/trizen): Leichtgewichtiger AUR-Paketmanager
+- [yarn](/de/yarn): Yarn ist ein Paketmanager, der zugleich als Projektmanager fungiert
+- [yay](/de/yay): Ein in Go geschriebener AUR-Helfer
+- [zerobrew](/de/zerobrew): Eine 5-20-mal schnellere experimentelle Homebrew-Alternative, die Homebrew-Paketen auf macOS und Linux eine uv-artige Architektur bringt
+- [zypper](/de/zypper): Zypper ist ein Kommandozeilen-Paketmanager, der libzypp nutzt.
+
+### Programmierung
+
+- [bacon](/de/bacon): Hintergrund-Codeprüfer
+- [bugstalker](/de/bugstalker): Rust-Debugger für Linux x86-64
+- [cloc](/de/cloc): cloc zählt Leerzeilen, Kommentarzeilen und physische Zeilen des Quellcodes in vielen Programmiersprachen.
+- [httpstat](/de/httpstat): httpstat ist ein Kommandozeilenwerkzeug, das curl-Request-Statistiken visuell im Terminal darstellt.
+- [nanoid](/de/nanoid): Ein winziger, sicherer, URL-freundlicher Generator eindeutiger Zeichenketten-IDs für JavaScript
+- [patch-hub](/de/patch-hub): patch-hub ist eine TUI, die die Interaktion von Linux-Entwicklern mit auf lore.kernel.org archivierten Patches vereinfacht
+- [regname](/de/regname): Ein Massenumbenennungs-TUI, geschrieben in Rust
+- [rexi](/de/rexi): Terminal-UI zum Testen regulärer Ausdrücke
+- [runal](/de/runal): eine kreative Programmierumgebung für das Terminal :fireworks:
+- [scc](/de/scc): Ein sehr schneller, genauer Codezähler
+- [tofuref](/de/tofuref): TUI für die OpenTofu/Terraform-Provider-Registry
+- [tokei](/de/tokei): Tokei ist ein in Rust geschriebenes Werkzeug zum Zählen von Codezeilen
+- [tokui](/de/tokui): Interaktives TUI zur Visualisierung von Codestatistiken aus tokei, mit optionalem scc-Backend
+
+### Reader
+
+- [bbcli](/de/bbcli): Ein TUI für den Zugriff auf BBC News im Terminal.
+- [bookokrat](/de/bookokrat): E-Book-Reader im Terminal für EPUB, PDF und DJVU.
+- [circumflex](/de/circumflex): circumflex ist ein Kommandozeilenwerkzeug zum Browsen von Hacker News im Terminal
+- [comrak](/de/comrak): Ein CommonMark- und GFM-kompatibler Markdown-Parser und -Renderer
+- [delta](/de/delta): Ein Syntax-Highlighting-Pager für die Ausgabe von git, diff und grep
+- [doxx](/de/doxx): Inhalte von .docx-Dateien anzeigen, ohne das Terminal zu verlassen. Schnell, sicher und intelligent — kein Office nötig!
+- [eilmeldung](/de/eilmeldung): eilmeldung ist ein TUI-RSS-Reader auf Basis der tollen news-flash-Bibliothek.
+- [epr](/de/epr): Epub-Reader für die Kommandozeile
+- [glow](/de/glow): glow ist ein Markdown-Reader für das Terminal
+- [haxor-news](/de/haxor-news): Hacker News über die Kommandozeile ansehen und filtern: Beiträge, Kommentare und verlinkte Webinhalte.
+- [hnterm](/de/hnterm): HNTerm ist eine kleine Konsolenanwendung in C++ zum Stöbern in Hacker News.
+- [lue](/de/lue): E-Book-Reader für das Terminal mit Text-to-Speech in Audiobuch-Qualität — unterstützt EPUB, PDF, DOCX, HTML, RTF, TXT und MD.
+- [miniflux](/de/miniflux): Minimalistischer selbst gehosteter RSS / Atom / JSON Feed-Reader. Einzelnes Go-Binärdatei + PostgreSQL.
+- [navi](/de/navi): Ein interaktives Cheatsheet-Werkzeug für die Kommandozeile
+- [newsboat](/de/newsboat): Ein RSS/Atom-Feed-Reader für Textterminals
+- [nom](/de/nom): RSS-Reader für das Terminal
+- [patat](/de/patat): Terminalbasierte Präsentationen mit Pandoc
+- [pqviewer](/de/pqviewer): pqviewer ist ein TUI-Werkzeug zum Anzeigen von Apache Parquet-Dateien direkt im Terminal.
+- [qman](/de/qman): Ein modernerer Manpage-Viewer für unsere Terminals
+- [treemd](/de/treemd): Ein (TUI/CLI) Markdown-Navigator mit baumbasierter Struktur-Navigation.
+- [wiki-tui](/de/wiki-tui): wiki-tui ist eine einfache, benutzerfreundliche textbasierte Wikipedia-Oberfläche, geschrieben in Rust
+
+### Wissenschaftliches Rechnen
+
+- [eb](/de/eb): Ein Werkzeug zum Ausführen von Befehlen mit exponentiellem Backoff
+- [eva](/de/eva): Ein Rechner-REPL, ähnlich wie bc(1)
+- [fftw](/de/fftw): FFTW ist eine C-Unterprogrammbibliothek zur Berechnung der diskreten Fourier-Transformation (DFT) in einer oder mehreren Dimensionen
+- [kalker](/de/kalker): Taschenrechner mit mathematischer Syntax, der benutzerdefinierte Variablen und Funktionen, komplexe Zahlen sowie die Schätzung von Ableitungen und Integralen unterstützt
+- [matplotlib](/de/matplotlib): Matplotlib ist eine Python-Bibliothek zum Erstellen von Grafiken in Publikationsqualität
+- [nnd](/de/nnd): Ein Debugger für Linux
+- [numpy](/de/numpy): NumPy ist eine Python-Bibliothek für wissenschaftliches Rechnen
+- [scipy](/de/scipy): SciPy ist eine quelloffene Python-Bibliothek und mathematische Werkzeugkiste
+
+### SDKMAN
+
+- [activemq](/de/activemq): leistungsstarker quelloffener Messaging-Server
+- [ant](/de/ant): Java-Build-Tool
+- [asciidoctorj](/de/asciidoctorj): AsciidoctorJ ist die offizielle Bibliothek zum Ausführen von Asciidoctor auf der JVM
+- [avro](/de/avro): Apache Avro™ ist das führende Serialisierungsformat für Datensätze und die erste Wahl für Streaming-Datenpipelines
+- [ballerina](/de/ballerina): Programmiersprache für netzwerkverteilte Anwendungen
+- [bpipe](/de/bpipe): ein Werkzeug zum Ausführen und Verwalten von Bioinformatik-Pipelines
+- [btrace](/de/btrace): ein sicheres, dynamisches Tracing-Werkzeug für die Java-Plattform
+- [chromedriver](/de/chromedriver): WebDriver ist ein quelloffenes Werkzeug zum automatisierten Testen von Webanwendungen in vielen Browsern
+- [concurnas](/de/concurnas): Concurnas ist eine quelloffene Programmiersprache zum Bauen zuverlässiger, skalierbarer, hochleistungsfähiger nebenläufiger, verteilter und paralleler Systeme
+- [connor](/de/connor): Ein Kommandozeilenwerkzeug zum Zurücksetzen der Offsets von Kafka-Connect-Quellkonnektoren
+- [coursier](/de/coursier): Coursier ist der Scala-Anwendungs- und Artefakt-Manager
+- [cxf](/de/cxf): Ein quelloffenes Services-Framework, das Ihnen hilft, Dienste mit Frontend-Programmier-APIs wie JAX-WS und JAX-RS zu erstellen und zu entwickeln
+- [doctoolchain](/de/doctoolchain): docToolchain ist ein quelloffenes Projekt zur Automatisierung der Erstellung technischer Dokumentation
+- [flink](/de/flink): Apache Flink ist ein Framework und eine verteilte Verarbeitungs-Engine für zustandsbehaftete Berechnungen über unbegrenzte und begrenzte Datenströme
+- [flutter](/de/flutter): Flutter ist Googles SDK, um aus einer einzigen Codebasis wunderschöne, schnelle Benutzererlebnisse für Mobil, Web und Desktop zu erstellen
+- [flyway](/de/flyway): Automatisierte Datenbankmigration
+- [gaiden](/de/gaiden): Gaiden ist ein Werkzeug, das das Erstellen von Dokumentation mit Markdown einfach macht
+- [gradle](/de/gradle): Automatisierungswerkzeuge (Build, Test und Bereitstellung). Groovy oder Kotlin
+- [grails](/de/grails): Ein leistungsfähiges, auf Groovy basierendes Webanwendungs-Framework für die JVM, aufgebaut auf Spring Boot
+- [groovyserv](/de/groovyserv): Startbeschleuniger für Groovy.
+- [hadoop](/de/hadoop): Apache Hadoop ist ein Framework zum Ausführen von Anwendungen auf großen Clustern aus Commodity-Hardware
+- [infrastructor](/de/infrastructor): Infrastructor ist ein Tool zur Serverbereitstellung und Konfigurationsverwaltung, geschrieben in der Programmiersprache Groovy
+- [jbake](/de/jbake): JBake ist ein auf Java basierender Open-Source-Generator für statische Websites und Blogs für Entwickler und Designer
+- [jbang](/de/jbang): Ermöglicht Studenten, Lehrenden und professionellen Entwicklern, eigenständige Java-Programme nur mit Quellcode einfacher denn je zu erstellen, zu bearbeiten und auszuführen
+- [jmeter](/de/jmeter): Anwendung zum Lasttesten und zur Leistungsmessung
+- [jreleaser](/de/jreleaser): JReleaser ist ein Release-Automatisierungswerkzeug für Java- und Nicht-Java-Projekte (Rust, Elixir, C# usw.)
+- [karaf](/de/karaf): Karaf ist die modulare Laufzeitumgebung, die eine breite Palette von Frameworks und Technologien unterstützt
+- [ki](/de/ki): Interaktive Shell für die Sprache Kotlin
+- [kobweb](/de/kobweb): Kobweb ist ein auf Kotlin basierendes Framework zum Erstellen von Websites und Webanwendungen
+- [kscript](/de/kscript): kscript ist eine dynamische Programmiersprache mit ausdrucksstarker Syntax, plattformübergreifender Unterstützung und einer reichhaltigen Standardbibliothek. Ihr Hauptziel ist es, Entwicklern das Schreiben von Programmen zu ermöglichen, die keinen Code erfordern, der von einer bestimmten Plattform oder einem bestimmten Betriebssystem abhängt, und überall ausgeführt werden können.
+- [ktx](/de/ktx): npx für Kotlin und die JVM, Installation und Ausführung von JARs oder Kotlin-Skripten wie bei jedem anderen Kommandozeilenwerkzeug
+- [layrry](/de/layrry): Ein Launcher und eine API für modulare Java-Anwendungen
+- [maven](/de/maven): Java-basierte Projektverwaltung
+- [mcs](/de/mcs): Maven Central Search, kurz mcs, ist eine kleine CLI, um Maven Central über die Kommandozeile abzufragen
+- [micronaut](/de/micronaut): micronaut ist ein auf der JVM basierendes Framework zum Erstellen von leichten, modularen Anwendungen und Microservices. Micronaut nutzt Vorabkompilierung (AOT), die die Startzeit verkürzen und den Speicherverbrauch senken kann. Im Vergleich zu herkömmlichen JVM-Frameworks ist es effizienter und einfacher zu bedienen. Micronaut unterstützt mehrere Sprachen (wie Java, Kotlin, Groovy usw.) und mehrere Plattformen (wie GraalVM, AWS Lambda, Google Cloud usw.).
+- [mulefd](/de/mulefd): Mule Flow Call Graphs und Diagramme
+- [mvnd](/de/mvnd): Schnellere Maven-Builds mit Techniken aus Gradle und Takari
+- [mybatis_migrations](/de/mybatis_migrations): MyBatis Migrations ist ein Kommandozeilen-Tool für Datenbankmigrationen
+- [neo4j_migrations](/de/neo4j_migrations): Neo4j-Migrations sind eine Reihe von Werkzeugen, die Ihre Schema-Migrationen so einfach wie möglich machen
+- [pierrot](/de/pierrot): Multi-Repository GitHub Governance Tool
+- [pomchecker](/de/pomchecker): Maven-POM-Syntaxprüfer
+- [quarkus](/de/quarkus): Quarkus ist ein Cloud-Native-, (Linux-)Container-First-Framework zum Schreiben von Java-Anwendungen
+- [sbt](/de/sbt): Build-Tool für Scala-Projekte
+- [scala_cli](/de/scala_cli): Scala CLI ist ein Befehlszeilenwerkzeug für die Arbeit mit der Sprache Scala. Es kann Scala-Code kompilieren, ausführen, testen und paketieren
+- [schemacrawler](/de/schemacrawler): SchemaCrawler ist ein kostenloses Werkzeug zur Erkennung und zum Verständnis von Datenbankschemata
+- [skeletal](/de/skeletal): Ein einfaches Werkzeug zur Projekterstellung mit fertigen Vorlagen
+- [spark](/de/spark): spark ist eine mehrsprachige Engine zur Ausführung von Data Engineering, Data Science und Machine Learning auf Einzelknotenmaschinen oder Clustern
+- [toolkit](/de/toolkit): toolkit ist ein clientseitiges Befehlszeilenwerkzeug, das mehrere IoT-Protokolle unterstützt
+- [visualvm](/de/visualvm): VisualVM ist ein visuelles Werkzeug, das JDK-Befehlszeilenwerkzeuge und leichtgewichtige Profiling-Funktionen vereint
+- [webtau](/de/webtau): WebTau (Web-Testautomatisierung) ist eine Test-API, ein Befehlszeilenwerkzeug und ein Framework zum Schreiben von Unit-, Integrations- und End-to-End-Tests
+- [znai](/de/znai): Ein Werkzeug zum Erzeugen funktionaler, leicht wartbarer und optisch ansprechender Benutzerhandbücher.
+- [zookeeper](/de/zookeeper): ZooKeeper ist ein zentralisierter Dienst zur Verwaltung von Konfigurationsinformationen, zur Namensvergabe, für verteilte Synchronisation und für Gruppendienste
+
+### Sicherheit
+
+- [acme](/de/acme): Ein reines Unix-Shell-Skript, das das ACME-Clientprotokoll implementiert
+- [age](/de/age): age ist ein einfaches, modernes und sicheres Werkzeug, Format und Go-Bibliothek zur Dateiverschlüsselung
+- [arctic](/de/arctic): Arctic ist eine Sammlung von OAuth 2.0-Clients für gängige Anbieter. Nur der Authorization-Code-Flow wird unterstützt.
+- [bcrypt](/de/bcrypt): Bcrypt ist ein plattformübergreifendes Dateiverschlüsselungswerkzeug
+- [cariddi](/de/cariddi): Eine Liste von Domains angeben, URLs crawlen und nach Endpunkten, Geheimnissen, API-Schlüsseln, Dateiendungen, Tokens und mehr suchen
+- [cfssl](/de/cfssl): cfssl ist das PKI/TLS-Toolkit von CloudFlare, ein HTTP-API-Server zum Signieren, Validieren und Bündeln von TLS-Zertifikaten
+- [checkov](/de/checkov): Checkov ist ein Tool zur statischen Codeanalyse für Infrastructure as Code (IaC) und zugleich ein Tool zur Software Composition Analysis (SCA) für Images und Open-Source-Pakete
+- [chmod-cli](/de/chmod-cli): Ein TUI- und CLI-Tool, das das Erstellen von chmod-Befehlen über eine grafische Terminaloberfläche erleichtert
+- [cotp](/de/cotp): Vertrauenswürdiger, verschlüsselter TOTP/HOTP-Authenticator mit Importfunktion.
+- [dalfox](/de/dalfox): Dalfox ist ein Open-Source-XSS-Scanner mit Fokus auf Automatisierung, mit Parameteranalyse und einer fortschrittlichen Test-Engine zum Erkennen und Verifizieren von Schwachstellen.
+- [dexios](/de/dexios): Dexios ist ein Kommandozeilen-Tool zur Dateiverschlüsselung, geeignet zum Verschlüsseln von Dateien vor dem Hochladen zu einem Cloud-Dienst
+- [dirsearch](/de/dirsearch): Webpfad-Scanner
+- [dnstwist](/de/dnstwist): Domainname-Permutations-Engine zum Erkennen homographischer Phishing-Angriffe, von Typosquatting und Markenmissbrauch
+- [easyrsa](/de/easyrsa): easy-rsa ist ein CLI-Tool zum Erstellen und Verwalten einer PKI-CA
+- [eddy](/de/eddy): Einfaches, schnelles CLI-Tool zur Dateiverschlüsselung.
+- [ezcheck](/de/ezcheck): Ein einfaches Tool zum Berechnen und Prüfen von Hashes
+- [flawz](/de/flawz): flawz ist eine Terminal-Benutzeroberfläche (TUI) zum Durchsuchen von Sicherheitslücken (auch CVEs genannt)
+- [gnupg](/de/gnupg): GnuPG ist eine vollständige und freie Implementierung des OpenPGP-Standards gemäß RFC4880 (auch bekannt als PGP)
+- [gobuster](/de/gobuster): Gobuster ist ein Werkzeug zum Brute-Force
+- [gopass](/de/gopass): Unix-Passwortmanager
+- [gosop](/de/gosop): Stateless CLI für GopenPGP
+- [gpg-tui](/de/gpg-tui): gpg-tui ist eine Terminal-Benutzeroberfläche für GnuPG
+- [grype](/de/grype): Ein Schwachstellen-Scanner für Container-Images und Dateisysteme
+- [h5i](/de/h5i): h5i ist ein Rust-Web-Framework, das Webentwicklung, formale Verifikation mit Lean 4 und Red Teaming vereint. Seine CLI steuert Browser-Automatisierung, HTTP-Sicherheitstests, Aufklärung und sandboxierte KI-Agenten.
+- [haiti](/de/haiti): :key: Hash-Typ-Identifikator (CLI und Bibliothek)
+- [heretek](/de/heretek): GDB-TUI-Dashboard zum Verständnis umfangreichen Wissens
+- [horcrux](/de/horcrux): Werkzeuge zum Erstellen und Wiederherstellen verschlüsselter Dateien
+- [inspect-cert-chain](/de/inspect-cert-chain): TLS-Zertifikatsketten inspizieren und debuggen (ohne OpenSSL)
+- [intermodal](/de/intermodal): Ein Kommandozeilen-Werkzeug zum Erstellen und Prüfen von BitTorrent-Torrent-Dateien und mehr
+- [kyanos](/de/kyanos): Visualisieren Sie die Zeit, die Pakete im Kernel verbringen, beobachten und analysieren Sie in der Befehlszeile.
+- [lego](/de/lego): Ein in Go geschriebener Let's Encrypt/ACME-Client
+- [lynis](/de/lynis): lynis ist ein Sicherheitsauditing-Tool für Systeme auf UNIX-Basis
+- [mc](/de/mc): MinIO ist doppelt unter GNU AGPL v3 und kommerzieller Lizenz lizenziert. Weitere Informationen zu Lizenzierung und Markenrichtlinien finden Sie auf der Compliance-Seite
+- [ncat](/de/ncat): ncat ist ein voll ausgestattetes Netzwerkwerkzeug, das Daten netzwerkübergreifend über die Befehlszeile liest und schreibt
+- [nmap](/de/nmap): Ein Werkzeug zur Netzwerkerkennung und Sicherheitsprüfung
+- [nping](/de/nping): Ein Werkzeug zur Netzwerkerkennung und -analyse, Teil der Nmap-Toolsuite
+- [nuclei](/de/nuclei): Nuclei ist ein schneller Schwachstellen-Scanner, der moderne Anwendungen, Infrastruktur, Cloud-Plattformen und Netzwerke untersucht und dabei hilft, ausnutzbare Schwachstellen zu erkennen und zu entschärfen
+- [openssl](/de/openssl): openssl ist das heute beliebteste Werkzeug für SSL-Kryptografiebibliotheken und bietet eine vielseitige, robuste und funktionsreiche Toolkit-Sammlung
+- [osv-scanner](/de/osv-scanner): Ein in Go geschriebener Schwachstellen-Scanner, der die von https://osv.dev bereitgestellten Daten verwendet
+- [otti](/de/otti): Ein einmaliger TUI-Passwortmanager für das Terminal.
+- [p11-kit](/de/p11-kit): Bibliothek zum Laden und Auflisten von PKCS#11-Modulen
+- [pgen](/de/pgen): Passphrasengenerator für die Kommandozeile
+- [pillager](/de/pillager): Durchsucht Dateisysteme nach sensiblen Informationen.
+- [pip-audit](/de/pip-audit): Ein Werkzeug zum Scannen von Python-Umgebungen nach bekannten Schwachstellen
+- [pwdsafety](/de/pwdsafety): Ein CLI-Werkzeug zur Überprüfung der Passwortsicherheit.
+- [pwndbg](/de/pwndbg): Exploit-Entwicklung und Reverse Engineering mit GDB & LLDB leicht gemacht
+- [rage](/de/rage): rage ist ein einfaches, modernes und sicheres Dateiverschlüsselungswerkzeug
+- [recoverpy](/de/recoverpy): Interaktiv gelöschte oder überschriebene Dateien aus dem Terminal wiederherstellen und finden
+- [rustscan](/de/rustscan): Der moderne Portscanner
+- [s3scanner](/de/s3scanner): Sucht fehlerhaft konfigurierte S3-Buckets über S3-kompatible APIs!
+- [scapy](/de/scapy): Scapy ist eine leistungsstarke interaktive Bibliothek zur Paketmanipulation, geschrieben in Python
+- [scorecard](/de/scorecard): OpenSSF Scorecard - Sicherheits-Metriken für Open Source
+- [skate](/de/skate): skate ist ein persönliches Schlüssel-Wert-Speicher-Werkzeug
+- [sniffnet](/de/sniffnet): Anwendung zur bequemen Überwachung des Internetverkehrs
+- [snitch](/de/snitch): eine elegantere Art, Netzwerkverbindungen zu untersuchen
+- [snyk](/de/snyk): Snyk ist ein cloudnatives Sicherheitstool für Entwickler
+- [sodium](/de/sodium): Sodium ist eine moderne, einfach zu verwendende Softwarebibliothek für Verschlüsselung, Entschlüsselung, Signaturen, Passwort-Hashing und mehr
+- [stegcloak](/de/stegcloak): StegCloak ist ein in JavaScript geschriebenes Steganografie-Werkzeug, das geheime Nachrichten in reinem Text versteckt und für das bloße Auge unsichtbar macht.
+- [tfsec](/de/tfsec): tfsec ist ein Sicherheitsscanner für die statische Analyse Ihres Terraform-Codes
+- [trivy](/de/trivy): Finden Sie Schwachstellen, Sicherheitsprobleme und Geheimnisse in Containern, Kubernetes, Code-Repositories und der Cloud
+- [tufw](/de/tufw): Terminal-UI für ufw
+- [yubikey-agent](/de/yubikey-agent): yubikey-agent ist ein nahtloser ssh-agent für YubiKeys
+- [yubikey-manager](/de/yubikey-manager): Ein von Yubico entwickeltes Tool zum Konfigurieren und Verwalten von YubiKey-Geräten. Es bietet eine Schnittstelle zum Ändern der YubiKey-Einstellungen, einschließlich PIN-Verwaltung, FIDO2, OTP und PIV-Funktionalität. Dieses Tool unterstützt mehrere Betriebssysteme und ermöglicht es Benutzern, die Sicherheitsfunktionen des YubiKey an bestimmte Sicherheitsanforderungen anzupassen.
+- [zizmor](/de/zizmor): Statische Analyse für GitHub Actions
+
+### Shell
+
+- [ash](/de/ash): Die Almquist-Shell (auch als A Shell, ash und sh bekannt) ist eine schlanke Unix-Shell, die ursprünglich von Kenneth Almquist Ende der 1980er Jahre geschrieben wurde
+- [atuin](/de/atuin): Atuin ersetzt die vorhandene Shell-Historie durch eine SQLite-Datenbank und zeichnet zusätzlichen Kontext für den Befehl auf
+- [bash](/de/bash): Bash ist die Bourne Again SHell des GNU-Projekts
+- [chsh](/de/chsh): Das Paket shadow-utils enthält die erforderlichen Programme zur Umwandlung von UNIX-Passwortdateien in das Shadow-Passwortformat sowie Programme zur Verwaltung von Benutzer- und Gruppenkonten
+- [cmdperf](/de/cmdperf): Benchmarking der Befehlsleistung
+- [cy](/de/cy): 🤖 Zeitreise im Terminal
+- [dash](/de/dash): DASH ist eine POSIX-konforme Implementierung von /bin/sh, die so klein wie möglich sein soll
+- [direnv](/de/direnv): Aufräumen deiner .profile. direnv ist eine Erweiterung für deine Shell. Es ergänzt vorhandene Shells um eine neue Funktion, die Umgebungsvariablen je nach aktuellem Verzeichnis laden und entladen kann.
+- [dotbins](/de/dotbins): Aktuelle Binärdateien in deinen Dotfiles behalten 🧰
+- [eg](/de/eg): Nützliche Beispiele in der Kommandozeile.
+- [elvish](/de/elvish): Elvish ist eine ausdrucksstarke Programmiersprache und eine vielseitige interaktive Shell, kombiniert in einem nahtlosen Paket
+- [fish](/de/fish): Die benutzerfreundliche Kommandozeilen-Shell
+- [gistui](/de/gistui): Eine Terminal-UI zur Verwaltung von GitHub Gists
+- [gita](/de/gita): Verwalte viele git-Repos mit gesundem Verstand
+- [goto](/de/goto): Einfach zu bedienender SSH-Manager im Terminal mit erweiterten Funktionen. Binärdateien sind enthalten! 😉
+- [hishtory](/de/hishtory): Ihre Shell-Historie: synchronisiert, durchsuchbar und mit Kontext
+- [hoard](/de/hoard): Ein Befehlsorganisator ermöglicht es Ihnen, Befehle zu speichern, die Sie häufig verwenden, die aber zu kompliziert oder lang sind, um sie sich zu merken.
+- [hstr](/de/hstr): Vorschlagsbox für die Befehlsverlaufshistorie von bash und zsh, mit der Historie einfach ansehen, navigieren, durchsuchen und verwalten
+- [intelli-shell](/de/intelli-shell): Wie IntelliSense, nur für Shells
+- [jiratui](/de/jiratui): Eine textbasierte Benutzeroberfläche zur Interaktion mit Atlassian Jira aus Ihrer Shell
+- [jsongrep](/de/jsongrep): Eine Pfad-Abfragesprache für JSON, YAML, TOML und andere Serialisierungsformate.
+- [lemurs](/de/lemurs): Ein anpassbarer TUI-Anzeige-/Anmeldemanager, geschrieben in Rust 🐒
+- [lnko](/de/lnko): Einfacher Dotfile-Linker im Stow-Stil
+- [meteor](/de/meteor): Ein hochkonfigurierbares CLI-Werkzeug zum Schreiben konventioneller Commits
+- [murex](/de/murex): Ein intelligenteres Shell- und Skriptumgebung mit erweiterten Funktionen für Benutzerfreundlichkeit, Sicherheit und Produktivität
+- [nushell](/de/nushell): Nushell ist eine neue Art von Shell
+- [omp-manager](/de/omp-manager): Installation und Manager für Oh My Posh! Alles, was Sie zum Durchsuchen von Themes, Installieren von Fonts und Konfigurieren von Shells brauchen
+- [parllama](/de/parllama): TUI für Ollama und andere LLM-Anbieter
+- [pathman](/de/pathman): PATH-Verwaltungstool zum Verwalten von PATH unter Windows 10, Mac und Linux
+- [percol](/de/percol): Fügt dem traditionellen Pipe-Konzept der UNIX-Shell interaktives Filtern hinzu
+- [pikpaktui](/de/pikpaktui): TUI- und CLI-Client für den PikPak-Cloud-Speicher — rein in Rust geschrieben. OpenClaw-freundlich. Durchsuchen, herunterladen, hochladen, streamen und verwalten Sie Ihre Dateien vom Terminal aus.
+- [powerline-go](/de/powerline-go): Powerline-artiger Prompt, implementiert in go
+- [ralph-tui](/de/ralph-tui): ralph-tui ist ein Terminalwerkzeug, das anhand einer vorgegebenen Aufgabenliste arbeitet und KI-Agenten orchestriert, um sie nacheinander abzuarbeiten.
+- [shellcheck](/de/shellcheck): Statisches Analysewerkzeug für Shell-Skripte
+- [shellfirm](/de/shellfirm): shellfirm ist eine Sicherheitsbarriere für das Terminal — es fängt riskante Shell-Befehle mit einer kurzen Prüfung ab, bevor sie ausgeführt werden, deckt 100+ Muster für git, Kubernetes, Terraform, Docker, Cloud und Datenbanken ab und kann auch als MCP-Werkzeug für KI-Agenten dienen; führen Sie einmal `shellfirm init` aus, um den Shell-Hook zu installieren.
+- [shfmt](/de/shfmt): Ein Parser, Formatter und Interpreter für Shells
+- [splashboard](/de/splashboard): Eine anpassbare Terminal-Startbildschirmdarstellung mit Plugin-basierten Datenquellen.
+- [thefuck](/de/thefuck): Werkzeug zum Debuggen von Terminalbefehlen
+- [tio](/de/tio): Ein Werkzeug für die Ein-/Ausgabe serieller Geräte
+- [tock](/de/tock): Tock ist ein leistungsstarkes Zeiterfassungstool für die Kommandozeile. Es speichert Aktivitätsprotokolle als einfache Textdateien und bietet eine interaktive Terminal-Oberfläche zur Anzeige Ihrer Zeit.
+- [wizu](/de/wizu): Ein schneller, minimalistischer Verzeichnisbaum-Betrachter, geschrieben in Rust.
+- [xonsh](/de/xonsh): Eine von Python angetriebene Shell, die es Nutzern erlaubt, Python- und Shell-Befehle an der Kommandozeile zu mischen
+- [zim](/de/zim): Zim ist ein Konfigurationsframework für Zsh, das einen Plugin-Manager, nützliche Module und eine große Auswahl an Themen bündelt, ohne dabei Speed zu opfern
+- [zx](/de/zx): Werkzeuge, mit denen Sie verschiedene Arten von Skripten in JavaScript schreiben können
+
+### SSH
+
+- [assh](/de/assh): assh ist ein intelligentes Werkzeug, das eng um Ihr SSH herum gebaut wurde und es verbessert, wie ein Superheldenanzug mit verschiedenen Gadgets
+- [lssh](/de/lssh): Eine terminal-native Fernzugriff-Suite für SSH, Cloud-Inventare, Anbieter-Connectoren, parallele Befehle, mux-Arbeitsbereiche, Dateiübertragung und Überwachung.
+- [mosh](/de/mosh): Mosh ist ein Ersatz für interaktive SSH-Terminals. Es ist robuster und reaktionsschneller, besonders über Wi-Fi, Mobilfunk und Fernverbindungen.
+- [openssh-client](/de/openssh-client): openssh-server ist ein Client für das OpenSSH-Verbindungswerkzeug
+- [openssh-server](/de/openssh-server): openssh-server ist die Serverseite des OpenSSH-Verbindungswerkzeugs
+- [openssh](/de/openssh): OpenSSH ist das führende Verbindungswerkzeug für Fernzugriffe über das SSH-Protokoll
+- [putty](/de/putty): PuTTY ist eine kostenlose Implementierung von SSH und Telnet für Windows- und Unix-Plattformen, zusammen mit einem xterm-Terminalemulator
+- [sake](/de/sake): sake ist ein Befehlsausführer für lokale und entfernte Hosts.
+- [ssh-audit](/de/ssh-audit): ssh-audit ist ein Werkzeug zur Überprüfung der Konfiguration von ssh-Server und -Client.
+- [ssh3](/de/ssh3): SSH3 ist eine vollständige Neugestaltung des SSH-Protokolls, die dessen Semantik auf die HTTP-Mechanismen abbildet
+- [sshclick](/de/sshclick): SSH-Konfigurations-Terminalmanager auf Basis von Python und dem Click-Framework mit Rich- und Textual-Oberfläche
+- [sshportal](/de/sshportal): einfacher, unterhaltsamer und transparenter SSH- (und Telnet-) Bastion
+- [sshs](/de/sshs): Ein TUI-Werkzeug zur Verwaltung von SSH-Verbindungen
+- [sshx](/de/sshx): Ein schnelles, kollaboratives Werkzeug zur Live-Terminalfreigabe über das Web mit Ende-zu-Ende-Verschlüsselung
+- [trzsz-ssh](/de/trzsz-ssh): Eine Alternative zum ssh-Client mit zusätzlichen nützlichen Funktionen wie Login-Aufforderung, trzsz ( trz / tsz ), Stapel-Login, Merken des Passworts, zmodem ( rz / sz ) usw.
+- [xxh-xxh](/de/xxh-xxh): Das Ziel von xxh ist es, Ihren bevorzugten Shell überall über ssh mitzunehmen, ohne Root-Zugriff oder Systeminstallationen. Xonsh-Shell, fish, zsh, osquery und so weiter
+
+### Terminal/TUI
+
+- [adembc-lazyssh](/de/adembc-lazyssh): Ein terminalbasierter SSH-Manager, inspiriert von lazydocker und k9s - in Go geschrieben
+- [adguardian](/de/adguardian): Ein Terminal-Werkzeug zur Überwachung von AdGuard Home-Instanzen
+- [adsb-tui](/de/adsb-tui): Eine moderne, schnelle und benutzerfreundliche Terminaloberfläche zur Verfolgung von Flugzeugen anhand von ADS-B-Daten. Zeigt Echtzeit-Fluginformationen in einer schönen Tabellenansicht mit Länderflaggen, Routen und vielem mehr.
+- [aic](/de/aic): CLI zum Abrufen der neuesten Changelogs für KI-Codierungsassistenten — Claude Code, Codex, OpenCode, Gemini CLI, Openclaw und einige weitere
+- [alacritty](/de/alacritty): Alacritty ist ein moderner Terminal-Emulator mit sinnvollen Standardwerten, der aber umfangreiche Anpassungen ermöglicht
+- [amux](/de/amux): TUI zum einfachen Starten paralleler Coding-Agenten
+- [ankitpokhrel-jira-cli](/de/ankitpokhrel-jira-cli): 🔥 Funktionsreiche interaktive Jira-Kommandozeile.
+- [aptui](/de/aptui): TUI-Paketmanager für APT-basierte Linux-Distributionen
+- [asciigraph](/de/asciigraph): Go-Paket zum Erstellen leichter ASCII-Liniendiagramme ╭┈╯ in Kommandozeilen-Anwendungen ohne weitere Abhängigkeiten
+- [ashish0kumar-stormy](/de/ashish0kumar-stormy): Minimales Wetter-CLI im neofetch-Stil
+- [bgreenwell-lstr](/de/bgreenwell-lstr): Ein schneller, minimalistischer Verzeichnisbaum-Browser, geschrieben in Rust.
+- [bitchat-tui](/de/bitchat-tui): 🔒 Sicherer, anonymer Peer-to-Peer-(P2P)-Bluetooth-Chat im Terminal. Ein Offline-, verschlüsselter TUI-Messenger, gebaut mit Rust.
+- [blink](/de/blink): Kleinster x86-64-Linux-Emulator
+- [cfonts](/de/cfonts): Ein schönes ANSI-Schriftart für die Konsole
+- [chatuino](/de/chatuino): Funktionsreicher TUI-Twitch-IRC-Client
+- [cheznav](/de/cheznav): TUI für chezmoi
+- [clin](/de/clin): TUI-Notizverwaltungs-App, inspiriert von Obsidian
+- [coastalwhite-lemurs](/de/coastalwhite-lemurs): Anpassbarer TUI-Display-/Anmelde-Manager, geschrieben in Rust 🐒
+- [concord](/de/concord): Funktionsreicher TUI-Client für Discord
+- [cowsay](/de/cowsay): Neo Cowsay ist in Go geschrieben. Dieses cowsay erweitert das ursprüngliche cowsay. Es fügt weitere lustige Optionen hinzu und kann auch als Bibliothek verwendet werden
+- [cretezy-lazyjj](/de/cretezy-lazyjj): TUI für Jujutsu/jj
+- [cull](/de/cull): Interaktiver TUI-Datenträger-Analysator
+- [darya](/de/darya): Datenträger-Explorer mit TUI und Live-Treemap
+- [daylight](/de/daylight): Ein Kommandozeilenprogramm zum Verfolgen von Sonnenaufgangs- und Sonnenuntergangszeiten
+- [ddworken-hishtory](/de/ddworken-hishtory): Ihre Shell-Historie: synchronisiert, durchsuchbar und mit Kontext
+- [dealve-tui](/de/dealve-tui): Tauchen Sie in Spielangebote direkt aus Ihrem Terminal ein 👾
+- [depsguard](/de/depsguard): Härten Sie Ihre Paketmanager-Konfigurationen gegen Supply-Chain-Angriffe.
+- [dimonomid-nerdlog](/de/dimonomid-nerdlog): Nerdlog: schneller, Remote-First-TUI-Logviewer über mehrere Hosts mit Zeitachsen-Histogramm und ohne zentralen Server
+- [envx](/de/envx): Ein leistungsfähiger und sicherer Umgebungsvariablen-Manager für Entwickler mit intuitiver Terminal-Benutzeroberfläche (TUI) und umfassender Kommandozeilenschnittstelle.
+- [eugeny-tabby](/de/eugeny-tabby): Tabby ist eine Alternative zum Standard-Terminal von Windows (conhost), zu PowerShell ISE, PuTTY, macOS Terminal.app und iTerm
+- [filessh](/de/filessh): Ein schneller und bequemer TUI-Dateibrowser für entfernte Server
+- [fm](/de/fm): Ein terminalbasierter Dateimanager
+- [fnug](/de/fnug): Eine TUI und ein Multiplexer zum gleichzeitigen Ausführen von Lints, Tests und anderen Befehlen im Terminal.
+- [foot](/de/foot): foot ist ein leichter, schneller Wayland-Terminalemulator auf Basis von wlroots.
+- [fztea](/de/fztea): 🐬🧋 Steuern Sie Ihren Flipper lokal im Terminal oder über SSH
+- [ghostty](/de/ghostty): Ghostty ist ein schneller, funktionsreicher und plattformübergreifender Terminalemulator, der plattformnative UI und GPU-Beschleunigung nutzt.
+- [gitpane](/de/gitpane): Multi-Repo-Git-Arbeitsbereich-Dashboard für das Terminal
+- [gloomberb](/de/gloomberb): Finanzterminal, in Ihrem Terminal.
+- [gnome-terminal](/de/gnome-terminal): GNOME Terminal ist der Standard-Terminalemulator der GNOME-Desktop-Umgebung, basierend auf der VTE-Bibliothek.
+- [gocovsh](/de/gocovsh): Go Coverage in deinem Terminal: ein Werkzeug zum Erkunden von Go Coverage-Berichten über die Kommandozeile 💻
+- [gotz](/de/gotz): Ein einfaches CLI-Werkzeug für Zeitzoneninformationen.
+- [graph-tui](/de/graph-tui): Graph-Renderer und Editor für das Terminal mit orthogonalen Box-Drawing-Kanten, einer unendlichen Arbeitsfläche und Zoom/Pan; liest .gtui, .dot und JSON Canvas.
+- [guake](/de/guake): Guake ist ein auf Python basierendes Dropdown-Terminal für die GNOME-Desktop-Umgebung
+- [gum](/de/gum): Gum ist ein integriertes Terminal-UI-Kommandozeilenwerkzeug, das Nutzern hilft, Skripte mit einer benutzerfreundlichen Kommandozeilenoberfläche zu schreiben
+- [hazelnut](/de/hazelnut): 🌰 Automatischer Dateiorganisierer im Terminal, inspiriert von Hazel. Ordner überwachen und Dateien nach Regeln organisieren.
+- [herdr](/de/herdr): Agent-Multiplexer, der in deinem Terminal lebt.
+- [hyper](/de/hyper): Hyper ist ein auf Electron basierendes Terminal
+- [hzfind](/de/hzfind): Ein TUI, um die besten Auktionsangebote für Hetzner-Dedicated-Server zu finden, mit integrierten PassMark-CPU-Benchmarks
+- [jira-cli](/de/jira-cli): 🔥 Funktionsreiches interaktives Jira-Kommandozeilenwerkzeug
+- [jonas-grgt-ktea](/de/jonas-grgt-ktea): Kafka-TUI-Client
+- [jql](/de/jql): Ein CLI-Werkzeug für die JSON Query Language
+- [kanban-python](/de/kanban-python): Eine in Python geschriebene Terminal-Kanban-Anwendung, die Ihre Produktivität steigert 🚀
+- [kaskade](/de/kaskade): Kaskade ist eine textbasierte Benutzeroberfläche (TUI) für Apache Kafka
+- [keyb](/de/keyb): Erstellen und Ansehen eigener Hotkey-Spickzettel im Terminal
+- [kitty](/de/kitty): Der schnelle, funktionsreiche, GPU-basierte Terminalemulator
+- [konsole](/de/konsole): Konsole ist der Standard-Terminalemulator der KDE-Desktop-Umgebung, mit Spalten, Tabs, Profilen und vielen Funktionen.
+- [lazycut](/de/lazycut): Eine einfache Terminal-Oberfläche zum Trimmen von Videos
+- [lazyenv](/de/lazyenv): TUI zur Verwaltung von .env-Dateien
+- [logmerger](/de/logmerger): TUI-Dienstprogramm zur Anzeige mehrerer Logdateien mit zusammengeführter Zeitleiste
+- [lsix](/de/lsix): Wie "ls", aber für Bilder. Zeigt Thumbnails im Terminal mit Sixel-Grafik.
+- [lstr](/de/lstr): Ein schneller, minimalistischer Verzeichnisbaum-Browser, geschrieben in Rust.
+- [mac-cleanup-go](/de/mac-cleanup-go): macOS-Bereinigungs-TUI, die Caches/Protokolle durchsucht, Größen/Pfade anzeigt und auswählen lässt, was vor dem Papierkorb gelöscht werden soll.
+- [macmod-godap](/de/macmod-godap): Eine vollständige Terminal-Benutzeroberfläche (TUI) für LDAP.
+- [manly](/de/manly): Eine TUI zum Anzeigen von Man Pages im Terminal.
+- [matheus-git-systemd-manager-tui](/de/matheus-git-systemd-manager-tui): Eine TUI-Anwendung zur Verwaltung von systemd-Diensten.
+- [mcp-probe](/de/mcp-probe): Eine Model-Context-Protocol-(MCP-)-Client-Bibliothek und Debugging-Toolchain in Rust. Diese Grundlage bietet sowohl ein produktionsreifes SDK zum Bauen von MCP-Integrationen als auch die Kernarchitektur für einen interaktiven Debugger.
+- [models](/de/models): TUI und CLI zum Durchsuchen von KI-Modellen, Benchmarks, Coding-Agenten und Statusangaben von KI-Anbietern.
+- [moribito](/de/moribito): moribito ist ein terminalbasierter LDAP-Explorer zum Durchsuchen von Verzeichnisbäumen, Einträgen und benutzerdefinierten LDAP-Abfragen.
+- [msgvault](/de/msgvault): Archivieren Sie Ihr gesamtes E-Mail- und Chat-Leben. Offline-Suche, Analysen und KI-Abfragen über Ihre komplette Nachrichtenhistorie. Auf Basis von DuckDB
+- [mufetch](/de/mufetch): Musik-CLI im neofetch-Stil
+- [numbat](/de/numbat): Eine statisch typisierte Programmiersprache für wissenschaftliche Berechnungen mit erstklassiger Unterstützung für physikalische Dimensionen und Einheiten
+- [oh-my-posh](/de/oh-my-posh): Oh My Posh ist eine benutzerdefinierte Prompt-Engine für jede Shell, die den Prompt-String über eine Funktion oder Variable anpassen kann
+- [otree](/de/otree): Ein Kommandozeilenwerkzeug zum Anzeigen von Objekten (JSON/YAML/TOML) im TUI-Baum-Widget
+- [oyo](/de/oyo): Diff- und Review-Werkzeug
+- [parqeye](/de/parqeye): Parquet-Dateien direkt im Terminal durchsehen
+- [pproftui](/de/pproftui): Ein terminalbasiertes Diagnosewerkzeug für Go-pprof-Daten
+- [presenterm](/de/presenterm): Ein Markdown-basiertes Präsentationswerkzeug für das Terminal
+- [procmux](/de/procmux): Ein Terminal-Multiplexer für Prozesse.
+- [puffin](/de/puffin): Ein schönes Terminal-Dashboard für hledger 💰
+- [reader](/de/reader): reader ist für Ihre Kommandozeile das, was die „Lesbarkeits“-Ansicht für moderne Browser ist: Ein leichtgewichtiges Werkzeug, das Webseiten (und EML-Dateien!) auf der CLI besser lesbar macht. (https://codeberg.org/mr...
+- [redthread](/de/redthread): Eine Haftnotiz-Pegboard-TUI für Ihr Terminal — ziehen Sie Notizen über ein ASCII-Korkbrett, hängen Sie rote Fäden dazwischen und wechseln Sie durch benannte Boards. Mausorientiert, in Go geschrieben.
+- [rio](/de/rio): Rio ist ein Terminal, das überall läuft — als native Desktop-Anwendung in Rust geschrieben oder sogar im Browser, betrieben von WebAssembly.
+- [screen](/de/screen): Screen ist ein Vollbild-Fenstermanager, der ein physisches Terminal zwischen mehreren Prozessen, typischerweise interaktiven Shells, multiplexiert
+- [sdrtop](/de/sdrtop): Terminal-Monitor und Messinstrument für softwaredefinierte Funkgeräte mit Echtzeit-Spektrum, Wasserfalldiagramm, Demodulation, Messungen und SigMF-Aufzeichnung
+- [sharkdp-numbat](/de/sharkdp-numbat): Eine statisch typisierte Programmiersprache für wissenschaftliche Berechnungen mit erstklassiger Unterstützung für physikalische Dimensionen und Einheiten
+- [snowmachine](/de/snowmachine): Eine kleine, unterhaltsame und einfache Möglichkeit, in Ihrem Terminal Schnee fallen zu lassen
+- [spiel](/de/spiel): Ein CLI-Tool und Framework zum Erstellen und Präsentieren von stilisierten Terminal-Präsentationen.
+- [ssh-list](/de/ssh-list): 🧑‍💻 SSH-Verbindungsmanager mit TUI-Oberfläche
+- [st](/de/st): st ist der Quellcode des minimalistischen X11-Terminalemulators von suckless.org — erfordert manuelles Bauen und Patchen.
+- [starship](/de/starship): Die minimale, blitzschnelle und unbegrenzt anpassbare Prompt für jede Shell
+- [steamfetch](/de/steamfetch): neofetch für Steam – Zeige deine Steam-Statistiken im Terminal
+- [stormy](/de/stormy): Minimale Wetter-CLI im neofetch-Stil
+- [t-rec](/de/t-rec): Blitzschneller Terminal-Recorder, der animierte GIF-Bilder für das Web erzeugt, geschrieben in Rust
+- [tabby](/de/tabby): Tabby ist ein plattformübergreifendes Electron-basiertes Terminal mit integriertem SSH-Verbindungsmanager, seriellem Port und Plugin-System.
+- [tele](/de/tele): tele ist ein tastaturorientierter Telegram-Client für das Terminal — Navigation im vim-Stil, Inline-Fotos und Sprachnachrichten, Reaktionen und Chat-Ordner sowie ein Daemon-Modus, der das Konto verbunden hält und Desktop-Benachrichtigungen sendet, ohne dass ein Fenster geöffnet ist.
+- [termframe](/de/termframe): 📸 Tool für SVG-Screenshots der Terminalausgabe
+- [terminaltexteffects](/de/terminaltexteffects): TerminalTextEffects (TTE) ist eine Engine für visuelle Terminal-Effekte, eine Anwendung und eine Python-Bibliothek.
+- [terrascope](/de/terrascope): Interaktive Weltkarte im Terminal, die Länder, Stadtnamen, Live-Flugzeuge, Wetter, Radar und Erdbeben mit Braille-Zeichen darstellt
+- [tiki](/de/tiki): Terminalbasiertes, formloses Markdown-Workflow-Erstellungswerkzeug
+- [tmux](/de/tmux): tmux ist ein Terminal-Multiplexer.
+- [tmuxp](/de/tmuxp): Session-Manager für tmux, mit dem Benutzer tmux-Sessions über einfache Konfigurationsdateien speichern und laden können
+- [tortuise](/de/tortuise): Gaussian Splats in deinem Terminal.
+- [try-rs](/de/try-rs): Ein blitzschneller, auf Rust basierender Workspace-Manager für deine temporären Experimente.
+- [trzsz-go](/de/trzsz-go): trzsz-go ermöglicht es allen Terminals mit lokaler Shell-Unterstützung, trzsz ( trz / tsz ) zu unterstützen, ähnlich wie ( rz / sz ), und ist mit tmux kompatibel
+- [ttyplot](/de/ttyplot): ein Echtzeit-Plotprogramm für Terminal/Konsole mit Daten aus der Standardeingabe
+- [tuime](/de/tuime): Eine einfache Uhr für dein Terminal, geschrieben in Rust.
+- [typtea](/de/typtea): minimaler Tipptest für das Terminal
+- [ugdb](/de/ugdb): Eine alternative TUI für gdb
+- [warp](/de/warp): Warp ist ein modernes, auf Rust basierendes Terminal mit integrierter KI, damit du und dein Team schneller großartige Software entwickeln könnt.
+- [wezterm](/de/wezterm): WezTerm ist ein leistungsfähiger plattformübergreifender Terminal-Emulator und Multiplexer, geschrieben von @wez und in Rust implementiert
+- [wintui](/de/wintui): Go-TUI-Frontend für winget (Windows Package Manager) — erstellt mit Bubble Tea, Bubbles und Lip Gloss
+- [youplot](/de/youplot): YouPlot ist ein Kommandozeilenwerkzeug, das Diagramme im Terminal zeichnet
+- [zellij](/de/zellij): Ein Terminal-Multiplexer für Entwickler, Ops-Mitarbeiter und alle, die das Terminal lieben
+- [zuse](/de/zuse): ZUSE ist ein IRC-Client für das Terminal, geschrieben in Go mit Bubbletea
+
+### Tests
+
+- [ali](/de/ali): Ein Load-Testing-Tool, das Analysen in Echtzeit durchführen kann.
+- [cmocka](/de/cmocka): Unit-Testing-Framework für C
+- [conftest](/de/conftest): Tests gegen strukturierte Konfigurationsdaten mit der Open Policy Agent Abfragesprache Rego schreiben
+- [fio](/de/fio): fio (Flexible I/O Tester) von Jens Axboe ist der de-facto flexible I/O-Benchmark unter Linux — austauschbare I/O-Engines, Blockgrößen, Queue-Tiefen sowie Lese-/Schreibmuster mit Durchsatz- und Latenzhistogrammen als Ausgabe. Die Distribution `ljh-sh/fio` liefert statische Binärdateien für 5 Ziele (x86_64/aarch64 Linux musl, aarch64/x86_64 macOS, x86_64 Windows).
+- [goss](/de/goss): Goss ist ein YAML-basiertes Werkzeug als Alternative zu serverspec zur Validierung der Konfiguration eines Servers. Es erleichtert das Schreiben von Tests, da der Benutzer Tests aus dem aktuellen Systemzustand generieren kann
+- [hey](/de/hey): HTTP-Lastgenerator, Ersatz für ApacheBench (ab)
+- [hyperfine](/de/hyperfine): Ein Benchmark-Werkzeug für die Kommandozeile.
+- [lakefs](/de/lakefs): ein Open-Source-Werkzeug, das Ihren Object Storage in ein Git-ähnliches Repository verwandelt.
+- [loadtest](/de/loadtest): Führt einen Lasttest auf der ausgewählten HTTP- oder WebSockets-URL aus
+- [locust](/de/locust): Locust ist ein Open-Source-Werkzeug zum Performance- und Lasttesten für HTTP und andere Protokolle
+- [octocov](/de/octocov): ein Werkzeugkasten zum Erfassen von Code-Metriken (Codeabdeckung, Code-zu-Test-Verhältnis, Testausführungszeit und eigene benutzerdefinierte Metriken).
+- [oha](/de/oha): HTTP-Lastgenerator
+- [py-spy](/de/py-spy): py-spy ist ein Sampling-Profiler für Python-Programme
+- [siege](/de/siege): Siege ist ein Open-Source-Werkzeug für Regressionstests und Benchmarks
+- [wrk](/de/wrk): Modernes HTTP-Benchmarking-Tool
+
+### Quellcodeverwaltung
+
+- [changesets](/de/changesets): Ein Tool zur Verwaltung von Versionierung und Changelogs mit Fokus auf Repositories mit mehreren Paketen
+- [dvc](/de/dvc): DVC ist ein Werkzeug für Data Science, das vorhandene Software-Engineering-Toolsets nutzt
+- [lore](/de/lore): Lore ist ein Open-Source-Versionsverwaltungssystem, das für beispiellose Skalierbarkeit von Daten und Teams entwickelt wurde.
+- [mercurial](/de/mercurial): Mercurial ist ein kostenloses, verteiltes Werkzeug zur Quellcodeverwaltung
+- [scm-workbench](/de/scm-workbench): SCM Workbench ist eine GUI, die die Arbeit mit Git-, Mercurial- (hg) und Subversion- (svn) Repositories im Stil von PySVN WorkBench erleichtert
+- [semantic-release](/de/semantic-release): semantic-release automatisiert den gesamten Release-Workflow des Pakets, einschließlich: Bestimmung der nächsten Versionsnummer, Erzeugen der Release Notes und Veröffentlichen des Pakets
+- [subversion](/de/subversion): Unternehmensweites zentralisiertes Versionskontrollsystem für die Allgemeinheit
+- [svn-workbench](/de/svn-workbench): pysvn-workbench ist eine Workbench (grafischer Client) für das Versionskontrollsystem Subversion, geschrieben in der Sprache Python
+
+### Git-Dienste
+
+- [act](/de/act): Führen Sie Ihre GitHub Actions lokal aus
+- [act3](/de/act3): Ein Befehlszeilenwerkzeug zum Anzeigen der Ergebnisse Ihrer letzten drei Github Actions-Läufe.
+- [act_runner](/de/act_runner): Gitea Actions Runner
+- [atomgit-cli](/de/atomgit-cli): Kommandozeilen-Schnittstelle für AtomGit zur Verwaltung von Repositories, Issues, Pull Requests und Releases
+- [gcli](/de/gcli): Tragbares CLI-Werkzeug für Git(hub|lab|tea)/Forgejo/Bugzilla, Patches hier einreichen: https://lists.sr.ht/~herrhotzenplotz/gcli-devel
+- [gh](/de/gh): Das offizielle Befehlszeilenwerkzeug von GitHub wird verwendet, um über die Kommandozeile mit GitHub zu interagieren
+- [gitea](/de/gitea): Reibungslose selbst gehostete All-in-One-Entwicklungsdienstleistung mit Git-Hosting, Code-Review, Teamzusammenarbeit, Paketregistry und CI/CD
+- [gitsocial](/de/gitsocial): Plattform für Zusammenarbeit über Forge-Plattformen hinweg
+- [glab](/de/glab): Ein GitLab-CLI-Tool, das GitLab in Ihre Kommandozeile bringt
+- [goreleaser](/de/goreleaser): goreleaser ist ein Release-Automatisierungstool für Go-Projekte
+- [octotype](/de/octotype): Ein TUI-Tastentrainer in Entwicklung, inspiriert von monkeytype und mit Fokus auf Anpassbarkeit
+- [soft-serve](/de/soft-serve): soft-serve ist ein selbst hostbarer Git-Server für die Kommandozeile
+- [tea](/de/tea): Interaktion mit Gitea-Servern, offizielle CLI für Gitea
+
+### Git-Werkzeuge
+
+- [bit](/de/bit): `bit` ist eine experimentelle modernisierte git-CLI, die auf git aufbaut und angenehme Voreinstellungen bietet
+- [bpb](/de/bpb): bpb ist ein Werkzeug zum automatischen Signieren von git-Commits und ersetzt dabei gpg
+- [branchlet](/de/branchlet): Branchlet: Ein einfacher CLI-Manager für git worktrees
+- [brows](/de/brows): Ein GitHub-Releases-Browser für das Terminal
+- [bzr](/de/bzr): Bazaar (bzr) ist ein dezentralisiertes Revisionskontrollsystem, das sowohl für Entwickler als auch Endanwender einfach sein soll
+- [clog-cli](/de/clog-cli): clog erstellt automatisch ein Changelog aus den lokalen git-Metadaten
+- [cocogitto](/de/cocogitto): Cocogitto ist eine CLI- und GitOps-Toolbox für die Spezifikationen Conventional Commits und Semver
+- [commitlint](/de/commitlint): Linting Ihrer git-Commit-Nachrichten
+- [convco](/de/convco): Konventionelle Commits, Changelog, Versionierung, Validierung
+- [critique](/de/critique): TUI zum Prüfen von git-Änderungen
+- [czg](/de/czg): Interaktives CLI zum Erzeugen standardisierter Git-Commit-Nachrichten
+- [diffnav](/de/diffnav): Ein git diff Pager auf Basis von delta, aber mit einem Dateibaum im GitHub-Stil
+- [eureka](/de/eureka): eureka ist ein CLI-Werkzeug, mit dem Sie eine Idee schnell in Ihrem bevorzugten Editor notieren und anschließend in Ihr Ideen-git-Repository committen und pushen können
+- [forgit](/de/forgit): Ein fzf-gestütztes Werkzeug für die interaktive Nutzung von Git
+- [froggit](/de/froggit): Vereinfachen Sie Ihren Git-Workflow mit visueller Rückmeldung, tastaturbasierten Steuerungen und einem reibungslosen Erlebnis
+- [gfold](/de/gfold): Ein CLI-Werkzeug, das Ihnen hilft, mehrere Git-Repositories zu verwalten
+- [gh-dash](/de/gh-dash): Eine GitHub-(gh-)CLI-Erweiterung, die ein Dashboard mit Pull Requests und Issues nach den von Ihnen gewünschten Filtern anzeigt
+- [ghq](/de/ghq): Einfache Verwaltung von Remote-Repositories
+- [git-absorb](/de/git-absorb): git absorb erkennt automatisch, welche Commits sicher geändert werden können und welche gestagten Änderungen zu jedem davon gehören, und schreibt dann Fixup-Commits
+- [git-annex](/de/git-annex): git-annex ist ein Kommandozeilen-Managementwerkzeug für git-Benutzer
+- [git-branchless](/de/git-branchless): git-branchless ist eine Sammlung von Werkzeugen, die Git auf verschiedene Weise verbessern
+- [git-cc](/de/git-cc): Eine git-Erweiterung zum Schreiben konventioneller Commits
+- [git-chglog](/de/git-chglog): CHANGELOG-Generator, implementiert in Go (Golang)
+- [git-cinnabar](/de/git-cinnabar): Git-cinnabar ist ein git remote helper zur Interaktion mit mercurial-Repositories
+- [git-commit-helper](/de/git-commit-helper): Git-Nachrichten mit KI automatisch generieren und committen
+- [git-gone](/de/git-gone): Bereinigt veraltete Git-Branches von Pull Requests
+- [git-grab](/de/git-grab): Ein kleines Tool zum Klonieren von Git-Repositories an einen Standardort, organisiert nach Domainname und Pfad. Es läuft auf BSD, Linux, macOS, Windows und mehr
+- [git-lfs](/de/git-lfs): Git LFS ist eine Befehlszeilenerweiterung und Spezifikation zur Verwaltung großer Dateien mit Git.
+- [git-publish](/de/git-publish): Bereitet Patch-Revisionen vor und speichert sie als Git-Tags
+- [git-sizer](/de/git-sizer): Berechnet verschiedene Größenmetriken für ein Git-Repository und markiert diejenigen, die Probleme verursachen könnten
+- [git-split-diffs](/de/git-split-diffs): Aufgeteilte (nebeneinanderstehende) Diffs im GitHub-Stil mit Syntaxhervorhebung in Ihrem Terminal.
+- [git-tidy](/de/git-tidy): Räumt veraltete Git-Branches auf
+- [git-trim](/de/git-trim): git-trim ist der fehlende Begleiter zu git fetch --prune und eine ordentliche, sicherere und schnellere Alternative zu Ihrem &lt;bash oneliner HERE>
+- [git-who](/de/git-who): Git blame für Dateibäume
+- [git](/de/git): Git ist ein freies und quelloffenes verteiltes Versionskontrollsystem, das darauf ausgelegt ist, alles von kleinen bis sehr großen Projekten schnell und effizient zu verwalten
+- [gitifyhg](/de/gitifyhg): Werkzeuge, um git als Client für mercurial-Repositories zu verwenden
+- [gitleaks](/de/gitleaks): gitleaks ist ein SAST-Tool zum Erkennen und Verhindern von fest codierten Geheimnissen wie Passwörtern, API-Schlüsseln und Tokens in Git-Repositories
+- [gitlogue](/de/gitlogue): Ein filmisches Git-Commit-Wiedergabewerkzeug für das Terminal, das deine Git-Historie in eine lebendige, animierte Geschichte verwandelt.
+- [gitmoji-cli](/de/gitmoji-cli): Ein gitmoji-Client zur Verwendung von Emojis in Commit-Nachrichten
+- [gitnr](/de/gitnr): Ein plattformübergreifendes CLI-Dienstprogramm zum Erstellen von .gitignore-Dateien aus Vorlagen.
+- [gitopolis](/de/gitopolis): Verwalte mehrere Git-Repository mühelos
+- [gitoxide](/de/gitoxide): gitoxide ist eine in Rust geschriebene Git-Implementierung zur Entwicklung zukunftssicherer Anwendungen, die auf Korrektheit und Leistung abzielen und gleichzeitig ein angenehmes, unerwartungsfreies Entwicklererlebnis bieten
+- [gitql](/de/gitql): Git Query Language ist eine SQL-ähnliche Sprache, um Abfragen auf .git-Dateien auszuführen, und unterstützt die meisten SQL-Funktionen wie Gruppierung, Sortierung und Aggregatfunktionen
+- [gitu](/de/gitu): Ein TUI-Git-Client, inspiriert von Magit
+- [gitui](/de/gitui): gitui ist ein terminalbasiertes Benutzeroberflächenwerkzeug für Git
+- [gitweb](/de/gitweb): Das aktuelle Remote-Repository im Browser öffnen
+- [gix](/de/gix): Eine idiomatische, schlanke, schnelle und sichere reine Rust-Implementierung von Git
+- [gri](/de/gri): Die Git/Gerrit Review Interface hilft Ihnen, Änderungsanträge von mehreren Servern zu verwalten.
+- [grv](/de/grv): GRV ist eine terminalbasierte Benutzeroberfläche zum Anzeigen von Git-Repositorys.
+- [husky](/de/husky): Git-Hooks ganz einfach gemacht
+- [jj](/de/jj): Ein Git-kompatibles VCS, das sowohl einfach als auch leistungsstark ist
+- [jjui](/de/jjui): jjui ist eine TUI, die für die Interaktion mit dem Versionsverwaltungssystem Jujutsu entwickelt wurde.
+- [koji](/de/koji): Eine interaktive CLI zum Erstellen konventioneller Commits
+- [lazycelery](/de/lazycelery): Terminal-UI zum Überwachen und Verwalten von Celery-Workern und -Aufgaben, inspiriert von lazydocker und lazygit
+- [lazygit](/de/lazygit): Eine einfache Terminal-UI für `git`-Befehle
+- [lazyjira](/de/lazyjira): Lazygit, aber für Jira
+- [lazyworktree](/de/lazyworktree): Einfache CLI und TUI zur Verwaltung von Git-Worktrees im Terminal.
+- [lefthook](/de/lefthook): Schneller und leistungsstarker Git-Hooks-Manager für jede Art von Projekten
+- [mani](/de/mani): mani ist ein CLI-Tool zur Verwaltung mehrerer Repositories, das zentralisierte Pulls und die Ausführung von Befehlen über Repositories hinweg in Microservices, Multi-Projekt-Systemen, mehreren Repositories oder jeder Sammlung von Repositories ermöglicht.
+- [onefetch](/de/onefetch): Git-Informationswerkzeug für die Kommandozeile
+- [pre-commit](/de/pre-commit): Ein Framework zur Verwaltung und Pflege von Pre-Commit-Hooks in mehreren Sprachen.
+- [prs](/de/prs): prs hält Sie über Pull Requests direkt in Ihrem Terminal auf dem Laufenden.
+- [serie](/de/serie): Ein Kommandozeilenwerkzeug zum Darstellen von Git-Commit-Grafen im Terminal
+- [tig](/de/tig): tig ist eine ncurses-basierte Textmodus-Oberfläche für Git
+- [worktrunk](/de/worktrunk): Worktrunk ist ein CLI für die Git-Worktree-Verwaltung, entwickelt für den parallelen Einsatz von KI-Agenten; es macht Worktrees so einfach wie Branches und bietet interaktive Auswahl, Hooks, Shell-Integration und Copy-on-Write-Build-Caches
+
+### Virtualisierung
+
+- [cygwin](/de/cygwin): Cygwin ist eine große Sammlung von GNU- und Open-Source-Werkzeugen, die ähnliche Funktionen wie eine Linux-Distribution unter Windows bieten
+- [kvm](/de/kvm): KVM (für Kernel-based Virtual Machine) ist eine Vollvirtualisierung
+- [microsandbox](/de/microsandbox): einfache, schnelle, lokale MicroVMs für nicht vertrauenswürdige Workloads
+- [mingw-w64](/de/mingw-w64): Mingw-w64 ist eine Weiterentwicklung des ursprünglichen mingw.org-Projekts, die den GCC-Compiler auf Windows-Systemen unterstützen soll
+- [nemu](/de/nemu): Ncurses-UI für QEMU
+- [qemu](/de/qemu): Ein generischer Open-Source-Maschinenemulator und -Virtualisierer
+- [smolvm](/de/smolvm): Tragbare, schlanke, in sich geschlossene virtuelle Maschine zum Ausführen von Linux-Workloads lokal mit Hardware-Isolierung
+- [vagrant](/de/vagrant): Vagrant ist das Kommandozeilenwerkzeug zur Verwaltung des Lebenszyklus virtueller Maschinen
+- [virtualbox](/de/virtualbox): VirtualBox ist eine Open-Source-Virtualisierungsoftware
+
+### WebAssembly
+
+- [jco](/de/jco): JavaScript-Tooling für die Arbeit mit WebAssembly-Komponenten
+- [wabt](/de/wabt): WABT (wir sprechen es „wabbit“ aus) ist eine Sammlung von Werkzeugen für WebAssembly
+- [wasm-pack](/de/wasm-pack): wasm-pack ist ein Werkzeug zum Erstellen und Verwenden von Rust-generiertem WebAssembly, das sich leicht in JavaScript integrieren lässt.
+- [wasm-tools](/de/wasm-tools): CLI und Rust-Bibliotheken für die Low-Level-Manipulation von WebAssembly-Modulen
+- [wasmedge](/de/wasmedge): WasmEdge ist eine schlanke, hochleistungsfähige und erweiterbare WebAssembly-Laufzeit für Cloud-Native-, Edge- und dezentrale Anwendungen
+- [wasmer](/de/wasmer): Wasmer ist eine blitzschnelle und sichere WebAssembly-Laufzeit
+- [wasmtime](/de/wasmtime): Eine schnelle und sichere Laufzeit für WebAssembly
+
+### Web
+
+- [blacksheep-cli](/de/blacksheep-cli): CLI zum Starten von BlackSheep-Projekten
+- [blacksheep](/de/blacksheep): BlackSheep ist ein asynchrones Web-Framework zum Erstellen ereignisbasierter Webanwendungen mit Python
+- [buku](/de/buku): buku ist ein leistungsstarker Lesezeichen-Manager und ein persönliches textuelles Mini-Web
+- [coredns](/de/coredns): CoreDNS ist ein in Go geschriebener DNS-Server/Forwarder, der Plugins verkettet. Jedes Plugin erfüllt eine (DNS-)Funktion.
+- [ddev](/de/ddev): DDEV ist ein Open-Source-Werkzeug zum Starten lokaler Webentwicklungsumgebungen in wenigen Minuten. Es unterstützt PHP und Node.js.
+- [encore](/de/encore): Encore ist die Development Platform, die automatisch typensichere Infrastruktur bereitstellt, von der lokalen Entwicklung bis zur Skalierung der Produktion in Ihrer Cloud auf AWS/GCP
+- [google-indexing-script](/de/google-indexing-script): Lassen Sie Ihre Website in weniger als 48 Stunden von Google indexieren
+- [nextjs](/de/nextjs): Next.js ist ein React-Framework zum Erstellen von Full-Stack-Webanwendungen.
+- [webtorrent-cli](/de/webtorrent-cli): webtorrent-cli ist ein einfacher Torrent-Client für die Verwendung in node.js, als Kommandozeilenanwendung
+
+### API-Werkzeuge
+
+- [elements](/de/elements): Elements ist ein Toolkit für API-Dokumentation, der OpenAPI und Markdown (CommonMark) nutzt und ansprechende, interaktive API-Referenzdokumentation bereitstellt, die sich in jedes bestehende Content-Management-System oder jede Single-Page-Anwendung integrieren lässt
+- [httpie](/de/httpie): HTTPie macht APIs für diejenigen einfach und intuitiv, die die Werkzeuge unserer Zeit bauen
+- [httplab](/de/httplab): Ein interaktiver Webserver zum Inspectieren von HTTP-Anfragen und Mocken ihrer Antworten im Terminal.
+- [httpx](/de/httpx): Ein HTTP-Client der nächsten Generation für Python
+- [httpyac](/de/httpyac): Eine Kommandozeilenschnittstelle zum Ausführen von *.http- und *.rest-Dateien.
+- [hurl](/de/hurl): Führt HTTP-Anfragen aus, die in einem einfachen Textformat definiert sind
+- [posting](/de/posting): Posting ist ein HTTP-Client, ähnlich wie Postman und Insomnia.
+- [wireman](/de/wireman): WireMan ist ein terminalbasierter gRPC-Client mit einer benutzerfreundlichen Oberfläche.
+
+### Webbrowser
+
+- [HolyClaude](/de/holyclaude): KI-Arbeitsstation: Claude Code + Web-UI + 7 KI-CLIs + Headless-Browser + 50+ Werkzeuge
+- [agent-browser](/de/agent-browser): Browser-Automatisierungs-CLI für KI-Agenten
+- [amfora](/de/amfora): Ein eleganter Terminal-Browser für das Gemini-Protokoll.
+- [arc](/de/arc): Arc ist ein Chromium-Browser für produktive Arbeitsabläufe mit mehreren Bereichen und Fenstern.
+- [brave](/de/brave): Brave ist ein auf Privatsphäre fokussierter Chromium-Browser mit integriertem Adblocker, Anti-Tracking und optionaler VPN.
+- [browser-run](/de/browser-run): Führt Code in einem Browser über die Kommandozeile aus
+- [browser-use](/de/browser-use): 🌐 Machen Sie Websites für KI-Agenten zugänglich. Automatisieren Sie Aufgaben online mühelos.
+- [browsh](/de/browsh): Browsh ist ein vollmodernes textbasiertes Webbrowser-Programm.
+- [capture-website-cli](/de/capture-website-cli): Erfasst Screenshots von Websites über die Kommandozeile
+- [chromium](/de/chromium): Chromium ist das Open-Source-Upstream von Google Chrome und bietet denselben Code ohne die proprietären Dienste von Google.
+- [ddgr](/de/ddgr): ddgr ist ein Kommandozeilenwerkzeug, um DuckDuckGo (HTML-Version) aus dem Terminal heraus zu durchsuchen
+- [edge](/de/edge): Microsoft Edge ist der Chromium-Browser von Microsoft, tief in Windows integriert und mit integrierter Copilot AI.
+- [elinks](/de/elinks): ELinks ist ein ausgereifter, etablierter und funktionsreicher Textmodus-Webbrowser (HTTP/FTP/..).
+- [firefox](/de/firefox): Firefox ist ein kostenloser Open-Source-Webbrowser, entwickelt von der Mozilla Foundation und ihrer Tochtergesellschaft, der Mozilla Corporation
+- [google-chrome](/de/google-chrome): Google Chrome ist ein schneller, sicherer Webbrowser von Google, basierend auf der Blink-Engine.
+- [gotty](/de/gotty): Teilen Sie Ihr Terminal als Webanwendung
+- [jekyll](/de/jekyll): Jekyll ist ein einfacher, blogbewusster statischer Site-Generator, ideal für persönliche, Projekt- oder Organisations-Websites
+- [librewolf](/de/librewolf): LibreWolf ist ein telemetriefreier Firefox-Fork, der das gesamte Mozilla-Tracking entfernt und die Datenschutz-Standards verschärft.
+- [links](/de/links): Links ist ein Webbrowser im Grafik- und Textmodus.
+- [lynx](/de/lynx): Lynx ist ein voll ausgestatteter World-Wide-Web-Browser für Benutzer auf Unix- und VMS-Plattformen, die über cursoradressierbare Terminals oder Emulatoren mit Zeichenzellen an diese Systeme angebunden sind.
+- [obscura](/de/obscura): Obscura ist eine quelloffene Headless-Browser-Engine für KI-Agenten und Web-Scraping, in Rust mit eingebettetem V8 implementiert, die CDP / Puppeteer / Playwright unterstützt und Anti-Fingerprinting sowie Tracker-Blockierung integriert bietet.
+- [ollama-client](/de/ollama-client): Ollama Client – Chatten Sie mit lokalen LLMs in Ihrem Browser Eine schlanke, datenschutzorientierte Chrome-Erweiterung, um über Ollama, LM Studio und llama.cpp mit lokalen LLMs zu chatten. Unterstützt Streaming, Stopp/Neugenerie...
+- [opera](/de/opera): Opera ist ein lang etablierter Chromium-Browser mit integriertem Werbeblocker, VPN und Messaging-Apps.
+- [playwright](/de/playwright): Playwright ist ein Framework für Web-Tests und Automatisierung. Es ermöglicht das Testen von Chromium, Firefox und WebKit mit einer einzigen API
+- [safari](/de/safari): Safari ist der Webbrowser von Apple, basierend auf der WebKit-Engine und tief in macOS / iOS / iPadOS integriert.
+- [tor-browser](/de/tor-browser): Tor Browser ist eine Firefox-Ableitung, die den Datenverkehr über das Tor-Netzwerk leitet und für anonymes Surfen konzipiert ist.
+- [trafilatura](/de/trafilatura): Python-Paket und Kommandozeilen-Tool zum Extrahieren von Texten aus dem Web
+- [ttyd](/de/ttyd): ttyd ist ein einfaches Kommandozeilen-Tool zum Teilen eines Terminals über das Web
+- [vivaldi](/de/vivaldi): Vivaldi ist ein hochgradig anpassbarer Chromium-Browser mit integrierter Tab-Kachelung, Notizen, Mail und RSS-Reader.
+- [zen](/de/zen): Zen Browser ist ein moderner, auf Firefox basierender Browser mit geteilter Ansicht und Arbeitsbereichen, der Privatsphäre und minimalistisches Design in den Fokus stellt.
+
+### Webinfrastruktur
+
+- [apache](/de/apache): Das Apache HTTP Server Project ist ein Bestreben, einen quelloffenen HTTP-Server für moderne Betriebssysteme einschließlich UNIX und Windows zu entwickeln und zu pflegen
+- [caddy](/de/caddy): Schneller, plattformübergreifender Webserver mit automatischem HTTPS
+- [dufs](/de/dufs): Dufs ist ein charakteristischer Utility-Dateiserver, der statisches Ausliefern, Hochladen, Suchen, Zugriffskontrolle und WebDAV unterstützt...
+- [hugo](/de/hugo): Hugo ist ein in Go geschriebener Generator für statische Websites
+- [minio](/de/minio): MinIO ist ein hochleistungsfähiger, S3-kompatibler Objektspeicher
+- [nginx](/de/nginx): nginx ist ein HTTP- und Reverse-Proxy-Server, ein Mail-Proxy-Server und ein universeller TCP/UDP-Proxy-Server, ursprünglich von Igor Sysoev geschrieben
+- [ngxtop](/de/ngxtop): Echtzeit-Überwachungstool für nginx-Server
+- [rustfs-cli](/de/rustfs-cli): Ein in Rust geschriebener S3-kompatibler Kommandozeilen-Client
+- [rustfs](/de/rustfs): Ein in Rust entwickeltes, hochleistungsfähiges verteiltes Objektspeichersystem
+- [serve](/de/serve): Liefert statische Websites, Single-Page-Apps und Assets (HTML, JavaScript, CSS und Bilder) aus
+- [tomcat](/de/tomcat): Apache Tomcat
+- [zola](/de/zola): Ein schneller Generator für statische Websites in einer einzigen Binärdatei mit allem eingebaut
+
+### Webvorlagen
+
+- [htmx](/de/htmx): htmx gibt Ihnen direkten Zugriff auf AJAX, CSS Transitions, WebSockets und Server Sent Events direkt in HTML über Attribute, sodass Sie moderne Benutzeroberflächen mit der Einfachheit und Kraft von Hypertext erstellen können
+- [hygen](/de/hygen): hygen ist der einfache, schnelle und skalierbare Code-Generator, der in Ihrem Projekt lebt
+- [mako](/de/mako): Eine Hochleistungs-Template-Engine, ähnlich wie Jinja2 oder die Django-Template-Engine, zum Erzeugen dynamischer Inhalte in Python-Anwendungen
+- [mkdocs](/de/mkdocs): MkDocs ist ein schneller, einfacher und geradezu hübscher Generator für statische Websites, der auf die Erstellung von Projektdokumentation ausgerichtet ist
+- [yo](/de/yo): CLI-Werkzeug zum Ausführen von Yeoman-Generatoren
+
+### Sonstiges
+
+- [halp](/de/halp): Ein CLI-Tool, das Ihnen bei CLI-Tools hilft
+- [licensor](/de/licensor): Schreibt eine Lizenz anhand ihrer SPDX-ID auf die Standardausgabe
+- [wut](/de/wut): CLI, die die Ausgabe Ihres letzten Befehls erklärt.
+- [UxPlay](/de/uxplay): AirPlay-Mirror- und AirPlay-Audio-Server für Linux, macOS und Unix
+- [aribb24](/de/aribb24): Eine Bibliothek für ARIB STD-B24, zur Dekodierung von JIS-8-Bit-Zeichen und zum Parsen von MPEG-TS-Streams
+- [bash-completion](/de/bash-completion): bash-completion ist eine Sammlung von Befehlszeilen-Completion für die Bash-Shell
+- [bash-preexec](/de/bash-preexec): preexec- und precmd-Funktionen für Bash, genau wie in Zsh
+- [bcat](/de/bcat): Ein Werkzeug, um Ausgaben an den Browser weiterzureichen
+- [carapace-bin](/de/carapace-bin): Carapace-bin bietet Argumentvervollständigung für mehrere CLI-Befehle und funktioniert in vielen POSIX- und Nicht-POSIX-Shells
+- [cfn-lint](/de/cfn-lint): Validiert AWS-CloudFormation-yaml/json-Vorlagen anhand der AWS CloudFormation Resource Specification und zusätzlicher Prüfungen
+- [coala](/de/coala): coala bietet eine einheitliche Oberfläche zum Prüfen und Beheben von Code mit einer einzigen Konfigurationsdatei, unabhängig von der verwendeten Programmiersprache
+- [concat-md](/de/concat-md): CLI und API zum Zusammenführen von Markdown-Dateien und zur bedarfsgerechten Änderung
+- [coreutils](/de/coreutils): Die GNU Core Utilities sind die grundlegenden Datei-, Shell- und Textbearbeitungswerkzeuge des GNU-Betriebssystems
+- [dav1d](/de/dav1d): dav1d ist ein quelloffener, plattformübergreifender AV1-Decoder, der auf Geschwindigkeit und Korrektheit ausgerichtet ist
+- [dbus](/de/dbus): Message-Bus-System, das die Kommunikation zwischen Anwendungen ermöglicht
+- [digon](/de/digon): Wandelt Markdown-artige Ausdrücke in ASCII-Art-Darstellungen um
+- [discordo](/de/discordo): Discordo ist ein leichter, sicherer und funktionsreicher Discord-Terminal-Client. Stark in Entwicklung, es sind breaking changes zu erwarten
+- [docbook-xsl](/de/docbook-xsl): XML-Vokabular zur Erstellung von präsentationsneutralen Dokumenten
+- [docbook](/de/docbook): DocBook ist ein Schema (in mehreren Sprachen verfügbar, darunter RELAX NG, SGML und XML DTD sowie W3C XML Schema), gepflegt vom DocBook Technical Committee der OASIS
+- [dokuwiki](/de/dokuwiki): DokuWiki ist eine einfach zu verwendende und äußerst vielseitige Open-Source-Wiki-Software, die keine Datenbank benötigt
+- [emoj](/de/emoj): Relevante Emojis aus Text in der Befehlszeile finden
+- [envsubst](/de/envsubst): Substitution von Umgebungsvariablen für Go
+- [firework-rs](/de/firework-rs): Ein plattformübergreifender ASCII-Art-Feuerwerkssimulator im Terminal
+- [flamelens](/de/flamelens): Ein interaktiver Flamegraph-Viewer im Terminal.
+- [flameshow](/de/flameshow): Ein Flamegraph-Viewer im Terminal.
+- [funky](/de/funky): Funky hebt Shell-Funktionen auf ein neues Niveau und macht sie leichter definierbar, flexibler und interaktiver
+- [gdb-dashboard](/de/gdb-dashboard): GDB dashboard ist eine eigenständige .gdbinit-Datei, die mit der Python-API geschrieben wurde und ein modulares Interface zur Anzeige relevanter Informationen über das debuggte Programm bietet.
+- [gomuks](/de/gomuks): Ein in Go geschriebener Matrix-Client.
+- [googler](/de/googler): Google Search, Google Site Search und Google News aus dem Terminal (archiviert)
+- [halibut](/de/halibut): Halibut ist ein System zur Erstellung von Dokumentation
+- [hicolor-icon-theme](/de/hicolor-icon-theme): Fallback-Design für FreeDesktop.org-Icon-Themes
+- [irssi](/de/irssi): Irssi ist ein modularer Text-Chat-Client mit integrierter IRC-Unterstützung.
+- [iso-codes](/de/iso-codes): Dieses Projekt stellt Listen verschiedener ISO-Standards (Länder, Sprachen, Schriftsysteme und Währungsnamen) an einem Ort bereit
+- [jupyterlab](/de/jupyterlab): JupyterLab Rechenumgebung
+- [kb](/de/kb): Ein minimalistischer Knowledge-Base-Manager für die Kommandozeile
+- [keep](/de/keep): Meta CLI-Toolkit: persönlicher Shell-Befehlsverwalter und Snippet-Manager
+- [librist](/de/librist): Eine Bibliothek, mit der sich das RIST-Protokoll ganz einfach in Ihre Anwendung integrieren lässt
+- [libvdpau](/de/libvdpau): Open-Source-Bibliothek für Video-Decode- und Presentation-API
+- [lychee](/de/lychee): Ein schneller, asynchroner Link-Prüfer, geschrieben in Rust.
+- [mapscii](/de/mapscii): ASCII-Weltkarten-Renderer
+- [mcabber](/de/mcabber): mcabber ist ein kleiner XMPP-(Jabber-)Konsolenclient.
+- [meli](/de/meli): meli ist ein konfigurierbarer und erweiterbarer E-Mail-Client mit sinnvollen Standardwerten.
+- [mesa-glu](/de/mesa-glu): Mesa OpenGL Utility-Bibliothek
+- [mutt](/de/mutt): Mutt ist ein kleiner, aber sehr leistungsfähiger textbasierter E-Mail-Client für Unix-Betriebssysteme.
+- [nap](/de/nap): Ein terminalbasierter Code-Snippet-Manager mit einer Kommandozeilenschnittstelle (CLI) und einer textbasierten Benutzerschnittstelle (TUI)
+- [nb.sh](/de/nb.sh): CLI und lokales Web-Notizen, Lesezeichen und Archivieren mit Verschlüsselung, Suche, Git-gestützter Versionierung und Synchronisierung, Tagging und mehr in einem einzigen portablen Skript.
+- [oh-my-bash](/de/oh-my-bash): Oh-My-BASH ist ein quelloffenes, community-getriebenes Framework zur Verwaltung deiner BASH-Konfiguration
+- [oh-my-fish](/de/oh-my-fish): Das Fish-Shell-Framework
+- [oh-my-zsh](/de/oh-my-zsh): Oh My Zsh ist ein quelloffenes, community-getriebenes Framework zur Verwaltung deiner zsh-Konfiguration
+- [omekasy](/de/omekasy): omekasy ist eine Kommandozeilenanwendung, die alphanumerische Zeichen in Ihrer Eingabe in verschiedene in Unicode definierte Stile umwandelt
+- [pet](/de/pet): pet ist ein einfacher Snippet-Manager für die Kommandozeile
+- [qrcp](/de/qrcp): Scannen Sie den QR-Code, um Dateien per WLAN von Ihrem Computer auf Ihr Mobilgerät zu übertragen, ohne das Terminal zu verlassen
+- [qrencode](/de/qrencode): Ein quelloffenes Kommandozeilenwerkzeug und eine Bibliothek zum Kodieren von Daten in QR-Code-Symbole
+- [qrtool](/de/qrtool): Ein Werkzeug zum Kodieren oder Dekodieren von QR-Codes
+- [revive](/de/revive): Tool zur Qualitätsprüfung von Go-Code (golint-Ersatz), konfigurierbar und ansprechender
+- [rover](/de/rover): Rover ist die Kommandozeilenschnittstelle zum Verwalten und Pflegen von Graphen mit Apollo GraphOS
+- [scli](/de/scli): scli ist eine einfache Terminal-Benutzeroberfläche für Signal. Es verwendet signal-cli und die urwid-Bibliothek.
+- [shelljs](/de/shelljs): Portable Unix-Shell-Befehle für Node.js
+- [shx](/de/shx): shx erleichtert die Verwendung plattformübergreifender Unix-Befehle in Ihren Node.js-Projekten.
+- [sncli](/de/sncli): Simplenote CLI (Simplenote ist eine einfache und leichte Notiz-App, die eine klare und intuitive Notizverwaltung bieten soll)
+- [sunbeam](/de/sunbeam): Sunbeam ist ein allgemeiner Kommandozeilen-Launcher.
+- [sup](/de/sup): Sup ist ein einfaches Deployment-Tool, das eine vorgegebene Befehlsmenge parallel auf mehreren Hosts ausführt.
+- [terminal_velocity](/de/terminal_velocity): (Archiviert) Eine schnelle, plattformübergreifende Notiz-App für das UNIX-Terminal, inspiriert von Notational Velocity.
+- [tinboard](/de/tinboard): Ein Terminal-Client für pinboard.in
+- [tiny](/de/tiny): tiny ist ein in Rust geschriebener IRC-Client
+- [toot](/de/toot): Toot ist ein CLI- und TUI-Werkzeug zur Interaktion mit Mastodon-Instanzen (und anderen kompatiblen) über die Kommandozeile.
+- [tsung](/de/tsung): Tsung ist ein verteiltes Multi-Protokoll-Lasttestwerkzeug
+- [tut](/de/tut): tut ist eine TUI für Mastodon mit Vim-inspirierten Tasten.
+- [twitch-tui](/de/twitch-tui): twitch-tui ist eine Terminal-Benutzeroberfläche (TUI) zum Lesen und Interagieren mit Twitch-Chat-Nutzern.
+- [typos](/de/typos): Rechtschreibprüfer für Quellcode
+- [ulp](/de/ulp): Ulp ist ein Kommandozeilenwerkzeug, mit dem sich URLs aus einer Eingabe finden und bearbeiten lassen.
+- [w3m](/de/w3m): Ein textbasierter Webbrowser
+- [wait-on](/de/wait-on): wait-on ist ein plattformübergreifendes Kommandozeilenwerkzeug und eine Node.js-API, die darauf wartet, dass Dateien, Ports, Sockets und http(s)-Ressourcen verfügbar werden
+- [watchexec](/de/watchexec): watchexec ist ein einfaches, eigenständiges Werkzeug, das einen Pfad überwacht und bei erkannten Änderungen einen Befehl ausführt
+- [weechat](/de/weechat): WeeChat ist ein schneller, leichter und erweiterbarer Chat-Client mit einer textbasierten Benutzeroberfläche.
+- [wego](/de/wego): Wetter-App für das Terminal
+- [xlings](/de/xlings): Ein Toolkit für Entwickler zum Programmieren, Lernen und Erstellen von Tutorials
+- [zrok](/de/zrok): Geografisch skalierende Peer-to-Peer-Sharing-Plattform der nächsten Generation auf Basis von OpenZiti.
+- [zsh](/de/zsh): Zsh, gepatcht zur Unterstützung von Actually Portable Executables git://git.code.sf.net/p/zsh/code (Upstream ausstehend)
+
+### temp
+
+- [1panel](/de/1panel): 1Panel ist eine moderne Open-Source-Verwaltungsoberfläche für Betrieb und Management von Linux-Servern
+- [activerecord-migrations](/de/activerecord-migrations): Ein Gem zur Vereinfachung von ActiveRecord-Migrationen in Nicht-Rails-Projekten
+- [atac](/de/atac): ATAC ist ein denkbarer Terminal-API-Client. Er basiert auf bekannten Clients wie Postman, Insomnia oder sogar Bruno, läuft aber direkt in Ihrem Terminal, ganz ohne grafische Umgebung.
+- [atomicparsley](/de/atomicparsley): AtomicParsley ist ein schlankes Kommandozeilenprogram zum Lesen, Parsen und Setzen von Metadaten in MPEG-4-Dateien, insbesondere von Metadaten im iTunes-Stil
+- [awless](/de/awless): awless ist eine leistungsstarke, innovative und schlanke Kommandozeilenschnittstelle (CLI) zur Verwaltung von Amazon Web Services
+- [bingrep](/de/bingrep): Durchsucht Binärdateien verschiedener Betriebssysteme und Architekturen und hebt sie farbig hervor
+- [bloaty](/de/bloaty): Bloaty: ein Größenprofiler für Binärdateien
+- [bnfgen](/de/bnfgen): BNFGen ist ein Zufallstext-Generator, der auf kontextfreien Grammatiken basiert
+- [boxercrab](/de/boxercrab): MySQL-Binlog-Parser in Rust implementiert
+- [chatbot-ui](/de/chatbot-ui): KI-Chat für jedes Modell
+- [cidr-merge](/de/cidr-merge): Ein einfaches Werkzeug zum Zusammenführen von IP-/IP-CIDR-/IP-Bereichen, unterstützt IPv4/IPv6
+- [coap-cli](/de/coap-cli): CoAP-CLI ist eine Kommandozeilenschnittstelle für CoAP, basierend auf node.js und node-coap
+- [gem-book](/de/gem-book): Wandelt Markdown-Dokumente in Single-Page-Anwendungen (SPA) um
+- [gifsicle](/de/gifsicle): Erstellt, bearbeitet und optimiert GIF-Bilder und -Animationen
+- [glance](/de/glance): Glance ist ein OpenStack-Projekt, das Dienste und zugehörige Bibliotheken zum Speichern, Durchsuchen, Teilen, Verteilen und Verwalten von bootfähigen Datenträgerabbildern, anderen eng mit der Initialisierung von Rechenressourcen verbundenen Daten sowie Metadatendefinitionen bereitstellt
+- [hancock](/de/hancock): Verwaltet mehrere Remote-Server und führt Befehle auf ihnen aus
+- [httpsever](/de/httpsever): Ein sehr einfacher statischer HTTP-Server, manchmal brauchen wir ihn zum Testen
+- [image2ascii](/de/image2ascii): Eine Bibliothek, die Bilder in ASCII-Bilder umwandelt und Kommandozeilen-Werkzeuge für eine einfache Nutzung bereitstellt
+- [jb](/de/jb): jb = javascript + bash
+- [jilla](/de/jilla): jilla ist ein Jira-Client für faule Leute
+- [jira-cmd](/de/jira-cmd): Eine auf jilla basierende Kommandozeilenschnittstelle für Jira
+- [jumpserver](/de/jumpserver): JumpServer ist eine Privileged Access Management (PAM)-Lösung, die der 4A-Spezifikation entspricht
+- [keypairs](/de/keypairs): Ein plattformübergreifendes Kommandozeilen-Werkzeug und eine Golang-Bibliothek, die mit RSA, ECDSA, PEM, DER, JWK und der JOSE-Suite arbeitet
+- [kramdown](/de/kramdown): kramdown ist in erster Linie eine Bibliothek, um Text, der in einer Obermenge von Markdown geschrieben wurde, in HTML umzuwandeln
+- [liquibase](/de/liquibase): Liquibase ist eine Lösung zur Verwaltung von Datenbankschema-Änderungen, mit der Sie Datenbankänderungen vom Entwicklungs- bis zum Produktionsumfeld schneller und sicherer überarbeiten und veröffentlichen können
+- [mad](/de/mad): Erzeugt eine Root-CA und abgeleitete Zertifikate für beliebige Domains und beliebige IPs
+- [markdown](/de/markdown): Markdown-Konverter und Dokumentationsgenerator
+- [markdownlint-cli](/de/markdownlint-cli): MarkdownLint-Kommandozeilenschnittstelle
+- [markdownlint-cli2](/de/markdownlint-cli2): Ein schnelles, flexibles, konfigurationsbasiertes Kommandozeilen-Interface zum Linting von Markdown/CommonMark-Dateien mit der markdownlint-Bibliothek
+- [markedpp](/de/markedpp): markedpp ist ein Vorverarbeiter für in Markdown geschriebene Dokumente
+- [md-fileserver](/de/md-fileserver): Markdown-Dateien lokal im Browser ansehen
+- [mdless](/de/mdless): mdless ist ein Hilfsprogramm, das eine formatierte und hervorgehobene Ansicht von Markdown-Dateien im Terminal bietet
+- [mdp](/de/mdp): Kommandozeilenbasiertes Markdown-Präsentationswerkzeug
+- [mindforger](/de/mindforger): Notizbücher und Markdown-Editoren
+- [mongocli](/de/mongocli): Die MongoDB CLI ist eine moderne Kommandozeilenschnittstelle, mit der Sie Ihre MongoDB-Dienste vom Terminal aus verwalten können
+- [mongodb-atlas](/de/mongodb-atlas): Wird verwendet, um MongoDB Atlas über den gesamten Softwareentwicklungszyklus hinweg zu verwalten (von lokalen Umgebungen bis zur Cloud).
+- [mongosh](/de/mongosh): Eine CLI zur Interaktion mit MongoDB-Datenbanken
+- [multitail](/de/multitail): MultiTail ermöglicht es Ihnen, Protokolldateien und Befehlsausgaben in mehreren Terminalfenstern zu überwachen, einzufärben, zu filtern und zusammenzuführen
+- [newman](/de/newman): Newman ist ein Kommandozeilen-Sammlungsläufer für Postman
+- [pacvim](/de/pacvim): PacVim ist ein Spiel, das Ihnen vim-Befehle beibringt
+- [pingora](/de/pingora): Pingora ist ein Rust-Framework zum Bauen schneller, zuverlässiger und programmierbarer Netzwerksysteme
+- [postman](/de/postman): Die Postman CLI ist das Kommandozeilen-Werkzeug, das von Postman entwickelt, unterstützt und signiert wird
+- [protoc-gen-go](/de/protoc-gen-go): Das Werkzeug protoc-gen-go ist ein Compiler-Plugin für protoc, den Protocol-Buffer-Compiler
+- [redis-commander](/de/redis-commander): Redis-Commander ist eine Node.js-Webanwendung zum Ansehen, Bearbeiten und Verwalten einer Redis-Datenbank
+- [ru-cdc](/de/ru-cdc): Ein weiteres in Rust geschriebenes CDC-Werkzeug
+- [sclient](/de/sclient): Sicherer Client, um TLS- (auch SSL genannte) gesicherte Dienste lokal als Klartextverbindungen bereitzustellen
+- [scrapy](/de/scrapy): Scrapy ist ein BSD-lizenziertes, schnelles und leistungsfähiges Framework zum Crawlen und Scrapen von Webs, das zum Crawlen von Websites und zum Extrahieren strukturierter Daten aus deren Seiten verwendet wird. Es kann für eine Vielzahl von Zwecken eingesetzt werden, von Data Mining bis hin zu Monitoring und automatisierten Tests
+- [sherlock](/de/sherlock): Sherlock ist ein leistungsstarkes Kommandozeilenwerkzeug des Sherlock Project, mit dem Benutzernamen in vielen sozialen Netzwerken gefunden werden können
+- [simple-http-server](/de/simple-http-server): Einfacher HTTP-Server in Rust (Windows/Mac/Linux)
+- [sqitch](/de/sqitch): Sqitch ist eine Anwendung zur Verwaltung von Datenbankänderungen
+- [stirling-pdf](/de/stirling-pdf): Lokal gehostete Webanwendung, mit der verschiedene Vorgänge an PDF-Dateien ausgeführt werden können
+- [tail](/de/tail): Ein Go-Paket, das die Funktionen des BSD-tail-Programms nachbildet
+- [tlrc](/de/tlrc): tlrc ist ein in Rust geschriebener tldr-Client

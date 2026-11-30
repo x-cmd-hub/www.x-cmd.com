@@ -1,0 +1,1 @@
+var e=`/es/cwe/assets/MiraclePlus.CRYx7NWd.webp`;export{e as t};

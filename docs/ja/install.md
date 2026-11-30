@@ -1,0 +1,2632 @@
+---
+url: /ja/install.md
+---
+# `x install`
+
+Installing software across different systems is tedious. Homebrew on macOS, apt on Ubuntu, yum on CentOS—each has different commands, and some tools only provide a `curl | sh` script.
+
+`x install` hides all these complexities behind simple, consistent aliases:
+
+```bash
+x install <package>
+```
+
+## Supported packages
+
+### AI & LLM
+
+- [9router](/ja/9router): 40以上のプロバイダーと100以上のモデルを集約し、自動フォールバックとRTKトークン圧縮（20〜40%節約）を備えたローカルAIルーター。Claude Code / Codex / Cursor などのコーディングツールを統一します。
+- [AionUi](/ja/aionui): OpenClaw、Hermes Agent、Claude Code、Codex、OpenCode、Gemini CLI ほか20以上のCLIに対応した無料・ローカル・オープンソースの24時間共同作業アプリ | アシスタントをカスタマイズ | 気に入ったらスターをお願いします！
+- [Anthropic-Cybersecurity-Skills](/ja/anthropic-cybersecurity-skills): コミュニティ构建のAIエージェント向けサイバーセキュリティスキルライブラリ · 817の構造化スキルを6つのフレームワーク（MITRE ATT&CK、NIST CSF 2.0、ATLAS、D3FEND、AI RMF、F3）に対応 · agentskills.io標準 · Claude Code、Codex、Cursor ほか26以上のプラットフォームで動作
+- [AstrBot](/ja/astrbot): 多数のIMプラットフォーム、LLM、プラグイン、AI機能を統合するAIエージェントアシスタント兼開発フレームワーク。OpenClawの代替としても使えます。✨
+- [BentoML](/ja/bentoml): AIアプリとモデルを展開する最も簡単な方法 — モデル推論API、ジョブキュー、LLMアプリ、マルチモデルパイプラインなどを構築できます！
+- [CLIProxyAPI](/ja/cliproxyapi): Gemini CLI、Antigravity、ChatGPT Codex、Claude Code、Grok Build を OpenAI/Gemini/Claude/Codex 互換の API サービスとしてラップし、無料の Gemini 3.1 Pro、GPT 5.5、Grok 4.3、Claud... を利用できます。
+- [Chat2DB](/ja/chat2db): AI 駆動のデータベースツールと SQL クライアント。最も人気の GUI クライアントで、MySQL、Oracle、PostgreSQL、DB2、SQL Server、DB2、SQLite、H2、ClickHouse などをサポートしています。
+- [CliRelay](/ja/clirelay): Gemini CLI、Antigravity、ChatGPT Codex、Claude Code、Qwen Code、iFlow を OpenAI/Gemini/Claude/Codex 互換の API サービスとしてラップし、無料の Gemini 2.5 Pro、GPT 5、Claude、Qwe... を利用できます。
+- [ClickUi](/ja/clickui): AI を使うのに最適なのは、自分のコンピューター上で使うことです。ローカルまたは有料の API モデルを使い、ctrl+k でチャット UI の表示/非表示を切り替えます。AI の未来を体験し、その未来づくりにも参加しましょう！
+- [CodeGPT](/ja/codegpt): Go で書かれた CLI で、ChatGPT AI（gpt-4.1、gpt-4o モデル）を使って git コミットメッセージの作成やコードレビュー要約の生成を行い、git の prepare-commit-msg フックを自動的にインストールします。
+- [ComfyUI](/ja/comfyui): 最も強力かつモジュール化された拡散モデルの GUI・API・バックエンド。グラフ／ノード式インターフェースを備えています。
+- [ECC](/ja/ecc): AIエージェントハーネスのパフォーマンス最適化システム。Claude Code、Codex、Opencode、Cursor などのためのスキル、直感、記憶、セキュリティ、リサーチファーストな開発を提供します。
+- [Flowise](/ja/flowise): AIエージェントをビジュアルで構築
+- [Fooocus](/ja/fooocus): プロンプトと生成、集中
+- [GhidraMCP](/ja/ghidramcp): Ghidra 用の MCP サーバー
+- [IRIS-Mini](/ja/iris-mini): IRIS Mini ⚡ — エージェント的 CLI の鼓動。コードの雛形を生成し 🏗️、ローカルファイルシステムを操作し 📂、開発ワークフローをターミナルから直接自動化します 🚀。純粋な実行、摩擦ゼロ、ローカル...
+- [KiroGate](/ja/kirogate): OpenAI と Anthropic 互換の Kiro IDE API プロキシゲートウェイ、Claude Code CLI に対応
+- [KoboldAI-Client](/ja/koboldai-client): GGUF サポートについては KoboldCPP を参照: https://github.com/LostRuins/koboldcpp
+- [LLM2CLIP](/ja/llm2clip): LLM2CLIP はすでに state-of-the-art な CLIP モデルを大幅に改善します。
+- [Langchain-Chatchat](/ja/langchain-chatchat): Langchain-Chatchat (旧 langchain-ChatGLM) は、Langchain と ChatGLM、Qwen、Llama などの言語モデルを利用した、ローカルナレッジ向けの RAG および Agent アプリケーションです
+- [LightRAG](/ja/lightrag): [EMNLP2025] "LightRAG: Simple and Fast Retrieval-Augmented Generation"
+- [LlamaFactory](/ja/llamafactory): 100以上の LLM と VLM の統一的・効率的なファインチューニング (ACL 2024)
+- [MetaGPT](/ja/metagpt): 🌟 マルチエージェントフレームワーク: 初の AI ソフトウェア企業、自然言語プログラミングへ向かって
+- [MoneyPrinterTurbo](/ja/moneyprinterturbo): AI LLM を使ってワンクリックでショート動画を生成。
+- [NextChat](/ja/nextchat): ✨ 軽量で高速な AI アシスタント。対応: Web | iOS | MacOS | Android | Linux | Windows
+- [OfficeCLI](/ja/officecli): OfficeCLI は AI エージェント向けに構築された初の最強の Office スイートで、Word、Excel、PowerPoint ファイルの読み取り、編集、自動化に対応します。無料、オープンソース、単一バイナリ、Office のインストール不要
+- [Open-ClaudeCode](/ja/open-claudecode): ClaudeCode 関連リポジトリ
+- [OpenAI-CLIP](/ja/openai-clip): PyTorch による OpenAI CLIP モデルのシンプルな実装。
+- [OpenHands](/ja/openhands): 🙌 OpenHands: AI による開発
+- [PDFMathTranslate](/ja/pdfmathtranslate): [EMNLP 2025 デモ] 書式を保持した PDF 論文翻訳 - AI により書式を保持したまま PDF 文書の全文を翻訳、Google/DeepL/Ollama/OpenAI に対応し、CLI/GUI/MCP/Docker/Zotero を提供
+- [Windows-MCP](/ja/windows-mcp): Windows でのコンピューター利用のための MCP サーバー
+- [abtop](/ja/abtop): abtop は top に似た CLI ツールで、複数の AI コーディングエージェントをリアルタイムで監視し、トークン使用量、コンテキストウィンドウ、レート制限を表示します。
+- [adk-go](/ja/adk-go): Agent Development Kit (ADK) は、AI エージェント的开发とデプロイのための柔軟でモジュール化されたフレームワークです。
+- [agent-reach](/ja/agent-reach): 複数のインターネットプラットフォームのコンテンツを読み取り、検索できる機能をAIエージェントに与えます
+- [agents-cli](/ja/agents-cli): あらゆるコーディングアシスタントを Google Cloud 上で AI エージェントを作成・評価・デプロイする専門家に変える CLI とスキルセットです。
+- [agentsview](/ja/agentsview): すべてのAIコーディングエージェントのセッションとコストをローカルで閲覧・検索・追跡できます。
+- [ai-renamer](/ja/ai-renamer): Ollama と LM Studio のモデル（Llava、Gemma、Llama など）を使い、内容に応じてファイルをスマートにリネームする Node.js ベースの CLI です。
+- [ai-shell](/ja/ai-shell): 自然言語をシェルコマンドに変換する CLI です。
+- [ai.cli](/ja/ai.cli): 🤖 複数プロバイダー対応、ツール呼び出し、ストリーミング出力、画像入力に対応したAI搭載CLIチャットボット。C++20で構築。
+- [aichat](/ja/aichat): Shell アシスタント、Chat-REPL、RAG、AI ツールとエージェントを備えたオールインワンの LLM CLI ツールで、OpenAI、Claude、Gemini、Ollama、Groq 等等にアクセスできます。
+- [aicommit2](/ja/aicommit2): Ollama、ChatGPT、Gemini、Claude、Mistral などの AI を使って Git と Jujutsu のコミットメッセージを生成するリアクティブな CLI です。
+- [aicommits](/ja/aicommits): AIが git のコミットメッセージを代わりに書いてくれる CLI ツールです。
+- [aider](/ja/aider): aider はターミナル内での AI ペアプログラミングです
+- [ainovel-cli](/ja/ainovel-cli): マルチエージェントによる完全自動AI小説生成ツール
+- [aiwitch](/ja/aiwitch): AI CLI（Codex、Claude Code）用の複数アカウントマネージャー
+- [anthropic-cli](/ja/anthropic-cli): Claude API の CLI
+- [anything-llm](/ja/anything-llm): 知能を借りるのをやめよう。AnythingLLM で自分のものにする。ローカルファーストのエージェント体験に必要なものはすべて
+- [apm](/ja/apm): APM (Agent Package Manager) は、AI コーディングエージェント向けのオープンソースでコミュニティ主導の依存関係マネージャーです。エージェント依存関係は apm.yml に一度宣言するだけで、GitHub Copilot、Claude Code、Cursor、OpenCode、Codex、Gemini、Windsurf、Kiro などで完全に設定済みの環境を実現できます。推移的解決、lockfile、ポリシー強制、SBOM エクスポートに対応しています。
+- [architecture-diagram-generator](/ja/architecture-diagram-generator): Cocoon-AI のオープンソース Claude Skill で、平易な文章でのシステム説明を本格的なダークテーマのアーキテクチャ図に変換し、単独完結の HTML ファイルとして出力します。Copy/PNG/PDF の書き出しと、チャットでの反復的なブラッシュアップにも対応しています。
+- [bark](/ja/bark): シンプルな HTTP API 経由で iPhone に任意のプッシュ通知を送る iOS 通知アプリ。通知のグループ化、カスタムアイコン・サウンド、時刻依存のアラート、暗号化、自己ホストサーバーに対応。
+- [beads](/ja/beads): コーディングエージェントのためのメモリ強化
+- [brabble](/ja/brabble): Star Trek の「Hey, Computer」。エージェントと話そう。トリガーコマンドの後にフックを実行。ローカルで動くのは、怖いものだから。
+- [browser-use-py](/ja/browser-use-py): Web へのアクセスを AI エージェントに可能に。オンラインでのタスクを手軽に自動化。
+- [byterover-cli](/ja/byterover-cli): ByteRover CLI (brv) - 自律型コーディングエージェントのためのポータブルメモレイヤー（以前の Cipher）
+- [camsnap](/ja/camsnap): RTSP/ONVIF カメラに対してスナップショットと短いクリップを取得し、動き検出を実行する CLI
+- [canvas-cli](/ja/canvas-cli): 純粋な Rust 実装の描画ライブラリ（Canvas のような API）で、生の画像を生成できない AI モデルも画像を作成できます
+- [career-ops](/ja/career-ops): Claude Code を基盤とした AI ジョブ検索システム。14 のスキルモード、Go ダッシュボード、PDF 生成、バッチ処理。
+- [catai](/ja/catai): Llama モデルのチャット UI とローカル API
+- [caveman](/ja/caveman): 🪨 トークンが多いのに少ないトークンで済むのはなぜ — 穴居人のように話すことでトークン使用量を 65% 削減する Claude Code スキル
+- [cc-connect](/ja/cc-connect): ローカルの AI コーディングエージェント（Claude Code、Cursor、Gemini CLI、Codex、Kimi CLI、OpenCode ほか 10 種類以上）とチャットプラットフォーム（Feishu/Lark、DingTalk、Slack、Telegram、Discord、WeChat Work、個人用 WeChat、QQ、LINE、Matrix、計 13 種類）を橋渡しします。チャットからリモートでコードレビュー、デバッグ、自動化を実行 — ほとんどのプラットフォームは公開 IP 不要です。
+- [cc-switch-cli](/ja/cc-switch-cli): ⭐️ Claude Code、Codex、Gemini CLI 向けのクロスプラットフォーム All-in-One CLI アシスタントツール。
+- [cc-switch](/ja/cc-switch): CC-Switch は、複数の AI CLI コーディングアシスタントの API 設定、MCP サーバー、Skills を一元管理しワンクリックで切り替えられるクロスプラットフォームのデスクトップアプリです。
+- [ccmanager](/ja/ccmanager): Claude Code / Gemini CLI / Codex CLI / Cursor Agent / Copilot CLI / Cline CLI / OpenCode / Kimi CLI のためのコーディングエージェントセッションマネージャー
+- [ccstatusline](/ja/ccstatusline): Claude Code CLI 向けの高度にカスタマイズ可能なステータスラインフォーマッター。Powerline 対応、テーマ、モデル情報・git ブランチ・トークン使用量・キャッシュヒット率などのウィジェットを備えています。
+- [ccxt](/ja/ccxt): JavaScript、TypeScript、Python、PHP、C#、Go、Java で 100 以上の取引所に対応した暗号資産トレーディング API。
+- [chatblade](/ja/chatblade): Chatblade は、OpenAI の ChatGPT と対話するための多機能なコマンドラインインターフェース (CLI) ツールです。
+- [chatbox](/ja/chatbox): 高性能な AI クライアント
+- [chatgpt](/ja/chatgpt): ChatGPT のためのコマンドラインインターフェース
+- [chroma](/ja/chroma): AI のための検索インフラ
+- [clanker](/ja/clanker): ターミナルから自然言語コマンドで AWS、Kubernetes などのクラウドインフラを照会・作成・管理します。
+- [claude-code-router](/ja/claude-code-router): Claude Code を複数のモデルバックエンドで動作させるためのルーターで、柔軟な切り替え、自動ルーティング、スムーズなマルチモデル連携に対応しています。
+- [claude-code](/ja/claude-code): Claude Code はターミナル内で動作するエージェント型コーディングツールで、コードベースを理解し、日常的な作業の実行、複雑なコードの説明、git ワークフローの対応を通じて、より速くコードを書けるよう支援します。すべて自然言語のコマンドで行えます。
+- [claude-conversation-extractor](/ja/claude-conversation-extractor): Claude Code の内部ストレージからきれいな会話ログを抽出します。
+- [claude-gym](/ja/claude-gym): ローカルログを監視し、長時間実行されるタスク中に Claude Code を使って開発しているユーザーにデスクサイドの運動を思い出させます。
+- [claude-hud](/ja/claude-hud): Claude Code のプラグインで、何が起きているか - コンテキスト使用量、アクティブなツール、実行中のエージェント、ToDo の進行状況を表示します。
+- [claude-mem](/ja/claude-mem): すべてのエージェントに.sessionをまたぐ永続的なコンテキストを提供します。セッション中のエージェントの動作をすべて記録し、AIで圧縮して、関連するコンテキストを以降のセッションに再注入します。
+- [claude-scholar](/ja/claude-scholar): 学術研究と软件开发のための半自動研究アシスタント。アイデア出し、コーディング、実験、執筆、出版の各段階で Claude Code、Codex CLI、Kimi Code CLI、OpenCode に対応しています。
+- [claude-squad](/ja/claude-squad): Claude Code、Codex、OpenCode、Amp などの複数の AI ターミナルエージェントを管理します。
+- [claude-tap](/ja/claude-tap): Claude Code、Codex CLI、Gemini CLI、Cursor CLI、OpenCode、Kimi/Kimi Code、Pi、Hermes などのコーディングエージェントの API トラフィックをローカルのトレースビューアで傍受・調査します。
+- [claude-usage](/ja/claude-usage): ローカルログをスキャンしてブラウザまたは VS Code でダッシュボードを表示し、Claude のトークン使用量を可視化してコストを見積もります。
+- [claude_code_src](/ja/claude_code_src): 2026年3月31日、Claude Code は誤ってソースコードを含むファイルを npm リポジトリにアップロードしました（バージョン 2.1.88）。cli.js.map は 57MB で、Claude Code のソースコードはその sourcesContent フィールドにあり、展開・復元すると約 70 万行のコードになります。
+- [claudecodeui](/ja/claudecodeui): CloudCLI（Claude Code UI aka）を使って、モバイルとウェブで Claude Code、OpenCode、Cursor CLI、Codex を利用できます。CloudCLI は無料のオープンソース WebUI/GUI で、Claude Code のセッションやプロジェクトの管理に役立ちます。
+- [claudex](/ja/claudex): ローカルに Anthropic 互換のプロキシを立てて、Claude Code を ChatGPT Codex に接続します。
+- [claurst](/ja/claurst): 成果产出型開発者のためのエージェント型コーディング。
+- [cli-anything](/ja/cli-anything): HKU Data Science Lab のオープンソース agent-native ツールキットで、7 段階の自動パイプラインにより任意のソフトウェア (GIMP、Blender、LibreOffice、Draw.io など) 向けの構造化された CLI を生成します。脆い GUI 自動化や限定された API なしでも、AI エージェントが実際の専門ソフトウェアを操作できます。
+- [cli-pulse](/ja/cli-pulse): 50以上の AI CLI ツール (Claude Code、Codex、Gemini、Cursor、Copilot…) の使用量・コスト・割り当てをリアルタイムに監視。さらにスマートフォンから Mac の AI コーディングセッションを遠隔操作できます。macOS メニューバー · iOS アプリ
+- [cli](/ja/cli): Bito CLI（Command Line Interface）は Bito AI のチャット機能にコマンドラインからアクセスできるようにします。今後 CLI は、より複雑な自動化と生産性をサポートするため、より多くの関数と新しいコマンドオプションを追加していきます。
+- [clickclickclick](/ja/clickclickclick): 任意の LLM（ローカルまたはリモート）による Android と コンピュータの自律的な操作
+- [cline](/ja/cline): SDK、IDE 拡張機能、CLI アシスタントとして提供される自律型コーディングエージェント。
+- [clipsketch-ai](/ja/clipsketch-ai): 動画の瞬間を手描きの物語に変身させる
+- [cloudflare-agents](/ja/cloudflare-agents): Cloudflare ネットワーク上で永続的かつステートフルな AI エージェントを構築・デプロイし、状態管理、スケジューリング、ワークフロー、リアルタイム通信を標準搭載しています。
+- [clypra](/ja/clypra): Tauri、React、TypeScript で構築されたオープンソースのデスクトップ動画エディター。マルチトラックタイムライン、フレーム単位の正確なトリミング、プロ级的な音声波形、FFmpeg による書き出し、ネイティブなクロスプラットフォーム性能を広帯します。
+- [code2prompt](/ja/code2prompt): コードベースを単一の LLM プロンプトに変換する Rust CLI。ソースツリー、Handlebars テンプレート、トークンカウント、Git 統合に対応し、Python SDK と MCP Server が付属します。
+- [codegraph](/ja/codegraph): コードベースをローカルのナレッジグラフにインデックス化し、ファイル探索を効率的なグラフクエリに置き換えることで、AI コーディングエージェントを高速かつ安価にします。
+- [codewhale](/ja/codewhale): オープンソースでコミュニティ駆動のエージェントハーネス
+- [codex](/ja/codex): OpenAI Codex CLI - ターミナルで動く軽量なコーディングエージェント
+- [conductor](/ja/conductor): GitHub Copilot SDK と Anthropic Agents SDK を使ってマルチエージェントのワークフローを定義・実行する CLI ツール
+- [confucius4-tts](/ja/confucius4-tts): NetEase Youdao のオープンソース LLM ベース多言語ゼロショット音声クローン TTS エンジン。参照テキスト不要で、14 言語におけるアクセントのない言語間移管と感情の保持に対応します。
+- [context-mode](/ja/context-mode): AI エージェント向けのコンテキストサンドボックスとセッション継続エンジン。大きなツール出力を横取りし、11 個の MCP ツールで生データをコンテキストウィンドウの外に保持し、SQLite + FTS5 でセッションイベントを記録するため、圧縮しても状態が失われません。
+- [continue](/ja/continue): オープンソースのコーディングエージェント
+- [copilot](/ja/copilot): GitHub Copilot CLI は Copilot コーディングエージェントの力を直接ターミナルにもたらします。
+- [crawl4ai](/ja/crawl4ai): Web サイトのクロールとスクレイプで、ウェブコンテンツを LLM にそのまま渡せるクリーンな Markdown に変換し、RAG、エージェント、データパイプラインを支えます。
+- [cross-platform-llm-client](/ja/cross-platform-llm-client): 標準的なクラウド API と、カスタムおよび検閲なしの言語モデルのデバイス上オフライン実行をシームレスに切り替えられる統合クロスプラットフォーム AI クライアント。
+- [crush](/ja/crush): Charm チームによるターミナル向け AI コーディングエージェント
+- [ctx](/ja/ctx): 過去のコーディングエージェントのセッションを高速にローカル検索するオープンソース CLI。Rust とローカル SQLite インデックスで書かれ、ctx は Claude Code、Codex、Cursor、Pi 他 40 以上のエージェントの履歴を自動検出・取り込むため、現在および将来のエージェントは生ログ検索の約 50 分の 1 のトークン量で過去の判断、コマンド、失敗を再利用できます。
+- [cursor](/ja/cursor): AI によるコーディング支援を深く統合したモダンなコードエディタ
+- [deadend-cli](/ja/deadend-cli): エージェント型ペネトレーションテストツール。完全セルフホスト対応。LiteLLM 上のすべてのモデル (Ollama, anthropic, openai...) を利用できます。
+- [deepseek-harness](/ja/deepseek-harness): DeepSeek のオープンソースエージェントハーネス (dsh) で、Cordis を基盤とする「すべてがプラグイン」アーキテクチャを採用。プロファイルの起動、プラグイン管理、npx でローカル起動できる Web UI を統合しています。
+- [deepseek-reasonix](/ja/deepseek-reasonix): ターミナルでコスト効率のよい AI コーディングエージェントを実行。DeepSeek のプレフィックスキャッシュに最適化され、API コストを最小化します。
+- [design-extract](/ja/design-extract): 稼働中のウェブサイトからデザイン言語を抽出し、マルチプラットフォームのコードと Design Token を生成し、システムの一貫性を監査します。
+- [determined](/ja/determined): Determined はオープンソースの機械学習プラットフォームで、分散学習、ハイパーパラメータ調整、実験追跡、リソース管理を簡素化します。PyTorch と TensorFlow に対応しています。
+- [dexter](/ja/dexter): 深い金融リサーチのための自律型エージェント — 金融向けの Claude Code です。TypeScript で書かれ Bun で動作する Dexter は、複雑な問いを手順立てた計画に分解し、適切な金融データ API（リアルタイムの損益計算書、キャッシュフロー、貸借対照表）を選び、結果を自己検証して|dataが裏付けられた確信ある回答が出るまで磨き込みます。
+- [dify](/ja/dify): エージェントワークフロー開発向けの本番対応プラットフォーム。
+- [easy-llm-cli](/ja/easy-llm-cli): 複数の LLM モデルに対応したオープンソースの AI エージェント
+- [eightctl](/ja/eightctl): Eight Sleep のデータを取得し、ポッドを制御する CLI。
+- [elia](/ja/elia): elia は LLM と対話するためのアプリケーションで、完全にターミナル内で動作し、キーボード中心・効率的で楽しく使えるように設計されています!
+- [evo](/ja/evo): 並列の LLM サブエージェントを実行して指標を発見し、実験を通じてコードを反復し、tree-search の方式でスコアを登らせる autoresearch オーケストレーター。Karpathy の autoresearch に共有状態、ゲート、リモートサンドボックスを加えたものです。
+- [excel-mcp-server](/ja/excel-mcp-server): Excel ファイル操作用の Model Context Protocol サーバー
+- [fara](/ja/fara): ウェブページを視覚的に認識し、コンピューターのマウスとキーボードを操作して複数ステップの操作を実行することで、ウェブ上のタスクを自動化します。
+- [firecrawl-mcp-server](/ja/firecrawl-mcp-server): 🔥 Firecrawl 公式 MCP サーバー - Cursor、Claude などの LLM クライアントに強力な Web スクレイピングと検索を追加します。
+- [firecrawl](/ja/firecrawl): 大規模に Web を検索・スクレイピング・操作し、ページをクリーンな Markdown や構造化データに変換して AI エージェントがそのまま使えるようにする API と SDK です。
+- [fireworks-tech-graph](/ja/fireworks-tech-graph): yizhiyanhua-ai のオープンソース Claude Code Skill。日本語や英語などの自然言語で書いたシステム説明を、8 種類の視覚スタイルと 14 種類の UML / AI-Agent 図の SVG と 1920px PNG に変換します。AI/RAG/Mem0/Multi-Agent パターン向けの領域知識を組み込み済みで、DSL もドラッグ＆ドロップも不要です。
+- [flowtrace](/ja/flowtrace): AI エージェントのワークフローを監査可能な一連のステップとして実行し、各出力をバージョン管理下のリポジトリに保存して検証、デバッグ、再利用に供します。
+- [fox](/ja/fox): 高性能なローカル LLM 推論サーバーで、Ollama の直接的な代替。プレフィックスキャッシュと連続バッチ処理により、より低い TTFT と高いスループットを実現します。
+- [gastown](/ja/gastown): マルチエージェントのワークスペースマネージャー
+- [gemini-cli](/ja/gemini-cli): Gemini CLI は Google が公式にリリースしているコマンドラインツールです。開発者向けの AI アシスタントとして設計され、ローカルのツールに接続し、コードを理解して、ワークフローを効率化します。
+- [gemini-mcp-tool](/ja/gemini-mcp-tool): AI アスタントが Google Gemini CLI と連携するための MCP サーバです。Gemini の巨大なトークンウィンドウを活用し、大容量ファイルの解析とコードベースの理解に役立ちます。
+- [gemini-web2api](/ja/gemini-web2api): Google Gemini のウェブインターフェースを、無料で自ホストでき、OpenAI と互換性のある API に変換します。開発と実験のために最適です。
+- [get-shit-done](/ja/get-shit-done): 計画と調査からコードの実行と検証まで、仕様駆動型のソフトウェア開発を AI エージェントで管理します。コマンドラインからそのまま実行できます。
+- [gifgrep](/ja/gifgrep): GIF を grep する。足は地に付けっぱなし。
+- [github-mcp-server](/ja/github-mcp-server): GitHub 公式 MCP サーバー
+- [gpt-cli](/ja/gpt-cli): ChatGPT、Claude、Bard のコマンドラインインターフェース
+- [gpt-engineer](/ja/gpt-engineer): gpt-engineer は、自然言語で AI と対話することでウェブアプリケーションを自動生成する商用プロジェクトです。
+- [gpt_academic](/ja/gpt_academic): GPT/GLM などの大規模言語モデルに実用的な対話インターフェースを提供し、論文の閲覧・推敲・執筆を特に最適化します。モジュール設計で、独自のショートカットボタンや関数プラグイン、Python と C++ でのプロジェクト解析・自己翻訳、PDF/LaTeX 論文の翻訳と要約、複数 LLM モデルへの並列問い合わせ、chatglm3 などのローカルモデルに対応し、通义千问, deepseekcoder, 讯飞星火, 文心一言, llama2, rwkv, claude2 とも連携します。
+- [gptcommit](/ja/gptcommit): LLM でコミットメッセージを書くための git prepare-commit-msg フック。
+- [gptme](/ja/gptme): ターミナル内で動くエージェント。ローカルツールを備えたコード生成、ターミナル操作、Web閲覧に対応。永続的な自律エージェントを自分で構築できます。
+- [gptscript](/ja/gptscript): GPTScript は、OpenAI に代表される大規模言語モデル (LLM) との対話を自動化する新しいスクリプト言語です
+- [gptui](/ja/gptui): GPTUI はターミナル内で動作する GPT 会話用 TUI (Textual User Interface) ツールです
+- [graphrag](/ja/graphrag): グラフベースのモジュール型 Retrieval-Augmented Generation (RAG) システム
+- [grok-cli](/ja/grok-cli): Grok API 向けのオープンソースコーディングエージェント
+- [gtt](/ja/gtt): Google Translate TUI (オリジナル版)。現在 Apertium、Bing、ChatGPT、DeepL、DeepLX、Google、LibreTranslate、Reverso に対応しています。
+- [guardian-cli](/ja/guardian-cli): Guardian は AI を活用した侵入テスト自動化のための本番対応 CLI ツールで、Google Gemini と LangChain を用いて知的な段階的侵入テストワークフローを编排します。
+- [handler](/ja/handler): ターミナル用の A2A プロトコルクライアント
+- [harbor](/ja/harbor): エージェント評価の実行と RL 環境の作成・利用のためのフレームワーク (git と Docker が必要)
+- [headroom-desktop](/ja/headroom-desktop): Claude Code と Codex の利用量を 2 倍に扩容
+- [headroom](/ja/headroom): ツール出力、ログ、ファイル、RAG チャンクを LLM に届ける前に圧縮。トークンを 60-95% 削減し、回答品質はそのまま。ライブラリ、プロキシ、MCP サーバー。
+- [hermes-agent](/ja/hermes-agent): Nous Research が開発した自己改善型 AI エージェント。組み込みの学習ループを持つ唯一のエージェントです
+- [hermes-control-interface](/ja/hermes-control-interface): Hermes AI エージェントスタック向けのセルフホスト型 Web ダッシュボード。パスワード保護の下にチャット、ターミナル、ファイル、トークン分析、MCP サーバー、マルチエージェントワークフローを管理できます。
+- [hermes-web-ui](/ja/hermes-web-ui): Hermes Agent のチャットセッション管理、チャネル設定、使用状況の監視、ジョブのスケジュール設定のためにセルフホスト型 Web ダッシュボードを展開します。
+- [hermes-webui](/ja/hermes-webui): 永続的かつ自己改善する Hermes AI エージェントと対話・管理するためのセルフホスト型 Web インターフェースを提供し、継続的な学習とタスク自動化を可能にします。
+- [hermes-workspace](/ja/hermes-workspace): チャット、ファイル、メモリ、スキル、ターミナルを備えた統一ワークスペースでAIエージェントを管理します。
+- [hindsight](/ja/hindsight): 長期記憶を世界・経験・メンタルモデルの biomimetic な三層構造で整理し、retain/recall/reflect プリミティブを使うオープンソースのエージェント記憶システム。AIエージェントが履歴を検索するだけでなく、本当に学習できます。
+- [horizon](/ja/horizon): セルフホスト型の AI ニュースレーダー。Hacker News、Reddit、RSS、Telegram、GitHub などを集約・取得・採点・重複排除・要約し、日英二言語のブリーフィングを生成します。Pages での公開、メール購読、Feishu/Slack/Webhook プッシュ、MCP 統合にも対応します。
+- [how2](/ja/how2): 外部 AI サーバーを利用して最適な unix コマンドライン候補を見つけます
+- [huggingface](/ja/huggingface): Huggingface Hub 用の公式 Python クライアント
+- [hummingbot](/ja/hummingbot): 中央集権型と分散型の暗号通貨取引所向けの自動取引ボットを構築・デプロイします。
+- [hyperframes](/ja/hyperframes): CLI とエージェント向けフレームワークを使って、HTML、CSS、JavaScript のアニメーションから決定論的な MP4 動画を書き出します。
+- [insforge](/ja/insforge): エージェントに優しいバックエンドプラットフォームを提供し、AIがデータベース、認証、ストレージ、サーバーレス関数を直接設定できるようにします。
+- [inspector](/ja/inspector): MCP サーバー向けのビジュアルテストツール
+- [jcode](/ja/jcode): 最も省メモリでインテリジェントなターミナル向けAIコーディングエージェント。Claude、OpenAI、Gemini、Copilot、Azure、MCP、TUI に対応しています。
+- [junie](/ja/junie): JetBrains が開発した AI コーディングアシスタント
+- [khoj](/ja/khoj): あなたの AI セカンドブレイン。セルフホスト可能。ウェブやドキュメントから回答を得ます。カスタムエージェントの作成、自動化のスケジュール設定、深掘り調査ができます。オンラインまたはローカルの LLM を你自己的で自律的な ...
+- [kimi-cli](/ja/kimi-cli): MoonshotAI がリリースした AI エージェントで、ソフトウェア開発タスクやターミナル操作を支援します。
+- [kimi-code](/ja/kimi-code): MoonshotAI による次世代エージェントの出発点。ターミナルの中で動く AI コーディングエージェントで、コードの読み書き、シェルコマンドの実行、ファイル検索を手助けし、ソフトウェア開発タスクを速く終えられます。
+- [kolosal-cli](/ja/kolosal-cli): Llama 3.3、DeepSeek-R1、Phi-4、Gemma 3、Mistral Small 3.1 などの大規模言語モデルを実行できる、Ollama と Qwen Code の超軽量代替です。
+- [kuku](/ja/kuku): macOSで、パーソナルWiki、AIによる編集、グラフナビゲーション、任意の暗号化同期を備えたローカルMarkdownノート保管庫を管理します。
+- [lacy](/ja/lacy): シェルと対話 — コマンドは実行され、質問はAIに任されます。接頭辞は不要です。
+- [langchain](/ja/langchain): エージェントエンジニアリングのプラットフォーム。
+- [langflow](/ja/langflow): Langflowは、AIエージェントとワークフローを構築・デプロイするための強力なツールです。
+- [last30days-skill](/ja/last30days-skill): Reddit、X、YouTube、HN、Polymarket、およびウェブ上のあらゆるテーマを調査し、根拠のある要約にまとめるAIエージェントスキル
+- [lightpanda](/ja/lightpanda): AIと自動化のために設計されたヘッドレスブラウザ
+- [lightweight-charts](/ja/lightweight-charts): TradingViewの軽量で高性能な金融チャートライブラリ。HTML5 canvas上でインタラクティブなローソク足、折れ線、エリアチャートを描画します。
+- [linkedin-cli](/ja/linkedin-cli): LinkedInアカウントの制御とリアルタイムデータの取得のためのAIエージェント向けCLI。
+- [linkedin-mcp-server](/ja/linkedin-mcp-server): LinkedIn用のオープンソースMCPサーバー。ClaudeなどMCP対応のAIエージェントにプロフィール、会社、求人、メッセージへのアクセスを提供します。
+- [litecode](/ja/litecode): 8kコンテキストのAIモデル向けのCLIツール
+- [litellm](/ja/litellm): OpenAI形式ですべてのLLM APIを呼べます。Bedrock、Azure、OpenAI、Cohere、Anthropic、Ollama、Sagemaker、HuggingFace、Replicate（100以上のLLM）に対応
+- [llama.cpp](/ja/llama.cpp): C/C++によるLLM推論
+- [llamafile](/ja/llamafile): 単一ファイルでLLMを配布・実行します。
+- [llm-checker](/ja/llm-checker): ハードウェアをスキャンし、ローカルで実行できる LLM や sLLM モデルを正確に教えてくれる高度な CLI ツールで、Ollama と完全に統合されています。
+- [llm-course](/ja/llm-course): ロードマップと Colab ノートブックで大規模言語モデル（LLM）を入門するコース。
+- [llm-pid-tuner](/ja/llm-pid-tuner): LLM に基づくミニマルな PID 自動調整システム (CLI バージョン)
+- [llm-wiki-compiler](/ja/llm-wiki-compiler): ナレッジコンパイラ。生の素材を入れて、リンクされた wiki を出力。Karpathy の LLM Wiki パターンに着想。
+- [llm-workflow-engine](/ja/llm-workflow-engine): LLM 向けの強力な CLI とワークフロー マネージャー (コアパッケージ)
+- [llm](/ja/llm): コマンドラインから大規模言語モデルにアクセス
+- [llm_client](/ja/llm_client): ローカル LLM 向けの最も簡単な Rust インターフェースと、確率的 LLM のpirationから決定論的シグナルを取り出すインターフェース
+- [llmfit](/ja/llmfit): 数百のモデルとプロバイダー。ひとつのコマンドで自分のハードウェアで動くものが見つかる。
+- [lobehub](/ja/lobehub): 🤯 LobeHub は、主エージェント オペレーターとしてあなたのエージェントを 7×24 運用に整え、AI チーム全体の採用・スケジュール管理・報告を行います。
+- [longcat-video](/ja/longcat-video): Meituan のオープンソース 13.6B 基盤動画生成モデル。テキスト/画像/音声から動画生成と動画継続を統合し、分単位の生成とマルチリワード RLHF を実現。
+- [lottie](/ja/lottie): Text-to-lottie はオープンソースのフレームワークで、コーディングエージェント (Claude Code、Codex、Cursor など) がテキストプロンプトから本番対応の Lottie アニメーションを生成できるようにします。ホットリロードのプレーヤーでライブプレビューと検査ができます。
+- [maigret](/ja/maigret): ユーザー名だけで 3000 以上のウェブサイトから個人のオンラインアカウントを探し、詳細な OSINT レポートを生成します。
+- [many-ai-cli](/ja/many-ai-cli): 承認の管理と並列 AI コーディング CLI セッションの監視を行うローカル Web ダッシュボード。
+- [markdansi](/ja/markdansi): Micro-Mark に基づく TypeScript 製 Markdown から ANSI への変換ツール。URL、表、リストなどをサポート。
+- [mcp-atlassian](/ja/mcp-atlassian): Atlassian ツール (Confluence、Jira) 向け MCP サーバー
+- [mcp-cli](/ja/mcp-cli): MCP (Model Context Protocol) サーバーと対話するための軽量な Bun ベース CLI。
+- [mcp-client-cli](/ja/mcp-client-cli): LLM プロンプトを実行し MCP クライアントを実装するためのシンプルな CLI。
+- [mcp-client-for-ollama](/ja/mcp-client-for-ollama): Ollama 向けの TUI MCP クライアントで、ローカル LLM の威力を発揮します。すべての主要 MCP プリミティブ（ツール、プロンプト、リソース）、エージェントモード、マルチサーバー、モデルの切り替え、ストリーミング応答に対応しています。
+- [mcp-server-browserbase](/ja/mcp-server-browserbase): Browserbase と Stagehand を使って LLM がブラウザを操作できるようにする MCP サーバー
+- [mcp-server](/ja/mcp-server): Financial Datasets の株式市場 API と対話するための MCP サーバー。
+- [mcp](/ja/mcp): Browser MCP は、AI アプリケーションがブラウザを制御できるようにする Model Context Provider (MCP) サーバーです。
+- [mcphost](/ja/mcphost): CLI ホストアプリケーションで、Model Context Protocol (MCP) を通じて Large Language Model (LLM) が外部ツールとやり取りできるようにします。
+- [mcpm.sh](/ja/mcpm.sh): MCPM はオープンソースのサービスであり、MCP サーバーを管理するための CLI パッケージ管理ツールです。
+- [meetily](/ja/meetily): プライバシーを最優先した Rust 製の AI ミーティングアシスタントです。4 倍高速な Parakeet/Whisper によるリアルタイム文字起こし、話者分離、Ollama による要約をすべてローカルで処理します。macOS と Windows 向けワンクリックインストーラー、Linux はソースからビルド。クラウドは不要です。
+- [mempalace](/ja/mempalace): ベンチマーク評価で最も成績のよいオープンソース AI メモリシステムです。しかも無料です。
+- [mercury-agent](/ja/mercury-agent): 魂に導かれる AI エージェントで、権限制御が強化されたツール、トークン予算、マルチチャネルアクセスを備えています。CLI または Telegram から 24 時間 365 日稼働します。
+- [milvus](/ja/milvus): Milvus は、スケーラブルなベクトル ANN 検索のために構築された高性能なクラウドネイティブなベクトルデータベースです
+- [mission-control](/ja/mission-control): AI エージェント群をオーケストレーションするためのセルフホスト型ダッシュボード — タスクの割り当て、コストの追跡、セキュリティの監査
+- [mistral-vibe](/ja/mistral-vibe): Mistral のオープンソース CLI コーディングアシスタント。
+- [ml-intern](/ja/ml-intern): Hugging Face エコシステムを活用したコマンドラインインターフェースから、コードを調査・記述・配布することで、機械学習の開発を自動化します。
+- [mlx-knife](/ja/mlx-knife): huggingface 上の MLX モデルを管理するための ollama 風 CLI ツール (pull, rm, list, show, serve など)
+- [mmx-cli](/ja/mmx-cli): MiniMax AI Platform 公式の CLI で、テキストチャット、画像生成、動画生成、音声合成、音楽作成、画像理解、Web 検索に対応しています。
+- [mods](/ja/mods): パイプラインのための、コマンドライン向けAI。
+- [moltbot](/ja/moltbot): Moltbotは、自分のデバイス上で動かす個人のAIアシスタントです。
+- [moss-tts-nano](/ja/moss-tts-nano): MOSS-TTS-Nanoは、MOSI.AIとOpenMOSSチームが開発した0.1Bパラメータのオープンソース多言語テキスト読み上げモデルで、純粋な自己回帰（Audio Tokenizer + LLM）パイプラインを採用しています。48 kHzステレオ、4コアCPUでのストリーミング、20言語、ゼロショット音声クローンに対応します。
+- [motion-canvas](/ja/motion-canvas): TypeScriptライブラリとリアルタイムプレビューエディタを使って、ベクターアニメーションをプログラムで作成しオーディオに同期させます。
+- [n8n-mcp](/ja/n8n-mcp): n8nの完全なノードライブラリ（コア816 + コミュニティ1029）、操作、2352のテンプレート、ワークフロー管理APIをAIアシスタントに公開し、n8nワークフローの検索・検証・生成・デプロイを可能にするMCPサーバーです。
+- [nanobot](/ja/nanobot): ツール、チャット、ワークフローのための軽量オープンソースAIエージェント。
+- [new-api](/ja/new-api): 集約と配信のための統合AIモデルハブ。さまざまなLLMをOpenAI互換、Claude互換、Gemini互換の形式に変換できます。集中型ゲートウェイです。p...
+- [next-ai-draw-io](/ja/next-ai-draw-io): ウェブアプリまたはデスクトップアプリの自然言語コマンドで、複雑なクラウドアーキテクチャやフローチャート在内的にdraw.ioの図を作成・編集します。
+- [nika](/ja/nika): AI向けワークフローエンジン：単一の .nika.yaml DAG（LLMステップ、シェルステップ、ツール呼び出し）を、トークンを消費する前に静的チェック（nika check: schema, permits, cost floor）し、実行後に改ざん不能なトレース（nika trace verify）を残します。Local-firstで、mockとOllamaのパスにAPIキーは不要です。
+- [no-mistakes](/ja/no-mistakes): 実際のremoteの前に座るローカルgitプロキシ。no-mistakesへのpushは使い捨てworktreeを起動し、AI主導の検証パイプライン（review → test → docs → lint → push → PR → CI）を実行し、すべてのゲートがグリーンになった後にのみ、設定されたpush先へブランチを転送してクリーンなPRを作成します。
+- [notebooklm-mcp-cli](/ja/notebooklm-mcp-cli): Google NotebookLMへのプログラムアクセス — コマンドラインインターフェース（CLI）、Model Context Protocol（MCP）サーバー、AIエージェントスキル経由。
+- [notion-mcp-server](/ja/notion-mcp-server): 公式 Notion MCP サーバー
+- [oh-my-claudecode](/ja/oh-my-claudecode): チーム为先の本格的な Claude Code 向けマルチエージェント・オーケストレーション
+- [oh-my-openagent](/ja/oh-my-openagent): omo/lazycodex: トークンravoな人のためのコーディングエージェント。複雑なコードベースのための唯一のエージェントハーネス。あなたのCodexのために、あなたのOpenCodeのために。
+- [oh-my-pi](/ja/oh-my-pi): ミニマルなPiコーディングエージェントの batteries-included フォーク — LSP、デバッグアダプタ、永続ランタイム、ブラウザ／デスクトップ自動化、サブエージェントを標準搭載で追加します。
+- [ollama](/ja/ollama): Llama 2、Mistral などの大規模言語モデルをすぐに使い始める
+- [open-design](/ja/open-design): オープンソースの Claude Design 代替 — お使いのノートPCの Claude Code / Codex / Cursor CLI をデザインエンジンに変えます。ブリーフひとつ入力して UI プロトタイプ、デッキ、動画、ブランド品質のアーティファクトをストリーミング。150 種の DESIGN.md システム、100 以上の skills、261 のプラグインが標準搭載です。
+- [open-interpreter](/ja/open-interpreter): OpenAI の Code Interpreter のオープンソースでローカル実行される実装
+- [open-notebook](/ja/open-notebook): Google NotebookLM のオープンソースでプライバシー重視の代替。18 以上の AI プロバイダーを備えた自分だけの知識ベースを自前の環境でホストし、マルチモーダル調査、コンテキスト対応チャット、専門的なマルチスピーカーのポッドキャスト生成に対応します。
+- [open-webui](/ja/open-webui): 使いやすい AI インターフェース（Ollama、OpenAI API などに対応）
+- [openagent](/ja/openagent): ターミナル向けのオープンソースエージェント型コーディング CLI。複数プロバイダー（OpenAI, Anthropic, Gemini, Mistral, Groq, DeepSeek, xAI, Ollama, OpenRouter）に対応し、トークン効率が良く、ウェブ検索と MCP サーバーサポートを備えています...
+- [openai-cli](/ja/openai-cli): OpenAI API 用のコマンドラインクライアント
+- [openai_realtime_client](/ja/openai_realtime_client): Python で OpenAI の Realtime API と対話するためのシンプルなクライアントとユーティリティ
+- [openalice](/ja/openalice): あなただけのウォールストリート — 株式、暗号資産、商品、為替、マクロを扱う AI トレーディングエージェント。リサーチからポジションの建玉、継続的な管理、決済までを一気通貫でカバー。UTA はブローカー認証情報を分離し、Trading-as-Git は監査可能な履歴を残し、すべての注文に明示的な人間の承認が必要です。
+- [openapi-tui](/ja/openapi-tui): OpenAPI v3.0 および v3.1 仕様で定義された API を一覧・閲覧・実行するターミナル UI
+- [openclaude](/ja/openclaude): どこでも動く。何でも使える
+- [openclaw](/ja/openclaw): 自分のデバイス上で動かす個人用 AI アシスタント。
+- [opencli](/ja/opencli): 任意のウェブサイトを CLI 化し、AI エージェントでログイン済みのブラウザを使い回す
+- [opencode-anthropic-login-via-cli](/ja/opencode-anthropic-login-via-cli): Claude Pro/Max サブスクリプションで Anthropic モデルを使うための OpenCode プラグイン
+- [opencode](/ja/opencode): ターミナルのために作られた AI コーディングエージェント。
+- [openfang](/ja/openfang): スケジュールに従って自律エージェントを実行し、リサーチ、リード生成、ソーシャルメディア管理などの継続的なタスクを処理します。
+- [openharness](/ja/openharness): 任意の LLM に対応したオープンソースのローカル端末 cli
+- [openhuman](/ja/openhuman): デスクトップで個人の AI エージェントを実行し、Gmail、Slack、Notion などの接続アプリから自動的にプライベートなナレッジベースを構築します。
+- [openspec](/ja/openspec): 仕様駆動開発（spec-driven development）のための AI ネイティブなシステム
+- [openwolf](/ja/openwolf): より鋭いコンテキスト。より少ないトークン。Claude Code 用のオープンソースミドルウェア。
+- [orca](/ja/orca): Orca は多数の並列エージェントを扱うための ADE です。Codex、ClaudeCode、OpenCode、Pi などをそれぞれ専用の worktree で並べて実行し、まとめて管理できます。デスクトップ、モバイル、VPS に対応しています。
+- [ordercli](/ja/ordercli): Foodora と Deliveroo のための CLI
+- [oterm](/ja/oterm): ollama のためのテキストベースのターミナルクライアント。
+- [paddleocr](/ja/paddleocr): 画像や PDF 文書から構造化されたテキスト、表、数式を抽出し、LLM で扱える形にします。
+- [pal-mcp-server](/ja/pal-mcp-server): Claude Code / GeminiCLI / CodexCLI と [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / カスタムモデル / すべて] が一つになって連携する力。
+- [patent](/ja/patent): 19 のソースから開発ツールのアイデアに相当する既存実装を検索し、ローカルの意味類似度で順位付け。オプションの LLM で飽和度を評価
+- [personal_ai_infrastructure](/ja/personal_ai_infrastructure): セルフホスト型の個人用 AI インフラストラクチャ。ファイルシステムをコンテキストとして、スキルとメモリを基盤として Claude Code 上に長く動き続けるデジタルアシスタントを構築し、あなたの目標と理想の状態を学びます。
+- [pi](/ja/pi): AI エージェントツールキット：統一された LLM API、エージェントループ、TUI、コーディングエージェント CLI
+- [pixel2motion](/ja/pixel2motion): nolangz のオープンソース Codex/Claude Skill。静止したラスターロゴを清潔な SVG に変換し、監査・再生可能な SVG アニメーションと HTML ショーケースページを生成します。
+- [playwright-mcp](/ja/playwright-mcp): Microsoft の公式 MCP サーバーで、構造化されたアクセシビリティスナップショットを通じて Playwright のブラウザ自動化を LLM に提供します
+- [pocketpaw](/ja/pocketpaw): 30 秒であなたの AI エージェントが。30 時間ではありません。セルフホスト型の個人用 AI。デスクトップインストーラー、マルチエージェントの Command Center（Deep Work）、7 層のセキュリティを備えています。Anthropic、OpenAI、Ollama に対応。
+- [ponytail](/ja/ponytail): AIエージェントをその部屋で最も怠惰シニア開発者のように考えさせます。最高のコードは書かれたことのないコードです。
+- [popnow-cli](/ja/popnow-cli): PopNow の公式 CLI。商用 API 経由で動画、画像、音楽、音声を生成し、課金される実行の前に価格を確認します。Node.js 22.12 以降が必要です。
+- [praisonai](/ja/praisonai): 5行のコードで自律的かつ自己改善するマルチエージェントAIシステムを構築・デプロイ。100以上のLLM、MCP、ディープリサーチ、ビジュアルオーケストレーションに対応したPython/YAMLフレームワークです。
+- [prime-agent](/ja/prime-agent): Prime Agentは自己改善型のRLMコーディング＆リサーチエージェントで、永続的なIPython制御環境と継続的に改良されるハーネスを備えており、長時間の作業やバックグラウンド処理向けに設計されています。
+- [qdrant](/ja/qdrant): Qdrant - 次世代AIに向けた高性能な大規模ベクトルデータベース兼ベクトル検索エンジン。クラウド版も https://cloud.qdrant.io/ で利用できます。
+- [quivr](/ja/quivr): アプリに GenAI を統合するための確かな視点の RAG 🧠 RAG ではなくプロダクトに集中しましょう。既存製品への容易な統合とカスタマイズに対応！あらゆる LLM: GPT4、Groq、Llama。あらゆるベクトルストア...
+- [rea](/ja/rea): REA (Reverse Engineer Anything) は、AI コーディングエージェントがネイティブバイナリ、Electron、.NET、APK、ファームウェア、ウェブサイトなどをエンドツーエンドでリバースエンジニアリングできる MCP ツール群です。黙示的ではなく明示的な証拠と制限事項を添えます。
+- [remotion](/ja/remotion): React コンポーネント、CSS、その他のウェブ技術を使って、MP4 動画をプログラムで作成します。
+- [repomix](/ja/repomix): 📦 Repomix は、リポジトリ全体を AI に優しい単一ファイルにまとめる強力なツールです。コードベースを Large Language Models (LLM) やその他の AI ツールに渡すのに最適です...
+- [repowise](/ja/repowise): コードベースの依存関係、git 履歴、アーキテクチャをインデックス化し、AI コーディングエージェントに深いコンテキストを提供することで、回答の品質とトークン効率を向上させます。
+- [rtk](/ja/rtk): 一般的な開発コマンドで LLM トークン消費量を 60-90% 削減する CLI プロキシ。単一 Rust バイナリ、依存関係ゼロ
+- [rust-anything](/ja/rust-anything): 元プログラムの動作を記録・再生して出力の一致を検証し、コーディングエージェントによるアプリケーションの段階的な Rust 移行を支援
+- [sag](/ja/sag): macOS の say コマンドのように、ただしモダンな声で。
+- [semantica](/ja/semantica): AI エージェントシステムに監査可能なナレッジグラフ層と意思決定インテリジェンス層を追加し、ガバナンス、推論、説明可能性を向上させます。
+- [semble](/ja/semble): AI コーディングエージェント向けの高速かつ正確なコード検索。grep+read と比べてトークン使用量を約 99% 削減
+- [sentry-for-ai](/ja/sentry-for-ai): Sentry の公式スキルライブラリ、AI コーディングアシスタント向け - Claude Code / Cursor / Codex / Grok に Sentry の設定方法、本番問題の切り分け、Sentry コンテキストを使ったコードレビューを教える 35 の Agent Skills。
+- [server](/ja/server): Triton Inference Server は、クラウドとエッジ向けの最適化された推論ソリューションを提供します。
+- [sgpt](/ja/sgpt): SGPT（shell-gpt とも呼ばれます）は、ターミナルから OpenAI モデルとシームレスにやり取りするために設計された強力なコマンドラインインターフェース (CLI) ツールです。
+- [shell-ai](/ja/shell-ai): LangChain に基づくシェルコマンド生成・実行 CLI
+- [shell_gpt](/ja/shell_gpt): GPT-5 などの AI 大言語モデルで動くコマンドライン生産性ツールで、より速く効率的にタスクを完了できます。
+- [short-video-maker](/ja/short-video-maker): テキストプロンプトからショート動画を生成し、自動音声ナレーション、字幕、ストック映像、バックグラウンドミュージックを付加します。
+- [skill-seekers](/ja/skill-seekers): ドキュメントサイト、GitHub リポジトリ、PDF ファイルを本番対応の Claude AI スキルへ変換する自動化ツールです。
+- [skills-31](/ja/skills-31): ターミナルからモジュール化された AI スクリプトを実行し、プロジェクト計画、TDD、コードリファクタリング、ツール設定などの開発業務を自動化します。
+- [skills](/ja/skills): blockchain プロトコルや分散型アプリケーションと相互作用する AI エージェントを構築するためのオープンソースの plug-and-play モジュール群を提供します。
+- [skillspector](/ja/skillspector): NVIDIA のセキュリティスキャナで、AI agent スキルのインストール前に脆弱性、悪意あるコード、セキュリティリスクを検出します。
+- [snow-cli](/ja/snow-cli): ターミナルでエージェント型のコーディング — DeepSeek、OpenAI、Gemini、Claude に同時に対応します。
+- [sonoscli](/ja/sonoscli): ターミナルから SONOS スピーカーを操作します。
+- [squeez](/ja/squeez): Claude Code、Copilot CLI、OpenCode、Gemini CLI、Codex CLI 向けの hook ベース token コンプレッサー。ランタイム依存なしで bash 出力を最大 95% 圧縮します。
+- [stable-diffusion-webui](/ja/stable-diffusion-webui): Stable Diffusion の Web UI
+- [std-ai](/ja/std-ai): AI CLI の設定（rules / skills / commands / references / MCP）を 11 のツール間で同期します — Claude Code、Codex、Cursor、Copilot、Windsurf、Gemini CLI、Aider、Cline、OpenCode、Continue.dev、An...
+- [sukgo](/ja/sukgo): 意思決定的艺术 CLI: Claude Pro、ChatGPT Plus、Gemini を一箇所に集め、比較・総合・円卓ディスカッションでより深く考える手助けをします。
+- [superx](/ja/superx): Grok Build CLI を使って X/Twitter のデータを取得し、投稿を Markdown ファイルとしてキャッシュして AI エージェントが利用できるようにします。
+- [sweet-cookie](/ja/sweet-cookie): ブラウザ cookie 抽出ライブラリ。inline 優先で、ローカル読み取りはベストエフォート。ネイティブ Node アドオン不要、TypeScript 実装、クロスプラットフォーム (macOS/Windows/Linux)。
+- [taste-skill](/ja/taste-skill): Taste-Skill - AIに良いセンスを与え、退屈でテンプレ化した内容を生成するのを防ぎます。
+- [tencentdb-agent-memory](/ja/tencentdb-agent-memory): AIエージェントに階層型の長期記憶と記号的な短期記憶を追加し、トークン使用量を減らしてタスク成功率を向上させます。
+- [tenere](/ja/tenere): Rust で書かれた LLM 用の TUI インターフェース
+- [terminal-bench](/ja/terminal-bench): ターミナル環境におけるAIエージェントのベンチマーク（gitとDockerが必要）
+- [terminalGPT](/ja/terminalgpt): ターミナルでChatGPTのようなGPTを利用できます
+- [tgpt](/ja/tgpt): tgpt はクロスプラットフォームのコマンドラインインターフェース（CLI）ツールで、APIキー不要でターミナル上でAIチャットボットを利用できます。
+- [tlm](/ja/tlm): Ollamaで動くローカルCLI Copilot。💻🦙
+- [tmuxwatch](/ja/tmuxwatch): tmux セッションを監視するシンプルな TUI
+- [tokscale](/ja/tokscale): tokscale は、Claude Code、Codex、Cursor、Gemini CLI、OpenCode など数十の AI コーディングエージェントのトークン使用量と費用をターミナル TUI で可視化し、日次のコストレポートと任意のグローバルランキングを提供します。
+- [tolaria](/ja/tolaria): Tauri + React + TypeScript で構築されたオープンソースのデスクトップアプリ（macOS / Windows / Linux）で、個人の Markdown ナレッジベースを管理します。ノートはディスク上の素の .md ファイルで、ワークスペースはネイティブの git リポジトリ、形式は AI コーディングエージェントにも扱いやすいものです。
+- [twitter-cli](/ja/twitter-cli): コマンドラインからTwitter/Xを操作し、タイムラインの閲覧、ツイートの管理、データのエクスポートがAPIキー不要で行えます。
+- [ui-tars-desktop](/ja/ui-tars-desktop): ByteDanceのオープンソースのデスクトップGUIエージェント。自然言語で視覚言語モデルを駆動し、ローカルおよびリモートのデスクトップとブラウザのインターフェースを自動操作します
+- [understand-anything](/ja/understand-anything): コードベースやWikiを解析し、視覚的な探索・検索・影響分析のためのインタラクティブなナレッジグラフを生成します。
+- [vercel-agent-browser](/ja/vercel-agent-browser): AIエージェント向けのヘッドレスブラウザ自動化CLI。高速なRust製CLIで、Node.jsにフォールバック対応。
+- [vimax](/ja/vimax): HKUデータインテリジェンスラボ（HKUDS）のオープンソースのマルチエージェント動画生成フレームワーク。アイデア、脚本、長編小説，完成済みのマルチショット動画に変換し、台本、キャラクター、絵コンテ、ショット、動画制作をエンドツーエンドで自動化します。
+- [vllm-cli](/ja/vllm-cli): vLLM を使って LLM を配信するコマンドラインツール。
+- [vllm](/ja/vllm): LLM 向けの高スループット・省メモリな推論およびサービングエンジン
+- [voice-pro](/ja/voice-pro): 無料で自ホストできる Web アプリを使い、音声クローンで音声・動画コンテンツを文字起こし・翻訳・吹き替えします。
+- [voicebox](/ja/voicebox): オープンソースでローカル優先の AI ボイススタジオがマシン上で動作し、音声のクローン、多言語音声生成、任意のアプリへの音声入力を実現します。
+- [wandb](/ja/wandb): AI 開発者プラットフォーム。Weights & Biases を使ってモデルの学習とファインチューニングを行い、実験から本番までを管理できます。
+- [weaviate](/ja/weaviate): Weaviate は、オブジェクトとベクトルの両方を保存するオープンソースのベクトルデータベースで、ベクトル検索と構造化フィルタリングを組み合わせられます。耐障害性と拡張性も備えています ...
+- [websum](/ja/websum): 差し替え可能な LLM バックエンド (Ollama、OpenAI) でウェブページや YouTube 動画を要約します。CLI、ライブラリ、Gradio UI を備えています。
+- [wechat-cli](/ja/wechat-cli): ローカルの WeChat データを問い合わせる CLI ツール — チャット履歴、連絡先、セッション、お気に入りなど。LLM 連携向けに設計されています。
+- [whatsapp-mcp](/ja/whatsapp-mcp): WhatsApp 用 MCP サーバー
+- [whatsapp](/ja/whatsapp): WhatsApp Web のマルチデバイスプロトコルに対応した、独立した WhatsApp コマンドラインインターフェース。
+- [whichllm](/ja/whichllm): ベンチマークとシステム仕様に基づいて HuggingFace のモデルをランキングし、ハードウェア上で動作する最適なローカル LLM を見つけます。
+- [whisper.cpp](/ja/whisper.cpp): OpenAI の Whisper モデルを C/C++ に移植したもの
+- [whispercpp](/ja/whispercpp): OpenAI の Whisper モデルを C/C++ に移植したもの
+- [whisperlivekit](/ja/whisperlivekit): 超低遅延のセルフホスト型音声認識で、話者の識別にも対応します
+- [yai](/ja/yai): OpenAI ChatGPT を使ってコマンドを構築・実行する、ターミナル用のアシスタント。
+
+### GUI アプリ
+
+- [7-Zip](/ja/7-zip): 7-Zip は高い圧縮率を持つファイルアーカイバです
+- [BaiduNetdisk](/ja/baidunetdisk): Baidu Netdisk は Baidu が推出的クラウドサービスで、写真、ドキュメント、音楽、連絡先をさまざまなデバイスで利用し、友人と共有できます
+- [CPU-X](/ja/cpu-x): CPU-X はシステム解析と監視のアプリケーション（Windows 用 CPU-Z に似ています）で、GNU/Linux と FreeBSD 向けの無料オープンソースソフトウェアです
+- [CapCut](/ja/capcut): CapCut、多機能で使える動画編集ツールです
+- [Chrome](/ja/chrome): Google Chrome は Google Inc が開発したウェブブラウザです
+- [Discord](/ja/discord): Discord はチャットソフトウェアです
+- [Geeknote](/ja/geeknote): Geeknote は Evernote のコマンドラインクライアントで、Linux、FreeBSD、OS X で使用できます
+- [GitHub-Desktop](/ja/github-desktop): GitHub Desktop は Electron をベースとしたオープンソースの GitHub アプリケーションです
+- [Krita](/ja/krita): Krita は無料のオープンソースのデジタル絵画アプリケーションです
+- [Microsoft-Office](/ja/microsoft-office): Microsoft Office は Microsoft の Windows OS 向けのオフィスソフトウェアスイートです
+- [OBS-Studio](/ja/obs-studio): 動画撮影とライブ配信のための無料オープンソースソフトウェア
+- [Obsidian-CLI](/ja/obsidian-cli): Obsidian は、ローカルのプレーンテキストノートのフォルダーを土台に動作する、強力で拡張可能なナレッジベースアプリケーションです
+- [PowerToys](/ja/powertoys): Microsoft PowerToys は、ユーザーの生産性を高めるために Windows の体験をカスタマイズし、簡易化するユーティリティの集まりです
+- [Raspberry-Pi-Imager](/ja/raspberry-pi-imager): Raspberry Pi Imager は、Raspberry Pi OS や他の OS を microSD カードにインストールしてすぐに使えるようにする、簡単かつ迅速な方法です
+- [Slack](/ja/slack): Slack は生産性管理プラットフォームで、誰もがコード不要の自動化と AI 機能を利用でき、検索と知識共有をシームレスにつなぎ、チームをつなげ続けます
+- [Steam](/ja/steam): Steam は Valve が提供するデジタルゲーム配信プラットフォームです
+- [Telegram](/ja/telegram): Telegram はインターネットを通じてメッセージ、写真、音声、動画など各種ファイルを送信・受信できるインスタントメッセージアプリです
+- [Tencent_QQ](/ja/tencent_qq): QQ (Tencent QQ) は Tencent が ICQ をヒントに開発したインターネット上のインスタントメッセージソフトです
+- [ToDesk](/ja/todesk): ToDesk、安全で高速なリモートコントロールソフトウェア
+- [VLC](/ja/vlc): VLC は自由かつオープンソースのクロスプラットフォームなマルチメディアプレーヤーとフレームワークで、多くのマルチメディアファイルや DVD、オーディオ CD、VCD、各種ストリーミングプロトコルに対応しています
+- [VSCodium](/ja/vscodium): VSCodium は Microsoft のエディタ VS Code をコミュニティ主导で自由にライセンス供与されたバイナリ配布版です
+- [Visual-Studio-2022](/ja/visual-studio-2022): Windows 上の .NET および C++ 開発者にとって最も包括的な IDE
+- [Visual-Studio-Code](/ja/visual-studio-code): Visual Studio Code はデスクトップで動作する軽量だが強力なソースコードエディタで、Windows、macOS、Linux に対応しています
+- [WPS-Office](/ja/wps-office): WPS Office は軽量で機能豊富、互換性の高い総合的なオフィススイートです
+- [WeChat-Work](/ja/wechat-work): WeChat Work は Tencent が開発した高効率な企業向け業務プラットフォームです
+- [WeChat](/ja/wechat): WeChat はスマートデバイスにインスタントメッセージングを提供する、Tencent がリリースした無料アプリケーションです
+- [aDrive](/ja/adrive): Alibaba Cloud Disk は高速で邪魔をせず、十分な安全性と共有しやすさを備えたネットワークディスクです
+- [aliyundrive-webdav](/ja/aliyundrive-webdav): Alibaba Cloud Disk の WebDAV サービス
+- [aliyunpan](/ja/aliyunpan): Alibaba Cloud Disk のコマンドラインクライアントは JavaScript プラグインと同期バックアップに対応しています
+- [bilibili](/ja/bilibili): Bilibili 公式クライアント
+- [blender](/ja/blender): 無料でオープンソースのクロスプラットフォームなプロフェッショナル3D制作ソフトウェア。
+- [bottles](/ja/bottles): Bottlesは、お好みのLinuxディストリビューションでWindowsのプレフィックスを簡単に管理できるアプリケーションです。
+- [chrome-cli](/ja/chrome-cli): コマンドラインから Google Chrome を制御する
+- [darktable](/ja/darktable): darktableは、写真ワークフローアプリケーション兼RAW現像ソフトのオープンソースです。
+- [duck](/ja/duck): macOSとWindows向けの自由なファイル転送クライアント。
+- [flameshot](/ja/flameshot): 強力ながら使いやすいスクリーンショットソフト
+- [immich](/ja/immich): 高性能なセルフホスト型の写真・動画管理ソリューション
+- [iterm2](/ja/iterm2): iTerm2はMac OS X向けのターミナルエミュレータで、素晴らしい機能を実現します。
+- [lunacy](/ja/lunacy): AIツールと内蔵グラフィックで作業の流れを保つ無料のデザインソフトウェア
+- [onedrive-cli](/ja/onedrive-cli): OneDrive (個人用) のクロスプラットフォームなコマンドラインインターフェース
+- [qtcreator](/ja/qtcreator): Qt Creatorは、複数のデスクトップ、組み込み、モバイルデバイスのプラットフォーム向けアプリを作成するための、クロスプラットフォームの統合開発環境（IDE）です
+- [seelen-ui](/ja/seelen-ui): Seelen UIは、カスタマイゼーションと生産性に重点を置き、Windowsのデスクトップ体験を向上させるために設計されたツールです
+- [sunlogin-cli](/ja/sunlogin-cli): モバイルデバイス、Windows、Mac、Linuxなどのシステムのリモート操作に対応したsunloginリモート制御ソフトウェアです。(GUI版)
+- [telegram-cli](/ja/telegram-cli): Telegram のコマンドラインインターフェース
+- [tgt](/ja/tgt): Telegram のターミナルユーザーインターフェース
+- [vc-redist](/ja/vc-redist): Visual C++ Redistributable は Microsoft C および C++ (MSVC) のランタイムライブラリをインストールします
+- [zen-browser](/ja/zen-browser): Firefox エンジンをベースとした Arc 風のオープンソースブラウザ
+
+### asdf
+
+- [clusterawsadm](/ja/clusterawsadm): asdf バージョンマネージャ向けの Clusterawsadm プラグイン
+- [conduit](/ja/conduit): Conduit はソフトウェアエンジニア向けのデータ統合ツールです
+- [copper](/ja/copper): Copper は設定ファイルを検証するシンプルなツールです
+- [critest](/ja/critest): Kubelet Container Runtime Interface (CRI) 用の CLI と検証ツール
+- [crossplane-cli](/ja/crossplane-cli): Crossplane は、コードを書くことなくクラウドネイティブのコントロールプレーンを構築するためのフレームワークです
+- [gator](/ja/gator): Gatekeeper は、CNCF が宿主となる graduated project であるクラウドネイティブ環境向けポリシーエンジン Open Policy Agent が実行する CRD ベースのポリシーを強制する validating/mutating webhook です
+- [kcctl](/ja/kcctl): Kafka Connect 向けのモダンで直感的なコマンドラインクライアント
+- [kubeval](/ja/kubeval): kubeval は Kubernetes の YAML または JSON 設定ファイルを検証するツールです
+- [kubevela](/ja/kubevela): KubeVela は現代のソフトウェア提供プラットフォームで、今日のハイブリッドマルチクラウド環境でのアプリケーションの展開と運用をより簡単、迅速、信頼できるものにします
+- [kubie](/ja/kubie): kubie は kubectx、kubens および k プロンプト変更スクリプトの代替となるツールです
+- [kustomize](/ja/kustomize): kustomize は、テンプレート不使用の素の YAML ファイルを多様な用途に合わせてカスタマイズできるようにし、元の YAML はそのまま変更されずそのまま使えます
+- [kuttl](/ja/kuttl): KUbernetes Test TooL (KUTTL) は、YAML だけを使って Kubernetes Operator を簡単にテストできるようにするツールキットです
+- [kwt](/ja/kwt): kwt (Kubernetes Workstation Tools) CLI は、Kubernetes でアプリケーションを開発するアプリケーションデベロッパーに便利なコマンド群を提供します
+- [linkerd](/ja/linkerd): Linkerd は Kubernetes 用のサービスメッシュです
+- [liqoctl](/ja/liqoctl): Liqo は、動的かつシームレスな Kubernetes のマルチクラスタートポロジを実現し、オンプレミス、クラウド、エッジの異種インフラをサポートするオープンソースプロジェクトです
+- [oc](/ja/oc): OpenShift コマンドライン、OKD の一部
+- [odo](/ja/odo): odo は Kubernetes 上でアプリケーションを書いて、ビルドして、デプロイする開発者向けの高速で反復的な CLI ツールです
+- [okteto](/ja/okteto): Okteto は、クラウド開発環境の起動を自分で専門知識なしに簡略化するプラットフォームです
+- [operator-sdk](/ja/operator-sdk): Kubernetes ネイティブアプリケーション (Operators) を効率的かつ自動化された方法で管理するオープンソースのツールキットです
+- [pipectl](/ja/pipectl): あらゆるアプリケーションに一貫したデプロイと運用の体験を提供する GitOps スタイルの継続的デリバiveryプラットフォームです
+- [polaris](/ja/polaris): Polaris は Kubernetes 向けのオープンソースポリシーエンジンで、リソース構成を検証し修復します
+- [popeye](/ja/popeye): Popeye は稼働中の Kubernetes クラスタをスキャンし、展開されたリソースや構成の潜在的な問題を報告するユーティリティです
+- [rbac-lookup](/ja/rbac-lookup): RBAC Lookup は、任意のユーザー、サービスアカウント、グループ名に結び付けられた Kubernetes の Role や ClusterRole を簡単に查找できるようにした CLI です。各リリースのバイナリは goreleaser で生成され、インストールが簡単です
+- [rke](/ja/rke): Rancher Kubernetes Engine (RKE) は、完全にコンテナ内で動作する、極めて単純で高速な Kubernetes ディストリビューションです
+- [skaffold](/ja/skaffold): Skaffold は、コンテナおよび Kubernetes アプリケーションの継続的開発を容易にするコマンドラインツールです
+- [sonobuoy](/ja/sonobuoy): Sonobuoy は、アクセス可能で非破壊的な方法で一連の構成テストを実行し、Kubernetes クラスタの状態を理解しやすくする診断ツールです
+- [starboard](/ja/starboard): Kubernetes ネイティブのセキュリティツールキット
+- [steampipe](/ja/steampipe): Steampipe は、API やサービスから直接データを取得するための zero-ETL ソリューションです
+- [stern](/ja/stern): Stern は Kubernetes 上の複数の pod と pod 内の複数のコンテナを tail できるようにします
+- [talhelper](/ja/talhelper): talhelper は Talos の設定ファイルを宣言的に作成するのを支援するツールです
+- [talos](/ja/talos): Talos Linux は Kubernetes のために設計された Linux で、安全・不変・ミニマルです
+- [talosctl](/ja/talosctl): Talos Linux 制御アプリケーションの設計と使用
+- [tanka](/ja/tanka): Grafana Tanka は、ユニークな Jsonnet 言語で動く、あなたの Kubernetes クラスタ向けの堅牢な設定ユーティリティです
+- [tekton-cli](/ja/tekton-cli): Tekton と対話するための CLI
+- [teleport-community](/ja/teleport-community): Teleport コミュニティは、職場や自宅、あるいは安全なインフラアクセスが必要なあらゆる場面で Teleport を使う人々で構成されています
+- [telepresence](/ja/telepresence): Telepresence は Kubernetes アプリケーション開発者向けのオープンソースツールで、単一のサービスをローカルで実行しながらそのサービスをリモートの Kubernetes クラスタに接続できます
+- [teller](/ja/teller): Teller は、クラウドネイティブアプリケーションと複数のクラウドプロバイダーを扱う開発者向けの生産的なシークレットマネージャーです
+- [tfctl](/ja/tfctl): Weave GitOps の Terraform Controller（Weave TF-Controller とも呼ばれます）は、Terraform リソースを GitOps の方法で調整する Flux 用コントローラーです
+- [tilt](/ja/tilt): マイクロサービス開発の難所を解決するためのツールキット
+- [timoni](/ja/timoni): Timoni は CUE により動かし、Helm から着想を得た Kubernetes 向けパッケージマネージャーです
+- [tonnage](/ja/tonnage): Tonnage は Kubernetes クラスタのリソース容量と割り当てを要約する小さなユーティリティです
+- [tridentctl](/ja/tridentctl): コンテナ向けのストレージオーケストレーター
+- [vcluster](/ja/vcluster): 仮想クラスタは、他の Kubernetes クラスタ上で動作する完全に機能する Kubernetes クラスタです
+- [vela](/ja/vela): KubeVela は現代のソフトウェア配信プラットフォームであり、今日のハイブリッド・マルチクラウド環境でのアプリケーションの展開と運用をより簡単、迅速、そして信頼できるものにします
+- [velad](/ja/velad): VelaD は KubeVela 環境を素早くセットアップするための軽量なデプロイツールです
+- [velero](/ja/velero): Velero は Kubernetes クラスターリソースと永続ボリュームを安全にバックアップ・復元し、災害復旧と移行を行うためのオープンソースツールです
+- [weave-gitops](/ja/weave-gitops): Weave GitOps は、主要な GitOps エンジンであり CNCF プロジェクトである Flux の強力な拡張機能です
+
+### AWK
+
+- [dpkg-awk](/ja/dpkg-awk): /var/lib/dpkg/{status,available} と Packages を解析する Gawk スクリプト
+- [gawk](/ja/gawk): awk ユーティリティは、ほんの数行のコードで簡単なデータ整形の作業を扱える専用プログラミング言語を解釈します
+- [nawk](/ja/nawk): UNIX V7 を源とする「The one true awk」
+- [original-awk](/ja/original-awk): 「The AWK Programming Language」で説明された最初の awk
+
+### ブロックチェーン
+
+- [bitcoin](/ja/bitcoin): Bitcoin Core は BitCoinのピアツーピアネットワークに接続し、ブロックとトランザクションをダウンロードして完全に検証します
+- [cointop](/ja/cointop): cointop は、暗号通貨の統計情報をリアルタイムで追跡・監視するための高速で軽量な対話型ターミナル UI アプリケーションです
+- [kaspa-miner](/ja/kaspa-miner): Kaspa 用の高速 CPU マイナー
+- [lighthouse](/ja/lighthouse): Rust で書かれたオープンソースの Ethereum コンセンサスクライアンで、Sigma Prime が保守しています
+- [ord](/ja/ord): ord はインデクサー、ブロックエクスプローラー、コマンドラインウォレットです
+
+### ビルド
+
+- [appium](/ja/appium): Appium は、ネイティブ、ハイブリッド、モバイル web、デスクトップ アプリ向けのオープンソースでクロスプラットフォームのテスト自動化ツールです
+- [bazel](/ja/bazel): Bazel は Make、Maven、Gradle に似たオープンソースのビルドとテストツールです
+- [ccache](/ja/ccache): Ccache はコンパイラキャッシュです。
+- [cmake](/ja/cmake): CMake はソースコードのビルドを管理するツールです。当初はさまざまな Makefile 方言のジェネレータとして設計されましたが，如今は Ninja のような現代的なビルドシステムや、Visual Studio や Xcode のような IDE のプロジェクトファイルを生成します。
+- [esbuild](/ja/esbuild): 超高速な JavaScript バンドラーおよびミニフィカー
+- [fastlane](/ja/fastlane): Fastlane は iOS と Android の開発者向けのツールで、スクリーンショットの生成、プロビジョニングプロファイルの処理、アプリのリリースといった退屈な作業を自動化します
+- [jake](/ja/jake): Make や Rake に似た JavaScript のビルドツール。Node.js での動作を前提に設計されています
+- [just](/ja/just): just はプロジェクト固有のコマンドを保存して実行する手軽な方法です
+- [llvm](/ja/llvm): LLVM Project は、モジュール式で再利用できるコンパイラおよびツールチェーン技術の集合です
+- [meson](/ja/meson): Meson はオープンソースのビルドシステムで、極めて高速であること、そしてさらに重要な点として、可能な限りユーザーフriendlyであることを目指しています
+- [ninja](/ja/ninja): Ninja は速度重視の小さなビルドシステムです
+- [pkg](/ja/pkg): Node.js プロジェクトを、Node.js が未インストールの端末でも実行できる実行ファイルにパッケージングします
+- [pkgconf](/ja/pkgconf): pkgconf は、開発ライブラリのコンパイラフラグとリンカフラグを設定助于プログラムです
+- [rollup](/ja/rollup): 複数の小さな JavaScript モジュールを大きなアプリケーションやライブラリにパッケージングします
+- [rspack](/ja/rspack): Rust ベースの高速な Web バンドラー
+- [tsup](/ja/tsup): esbuild をエンジンとする TypeScript ライブラリのバンドラー
+- [vite](/ja/vite): Vite は新しい世代フロントエンドビルドツールで、フロントエンド開発体験を大幅に改善します
+- [webpack](/ja/webpack): Webpack は JavaScript とその周辺のためのバンドラーで、多くのモジュールをわずかなバンドル済みアセットにまとめます。
+- [xmake](/ja/xmake): Xmake は Lua スクリプティング言語に基づくクロスプラットフォームのビルドユーティリティです
+
+### C/C++
+
+- [abseil](/ja/abseil): Abseil は C++ 標準ライブラリを拡張するために設計されたオープンソースの C++ コード集 (C++14 準拠) です
+- [assimp](/ja/assimp): Open Asset Import Library は、さまざまな 3D ファイル形式をメモリ上の共通形式に読み込むライブラリです
+- [ceres-solver](/ja/ceres-solver): Ceres Solver は、大規模で複雑な最適化問題をモデリングして解くためのオープンソース C++ ライブラリです
+- [cgal](/ja/cgal): Computational Geometry Algorithms Library (CGAL) は、計算幾何アルゴリズムへ簡単かつ便利にアクセスできるようにすることを目的とした C++ ライブラリです
+- [cppman](/ja/cppman): Linux 用 C++ 98/11/14/17/20 マニュアルページ
+- [cppunit](/ja/cppunit): CppUnit は、ユニットテストのために作られた有名な JUnit フレームワークの C++ ポートです
+- [doxygen](/ja/doxygen): Doxygen は、注釈付きの C++ ソースからドキュメントを生成する事実上の標準ツールです
+- [fmt](/ja/fmt): {fmt} は、C stdio や C++ iostreams の高速で安全な代替となるオープンソースのフォーマットライブラリです
+- [gcc](/ja/gcc): GNU Compiler Collection には C、C++、Objective-C、Fortran、Ada、Go、D のフロントエンドと、これらの言語用のライブラリ (libstdc++、...) が含まれています
+- [thrift](/ja/thrift): Thrift は、ポイントツーポイント RPC の実装のための軽量で言語非依存的なソフトウェアスタックです
+- [uchardet](/ja/uchardet): エンコーディング検出ライブラリ
+
+### CI/CD
+
+- [circleci](/ja/circleci): circleci は CircleCI のコマンドラインアプリケーションです
+- [fluentci](/ja/fluentci): Fluent CI は、コードのビルド、テスト、デプロイを行うことを可能にする CI/CD ツールです
+- [jx](/ja/jx): Jenkins X はクラウド上の開発者向けに継続的インテグレーションと継続的デリバリーを自動化し加速させるので、開発者は優れたソフトウェアの構築に集中できます
+- [wrkflw](/ja/wrkflw): GitHub Actions をローカルで検証して実行する。
+
+### パブリッククラウドのリソース
+
+- [aliyun](/ja/aliyun): Alibaba Cloud CLI は、コマンドラインから Alibaba Cloud のリソースを管理・利用するためのツールです
+- [athenacli](/ja/athenacli): AthenaCLI は AWS Athena サービス用の CLI ツールで、自動補完と構文のハイライトに対応しています。
+- [aws-cdk](/ja/aws-cdk): AWS Cloud Development Kit は、コードでクラウドインフラストラクチャを定義するためのフレームワークです
+- [awscli](/ja/awscli): Amazon Web Services 用の汎用コマンドラインインターフェース
+- [azure-cli](/ja/azure-cli): Azure に接続して Azure リソースで管理コマンドを実行するための Azure コマンドラインインターフェース
+- [cf-cli](/ja/cf-cli): Cloud Foundry の公式コマンドラインクライアント
+- [create-cloudflare](/ja/create-cloudflare): Cloudflare Workers 用の CLI
+- [doctl](/ja/doctl): DigitalOcean API の公式コマンドラインインターフェース。
+- [drive](/ja/drive): コマンドライン用の Google Drive クライアント
+- [eas-cli](/ja/eas-cli): Expo Application Services (EAS) は、Expo の背後にいるチームが提供する Expo と React Native アプリのための深く統合されたクラウドサービスです
+- [fastly](/ja/fastly): fastly は Fastly API と対話するためのオープンソースのコマンドラインツールです。サービスの作成、バックエンドとドメインの管理、VCL のアップロード、Compute パッケージのビルドとデプロイに使用します
+- [firebase-tools](/ja/firebase-tools): Firebase Command Line Interface (CLI) ツールは、コマンドラインから Firebase プロジェクトをテスト、管理、デプロイするために使用できます
+- [flarectl](/ja/flarectl): Cloudflare アカウントと対話するための CLI アプリケーション
+- [gcloud](/ja/gcloud): Google Cloud でホストされたリソースとアプリケーションを管理するための Google Cloud コマンドラインツール
+- [hcloud](/ja/hcloud): hcloud は Hetzner Cloud と対話するためのコマンドラインインターフェースです。
+- [heroku](/ja/heroku): コマンドラインから Heroku アプリケーションを管理するための Heroku CLI
+- [ibmcloud](/ja/ibmcloud): これは IBM Cloud のコマンドラインクライアントです
+- [influx](/ja/influx): InfluxDB v2 のリソースを管理するための CLI
+- [jdcloud_cli](/ja/jdcloud_cli): JD Cloud の CLI
+- [koocli](/ja/koocli): HUAWEI Cloud Command Line Tool は、CLI を通じてクラウドサービスの API を呼び出す手段を提供します
+- [ksyun](/ja/ksyun): ksyun — ソフトウェアのインストール
+- [linode-cli](/ja/linode-cli): Linode コマンドラインインターフェース
+- [oci-cli](/ja/oci-cli): Oracle Cloud Infrastructure のコマンドラインインターフェース
+- [ovhcli](/ja/ovhcli): OVH コマンドラインインターフェース
+- [qingcloud-cli](/ja/qingcloud-cli): qingcloud-cli は qingcloud のリソースを管理するためのコマンドラインインターフェースです
+- [qshell](/ja/qshell): Qiniu Cloud 用のシェルツール
+- [scw](/ja/scw): Scaleway CLI は、ターミナルから直接 Scaleway のインフラを操作するためのツールです
+- [tccli](/ja/tccli): tccli は Tencent Cloud のリソースを管理するためのコマンドラインツールです
+- [ucloud](/ja/ucloud): UCloud コマンドラインインターフェース
+- [vultr-cli](/ja/vultr-cli): Vultr サービス用の公式コマンドラインツール
+- [wrangler](/ja/wrangler): Cloudflare Workers の CLI
+
+### クラウド管理ツール
+
+- [ansible](/ja/ansible): Ansible は、アプリケーションやシステムのデプロイとメンテナンスを容易にする、実に簡単な IT 自動化プラットフォームです
+- [awsesh](/ja/awsesh): AWS セッションと資格情報のマネージャーおよび SDK
+- [cloudlist](/ja/cloudlist): Cloudlist はクラウドプロバイダーから資産を取得するためのマルチクラウドツールで、わずかな設定作業だけで複数のクラウドにまたがる一元的な資産リストを維持します
+- [cueitup](/ja/cueitup): シンプルで意図的な方法で AWS SQS キューのメッセージを調べます
+- [gws](/ja/gws): Google Workspace CLI — Drive、Gmail、Calendar、Sheets、Docs、Chat、管理者機能などのための単一のコマンドラインツール。Google Discovery Service から動的に構築されます。AI エージェントのスキルも含まれます。
+- [opentofu](/ja/opentofu): OpenTofu はインフラストラクチャ・アズ・コードのツールで、人間が読める設定ファイルにクラウドリソースやオンプレミスリソースを定義でき、バージョン管理・再利用・共有できます。Terraform 0.11.14 のフォークで、Linux Foundation の支援を受けています。
+- [planor](/ja/planor): Planor はクラウドサービス向けのテキストユーザーインターフェースです。
+- [pyinfra](/ja/pyinfra): pyinfra は Python を使ってインフラを自動化します。高速で、1 台から数千台までスケールします
+- [rclone](/ja/rclone): クラウドストレージのファイルを管理するためのコマンドラインツール
+- [s3cmd](/ja/s3cmd): Linux と Mac 向けのコマンドライン S3 クライアントおよびバックアップツール
+- [s4cmd](/ja/s4cmd): 最強の S3 コマンドラインツール
+- [s5cmd](/ja/s5cmd): S3 とローカルファイルシステム向けの非常に高速な実行ツール。
+- [saws](/ja/saws): 強化された AWS コマンドラインインターフェース (CLI)
+- [terraform](/ja/terraform): Terraform で任意クラウドのインフラストラクチャを自動化する
+- [vscli](/ja/vscli): VSCode プロジェクトの起動を簡素化する CLI/TUI。開発コンテナに重点を置いています
+
+### 常用
+
+- [7za](/ja/7za): 7za はオープンソースのファイル圧縮・展開ツールで、7-Zip のコマンドライン版です
+- [7zz](/ja/7zz): 7-Zip は圧縮率の高いファイルアーチバです
+- [ack](/ja/ack): ack は grep に似たソースコード検索ツールです
+- [archiver](/ja/archiver): クロスプラットフォーム・マルチフォーマットのアーカイブユーティリティと Go ライブラリ
+- [busybox](/ja/busybox): よく使うコマンドとツールを統合した、軽量なツール集です
+- [chsrc](/ja/chsrc): 全プラットフォーム対応のコマンドラインソース切替ツール
+- [dnote](/ja/dnote): Dnote はプログラマー向けのシンプルなコマンドラインノートブックです
+- [has](/ja/has): has は PATH 上にあるさまざまなコマンドラインツールを確認し、インストール済みバージョンを報告します
+- [jrnl](/ja/jrnl): コマンドラインを離れずに考えやメモを集められます
+- [lha](/ja/lha): lha は古典的な LZH 圧縮ツール jca02266/lha (LHa for UNIX 1.14i) です。上流のライセンスはバイナリの再配布を制限しているため、主要ディストリビューションは再配布可能なバイナリを同梱しなくなりました。代わりに lhasa (`x install lhasa`) を使うか、上流のソースからビルドしてください。
+- [lhasa](/ja/lhasa): Lhasa は LHA (.lzh)、LArc (.lzs)、PMarc (.pma) アーカイブを解析するためのライブラリと CLI です。自由でない Unix LHA ツールに対する純粋な FOSS (ISC) の代替です。CLI バイナリは意図的に `lha` と命名されています (upstream Makefile.am `bin_PROGRAMS=lha`)。インストール後は `lhasa` ではなく `lha` を実行してください。
+- [ouch](/ja/ouch): さまざまな形式を圧縮・展開するための CLI ツール
+- [reviewdog](/ja/reviewdog): reviewdog は、任意の linter ツールと簡単に統合することで、GitHub などのコードホスティングサービスにレビューコメントを自動的に投稿する方法を提供します。
+- [tealdeer](/ja/tealdeer): Rust で書かれた超高速な tldr 実装です。
+- [unzip](/ja/unzip): UnZip は、.zip 形式（"zipfiles" とも呼ばれます）で圧縮されたアーカイブを展開するユーティリティです。
+- [zip](/ja/zip): Zip は、圧縮とファイルのパッキング/アーカイブを行うユーティリティです。
+- [zstd](/ja/zstd): ZStandard アルゴリズムに基づく効率的なファイル圧縮ツールです。
+
+### コンテナ
+
+- [argocd](/ja/argocd): Argo CD は Kubernetes 向けの宣言的な GitOps 継続的デリバツールです
+- [bwrap](/ja/bwrap): bwrap は Flatpak などのプロジェクトで使用される低レベルの非特権サンドボックスツールです
+- [colima](/ja/colima): 最小限の設定でmacOS（およびLinux）で動くコンテナランタイム
+- [container](/ja/container): macOS上で軽量な仮想マシンを用いてLinuxコンテナを作成・実行するAppleのツールで、Apple Silicon向けに最適化
+- [copacetic](/ja/copacetic): copaはGoで書かれたbuildkitベースのCLIツールで、Trivyなどの一般的なツールの脆弱性スキャン結果に基づいてコンテナイメージを直接パッチ処理できます
+- [cosign](/ja/cosign): Cosign は sigstore プロジェクトの一部として開発されています
+- [ctop](/ja/ctop): コンテナを簡潔に監視するコマンドラインツール
+- [dcv](/ja/dcv): docker-compose用のTUIビューア
+- [devcontainer-features](/ja/devcontainer-features): Anthropic Dev Container Features（Claude Code CLIを含む）
+- [dive](/ja/dive): Dockerイメージやレイヤーの中身を調査し、Docker/OCIイメージのサイズを縮小する方法を見つけるツール
+- [dockbridge](/ja/dockbridge): DockBridgeはGo製のクライアント-サーバーシステムで、Dockerコンテナ用にHetzner Cloudサーバーをプロビジョニングし、ノートPCのロック検出とkeep-alive機能を備えています。
+- [docker-compose-v2](/ja/docker-compose-v2): ComposeはマルチコンテナDockerアプリケーションを定義して実行するためのツールです。
+- [docker-desktop](/ja/docker-desktop): 開発者とチームのためのNo.1コンテナライゼーションソフトウェア
+- [docker-machine](/ja/docker-machine): コンテナ中心のワールドのためのマシン管理
+- [docker-slim](/ja/docker-slim): コンテナでの体験を最適化。コンテナをより良く、より小さく、より安全にし、そこに至るまでの手間を減らしましょう
+- [docker-test](/ja/docker-test): Dockerインストールスクリプト
+- [docker](/ja/docker): あらゆるアプリケーションを軽量なコンテナとしてパッケージし、配送して実行
+- [dockle](/ja/dockle): セキュリティ向けのコンテナイメージリンター。ベストプラクティス-compliantなDockerイメージの構築を支援し、入門しやすい
+- [docuum](/ja/docuum): Docuum は、継続的インテグレーション (CI) ワーカー、開発者のワークステーション、Disk 上で Docker イメージが増え続ける環境などに最適です
+- [dry](/ja/dry): Dry は Docker と Docker Swarm を管理するためのターミナルアプリケーションです
+- [dtop](/ja/dtop): リアルタイム監視、高度なログ閲覧、包括的なコンテナ操作に対応した高性能なDockerコンテナ管理用ターミナルUI。
+- [ducker](/ja/ducker): K9s から着想を得た docker コンテナ管理用ターミナルアプリ
+- [e1s](/ja/e1s): E1S - ターミナルで AWS ECS リソースを手軽に管理（ECS 版の k9s）🐱
+- [envd](/ja/envd): envd は AI/ML 向けの再現可能なコンテナベース開発環境です。build.envd に依存関係を宣言すると `envd up` が BuildKit で隔離環境を構築し、OCI 互換イメージとして書き出します。インストール後は一度だけ `envd bootstrap` を実行してください。
+- [firejail](/ja/firejail): Firejail は SUID サンドボックスプログラムで、Linux 名前空間、seccomp-bpf、Linux capability を使って信頼できないアプリケーションの実行環境を制限し、セキュリティ侵害のリスクを減らします
+- [gollama](/ja/gollama): Ollama モデルを管理する Go ツール
+- [hadolint](/ja/hadolint): Dockerfile リンター。Dockerfile を解析して提案を行います（shellcheck を用いて RUN 指示内の bash コードをチェックできます）
+- [landrun](/ja/landrun): Landlock を使って Linux プロセスを実行するための軽量で安全なサンドボックス。firejail に似ていますが、カーネルレベルのセキュリティと最小限のオーバーヘッドを備えています。
+- [lazydocker](/ja/lazydocker): docker と docker-compose のためのシンプルなターミナル UI
+- [lima](/ja/lima): Lima は自動ファイル共有とポートフォワーディングを備えた Linux 仮想マシンを起動します（WSL2 に似ています）
+- [nono](/ja/nono): AI エージェント、MCP、LLM ワークロード向けの、安全でカーネル強制のサンドボックス。
+- [nvidia-container-toolkit](/ja/nvidia-container-toolkit): NVIDIA Container Toolkit は、ユーザーが GPU アクセラレーション対応コンテナを構築して実行できるようにするライブラリとユーティリティの集合です。
+- [one-api](/ja/one-api): OpenAI、Azure、Anthropic、Gemini などの主要モデルに対応した LLM API の管理・配信システム。単一ファイルで導入可能
+- [orbstack](/ja/orbstack): OrbStack は Docker コンテナと Linux を高速・軽量・簡単に実行する方法です。Docker Desktop の代替として、走上了速さで開発できます。
+- [oxker](/ja/oxker): docker コンテナを表示・制御するためのシンプルな tui
+- [pocker](/ja/pocker): Docker タスクを管理するための TUI ツール。
+- [podman](/ja/podman): Podman はコンテナ、pod、コンテナイメージを管理するオープンソースエンジン
+- [process-compose](/ja/process-compose): Process Compose は、コンテナ化されていないアプリケーションを管理するための、シンプルで柔軟なスケジューラ兼オーケストレーターです。
+- [purple](/ja/purple): macOS と Linux 向けの無料でオープンソースの Rust 製ターミナル SSH マネージャー兼 SSH 設定エディタ。~/.ssh/config を 16 のクラウドプロバイダーと同期し、稼働中の SSH トンネルを監視し、Docker と P... を管理します
+- [pvetui](/ja/pvetui): Proxmox VE 用のターミナル UI
+- [reqlog](/ja/reqlog): リクエスト ID、トレース ID、キー/値検索を使って、ファイル、Docker コンテナ、リモートホスト間でログを検索・追跡・ストリーミングする高速な CLI。
+- [sandbox-runtime](/ja/sandbox-runtime): コンテナを必要とせず、OS レベルで任意のプロセスにファイルシステムとネットワークの制限を強制する軽量なサンドボックスツール。
+- [sen](/ja/sen): コンテナ向けのターミナルユーザーインターフェース
+- [skopeo](/ja/skopeo): skopeo はコンテナイメージとイメージリポジトリに対してさまざまな操作を行うコマンドラインツールです
+- [slick](/ja/slick): Caddy を使ってコンテナを宣言的にデプロイする CLI ツール
+- [slim](/ja/slim): Slim(toolkit): コンテナイメージを変更せずに最大 30 倍（コンパイル言語ではさらに多く）圧縮し、より安全にします。（無料・オープンソース）
+- [sou](/ja/sou): 直感的なインターフェースでコンテナイメージのレイヤーを探索するモダンな TUI ツール
+- [superseedr](/ja/superseedr): ターミナルで動作する BitTorrent クライアント
+- [sydbox](/ja/sydbox): Linux>=5.19 上でアプリケーションをサンドボックス化する堅牢なアプリケーションカーネル。
+- [syft](/ja/syft): コンテナイメージとファイルシステムからソフトウェア部品表 (SBOM) を生成する CLI ツールと Go ライブラリ。
+- [tinifier](/ja/tinifier): TinyPNG を使って画像を圧縮する CLI ツール
+- [tori](/ja/tori): スタック不要の Docker サーバー監視。メトリクス、ログ、アラートをターミナルから。単一バイナリ、公開ポートなし、SSH のみ。
+- [wine](/ja/wine): Wine は Unix 上で Microsoft Windows のプログラム (DOS、Windows 3.x、Win32、Win64 の実行ファイルを含む) を実行できるようにするプログラムです
+
+### Kubernetes
+
+- [aks-engine](/ja/aks-engine): Azure 上の Kubernetes 向けの旧バージョンラインツール（状態を確認）
+- [argo-rollouts](/ja/argo-rollouts): Argo Rollouts は Kubernetes のコントローラーと CRD の集合で、blue-green、canary、canary 分析、実験、渐进式デリバリーといった高度なデプロイ機能を Kubernetes に提供します。
+- [argo-workflows](/ja/argo-workflows): Argo Workflows は、Kubernetes 上の並列ジョブをオーケストレーションするオープンソースのコンテナネイティブなワークフローエンジンです。
+- [argo](/ja/argo): Kubernetes 上でワークフローを実行し、クラスタを管理し、GitOps を正しく実行するためのオープンソースツールです。
+- [aws-iam-authenticator](/ja/aws-iam-authenticator): AWS IAM 認証情報を使用して Kubernetes クラスターに対して認証するためのツールです。
+- [b4n](/ja/b4n): Rust で書かれた Kubernetes API 用のターミナルユーザーインターフェース (TUI) です。
+- [brig](/ja/brig): Brigade は、Kubernetes の上に構築された高性能なイベント駆動型スクリプトプラットフォームです。
+- [calicoctl](/ja/calicoctl): Calico は、Kubernetes のワークロードと非 Kubernetes/レガシーなワークロードがシームレスかつ安全に通信できるようにするネットワークおよびセキュリティソリューションです。
+- [carvel](/ja/carvel): Carvel は、アプリケーションの構築、設定、Kubernetes へのデプロイを支援する、信頼性が高く目的特化的で組み合わせ可能なツール群を提供します。
+- [click](/ja/click): Click は Kubernetes のコマンドライン対話型コントローラーです。大量の Kubernetes クラスタ/オブジェクトを迅速かつ効率的に管理することを目的としています。
+- [clusterctl](/ja/clusterctl): Cluster API は Kubernetes のサブプロジェクトで、宣言的 API とツールを提供し、複数の Kubernetes クラスタのプロビジョニング、アップグレード、運用を簡素化します
+- [cmctl](/ja/cmctl): Kubernetes 上で TLS 証明書を自動的に発行・管理します
+- [crictl](/ja/crictl): Kubelet Container Runtime Interface (CRI) の CLI と検証ツール
+- [ctlptl](/ja/ctlptl): ctlptl はローカル Kubernetes クラスタを宣言的にセットアップする CLI です
+- [datree](/ja/datree): Datree は、不正に設定されたリソースのデプロイをブロックして Kubernetes を保護します
+- [devspace](/ja/devspace): DevSpace は Kubernetes 向けのオープンソース開発ツールで、クラウドネイティブなソフトウェアをより速く開発・デプロイできます
+- [draft](/ja/draft): Draft は Kubernetes を始めたばかりの人や、Kubernetes での体験を単純化したい人のために作られたツールです
+- [e2c](/ja/e2c): AWS EC2 インスタンスを管理するためのターミナルベースの UI アプリケーション。
+- [eksctl](/ja/eksctl): eksctl は EKS 上でクラスタを作成するためのシンプルな CLI ツールです。EKS は EC2 向け Amazon の新しいマネージド Kubernetes サービスです
+- [fission](/ja/fission): Fission は Kubernetes 上のサーバーレス関数のためのフレームワークです
+- [flux](/ja/flux): Flux は Kubernetes 向けの継続的・段階的デリバリーのソリューション群で、オープンで拡張可能です
+- [flux2](/ja/flux2): Flux は Kubernetes 向けの継続的・段階的デリバリーのソリューション群で、オープンで拡張可能です
+- [furyctl](/ja/furyctl): furyctl は Kubernetes Fury ディストリビューションのコマンドラインコンパニオンで、Kubernetes Fury クラスタのライフサイクル全体を管理します
+- [helm](/ja/helm): helm は Kubernetes のパッケージマネージャーです
+- [k2tf](/ja/k2tf): Kubernetes の API オブジェクト（YAML 形式）を HashiCorp の Terraform 設定言語に変換するツール
+- [k3d](/ja/k3d): k3d は Docker 内で k3s（Rancher Labs の軽量な Kubernetes ディストリビューション）を実行するための軽量なラッパーです
+- [k3s](/ja/k3s): K3s は軽量な Kubernetes です
+- [k3sup](/ja/k3sup): k3sup は、ローカルまたはリモートのどの VM でも k3s を使ってゼロから KUBECONFIG まで.setup する軽量なユーティリティです
+- [k8s](/ja/k8s): Kubernetes はコンテナ化されたアプリケーションのデプロイ、スケーリング、管理を自動化するオープンソースのコンテナオーケストレーションエンジンです
+- [k9s](/ja/k9s): K9s は Kubernetes クラスタと対話するためのターミナルベースの UI です
+- [kapp](/ja/kapp): kapp は「Kubernetes アプリケーション」という概念に焦点を当てたシンプルなデプロイツールです（同じラベルを持つリソースの集合）
+- [kardinal](/ja/kardinal): Kardinal は、共有 Kubernetes クラスター内に極めて軽量な一時的な開発環境を作成するためのフレームワークです
+- [kat](/ja/kat): Kubernetes マニフェスト向けの TUI とルールベースのレンダリングエンジン
+- [kcl](/ja/kcl): KCL はオープンソースの制約ベースのレコード・関数型言語で、主に設定やポリシーのシーンで使用されます
+- [kconf](/ja/kconf): 複数の kubeconfig を管理するための Opinionated コマンドラインツール
+- [kctx](/ja/kctx): Kubernetes コンテキストツール
+- [kdash](/ja/kdash): Rust で構築された、シンプルなターミナルダッシュボード
+- [kind](/ja/kind): kind は Docker コンテナの「ノード」を使ってローカルの Kubernetes クラスターを実行するツールです
+- [kl](/ja/kl): ターミナル用のインタラクティブな Kubernetes ログビューア
+- [kli](/ja/kli): 高速なキーボード操作の Kubernetes TUI。任意のリソースの閲覧、オブジェクトの編集、ログの追跡、pod へのシェルへの進入が可能です
+- [ko](/ja/ko): ko は Go アプリケーション向けのシンプルで高速なコンテナイメージビルダーです。
+- [kompose](/ja/kompose): Kompose は Docker Compose を Kubernetes（または OpenShift）などのコンテナオーケストレーターに変換するツールです
+- [kops](/ja/kops): Kubernetes Operations (kOps) - 本番品質の k8s のインストール、アップグレード、管理
+- [kpt](/ja/kpt): Kubernetes の設定編集を自動化する
+- [krew](/ja/krew): Krew はコマンドラインツール kubectl のプラグインマネージャーです
+- [ksonnet](/ja/ksonnet): CLI に対応したフレームワークで、複数のクラスタへの Kubernetes 設定の書き込みとデプロイを簡素化します
+- [ktop](/ja/ktop): Kubernetes クラスターのメトリクスを表示する top 風ツール
+- [kube-capacity](/ja/kube-capacity): Kubernetes クラスター内のリソース要求、制限、利用状況の概要を提供するシンプルな CLI
+- [kube-code-generator](/ja/kube-code-generator): CRD マニフェストとその Go クライアントの生成を容易にする Kubernetes コードジェネレーターコンテナ
+- [kube-controller-tools](/ja/kube-controller-tools): Kubernetes の controller-tools プロジェクトは、コントローラーを構築するための Go ライブラリの集合です
+- [kube-credential-cache](/ja/kube-credential-cache): kubernetes アクセスのアクセラレータキャッシュ
+- [kube-linter](/ja/kube-linter): Kubernetes の YAML ファイルと Helm チャートの静的解析ツール
+- [kube-score](/ja/kube-score): kube-score は Kubernetes オブジェクト定義に対して静的コード解析を行うツールです
+- [kube-shell](/ja/kube-shell): Kubernetes CLI を操作するための統合シェル
+- [kubebuilder](/ja/kubebuilder): Kubebuilder はカスタムリソース定義 (CRD) を使用して Kubernetes API を構築するためのフレームワークです
+- [kubecm](/ja/kubecm): kubeconfig を管理するためのリスト、切り替え、追加、削除などのインタラクティブな操作
+- [kubecolor](/ja/kubecolor): kubecolor は kubectl コマンドの出力に色を付けるだけで、それ以外のことは何もしません
+- [kubeconform](/ja/kubeconform): Kubeconform は Kubernetes マニフェスト検証ツールです
+- [kubectl-ai](/ja/kubectl-ai): AI 驱动的 Kubernetes アシスタント
+- [kubectl-bindrole](/ja/kubectl-bindrole): 指定した主体 (ServiceAccount、User、Group) の RBAC ロールを要約する
+- [kubectl-buildkit](/ja/kubectl-buildkit): kubectl 用の BuildKit CLI は、Kubernetes クラスターで OCI イメージと Docker イメージを構築するためのツールです
+- [kubectl-convert](/ja/kubectl-convert): 異なる API バージョン間で設定ファイルを変換する
+- [kubectl-kots](/ja/kubectl-kots): KOTS は Kubernetes のオフ-the-shelf ソフトウェアを管理するための kubectl プラグイン兼管理コンソールです
+- [kubectl](/ja/kubectl): kubectl は Kubernetes のコマンドラインツールです
+- [kubectx](/ja/kubectx): kubectl コンテキストを簡単に切り替えられる比亚丝的を作成できるツール
+- [kubefedctl](/ja/kubefedctl): 複数の Kubernetes クラスターを管理・調整するためのフェデレーション
+- [kubefirst](/ja/kubefirst): kubefirst は、Kubernetes エコシステムで最も人気のオープンソースツールをいくつか含む、無料で完全自動化され、すぐに運用できるオープンソースプラットフォームです。すべてのツールが1クリックで連携して動作します。
+- [kubelogin](/ja/kubelogin): kubelogin は azure 認証を実装する client-go の資格情報 (exec) プラグインです
+- [kubemqctl](/ja/kubemqctl): KubeMQ は Kubernetes 向けのメッセージキューブローカーです
+- [kubent](/ja/kubent): クラスターが非推奨の API を使用していないか簡単に確認できます
+- [kubergrunt](/ja/kubergrunt): Kubergrunt は Terraform、Helm、Kubectl の間の隙間を埋めるコマンド群を備えた独立した Go バイナリです
+- [kubeseal](/ja/kubeseal): Kubeseal は一方向暗号化 Secrets 用の Kubernetes コントローラーおよびツールです
+- [kubesec](/ja/kubesec): Kubernetes 向けの安全な Secret 管理（gpg、Google Cloud KMS、AWS KMS バックエンド対応）
+- [kubeshark](/ja/kubeshark): Kubernetes API トラフィックアナライザー
+- [kubespy](/ja/kubespy): kubespy は Kubernetes リソースがリアルタイムでどう変化かを容易に観察するための小さなツールで、Pulumi の CLI で Kubernetes のデプロイを予測可能にする取り組みから生まれました
+- [lfk](/ja/lfk): ⚡ LFK は超高速でキーボード操作中心の、yazi から着想を得た Kubernetes クラスタの閲覧と管理のためのターミナルユーザーインターフェースです。高速性と効率性を重視し、3列の Miller レイアウトを採用しています
+- [minikube](/ja/minikube): minikube はローカルマシン上で単一ノードの Kubernetes クラスターを実行するためのツールです
+- [nless](/ja/nless): 表形式データ、区切り文字の推論と差し替え、リアルタイムイベント解析に対応した高度な機能を備えた TUI ペーパー
+- [pluto](/ja/pluto): Pluto は、コードリポジトリや Helm リリース内の非推奨な Kubernetes apiVersion を見つけるためのユーティリティです
+- [podman-desktop](/ja/podman-desktop): Podman Desktop は、開発者がコンテナと Kubernetes を扱うための最良の無料オープンソースツールです
+- [resterm](/ja/resterm): HTTP/GraphQL/gRPC 用のターミナル API クライアントで、SSH トンネル、WebSocket、SSE、Workflows、Profiling、OpenAPI、Kubernetes ポートフォワーディング、ヘッドレス API に対応しています
+- [skypilot](/ja/skypilot): 任意の AI インフラストラクチャ上で AI ワークロードを実行、管理、スケールできます。すべての AI コンピューティング (Kubernetes、Slurm、20 以上のクラウド、オンプレミス) に単一のシステムでアクセスし管理します。
+- [xpdig](/ja/xpdig): 🧰 TUI を使って Crossplane のトレースを掘り下げる（k9s 風）
+
+### バイナリデータ
+
+- [bcal](/ja/bcal): bcal (Byte CALculator) は、ストレージ式の評価 (例: "(2GiB * 2) / (2KiB >> 2)")、SI/IEC 変換、バイトアドレス計算、基数変換、LBA/CHS 計算を行う REPL CLI ユーティリティです。
+- [bed](/ja/bed): Go で書かれたバイナリエディタ
+- [binsider](/ja/binsider): Binsider は静的解析と動的解析、文字列の調査、リンクされたライブラリの検査、hexdump の実行を、用户向けのターミナル UI の中で行えます!
+- [cargo-selector](/ja/cargo-selector): バイナリ/サンプルターゲットを選択して実行する Cargo サブコマンド
+- [elfutils](/ja/elfutils): elfutils は、ELF バイナリファイルの読み取り・作成・変更、GNU/Linux 上のプロセスとコアファイルの DWARF デバッグデータ、シンボル、スレッド状態、スタックトレースの検索と処理を行うユーティリティとライブラリの集合です
+- [fq](/ja/fq): バイナリフォーマット向け jq - バイナリ形式とテキスト形式を扱うためのツール、言語、デコーダー
+- [hevi](/ja/hevi): シンプルな十六進ビューア。
+- [hexabyte](/ja/hexabyte): モダンでモジュール式の堅牢な TUI 十六進エディタ。
+- [hexowl](/ja/hexowl): 変数と関数を備えた軽量で柔軟なプログラマー用計算機
+- [hexpatch](/ja/hexpatch): Rust で書かれた、ターミナルユーザーインターフェース (TUI) 付きのバイナリパッチャー兼エディター。
+- [hexyl](/ja/hexyl): コマンドラインヘクステビューア
+- [ktool](/ja/ktool): MachO/ObjC の解析・編集ツールキット。
+- [protobuf](/ja/protobuf): Protocol Buffers は、構造化データをシリアライズするための言語非依存・プラットフォーム非依存の拡張可能なメカニズムです
+- [qrc](/ja/qrc): テキスト端末向け QR コード生成ツール (ANSI カラー、Unicode、Sixel)
+- [sq](/ja/sq): jq 風のクエリを構造化データソース（SQL データベースや CSV、Excel などのドキュメント形式）にもたらすコマンドラインツール。
+- [tone](/ja/tone): tone はクロスプラットフォームの音频タグ付け・メタデータ編集ツールで、mp3、m4b、flac などのさまざまな形式のメタデータをダンプして変更できます
+- [tran](/ja/tran): コンピューター間でファイルやディレクトリを安全に転送・送信できるコマンドラインツールと TUI。
+- [upx](/ja/upx): UPX は、いくつかの実行可能ファイル形式に対応した無料・安全・ポータブル・拡張可能で高性能な実行可能ファイルパッカーです。
+- [xxd](/ja/xxd): 16進ダンプ用ユーティリティ xxd
+
+### CSV/TSV
+
+- [csview](/ja/csview): cjk/emoji に対応した高性能 csv ビューアー
+- [csvkit](/ja/csvkit): csvkit は CSV への変換と CSV の操作のためのコマンドラインツール群です（「表形式ファイル形式の王」）
+- [csvlens](/ja/csvlens): csvlens はコマンドライン用の CSV ファイルビューアーです
+- [miller](/ja/miller): Miller は CSV、TSV、JSON、JSON Lines などのさまざまな形式のデータファイルをクエリ、整形、再書式化するためのコマンドラインツールです
+- [qsv](/ja/qsv): 超高速データラングリングツールキット
+- [sc-im](/ja/sc-im): sc-im - 即興スプレッドシート計算機 -- 端末向けのncurses製スプレッドシートプログラム。
+- [sqly](/ja/sqly): sqly は CSV、TSV、LTSV、JSON、さらに Microsoft Excel™ ファイルに対して SQL クエリを実行できる強力なコマンドラインツールです。
+- [tabiew](/ja/tabiew): Tabiew は、CSV や TSV ファイルなどの区切り文字区切り値形式のドキュメントを表示してクエリする、軽量なターミナルベースのアプリケーションです。
+- [textql](/ja/textql): CSV や TSV などの構造化されたテキストに対して SQL を実行します。
+- [tidy-viewer](/ja/tidy-viewer): Tidy Viewer (tv) は、列のスタイル指定によって読みやすさを最大化する、クロスプラットフォームの CSV 整形表示ツールです。
+- [trdsql](/ja/trdsql): trdsql は CSV、LTSV、JSON、YAML、TBLN ファイルに対して SQL クエリを実行できる CLI ツールです。
+- [visidata](/ja/visidata): VisiData は、データを閲覧して整理するためのターミナルツールで、さまざまなデータ形式に対応しています。
+- [xan](/ja/xan): シェルから直接 CSV ファイルを処理できるコマンドラインツールです。
+- [xled](/ja/xled): 表形式データのための sed と awk: 値を壊さずに CSV を整形・変換します。
+- [xsv](/ja/xsv): xsv は CSV ファイルのインデキシング、スライス、解析、分割、結合を行うコマンドラインプログラムです。
+
+### JSON/YML
+
+- [dasel](/ja/dasel): 単一のツールで JSON、TOML、YAML、XML、CSV ファイルからデータを選択・追加・削除できます。形式間の変換に対応し、Go パッケージとしても利用できます。
+- [domain-check](/ja/domain-check): 高速で汎用的なドメイン可用性チェッカー - 1,200以上のTLD、パターン生成、WHOIS フォールバック付きの RDAP。CLI + Rust ライブラリ + AI エージェント向け MCP サーバー。
+- [drivel](/ja/drivel): drivel は Rust で書かれたコマンドラインツールで、サンプルの JSON (または JSON lines) ファイルからスキーマを推論し、推論したスキーマに基づいて合成データを生成します。
+- [dyff](/ja/dyff): YAML ファイル（および JSON）のための diff ツール。
+- [fx](/ja/fx): Fx は JSON 専用に設計された多用途コマンドラインツールで、ターミナルベースの JSON ビューアと JSON 処理ユーティリティの両方を備えています。
+- [goji](/ja/goji): Go で書かれた Commitizen 風の Emoji コミットツールと AI コミットメッセージ生成器（cz-emoji などの commitizen アダプタを Go で書き直したようなものです）🚀
+- [gojo](/ja/gojo): jo の Go による実装です
+- [gojq](/ja/gojq): Go だけで書かれた jq の実装
+- [gron](/ja/gron): gron は JSON を個々の代入に変換し、探したい内容を `grep` で探しやすくし、その絶対的な「パス」を確認できるようにします。大きな JSON を返す一方でドキュメントの酷い API の調査が容易になります
+- [hcl2json](/ja/hcl2json): hcl2 を json に変換する
+- [jc](/ja/jc): 一般的なコマンドラインツール、ファイル形式、文字列の出力を JSON、YAML、辞書に変換します
+- [jellex](/ja/jellex): Python 構文で JSON と JSON Lines データをフィルタリングする TUI です。
+- [jiq](/ja/jiq): jq 式を使った対話的な JSON クエリツール
+- [jless](/ja/jless): jless は、JSON データの読み取り・探索・検索のために設計されたコマンドライン JSON ビューアです
+- [jnv](/ja/jnv): jnv は JSON の閲覧のために設計され、対話的な JSON ビューアと jq フィルターエディタを提供します
+- [jq](/ja/jq): jq は軽量で柔軟なコマンドライン JSON プロセッサです
+- [jqp](/ja/jqp): jq を試すための TUI プレイグラウンド
+- [jwt-ui](/ja/jwt-ui): JSON Web Token をデコード/エンコードするためのターミナル UI
+- [motus](/ja/motus): とても簡単なパスワード生成器
+- [qq](/ja/qq): jq ですが、相互運用可能な設定形式の変換と対話的クエリを多数備えています。
+- [strip-json-comments-cli](/ja/strip-json-comments-cli): JSONからコメントを削除します。JSONファイルでコメントを使用できます
+- [tv-cli](/ja/tv-cli): jsonをテーブル表示に整形します
+- [yq](/ja/yq): yqはYAML、JSON、XML、CSV、TOML、propertiesを処理するポータブルなコマンドラインツールです
+- [ytt](/ja/ytt): ytt（文字をそのまま読む）はYAMLの構造を理解するテンプレートツールです
+
+### 行データ
+
+- [docfd](/ja/docfd): TUIの複数行対応ファジードキュメント検索
+- [fsrx](/ja/fsrx): (f)low (s)tate (r)eading e(x)change – ターミナルでのフロー状態の読み取り
+- [fzf](/ja/fzf): 汎用的なコマンドライン用ファジーファインダー
+- [huniq](/ja/huniq): コマンドライン上の重複を除外します
+- [igrep](/ja/igrep): 対話型 Grep
+- [peco](/ja/peco): シンプルな対話型フィルターツール
+- [rg](/ja/rg): rgは、現在のディレクトリを再帰的に検索して正規表現パターンと一致するテキストを探す行指向検索ツールです
+- [serpl](/ja/serpl): VS Code風の、simple な検索・置換用ターミナル UI
+- [skim](/ja/skim): Rust用のファジーファインダー
+- [television](/ja/television): クロスプラットフォームで高速かつ拡張可能なファジー検索TUI
+
+### テキストデータ
+
+- [arrow](/ja/arrow): Apache Arrowは、加速されたデータ交換とインメモリ処理のための多言語ツールボックスです
+- [asciidoctor](/ja/asciidoctor): Asciidoctor は高速なオープンソースの Ruby ベーステキストプロセッサです
+- [chardet](/ja/chardet): chardetng を使ってテキストファイルのエンコーディングを検出 — BOM 対応の単一バイナリ Rust CLI。エンコーディング、信頼度、パスを表示します
+- [countryfetch](/ja/countryfetch): Neofetch に似たコマンドラインツールで、自国に関する情報を取得します
+- [difftastic](/ja/difftastic): 構文を理解する構造的な diff 🟥🟩
+- [docutils](/ja/docutils): Docutils はプレーンテキストのドキュメントを便利な形式に変換するオープンソースのテキスト処理システムです
+- [feluda](/ja/feluda): プロジェクトにおけるライセンス使用の制限を検出します!
+- [gomplate](/ja/gomplate): gomplate はテンプレートレンダリング用の柔軟なコマンドラインツールです。たくさんのローカル・リモートデータソースに対応しています
+- [goose3](/ja/goose3): Python で完全に書き直された記事抽出ツール
+- [grex](/ja/grex): ユーザー提供のテストケースから正規表現を生成するコマンドラインツールと Rust ライブラリ
+- [incplot](/ja/incplot): ターミナルと HTML に美しいグラフを描く CLI ツールで、ユーザーの使いやすさと簡素さを重視
+- [mcat](/ja/mcat): ターミナル用の画像・動画・Markdown ビューア
+- [pandoc](/ja/pandoc): オープンソースのドキュメント変換ツールで、Markdown、HTML、PDF、DOCX など複数の形式を相互に変換できます
+- [pastel](/ja/pastel): 色を生成・分析・変換・操作するためのコマンドラインツール
+- [rga](/ja/rga): rga は行指向型の検索ツールで、多くのファイル形式に対して正規表現で検索できます。
+- [roff](/ja/roff): Unix の man ページ (roff/mdoc) を構造化された JSON や読みやすい Markdown に変換 — ドキュメントパイプライン、LLM コンテキスト、pager なしでの素早い確認に
+- [sd](/ja/sd): sd は直感的な検索・置換の CLI です
+- [sig](/ja/sig): ストリーミング対応インタラクティブ grep
+- [srgn](/ja/srgn): ソースコードの構文を理解し、検索に加えて編集も行える grep 風のツール
+- [sttr](/ja/sttr): sttr は文字列にさまざまな変換操作をすばやく実行できるコマンドラインソフトウェアです。
+- [the_silver_searcher](/ja/the_silver_searcher): ack に似たコード検索ツールですが、より高速です
+- [trzsz](/ja/trzsz): trzsz は lrzsz (rz / sz) に似たシンプルなファイル転送ツールで、tmux とも互換性があります
+- [typst](/ja/typst): Typst の CLI（Typst は LaTeX に匹敵する力を持ちながら、学習と使用がより容易な新しいマークアップ組版システムです）
+- [ugrep](/ja/ugrep): ugrep はより便利で高速、より高性能な grep の代替ツールです。TUI、Google 風のブール式クエリ、あいまい検索、hexdump、アーカイブ・圧縮ファイル・PDF・ドキュメント内の検索に対応しています。
+- [unidecode](/ja/unidecode): Unicode テキストの ASCII 翻字
+- [xlsxsql](/ja/xlsxsql): xlsx ファイルを含むさまざまなファイルに対して SQL クエリを実行し、結果をさまざまなファイルに出力する CLI ツール
+
+### データベース汎用ツール
+
+- [atlasgo](/ja/atlasgo): Atlas は、現代的な DevOps 原則に基づいてデータベーススキーマの管理と移行を行う言語非依存のツールです
+- [bibiman](/ja/bibiman): BibLaTeX データベースを管理するためのシンプルな TUI です。
+- [datarig](/ja/datarig): ターミナル向けのデータベースクライアント兼 SQL エディタ（TUI）。データベースの閲覧・照会・編集・監視ができます
+- [datasette](/ja/datasette): Datasette はデータの探索と公開のためのツールです。あらゆる形のデータを取得し、分析・探索して、インタラクティブなウェブサイトと API として公開するのを助于ことができます。
+- [datui](/ja/datui): ターミナルでのデータ探索
+- [dblab](/ja/dblab): Dblab は Go で書かれた高速で軽量な PostgreSQL、MySQL、SQLite3 向けの対話型ターミナル UI アプリケーションで、OSX、Linux、Windows マシンで動作します
+- [dbx](/ja/dbx): DBX は軽量なクロスプラットフォームのデータベース管理ツールで、80 以上のデータベース（MySQL、PostgreSQL、SQLite、Redis、MongoDB、DuckDB、SQL Server、Dameng など）に対応した約 20 MB の単一バイナリです。組み込み AI、MCP Server、CLI、デスクトップ版、Docker デプロイに対応しています
+- [ddh](/ja/ddh): DDH は高速な重複ファイル検索ツールです
+- [ddv](/ja/ddv): DDV はターミナルで Amazon DynamoDB を閲覧するための TUI アプリケーションです。
+- [dolphie](/ja/dolphie): MySQL/MariaDB と ProxySQL のリアルタイム分析をひとつに集約したダッシュボードです。
+- [duckdb](/ja/duckdb): DuckDB はインプロセス型の SQL OLAP データベース管理システムです
+- [edgedb](/ja/edgedb): EdgeDB は SQL とリレーショナル・パラダイムの精神的な後継者として設計されたオープンソースデータベースです
+- [elasticsearch](/ja/elasticsearch): Elasticsearch は分散型の REST スタイル検索・分析エンジンであり、スケーラブルなデータストアとベクトルデータベースとして、増えつつあるユースケースに対応できます
+- [etcd](/ja/etcd): etcd は強整合性を備えた分散键値ストアで、分散システムや機械クラスタからアクセスが必要なデータを確実に保存する手段を提供します
+- [glues](/ja/glues): Vim にインスパイアされたマルチバックエンドストレージの TUI ノートアプリ — プライバシー重視
+- [gobackup](/ja/gobackup): GoBackup はアプリケーションサーバー向けに特別に設計されたバックアップツールで、データベース（MySQL、PostgreSQL、Redis、MongoDB、SQLite、Microsoft SQL Server、InfluxDB、MariaDB、etcd）やファイルをクラウドストレージ（FTP、SCP、S3、GCS、Alibaba Cloud OSS など）へ定期的にバックアップします。
+- [gomigrate](/ja/gomigrate): データベースマイグレーション。CLI と Golang ライブラリ
+- [harlequin](/ja/harlequin): Harlequin は DuckDB、SQLite およびその他のデータベース向けの SQL IDE で、ターミナル上で動作します
+- [hbase](/ja/hbase): Apache HBase™ は Hadoop のデータベースであり、分散型のスケーラブルなビッグデータストアです
+- [holo](/ja/holo): Android 開発者向けのターミナル UI。パフォーマンスの監視、ログの閲覧、データベースへのクエリ、トレースの記録、デバイスの制御を—all 端末内で完結します。
+- [houseplant](/ja/houseplant): Houseplant は ClickHouse のデータベース移行を管理するための CLI ツールです。
+- [influxdb](/ja/influxdb): メトリクス、イベント、リアルタイム分析のためのスケーラブルなデータストア
+- [iredis](/ja/iredis): IRedis は redis 向けのターミナルクライアントで、自动補完と構文ハイライトに対応しています。
+- [kure](/ja/kure): セッションに対応した CLI パスワードマネージャー
+- [lazysql](/ja/lazysql): Go で書かれたクロスプラットフォームの TUI データベース管理ツール
+- [libsql](/ja/libsql): libsql — ソフトウェアのインストール
+- [marchat](/ja/marchat): 開発者向けターミナルチャット: Go WebSocket サーバー + Bubble Tea TUI クライアント。E2E 暗号化、リアクション、DM、チャンネル、プラグイン、ファイル、コードスニペット、管理 UI に対応。バックエンド: SQLite、PostgreSQL、MySQL。S...
+- [micasa](/ja/micasa): 家庭プロジェクト、メンテナンス計画、家電、ベンダーの見積を追跡するモーダル TUI。
+- [migrate](/ja/migrate): Go で書かれたデータベース移行ツール。CLI として使うことも、ライブラリとしてインポートすることもできる
+- [mssql-cli](/ja/mssql-cli): SQL Server 用のコマンドラインクライアント。自動補完と構文ハイライトに対応。
+- [oxigraph](/ja/oxigraph): Rust で書かれた SPARQL グラフデータベース。RDF の解析/シリアライズ、HTTP サーバー、CLI を同梱
+- [perch](/ja/perch): Mastodon と Bluesky の美しいターミナルソーシャルクライアント 🐦
+- [pspg](/ja/pspg): テーブル操作用に設計された高機能な Unix ページャ。PostgreSQL 向けですが MySQL にも対応。pgcli とも相性が良い。CSV や TSV のビューアとしても利用可能。サポート...
+- [qo](/ja/qo): qo は SQL を使って JSON と CSV を問い合わせる、インタラクティブなミニマル TUI です。
+- [rainfrog](/ja/rainfrog): 🐸 ターミナル向けのデータベースツール
+- [redis](/ja/redis): Redis はオープンソース（BSD ライセンス）のインメモリデータ構造ストアで、データベース、キャッシュ、メッセージブローカー、ストリーミングエンジンとして使われます
+- [rustormy](/ja/rustormy): 🌦️ neofetch 風のミニマルな天気 CLI
+- [scap-workbench](/ja/scap-workbench): SCAP Workbench は、一般的な oscap タスクを簡単に実行できるグラフィカルユーティリティです
+- [simtool](/ja/simtool): iOS Simulator を管理するための美观で強力な TUI
+- [sleek](/ja/sleek): Sleek は SQL をフォーマットする CLI ツールです。SQL コード全体で一貫したスタイルを維持し、可読性と生産性を向上させます
+- [sqlfluff](/ja/sqlfluff): 複数の 方言 とテンプレートコードに対応した、モジュラーな SQL リンターと自動フォーマッタ
+- [squall](/ja/squall): TUI 製の SQLite ビューアー兼エディター
+- [squix](/ja/squix): 複数のデータベースをまたいで SQL クエリの管理と実行を行うミニマルな CLI ツール。Go 製、BubbleTea で美しく仕上げ
+- [superdb](/ja/superdb): SuperDB は、リレーショナルテーブルと JSON を同等にサポートする新しい分析型データベースです。
+- [taskdog](/ja/taskdog): インテリジェントなスケジュール最適化機能を備えたターミナルタスクマネージャー。キーボード操作のみ。ドラッグ不要、細かい管理も不要。
+- [termdbms](/ja/termdbms): データベースの閲覧と編集のための TUI
+- [twig](/ja/twig): 大きなファイルの閲覧と検索を行うターミナルベースの JSON・YAML ビューアー（TUI）— 高速でインタラクティブ、プライバシーを重視
+- [usql](/ja/usql): SQL データベース向けの汎用コマンドラインインターフェース
+- [uuinfo](/ja/uuinfo): 一意識別子（UUID、ULID、Snowflake など）をデバッグするツール
+- [vi-mongo](/ja/vi-mongo): データの可視化と迅速な操作を簡素化する MongoDB TUI マネージャー
+- [yozefu](/ja/yozefu): Kafka クラスタのデータを探索するためのインタラクティブなターミナルユーザーインターフェース (TUI)。
+
+### MySQL データベース
+
+- [mycli](/ja/mycli): MyCLI は MySQL、MariaDB、Percona のコマンドラインインターフェースで、自動補完と構文ハイライトに対応しています。
+- [mysql-workbench](/ja/mysql-workbench): Workbench はデータベースのモデリング、管理、キュー管理のためのビジュアルツールです
+- [mysql](/ja/mysql): オープンソースのリレーショナルデータベース管理システム
+
+### PostgreSQL データベース
+
+- [backupdrill](/ja/backupdrill): Supabase プロジェクトの Postgres データベース（S3 キーを追加すれば Storage のファイルも）を自分の S3 互換バケットにバックアップし、使い捨ての Docker Postgres で復元訓練を行って、バックアップが復元できることを確認します。
+- [pgcli](/ja/pgcli): postgres 用の CLI、自動補完と構文ハイライトに対応
+- [pigsty](/ja/pigsty): Pigsty はより優れたオープンソースの RDS 代替です
+- [postgresql](/ja/postgresql): PostgreSQL は強力なオープンソースのオブジェクトリレーショナルデータベースシステムです
+- [supabase](/ja/supabase): postgres のマイグレーション管理、Supabase のローカル実行、edge 関数のデプロイ。Postgres のバックアップ。データベーススキーマから型の生成
+- [vcli](/ja/vcli): pgcli をベースにした、補完とシンタックスハイライトを備えた Vertica クライアント
+
+### SQLite データベース
+
+- [goose](/ja/goose): goose はデータベース移行ツールです。段階的な SQL 変更や Go 関数を作成してデータベーススキーマを管理します
+- [litecli](/ja/litecli): 自動補完とシンタックスハイライトを備えた SQLite データベース用の CLI
+- [litestream](/ja/litestream): Litestream は SQLite 向けの独立した災害復旧ツールです
+- [sqlean](/ja/sqlean): sqlean は sqlite の拡張機能集です
+- [sqlit](/ja/sqlit): SQL データベース向けのユーザーフレンドリーな TUI。python で書かれています。SQL server、Mysql、PostreSQL、SQLite、Turso などに対応しています。
+- [sqlite3](/ja/sqlite3): SQLite は、小型で高速、自己完結型、高信頼性、多機能な SQL データベースエンジンを実装した C 言語のライブラリです
+- [sqlpkg](/ja/sqlpkg): sqlpkg は Python パッケージに対する pip や macOS プログラムに対する brew と同じように SQLite の拡張機能を管理します
+- [ws4sqlite](/ja/ws4sqlite): ws4sqlite はサーバーサイドアプリケーションで、1つ以上の SQLite ファイルに適用することで、REST（より properly は HTTP 上の JSON）経由でそれらの SQL クエリと文を実行できます
+
+### エディター
+
+- [1j01-textual-paint](/ja/1j01-textual-paint): :art: 端末で MS Paint。
+- [amp](/ja/amp): ターミナル用の完全なテキストエディタ
+- [blesh](/ja/blesh): 純粋な Bash で書かれた行エディタ。構文ハイライト、自動候補、vim モードなどを備えています。
+- [caps-log](/ja/caps-log): 小さな TUI 日記ツール。📖
+- [cgdb](/ja/cgdb): cgdb は GNU デバッガ (GDB) のための軽量な curses (端末ベース) インターフェースです。
+- [context7](/ja/context7): Context7 Platform -- LLM と AI コードエディター向けの最新のコードドキュメント
+- [csvi](/ja/csvi): Csvi - 端末向け CSV エディタ
+- [dasht](/ja/dasht): dasht は API ドキュメントの検索、閲覧、管理を行うためのシェルスクリプト集です (macOS 向け Dash による 200 件以上のオフラインドキュメントセット形式)。すべて自分のターミナルから利用できます。
+- [dawn](/ja/dawn): 集中できる執筆環境。何でも下書きして、今すぐ書き始めましょう。
+- [desed](/ja/desed): Sed 用デバッガ。自分の sed スクリプトの謎を解き、端末から快適にデバッグできます。
+- [docsify-cli](/ja/docsify-cli): ドキュメント生成ツール、ホットリロードに対応
+- [druk](/ja/druk): ターミナル向けコードエディタ — 単一バイナリに tree-sitter 構文、言語サーバー、git マーク、ファイルツリー、タブを収録
+- [dte](/ja/dte): 小さく設定可能なターミナルテキストエディタ
+- [ec](/ja/ec): ターミナルネイティブな 3 方向 git マージツール、vim 風のワークフロー
+- [edamame](/ja/edamame): 編集中も Markdown のレンダリングを維持し、現在の行だけソースを表示するターミナルエディタ。表、画像、Mermaid、LaTeX 数式に対応
+- [edit](/ja/edit): Microsoftによる軽量なオープンソースのコマンドラインテキストエディタ。MS-DOS Editorへのオマージュで、VS Codeに似たインターフェースを備えています
+- [ekphos](/ja/ekphos): Obsidianに着想を得た、軽量で高速なターミナルベースのMarkdown調査ツール
+- [elio](/ja/elio): 軽快で機能齊備なターミナルファイルマネージャー。豊富なプレビュー、インライン画像、一括操作、ゴミ箱サポートに対応しています
+- [emacs](/ja/emacs): GNU Emacs は拡張可能でカスタマイズ可能な自由なテキストエディタです
+- [epiq](/ja/epiq): ローカルファーストなCLIネイティブのissueトラッカー。分散型でgitに裏付けられています
+- [euporie](/ja/euporie): ターミナルで動くJupyterノートブック
+- [fend](/ja/fend): 任意精度で単位変換に対応した計算機
+- [fex](/ja/fex): 素早い移動を重視したコマンドライン的文件ブラウザー
+- [flow-control](/ja/flow-control): プログラマー向けのテキストエディタ
+- [flowcontrol](/ja/flowcontrol): Flow Control: プログラマー向けのテキストエディタ
+- [fresh](/ja/fresh): シンプルで強力、高速なモダンなターミナルテキストエディタ兼IDE
+- [gaze](/ja/gaze): ファイルを保存した直後に対応するコマンドを実行します。
+- [genji](/ja/genji): Markdown Genji はインタラクティブなドキュメントを書くための Markdown 拡張です
+- [gorae](/ja/gorae): gorae は PDF/EPUB ドキュメントを整理するためのターミナル TUI プログラムで、Vim 風のナビゲーション、メタデータ管理、全文検索に対応しています。
+- [gotip](/ja/gotip): Go テストの対話式ピッカー 🧪
+- [hackernews-tui](/ja/hackernews-tui): Hacker News を閲覧するためのターミナル UI
+- [heh](/ja/heh): バイトをニブル単位で編集するターミナル UI。
+- [helix](/ja/helix): マルチウィンドウ編集に対応したポストモダンのマルチモーダルテキストエディタ
+- [hexapoda](/ja/hexapoda): カラフルなモーダル型ヘックスエディタ
+- [hexhog](/ja/hexhog): 16進ビューア/エディタ
+- [hygg](/ja/hygg): 📚 読むことをシンプルに。ミニマルな Vim 風 TUI ドキュメントリーダー。
+- [iamb](/ja/iamb): Vim中毒者向けの Matrix クライアント
+- [kakoune](/ja/kakoune): mawww による、より良いコードエディタのための実験
+- [kibi](/ja/kibi): Rust で書かれた ≤1024 行のコードによるテキストエディタ
+- [kite-tui](/ja/kite-tui): Kagi News 用のターミナルリーダー。
+- [lazykiq](/ja/lazykiq): Sidekiq の高機能なターミナル UI
+- [mandown](/ja/mandown): man ページにインスパイアされた Markdown ビューア
+- [micro](/ja/micro): モダンで直感的なターミナルベースのエディタ
+- [moe](/ja/moe): Vim に着想を得たコマンドラインエディタ、Nim で書かれました
+- [nano](/ja/nano): Nano はターミナルで使うための小さなシンプルなテキストエディタです
+- [neovide](/ja/neovide): Rust 製の Neovim クライアント、余計なものはなし — TUI に近い挙動を保ちながら、より美しいグラフィックスの提供する Neovim 用のシンプルな GUI
+- [nvim](/ja/nvim): Neovim は Vim の伝統（Vim 自体が Stevie に由来）に基づくリファクタリングであり、しばしば書き換えでもあります。完全な書き換えではなく、Vim の継続と拡張です。
+- [obs](/ja/obs): ターミナルで Obsidian を操作します。ノートを開く、検索、作成、更新、移動、削除できます
+- [orbiton](/ja/orbiton): Orbiton はテキストエディタで、簡易な IDE です
+- [ov](/ja/ov): 機能豊富なターミナル用テキストビューア
+- [ox](/ja/ox): Ox はテキストからコードまで何でも書けるテキストエディタです
+- [oyui](/ja/oyui): Jujutsu (jj) と Git 向けのモダンな TUI マージツール兼インタラクティブ diff エディタ
+- [podliner](/ja/podliner): どんなターミナルでも podcast を。高速できれい、オフラインでも使える。
+- [reddix](/ja/reddix): Reddix – Reddit をターミナル向けに磨いたもの。
+- [rgx](/ja/rgx): ターミナル版 regex101 — リアルタイムマッチ、3 種類のエンジン、キャプチャグループ、置換モード、構文ハイライト、易しい英語での解説、undo/redo、マウス対応。Rust で書かれました。
+- [rura](/ja/rura): シェルパイプラインを組むためのインタラクティブな TUI スクラッチパッド
+- [rusticon](/ja/rusticon): マウス操作に対応した SVG ファビコン用エディタ（Rust 製、ターミナル向け）
+- [rustlens](/ja/rustlens): あなたの Rust コードベースを明らかに。Rust のソースファイルを解析し、関数、構造体、enum、trait などを端末内で対話的に閲覧できるインターフェースを提供します。
+- [see-tui](/ja/see-tui): see (Service Event Extraction) は、サービスのログ (systemd) を検索するための TUI ベースのツールです
+- [sheets](/ja/sheets): ターミナルベースの表計算ツール
+- [siggy](/ja/siggy): vimのキーバインドに対応したターミナル版Signalメッセンジャークライアント
+- [sops](/ja/sops): 暗号化ファイルのエディタ
+- [sphinx](/ja/sphinx): Sphinx は知的で美しいドキュメントの作成を簡単にしてくれる。
+- [taws](/ja/taws): AWS向けのターミナルUI (taws) - ターミナルで動作するAWSリソースの閲覧・管理ツール
+- [textual-paint](/ja/textual-paint): :art: ターミナルでMS Paint。
+- [tuios](/ja/tuios): ターミナルUI OS (ターミナルマルチプレクサー)
+- [vim](/ja/vim): Vim は古き良き UNIX エディタ Vi の大きく改良されたバージョンです
+- [wordgrinder](/ja/wordgrinder): 邪魔をせず作業に集中させてくれるワープロソフト
+- [ytm-player](/ja/ytm-player): vimのキーバインド、同期歌詞、クロスプラットフォームのメディアキーに対応したYouTube Music TUIクライアント
+- [zf](/ja/zf): ファイルパスのフィルタリング的命令ライン模糊検索ツール兼zigモジュール
+
+### メール
+
+- [himalaya](/ja/himalaya): email-lib に基づくメール管理用のコマンドラインインターフェース
+- [lark-cli](/ja/lark-cli): Lark/Feishu オーププラットフォーム向けのコマンドラインツール
+- [matcha](/ja/matcha): Go と素敵な Bubble Tea TUI ライブラリで作られた、美しいメールクライアント。受信箱を確認したりメールを送信したりするために、もうコマンドラインから離れなくてすみます！
+- [neomutt](/ja/neomutt): ✉️ 老犬にも新しい芸を仕込む -- IRC: irc.libera.chat の #neomutt
+- [pop](/ja/pop): ターミナルからメールを送信する
+- [rail](/ja/rail): Gmail と Microsoft 365 向けのターミナルメールクライアント。メールをローカル SQLite に保存してバックグラウンドデーモンが同期し、AI エージェント用の MCP サーバーを内蔵
+- [wecom-cli](/ja/wecom-cli): WeCom Open Platform 用のコマンドラインツール
+
+### エンターテインメント
+
+- [anidbcli](/ja/anidbcli): Anidbcli は、ローカルコンピューターや NAS 上でアニメコレクションを管理するシンプルなコマンドラインインターフェースです（ssh のみ使用）
+- [astroterm](/ja/astroterm): あなたのターミナルにプラネタリウム！ 星、惑星、星座など、直接コマンドラインで描画されます。望遠鏡は不要です。✨🪐
+- [chess-tui](/ja/chess-tui): どんなターミナルでもチェスを遊べます。Rust TUI、Stockfish、Lichess。
+- [dwarf-fortress](/ja/dwarf-fortress): Dwarf Fortress は、複雑なシステムと高い自由度で知られる、極めて作り込まれた建造・シミュレーションゲームです。
+- [frotz](/ja/frotz): Infocom ゲームやその他の Z-machine ゲームのインタプリタ。
+- [genact](/ja/genact): 無意味なアクティビティジェネレーター
+- [golazo](/ja/golazo): 端末で美しいゲームを。Go 製のミニマルな TUI アプリで、生放送や最近のサッカーの試合を追えます。
+- [lutris](/ja/lutris): Lutris は、ゲームコレクションを今後とも動かし続けることを目指す、ビデオゲーム保存プラットフォームです
+- [nethack](/ja/nethack): 古典的なオープンソースの roguelike ダンジョン探索ゲームで、深さ、複雑さ、そして豊富な再プレイ性を誇ります。
+- [pokete](/ja/pokete): ターミナルで動くポケモン風のゲーム
+- [poketex](/ja/poketex): TUI（ターミナルユーザーインターフェース）によるシンプルな pokedex
+- [rebels-in-the-sky](/ja/rebels-in-the-sky): 銀河を股かってバスケットボールをする宇宙海賊の P2P ターミナルゲーム
+- [shtris](/ja/shtris): shell で実装されたテトリスゲーム
+- [tetrigo](/ja/tetrigo): Golang によるテトリスの実装で、2009 年の公式 Tetris Design Guideline に従っています。
+- [ttyper](/ja/ttyper): ttyper は Rust と Ratatui で構築されたターミナルベースのタイピングテストです
+- [tukai](/ja/tukai): タッチタイピングを練習するためのターミナルアプリケーション。
+- [typeinc](/ja/typeinc): Typeinc は ncurses ベースのクールなタイピング速度テストで、難易度が異なるオプションでターミナルでの入力体験を楽しめます。
+- [typioca](/ja/typioca): ターミナルで気楽に使えるタイピング速度テスター。
+- [wumpus](/ja/wumpus): 古い BASIC ゲーム Hunt the Wumpus の完全クローン
+
+### ファイルシステム
+
+- [bat](/ja/bat): `cat` のクローンで、git 統合と構文ハイライトに対応しています
+- [bfs](/ja/bfs): UNIX find コマンドの幅優先版
+- [ca-certificates](/ja/ca-certificates): Cloud Native Buildpack で、ビルドと作成したイメージにカスタム CA 証明書を追加します
+- [chezmoi](/ja/chezmoi): 多様なマシン全体で dotfiles を安全に管理します
+- [croc](/ja/croc): 任意の2台のコンピュータ間でファイルやフォルダーを簡単かつ安全に転送できるツール
+- [cscope](/ja/cscope): Cscope はソースコードを閲覧するための開発者向けツールです
+- [diffoscope](/ja/diffoscope): ファイル、アーカイブ、ディレクトリの詳細な比較。
+- [difft](/ja/difft): Difftastic は構文に基づいてファイルを比較する構造差分ツールです。
+- [drft](/ja/drft): ファイルをツリーのように辿って表示する差分ビューアで、大きなパッチも読みにくくありません。
+- [dskditto](/ja/dskditto): 超高速で使いやすい重複ファイル検索ツール。結果を管理する素晴らしいTUI/GUI。
+- [dysk](/ja/dysk): ファイルシステムの情報を取得する df 風のLinuxユーティリティ
+- [fclones](/ja/fclones): 高速な重複ファイルの発見と削除ツール
+- [fd](/ja/fd): ファイルシステム内のファイルとディレクトリをすばやく検索するための、`find` コマンドのモダンな代替品
+- [ffsend](/ja/ffsend): 安全なプライベートリンクを使って、コマンドラインからファイルやディレクトリを簡単かつ安全に暗号化して共有できる高機能なFirefox Sendクライアント。
+- [fselect](/ja/fselect): ファイルシステム内のファイルとディレクトリをすばやく見つけるための、find コマンドのモダンな代替
+- [gomi](/ja/gomi): Goで書かれたシンプルなCLIツールで、コマンドラインにゴミ箱機能を追加します。
+- [hf](/ja/hf): クロスプラットフォームの隠しファイル向けライブラリとユーティリティ
+- [magika](/ja/magika): Magikaは、深層学習を使って一般的なファイルの内容タイプを検出するツールです。
+- [ncp](/ja/ncp): 非同期再帰型のファイルコピーユーティリティ。
+- [pathpicker](/ja/pathpicker): Facebook PathPickerは、bashの出力からファイルを選ぶという永続的な問題を解決するシンプルなコマンドラインツールです。
+- [renux](/ja/renux): TUIを備えたターミナルベースのファイル一括リネームツール
+- [rsync](/ja/rsync): Rsyncは、リモートファイルにもローカルファイルにも使える高速で非常に汎用性の高いファイルコピー・ツールです。
+- [rsyncy](/ja/rsyncy): rsync用のステータス／プログレスバー。
+- [scooter](/ja/scooter): ターミナルでの対話的な検索と置換
+- [smartcat](/ja/smartcat): `cat` の背後に脳を置く テキストストリームを通じて言語モデルを Unix コマンドのエコシステムに統合する
+- [syncthing](/ja/syncthing): Syncthing は継続的なファイル同期プログラムです
+- [systeroid](/ja/systeroid): systeroid は procfs を使って実装されています。procfs は起動時に /proc というマウントポイントへマッピングされる仮想ファイルシステムです
+- [tere](/ja/tere): tere はターミナル用ファイルエクスプローラです。ターミナルで cd や ls を使ってフォルダを閲覧するより高速な代替手段になります。
+- [termscp](/ja/termscp): Termscp は機能豊富なターミナル用ファイル転送・閲覧ツールで、SCP/SFTP/FTP/S3 に対応しています
+- [trash-cli](/ja/trash-cli): trash-cli はファイルをゴミ箱へ移し、元のパスと削除日を記録する
+- [tre](/ja/tre): tree コマンドの現代的な代替
+- [tree](/ja/tree): 現在のディレクトリの内容をツリー形式で表示します
+- [unoconv](/ja/unoconv): LibreOffice/OpenOffice がサポートする任意の文書形式の間で変換します
+- [vignore](/ja/vignore): 無視されるファイルを可視化するための強力なツール
+- [walk](/ja/walk): Walk は従来型の ls と cd コマンドの代替となるターミナルナビゲーターです
+- [zfs](/ja/zfs): OpenZFS は高度なファイルシステムとボリュームマネージャーで、もともと Solaris 用に開発され、現在は OpenZFS コミュニティによって保守されています。
+- [zoxide](/ja/zoxide): より賢い cd コマンド。すべての主要シェルに対応しています。
+
+### ディスク
+
+- [bkp](/ja/bkp): ファイルやディレクトリのバックアップを作成するユーティリティ。
+- [borg](/ja/borg): BorgBackup (略称: Borg) は重複排除型のバックアッププログラムです。任意で圧縮と認証済み暗号化に対応しています
+- [caligula](/ja/caligula): ディスクイメージ作成のための軽量でユーザーフレンドリーな TUI
+- [cfdisk](/ja/cfdisk): curses UI を使ってハードディスクのパーティションテーブルとパーティションを管理するプログラム
+- [diskonaut](/ja/diskonaut): 端末のディスク容量ナビゲーター
+- [diskus](/ja/diskus): Diskus は現在のディレクトリの合計サイズを計算するとてもシンプルなプログラムです
+- [diskusage](/ja/diskusage): ディスク使用量を表示するツール（Linux、MacOS、Windows 対応）で、最大のディレクトリやファイルを探す非常に高速なユーティリティです
+- [diskwatch](/ja/diskwatch): diskwatch は単一ホスト向けの読み取り専用ディスク診断 TUI で、ディスクアクティビティ、容量、SMART ヘルス、 使用中のファイルを 8 つのタブ（概要、デバイス、ボリューム、FS、IO、SMART、ホットファイル、洞察）で異常カードとともに確認できます。
+- [dua](/ja/dua): dua (-> Disk Usage Analyzer) は、指定したディレクトリのディスク使用量を分かりやすく確認できるツールです
+- [duc](/ja/duc): Duc はディスク使用量のインデックス作成・調査・可視化のためのツール群です
+- [duf](/ja/duf): `df` コマンドのモダンな代替品で、ディスク容量の使用状況とディスクのファイルシステム情報を表示するために使われます
+- [dust](/ja/dust): `du` コマンドのモダンな代替品で、ディスク容量の使用状況を表示するために使われます
+- [excise](/ja/excise): excise は端末向けの「外科手術的」ストレージナビゲーターで、対話式のストレージマップ TUI と JSON/テーブル出力を備えます。正確な容量計算、ハードリンク処理、範囲を限定したスキャン、恒久削除前の入念な確認手順を備えています。
+- [gdu](/ja/gdu): Go で書かれた高速なディスク使用量アナライザー
+- [godu](/ja/godu): 大きなファイルやフォルダを見つけるためのシンプルな Go ユーティリティ
+- [kopia](/ja/kopia): Windows、macOS、Linux 向けのクロスプラットフォームのバックアップツールで、迅速な差分バックアップ、クライアント側のエンドツーエンド暗号化、圧縮、重複排除に対応しています
+- [ncdu](/ja/ncdu): Ncdu は ncurses インターフェースを備えたディスク使用量アナライザーです
+- [pdu](/ja/pdu): pdu はファイルとディレクトリのディスク使用量をグラフ表示するコマンドラインプログラムで、dust や dutree の代替になります。
+- [redu](/ja/redu): restic リポジトリ向けの ncdu です
+- [restic](/ja/restic): Restic は高速で効率的かつ安全なバックアッププログラムです
+- [rmlint](/ja/rmlint): 重複ファイルや空ディレクトリ、壊れたシンボリックリンクなどの不要な項目を高速に検出し、確認可能なクリーンアップスクリプトを生成するコマンドラインツール
+- [smartctl](/ja/smartctl): smartctl は Unix 系システムで SMART タスクを実行するコマンドラインツール群です
+- [unar](/ja/unar): unar は The Unarchiver のコマンドライン解凍エンジンで、数十のアーカイブ形式に対応し、ファイル名のエンコーディングを自動検出します。
+
+### ファイルマネージャー
+
+- [broot](/ja/broot): `broot` は、ファイルとディレクトリの迅速な検索と操作を行うターミナルファイルマネージャーです。さまざまな基準でファイルの並べ替え、絞り込み、操作ができます
+- [bt](/ja/bt): 対話型のツリー風ターミナルファイルマネージャー
+- [clifm](/ja/clifm): Clifm は、シェルに似たテキストベースのターミナルファイルマネージャーで、コマンドライン上で動作します。
+- [exa](/ja/exa): `ls` コマンドの現代的な代替であり、より特徴的でユーザーフレンドリーです
+- [eza](/ja/eza): ls のモダンで継続的に保守されている代替品
+- [felix](/ja/felix): Vim 風のキーマッピングを持つ TUI ファイルマネージャー、Rust で書かれたものです。
+- [fman](/ja/fman): TUI ファイルマネージャー
+- [g](/ja/g): ls コマンドのモダンな代替
+- [joshuto](/ja/joshuto): ranger から着想を得たターミナルファイルマネージャー
+- [kondo](/ja/kondo): プロジェクトから node_modules、target、build などの不要なものを削除するコマンドラインツール。
+- [laser](/ja/laser): ほぼ `ls` ですが `lsr` で、lua で設定変更できます!
+- [lf](/ja/lf): ターミナルファイルマネージャー
+- [lfm](/ja/lfm): Last File Manager は UNIX コンソール向けの強力なファイルマネージャーです。curses インターフェースを備え、Python v3.4+ で書かれています
+- [lla](/ja/lla): 超高速な ls の代替で(superpowers を備えています)
+- [lsd](/ja/lsd): 次世代の ls コマンド
+- [midnight-commander](/ja/midnight-commander): Norton Commander に似たインターフェースと機能を備えたビジュアルファイルマネージャーで、左右に異なるファイルシステムのディレクトリを表示し、多様なファイル操作に対応し、内蔵のテキストエディタとファイルビューアを備えています。Linux や macOS を含む複数の OS に対応したクロスプラットフォームツールです。
+- [nnn](/ja/nnn): 機能豊富なターミナルファイルマネージャー
+- [ranger](/ja/ranger): Vim から着想を得たコンソール向けファイルマネージャー
+- [superfile](/ja/superfile): とても美しいモダンなターミナルファイルマネージャー
+- [vifm](/ja/vifm): Vifm は curses インターフェイスのファイルマネージャーで、ファイルシステム内のオブジェクトを管理するための Vim に似た環境を提供し、mutt 的一些か有用なアイデアを取り込んでいます
+- [xplr](/ja/xplr): xplr はターミナル UI ベースのファイルブラウザで、ファイルシステムと連携する増え続ける素晴らしいコマンドラインユーティリティのための柔軟で対話的なオーケストレーターとなることで、ターミナル生産性の向上を目指す
+- [yazi](/ja/yazi): 超高速ターミナルファイルマネージャー
+
+### 金融
+
+- [alphai-tui](/ja/alphai-tui): ターミナル向けのオープンソース Bloomberg 風株価ダッシュボード：リアルタイム相場とローソク足チャートの隣に、AI スコアリングされたニュース、SEC Form 4 のインサイダー保有情報、決算解説を配置。ratatui ベースの Rust バイナリ 1 つで実現。
+- [bagels](/ja/bagels): ターミナル内で動作する高性能な支出トラッカーです。
+- [cashd](/ja/cashd): 個人財務管理のための高速で快適なTUIです。
+- [finceptterminal](/ja/finceptterminal): CFAレベルの分析、100以上のデータコネクタ、AIを活用したリサーチエージェントを備えたオープンソースのデスクトップターミナルで金融市場を分析します。
+- [freqtrade](/ja/freqtrade): Pythonと機械学習を使って自動化された暗号資産取引ボットを開発・バックテスト・デプロイします。
+- [hledger-ui](/ja/hledger-ui): CLI、TUI、Webインターフェースを備えた、堅牢で高速なプレーンテキスト記帳ツールです。
+- [hledger](/ja/hledger): CLI、TUI、Webインターフェースを備えたプレーンテキスト記帳ツールです。
+- [invoice](/ja/invoice): コマンドラインから請求書を作成します。
+- [lean](/ja/lean): C#とPythonに対応したオープンソースのエンジンを使い、ローカルでアルゴリズム取引戦略を開発・バックテスト・デプロイします。
+- [moneyterm](/ja/moneyterm): ターミナル内で支出管理と予算の追跡を行うための包括的なTUIツールです。
+- [mop](/ja/mop): ターミナルに市場と個々の株の情報を表示するコマンドラインツールです。
+- [openbb](/ja/openbb): 統一APIを通じて、公開・非公開・ライセンス済みの情報源の金融データをPython、Excel、カスタムアプリケーションに統合します。
+- [portfolio_rs](/ja/portfolio_rs): Rustで書かれた金融投資ポートフォリオ管理用のコマンドラインツール
+- [ticker](/ja/ticker): ターミナルから株・暗号資産・デリバティブの価格とポジションをリアルタイムで追跡します。
+- [tickrs](/ja/tickrs): ターミナル内でリアルタイムの相場データを取得 📈
+
+### フォント
+
+- [0xProto-Nerd-Font](/ja/0xproto-nerd-font): 0xProto フォント
+- [3270-Nerd-Font](/ja/3270-nerd-font): 3270 フォント
+- [Agave-Nerd-Font](/ja/agave-nerd-font): Agave フォント
+- [AnonymousPro-Nerd-Font](/ja/anonymouspro-nerd-font): AnonymousPro フォント
+- [Arimo-Nerd-Font](/ja/arimo-nerd-font): Arimo フォント
+- [AurulentSansMono-Nerd-Font](/ja/aurulentsansmono-nerd-font): AurulentSansMono フォント
+- [BigBlueTerminal-Nerd-Font](/ja/bigblueterminal-nerd-font): BigBlueTerminal フォント
+- [BitstreamVeraSansMono-Nerd-Font](/ja/bitstreamverasansmono-nerd-font): BitstreamVeraSansMono フォント
+- [CascadiaCode-Nerd-Font](/ja/cascadiacode-nerd-font): CascadiaCode フォント
+- [CascadiaMono-Nerd-Font](/ja/cascadiamono-nerd-font): CascadiaMono フォント
+- [CodeNewRoman-Nerd-Font](/ja/codenewroman-nerd-font): CodeNewRoman フォント
+- [ComicShannsMono-Nerd-Font](/ja/comicshannsmono-nerd-font): ComicShannsMono フォント
+- [CommitMono-Nerd-Font](/ja/commitmono-nerd-font): CommitMono フォント
+- [Cousine-Nerd-Font](/ja/cousine-nerd-font): Cousine フォント
+- [D2Coding-Nerd-Font](/ja/d2coding-nerd-font): D2Coding フォント
+- [DaddyTimeMono-Nerd-Font](/ja/daddytimemono-nerd-font): DaddyTimeMono フォント
+- [DejaVuSansMono-Nerd-Font](/ja/dejavusansmono-nerd-font): DejaVuSansMono フォント
+- [EnvyCodeR-Nerd-Font](/ja/envycoder-nerd-font): EnvyCodeR フォント
+- [FantasqueSansMono-Nerd-Font](/ja/fantasquesansmono-nerd-font): FantasqueSansMono フォント
+- [FiraCode-Nerd-Font](/ja/firacode-nerd-font): FiraCode フォント
+- [FiraMono-Nerd-Font](/ja/firamono-nerd-font): FiraMono フォント
+- [GeistMono-Nerd-Font](/ja/geistmono-nerd-font): GeistMono フォント
+- [Go-Mono-Nerd-Font](/ja/go-mono-nerd-font): Go-Mono フォント
+- [Gohu-Nerd-Font](/ja/gohu-nerd-font): Gohu フォント
+- [Hack-Nerd-Font](/ja/hack-nerd-font): Hack フォント
+- [Hasklig-Nerd-Font](/ja/hasklig-nerd-font): Hasklig フォント
+- [HeavyDataMono-Nerd-Font](/ja/heavydatamono-nerd-font): HeavyData フォント
+- [Hermit-Nerd-Font](/ja/hermit-nerd-font): Hermit フォント
+- [IBMPlexMono-Nerd-Font](/ja/ibmplexmono-nerd-font): IBMPlexMono フォント
+- [Inconsolata-Nerd-Font](/ja/inconsolata-nerd-font): Inconsolata フォント
+- [InconsolataGo-Nerd-Font](/ja/inconsolatago-nerd-font): InconsolataGo フォント
+- [InconsolataLGC-Nerd-Font](/ja/inconsolatalgc-nerd-font): InconsolataLGC フォント
+- [IntelOneMono-Nerd-Font](/ja/intelonemono-nerd-font): IntelOneMono フォント
+- [Iosevka-Nerd-Font](/ja/iosevka-nerd-font): Iosevka フォント
+- [IosevkaTerm-Nerd-Font](/ja/iosevkaterm-nerd-font): IosevkaTerm フォント
+- [IosevkaTermSlab-Nerd-Font](/ja/iosevkatermslab-nerd-font): IosevkaTermSlab フォント
+- [JetBrainsMono-Nerd-Font](/ja/jetbrainsmono-nerd-font): JetBrainsMono フォント
+- [Lekton-Nerd-Font](/ja/lekton-nerd-font): Lekton フォント
+- [LiberationMono-Nerd-Font](/ja/liberationmono-nerd-font): LiberationMono フォント
+- [Lilex-Nerd-Font](/ja/lilex-nerd-font): Lilex フォント
+- [MPlus-Nerd-Font](/ja/mplus-nerd-font): MPlus フォント
+- [MartianMono-Nerd-Font](/ja/martianmono-nerd-font): MartianMono フォント
+- [Meslo-Nerd-Font](/ja/meslo-nerd-font): Meslo フォント
+- [Monaspace-Nerd-Font](/ja/monaspace-nerd-font): Monaspace フォント
+- [Monocraft-Nerd-Font](/ja/monocraft-nerd-font): Monocraft は Minecraft が少し好きすぎる開発者向けのフォントです
+- [Monofur-Nerd-Font](/ja/monofur-nerd-font): Monofur フォント
+- [Monoid-Nerd-Font](/ja/monoid-nerd-font): Monoid フォント
+- [Mononoki-Nerd-Font](/ja/mononoki-nerd-font): Mononoki フォント
+- [NerdFontsSymbolsOnly-Nerd-Font](/ja/nerdfontssymbolsonly-nerd-font): NerdFontsSymbolsOnly フォント
+- [Noto-Nerd-Font](/ja/noto-nerd-font): Noto フォント
+- [OpenDyslexic-Nerd-Font](/ja/opendyslexic-nerd-font): OpenDyslexic フォント
+- [Overpass-Nerd-Font](/ja/overpass-nerd-font): Overpass フォント
+- [ProFont-Nerd-Font](/ja/profont-nerd-font): ProFont フォント
+- [ProggyClean-Nerd-Font](/ja/proggyclean-nerd-font): ProggyClean フォント
+- [RobotoMono-Nerd-Font](/ja/robotomono-nerd-font): RobotoMono フォント
+- [ShareTechMono-Nerd-Font](/ja/sharetechmono-nerd-font): ShareTechMono フォント
+- [SourceCodePro-Nerd-Font](/ja/sourcecodepro-nerd-font): SourceCodePro フォント
+- [SpaceMono-Nerd-Font](/ja/spacemono-nerd-font): SpaceMono フォント
+- [Terminus-Nerd-Font](/ja/terminus-nerd-font): Terminus フォント
+- [Tinos-Nerd-Font](/ja/tinos-nerd-font): Tinos フォント
+- [Ubuntu-Nerd-Font](/ja/ubuntu-nerd-font): Ubuntu フォント
+- [UbuntuMono-Nerd-Font](/ja/ubuntumono-nerd-font): UbuntuMono フォント
+- [VictorMono-Nerd-Font](/ja/victormono-nerd-font): VictorMono フォント
+- [fnt](/ja/fnt): フォントのための apt。macOS/Linux 向けフォントマネージャー
+- [font-patcher](/ja/font-patcher): FontForge は Windows、Mac OS X、GNU+Linux 向けの無料の (libre) フォントエディタです
+- [fontconfig](/ja/fontconfig): Fontconfig はフォントアクセスの設定とカスタマイズを行うためのライブラリです
+- [fonttools](/ja/fonttools): fontTools は Python で書かれたフォント操作のためのライブラリです
+- [homebrew-cask-fonts](/ja/homebrew-cask-fonts): フォントの Cask
+- [iA-Writer-Nerd-Font](/ja/ia-writer-nerd-font): iA-Writer フォント
+
+### IaC
+
+- [arduino-cli](/ja/arduino-cli): Arduino CLI は、ボード/ライブラリマネージャー、スケッチビルダー、ボード検出、アップロード、そしてコマンドラインや機械インターフェースから Arduino 互換のボードやプラットフォームを使うために必要な多数のツールを備えたオールインワンのソリューションです
+- [augeas](/ja/augeas): Augeas は設定編集ツールです
+- [chef](/ja/chef): Chef Infra はインフラストラクチャをコードに変換する強力な自動化プラットフォームです
+- [dagger](/ja/dagger): Dagger は、アプリケーションのクラウドへの配信を一貫して調整する統合プラットフォームです
+- [digger](/ja/digger): Digger は Terraform と OpenTofu のためのオープンソース IaC 自動化およびコラボレーションソフトウェアです
+- [flowrs](/ja/flowrs): Flowrs は Apache Airflow の TUI アプリケーションで、ターミナルから轻松的 Airflow DAG の監視・確認・トリガーを実行できます。
+- [flyctl](/ja/flyctl): flyctl は fly.io のコマンドラインインターフェースです
+- [pipeform](/ja/pipeform): Terraform 実行の進捗を表示する TUI。
+- [pug](/ja/pug): Terraform の上級者向けのターミナルユーザーインターフェース。
+- [puppet](/ja/puppet): Puppet は太陽系で最も強力な構成管理ツールです
+- [python-openstackclient](/ja/python-openstackclient): OpenStackClient (別名 OSC) は OpenStack 用のコマンドラインクライアントです
+- [saltstack](/ja/saltstack): Salt は世界最速・最高性能・最も拡張性の高い自動化エンジンです
+- [tiron](/ja/tiron): Tiron は使いやすく、できるだけ高速であることを目指す自動化ツールです
+- [tuisky](/ja/tuisky): Bluesky 用の TUI クライアント。
+
+### 入力メソッド
+
+- [fcitx5](/ja/fcitx5): Fcitx は拡張機能をサポートする入力メソッドフレームワークです
+- [ibus](/ja/ibus): IBus は Linux/Unix 向けのオープンソース入力フレームワークです
+- [im-select](/ja/im-select): macOS で入力方法を切り替えるコマンドラインツール
+
+### カレンダーとメモ
+
+- [artui](/ja/artui): 最近の arXiv 論文を読んで追跡するための小さな TUI
+- [basalt](/ja/basalt): ターミナルから直接 Obsidian のノートを管理する TUI アプリケーション
+- [basilk](/ja/basilk): 最小限のカンバンロジックでタスクを管理する TUI。
+- [bmm](/ja/bmm): リンクをローカルに保存する CLI ブックマークマネージャー。
+- [braindrop](/ja/braindrop): Braindrop はブックマークサービス raindrop.io のターミナルベースのクライアントアプリケーションです。
+- [calcure](/ja/calcure): カスタマイズ可能なインターフェースを持つモダンなTUIカレンダーおよびタスクマネージャー
+- [calcurse](/ja/calcurse): コマンドライン向けのカレンダーおよびスケジュール管理アプリケーション。イベント、予約、日々のタスクの把握に役立ちます。
+- [calendar-cli](/ja/calendar-cli): カレンダー項目やタスクリスト項目を追加・閲覧するための、シンプルなコマンドライン CalDav クライアント
+- [dooit](/ja/dooit): 素晴らしいTUIタスクマネージャー
+- [dstask](/ja/dstask): Dstaskは、集中力を高めるために設計された個人のタスクトラッカーです。Taskwarriorに似ていますが、特別なプロトコルではなくgitを使って同期します。
+- [fuzpad](/ja/fuzpad): ミニマルなノート管理ソリューション。
+- [gcalcli](/ja/gcalcli): Google カレンダーのコマンドラインインターフェース
+- [hours](/ja/hours): hoursはコマンドライン向けの簡潔な時間追跡ツールキットです。
+- [kanban-tui](/ja/kanban-tui): Pythonで書かれたTUI付きタスクマネージャー
+- [khal](/ja/khal): Khalは標準規格に準拠したCLI（コンソール）カレンダープログラムで、vdirsyncerを通じてCalDAVサーバーと同期できます
+- [nkt](/ja/nkt): nktは、ノート・Todoリスト・習慣などを追跡し整理するためのコマンドラインツールです。
+- [omm](/ja/omm): キーボード操作で動くターミナル向けタスクマネージャー。
+- [papis](/ja/papis): Papisは強力かつ非常に拡張可能なCLIの文書・文献管理ツールです
+- [plann](/ja/plann): カレンダーの予定を追加し、予定一覧を参照し、タスク管理を行える、シンプルなコマンドライン CalDav クライアント
+- [pueue](/ja/pueue): Pueueは、長時間実行されるタスクを逐次実行および並列実行するためのコマンドラインタスク管理ツールです
+- [taskbook](/ja/taskbook): コマンドライン環境のためのタスク、ボード、ノート
+- [taskwarrior-tui](/ja/taskwarrior-tui): taskwarrior のターミナルユーザーインターフェース
+- [taskwarrior](/ja/taskwarrior): Taskwarrior は多数の機能を備えたコマンドラインのタスクリスト管理ユーティリティです
+- [td-cli](/ja/td-cli): コマンドラインの ToDo マネージャー
+- [tui-journal](/ja/tui-journal): ターミナルでメモを書く・整理・管理するためのツール。
+- [yatto](/ja/yatto): コマンドライン向けの対話型バージョン管理ToDoリスト
+- [zeit](/ja/zeit): タスクやプロジェクトに費やした時間を計測するコマンドラインツール。
+
+### プログラミング言語
+
+- [amber](/ja/amber): Bash にコンパイルされるプログラミング言語
+- [arturo](/ja/arturo): arturo プログラミング言語
+- [bestline](/ja/bestline): ANSI 標準 X3.64 テレタイプ端末コマンドセッションライブラリ
+- [cedar](/ja/cedar): Cedar は、誰が何にアクセスできるかを表すポリシーを定義する言語です。また、これらのポリシーを評価するための仕様でもあります
+- [cosmopolitan](/ja/cosmopolitan): 一度ビルドすればどこでも動く C ライブラリ
+- [crates-tui](/ja/crates-tui): crates-tui は Ratatui に基づく crates.io 用のシンプルなターミナルユーザーインターフェースエクスプローラーです
+- [crystal](/ja/crystal): Crystal は人間とコンピュータのための言語です
+- [cue](/ja/cue): CUE はオープンソース言語で、豊富な API とツールを持ち、設定、API、データベーススキーマ、コードなどあらゆるデータの定義、生成、検証ができます
+- [d2](/ja/d2): D2 はテキストを図に変換するダイアグラムスクリプト言語です。D は Declarative Diagramming を表します
+- [dart-sass](/ja/dart-sass): Sass を CSS にコンパイルする
+- [dart-sdk](/ja/dart-sdk): Dart はあらゆるプラットフォームで高速なアプリを開発するためのクライアント最適化言語です
+- [duktape](/ja/duktape): Duktape は移植性と小さなメモリ使用量を重視した組み込み可能な Javascript エンジンです
+- [erlang](/ja/erlang): Erlang は、高可用性が求められる大规模な拡張可能なソフトリアルタイムシステムを構築するためのプログラミング言語です
+- [go](/ja/go): Go は、単純で信頼性が高く効率的なソフトウェアの開発を可能にするオープンソースのプログラミング言語です
+- [gop](/ja/gop): Go+ プログラミング言語は、エンジニアリング、STEM 教育、データサイエンスのために設計されています。
+- [groovy](/ja/groovy): Groovy は JVM プラットフォーム向けの強力な多機能プログラミング言語です
+- [haskell-language-server](/ja/haskell-language-server): language server (LSP) による公式の haskell IDE サポート。ghcide と haskell-ide-engine の後継
+- [haskell-stack](/ja/haskell-stack): Stack は Haskell プロジェクト開発用のクロスプラットフォームプログラムです。初心者と熟練者いずれの Haskell 開発者にも向いています
+- [jart-zsh](/ja/jart-zsh): Actually Portable Executables に対応したパッチ済み zsh git://git.code.sf.net/p/zsh/code (上流での対応待ち)
+- [java](/ja/java): Java はプログラミング言語であり計算プラットフォームで、1995 年に Sun Microsystems が初めて公开发表しました
+- [julia](/ja/julia): Julia は技術計算のための高水準で高性能な動的言語です
+- [kaitai](/ja/kaitai): Kaitai Struct は、任意のバイナリ形式を扱うという特定の目的を念頭に設計されたドメイン固有言語 (DSL) です
+- [kotlin](/ja/kotlin): Kotlin は、開発者をより幸せにするために設計された、現代的で既に成熟したプログラミング言語です
+- [libc-test](/ja/libc-test): musl libc のテストスイート — C ライブラリの実装の正しさを検証する回帰テスト。
+- [lua](/ja/lua): Lua は強力で効率的、軽くて埋め込み可能なスクリプト言語です。手続き型、オブジェクト指向型、関数型、データ駆動型のプログラミングとデータ記述に対応しています。
+- [mawk](/ja/mawk): mawk は AWK プログラミング言語のインタプリタです。
+- [melt](/ja/melt): 記憶しやすいシードフレーズを使って SSH 秘密鍵をバックアップと復元します
+- [moonbit](/ja/moonbit): MoonBit は WebAssembly を利用したクラウドおよびエッジコンピューティング向けのエンドツーエンドのプログラミング言語ツールチェーンです
+- [morton](/ja/morton): Morton エンコーディング (Z 順序曲線) ライブラリ — 多次元座標を 1 次元にマッピングし、空間インデックスと範囲クエリを高速化します。
+- [php](/ja/php): Web 開発に特に適した一般的な汎用スクリプト言語
+- [pledge](/ja/pledge): SECCOMP BPF と Landlock LSM を使って OpenBSD の API を Linux のユーザー空間へ移植したもの
+- [python](/ja/python): Python は、解釈性、コンパイル、インタラクティブ性、オブジェクト指向を統合したスクリプト言語です
+- [python3-venv](/ja/python3-venv): python3 の venv モジュール（デフォルトの python3 バージョン）
+- [python3](/ja/python3): Python は、解釈性、コンパイル、インタラクティブ性、オブジェクト指向を統合したスクリプト言語です
+- [ruby](/ja/ruby): Ruby は、解釈型のオブジェクト指向プログラミング言語で、Web 開発に広く使われています。
+- [rust](/ja/rust): 誰もが信頼できる効率的なソフトウェアを構築できるようにする言語です
+- [scala](/ja/scala): 静的型を備えた強力な汎用高级プログラミング言語で、オブジェクト指向プログラミングと関数型プログラミングの両方をサポートします。
+- [sectorlisp](/ja/sectorlisp): ブートセクタで LISP をブートストラップする
+- [tinygo](/ja/tinygo): 小さなデバイス向けの Go コンパイラ
+- [wakatime-cli](/ja/wakatime-cli): WakaTime は、すべてのプログラマーにとって時間計測を完全自動化することに取り組んでいます
+- [wolfram](/ja/wolfram): Wolfram Language は、強力なプログラムを迅速に開発するために必要な幅と統一感を持つよう意図して設計された記号言語です。
+- [xgo](/ja/xgo): XGo は、ソフトウェア工学を一つの統一体に統合した最初の AI ネイティブなプログラミング言語です。
+- [zig](/ja/zig): Zig は、堅牢で最適かつ再利用可能なソフトウェアを維持するための汎用プログラミング言語とツールチェーンです
+- [blink-isystem](/ja/blink-isystem): Blink 仮想マシン向けの Musl Libc と Linux Kernel ヘッダーのサブセットで、Blink と互換性のない API はコメントアウトされています。
+- [chessy](/ja/chessy): 楽しいおもちゃのチェスエンジン、(fun だけ) :) 本格的なチェスエンジンがほしいなら Stockfish を見てみましょう。
+- [hiptext](/ja/hiptext): caca/aalib よりも良く画像をテキストに変換します
+- [json.cpp](/ja/json.cpp): クラシック C++ 向けの JSON
+- [jtckdint](/ja/jtckdint): C23 のチェック付き算術
+- [landlock-make](/ja/landlock-make): GNU Make のサンドボックス化がかつてないほど簡単に
+- [tensorflow-makefile](/ja/tensorflow-makefile): 純粋な Makefile だけで（bazel を使わずに）TensorFlow 1.10 を静的ライブラリとしてビルドし埋め込みやクロスコンパイルに対応
+- [gosip](/ja/gosip): 公開電話網の解放
+- [fabulous](/ja/fabulous): Python からカラフルなテキスト、様式化された ASCII アート、ビットマップ画像を書き出します。さらに、冗長な出力が警告を覆い隠さないようにする一時ログハンドラーが付属しています。
+
+### JavaScript/TypeScript
+
+- [angular](/ja/angular): コマンドシェルから直接 Angular アプリケーションの初期化、開発、ビルド、保守を行う CLI
+- [biome](/ja/biome): Biome はウェブプロジェクト向けの高性能ツールチェーンであり、そのプロジェクトの健康を保つための開発者ツールを提供します
+- [bun](/ja/bun): 高速なオールインワンの JavaScript ランタイム
+- [concurrently](/ja/concurrently): npm コマンドを並行して実行する
+- [deno](/ja/deno): Deno は安全なデフォルト設定と優れた開発者体験を持つ JavaScript、TypeScript、WebAssembly ランタイムです
+- [eslint](/ja/eslint): ESLint は ECMAScript/JavaScript コード内で見つかったパターンを識別し報告するツールです
+- [fnm](/ja/fnm): Rust で書かれた高速でシンプルな Node.js バージョンマネージャー
+- [hint](/ja/hint): コードをベストプラクティスやよくある誤りについて検査し、ウェブサイトのアクセシビリティ、速度、ブラウザ間互換性などを改善できるカスタマイズ可能な lint ツール
+- [lazynpm](/ja/lazynpm): npm コマンド用のシンプルな TUI。
+- [lynx-cli](/ja/lynx-cli): Lynx は JavaScript を使って Android と iOS のネイティブアプリを作るフレームワークです。
+- [node](/ja/node): 非同期イベント駆動型の JavaScript ランタイム
+- [nodemon](/ja/nodemon): nodemon は Node.js の開発ツールで、コードファイルを変更すると自動的に Node.js アプリケーションを再起動し、開発中の時間と手間を節約できます。
+- [np](/ja/np): より良い npm 公開
+- [nvm](/ja/nvm): nvm は node.js のバージョンマネージャで、ユーザー単位でのインストールとシェルごとの呼び出しを想定しています
+- [parcel](/ja/parcel): Parcel は設定不要のウェブ用ビルドツールです
+- [pm2](/ja/pm2): 組み込みのロードバランサーを持つ Node.js 本番プロセスマネージャー
+- [release-it](/ja/release-it): バージョン管理とパッケージ公開を自動化する
+- [taze](/ja/taze): npm 依存関係のアップグレードマネージャー
+- [ts-node](/ja/ts-node): node.js のための TypeScript 実行と REPL
+- [tsx](/ja/tsx): TypeScript と ESM をシームレスに実行する CLI（tsx は node の代替として設計された単独バイナリです）
+- [volta](/ja/volta): Volta は JavaScript のコマンドラインツールを不堪なく管理する方法です
+
+### Perl/Raku
+
+- [cpan](/ja/cpan): CPAN について知りたいすべての情報を得るための無料でオープンな API
+- [cpanminus](/ja/cpanminus): CPAN からモジュールの取得、解凍、ビルド、インストールを行う
+- [exiftool](/ja/exiftool): EXIF メタデータを読み書きするための Perl ライブラリ
+- [perl](/ja/perl): 強力なテキスト処理と正規表現機能を備えた汎用スクリプト言語
+- [podlators](/ja/podlators): podlators をインストールする
+- [raku](/ja/raku): 複数のプログラミングパラダイムに対応した、段階的型付けの汎用プログラミング言語
+
+### Python
+
+- [black](/ja/black): Black は独自のスタイルを持つ PEP 8 準拠の Opinionated フォーマッタです
+- [bowler](/ja/bowler): Bowler は構文木レベルで Python を操作するためのリファクタリングツールです
+- [cask](/ja/cask): Emacs 向けのプロジェクト管理ツール
+- [click-man](/ja/click-man): Python click アプリケーションのマニュアルページの生成を自動化する
+- [co-op-translator](/ja/co-op-translator): Co-op Translator は、高度な Large Language Model (LLM) 技術と Azure AI Services を用いてプロジェクトの多言語翻訳を自動化する Python パッケージです。
+- [cookiecutter](/ja/cookiecutter): このコマンドラインユーティリティで cookiecutter（プロジェクトテンプレート）からプロジェクトをすばやく作成できます
+- [copier](/ja/copier): プロジェクトテンプレートを描画するためのライブラリと CLI アプリ
+- [cruft](/ja/cruft): 意図的に書くコードとは別に、パッケージングとプロジェクト構築に必要なすべての cruft を管理できます。CookieCutter を土台に構築されています。
+- [doit](/ja/doit): タスク管理と自動化のためのツール
+- [edencommon](/ja/edencommon): Edencommon は Meta のソースコード制御ファイルシステムツール (EdenFS と Watchman) 用の共有ライブラリです
+- [face_recognition](/ja/face_recognition): Python とコマンドライン向けの世界一単純な顔認識 API
+- [flit](/ja/flit): Flit は Python パッケージやモジュールを PyPI に公開する簡単な方法です。
+- [hatch](/ja/hatch): モダンで拡張可能な Python プロジェクト管理
+- [howdoi](/ja/howdoi): コマンドラインから即座に得られるコーディングの答え
+- [invoke](/ja/invoke): Invoke は、シェル指向のサブプロセスを管理し、実行可能な Python コードを CLI から呼び出せるタスクに整理するための Python ライブラリ (2.7 および 3.4+) です
+- [isort](/ja/isort): isort は、import をアルファベット順に並べ替え、セクションごと・種類ごとに自動的に分離する Python のユーティリティ/ライブラリです
+- [marimo](/ja/marimo): marimo はリアクティブな Python ノートブックです。セルを実行したり UI 要素を操作したりすると、marimo は依存するセルを自動的に実行(または陳腐化としてマーク)し、コードと出力を一貫した状態に保ちます
+- [miniconda](/ja/miniconda): Anaconda Distribution の軽量版で、`conda`、`Python`、厳選されたパッケージ群を備え、データサイエンスと機械学習分野のために特別に設計されています。
+- [monkeytype](/ja/monkeytype): 実行時に型を収集して静的型アノテーションを生成する Python ライブラリです
+- [mypy](/ja/mypy): 動的（または「ダック」）型付けと静的型付けの利点を両立することを目的とした、Python 向けのオプショナルな静的型チェッカーです
+- [norwegianblue](/ja/norwegianblue): Python、Ubuntu、Centos などの製品のサポート終了日を表示する CLI です。
+- [pdm](/ja/pdm): pdm は pyproject.toml ファイルを使ってプロジェクトの依存関係とパッケージを管理する Python の依存関係マネージャーです。複数の Python バージョン、仮想環境、プラグインシステムなどに対応しています。(python バージョン 3.7 以上)
+- [pipx](/ja/pipx): 隔離された環境で Python アプリケーションをインストールして実行します
+- [poetry](/ja/poetry): Python パッケージと依存関係の管理ツール (python 3.8+)
+- [poppler-qt5](/ja/poppler-qt5): libpoppler-qt5 の Python バインディングで、完全性と積極的な保守を目標としています
+- [prospector](/ja/prospector): Prospector は Python コードを解析して、エラー、潜在的な問題、規約違反、複雑さに関する情報を出力するツールです
+- [pycairo](/ja/pycairo): Pycairo は cairo グラフィックライブラリ用のバインディングを提供する Python モジュールです
+- [pyenv](/ja/pyenv): pyenv は pyenv とその仲間をインストールするために使われます
+- [pygments](/ja/pygments): Pygments は Python で書かれた汎用的なシンタックスハイライタです
+- [pylint](/ja/pylint): Pylint は Python 2 または 3 のための静的コード解析器です
+- [pyqt-builder](/ja/pyqt-builder): PyQt-builder は PyQt および PyQt を拡張するプロジェクト向けの PEP 517 準拠のビルドシステムです
+- [pyre-check](/ja/pyre-check): Pyre は PEP 484 に準拠した高速な Python 型チェッカーです
+- [pyspark](/ja/pyspark): Spark は大規模データ処理のための統合分析エンジンです
+- [pytest](/ja/pytest): pytest フレームワークは、小さく読みやすいテストを書くことを容易にし、アプリケーションやライブラリの複雑な機能テストにも対応できます。
+- [python-lsp-server](/ja/python-lsp-server): Python 3.8+ 向けの Language Server Protocol 実装
+- [pytype](/ja/pytype): Python コード向けの静的型解析器で、型注釈を必要とせずに Python コードの型をチェックして推論します
+- [rebound-cli](/ja/rebound-cli): 例外が投げられたときにすぐ Stack Overflow の結果を取得するコマンドラインツールです
+- [rebound](/ja/rebound): REBOUND は N-body 積分器、すなわち重力の影響下にある粒子の運動を積分できるソフトウェアパッケージです。
+- [rye](/ja/rye): Python のプロジェクトとパッケージを管理するための包括的なソリューションです。
+- [scons](/ja/scons): SCons はオープンソースのソフトウェア構築ツールです
+- [sip](/ja/sip): SIP は C および C++ ライブラリ用の Python バインディングの作成を非常に簡単にするツールです
+- [try](/ja/try): try は Python パッケージを試すための使いやすい CLI ツールです
+- [twine](/ja/twine): Twine は Python パッケージを PyPI やその他のリポジトリに公開するためのユーティリティです
+- [uv](/ja/uv): Rust で書かれた极其高速な Python パッケージ兼プロジェクトマネージャー。
+- [virtualenv](/ja/virtualenv): virtualenv は隔離された Python 環境を作成するためのツールです
+- [vulture](/ja/vulture): 使用されていない Python コードを見つける
+- [wemake-python-styleguide](/ja/wemake-python-styleguide): wemake-python-styleguide は実際には flake8 のプラグインで、他のいくつかのプラグインを依存関係として持ちます
+
+### ライブラリ
+
+- [apr-util](/ja/apr-util): apr、Apache Portable Runtime ライブラリの付属ライブラリです
+- [apr](/ja/apr): Apache Portable Runtime (APR) プロジェクトの使命は、プラットフォーム固有の実装に対する予測可能で一貫したインターフェースを提供するソフトウェアライブラリを作成・維持することです
+- [at-spi2-atk](/ja/at-spi2-atk): libatspi2 API ，用于实现 ATK 接口
+- [at-spi2-core](/ja/at-spi2-core): at-spi2-core はアクセシビリティのための DBus インターフェース群と、それらの利用ための C 言語バインディングを提供する補助技術サービスプロバイダインターフェースです
+- [c-ares](/ja/c-ares): c-ares は非同期 DNS リクエスト（名前解決を含む）用の C ライブラリです
+- [capstone](/ja/capstone): Capstone は軽量なマルチプラットフォーム・マルチアーキテクチャの逆アセンブルフレームワークです
+- [dotnet-sdk](/ja/dotnet-sdk): .NET は、モダンなアプリと強力なクラウドサービスを構築するための無料でオープンソースのクロスプラットフォームフレームワークです
+- [eigen](/ja/eigen): Eigen は線形代数のための C++ テンプレートライブラリです: 行列、ベクトル、数値ソルバー、および関連アルゴリズム
+- [fbthrift](/ja/fbthrift): Thrift はサービス間の通信のためのシリアライズおよび RPC フレームワークです
+- [folly](/ja/folly): Folly は実用性と効率性を重視して設計された C++14 コンポーネントのライブラリです
+- [graphene](/ja/graphene): グラフィックデータ型の薄い抽象レイヤー
+- [iconv](/ja/iconv): Erlang / Elixir 向けの高速エンコーディング変換ライブラリ
+- [jansson](/ja/jansson): Jansson は JSON データのエンコード、デコード、操作のための C ライブラリです
+- [libaec](/ja/libaec): 適応型エントロピー符号化ライブラリ
+- [libb2](/ja/libb2): BLAKE2b、BLAKE2s、BLAKE2bp、BLAKE2sp を提供する C ライブラリ
+- [libbsd](/ja/libbsd): BSD システム由来のユーティリティ関数
+- [libdrm](/ja/libdrm): libdrm は、ioctl インターフェースに対応した Linux、BSD およびその他のオペレーティングシステムで DRM（Direct Rendering Manager）にアクセスするためのユーザースペースライブラリです
+- [libfido2](/ja/libfido2): libfido2 は、USB または NFC 経由で FIDO デバイスと通信し、証明と表明の署名を検証するためのライブラリ機能とコマンドラインツールを提供します
+- [liblinear](/ja/liblinear): LIBLINEAR は、数百万のインスタンスと特徴量を持つデータのための線形分類器です
+- [libslirp](/ja/libslirp): libslirp は、仮想マシン、コンテナ、各種ツールで使用されるユーザモードネットワークライブラリです
+- [libsrtp](/ja/libsrtp): libSRTP は、Secure Real-time Transport Protocol (SRTP)、Universal Security Transform (UST)、および支援する暗号カーネルの実装を提供します。SRTP API は include/srtp.h に文書化されており、ライブラリは libsrtp2.a にあります (コンパイル後)
+- [mpdecimal](/ja/mpdecimal): mpdecimal は、任意精度で正しく丸められる十進浮動小数点演算のためのパッケージです
+- [mvfst](/ja/mvfst): mvfst は Facebook による IETF QUIC プロトコルの C++ クライアント兼サーバー実装です
+- [rasti](/ja/rasti): Rasti は、高速でリアクティブなユーザーインターフェースを構築するための軽量な MVC ライブラリです。
+- [rome](/ja/rome): Rome は JavaScript、TypeScript、JSON、HTML、Markdown、CSS のためのフォーマッタ、リンタ、バンドラなどのツール群です
+- [shared-mime-info](/ja/shared-mime-info): Share-MIME-info は、Standards/shared-mime-info-spec で提供されている Freedesktop の MIME 情報をデータベースにアクセスするための純粋な Ruby ライブラリです
+- [wangle](/ja/wangle): Wangle は、プロトコル、アプリケーションクライアント、アプリケーションサーバーを簡単に構築できるライブラリです
+
+### リンター
+
+- [alex](/ja/alex): alex は、性別を偏重する表現、話題を分断する表現、人種に関する表現、宗教を無視する表現、その他不平等な表現を見つけるのに助けります
+- [aspell](/ja/aspell): GNU Aspell は Ispell の置き換えを目的にした、自由でオープンソースのスペルチェッカーです
+- [ast-grep](/ja/ast-grep): ast-grep(sg) は、大規模なコードの構造化検索、lint、書き換えのための高速なマルチ言語ツールです
+- [cspell](/ja/cspell): CSpell はコード向けのスペルチェッカーです
+- [didyoumean](/ja/didyoumean): DidYouMean (または dym) は、Damerau-Levenshtein 距離の簡略版を利用した Rust 製のコマンドラインスペルチェッカーです
+- [dotenv-linter](/ja/dotenv-linter): dotenv-linter は、アプリケーションの不具合につながる問題を .env ファイルで検査 / 修正 / 比較できます
+- [dprint](/ja/dprint): Rust で書かれた、プラグイン可能な設定可能コードフォーマットプラットフォーム
+- [emmyluacodestyle](/ja/emmyluacodestyle): 高速で強力、かつ機能豊富な Lua のフォーマット・チェックツール
+- [flake8](/ja/flake8): flake8 は pycodestyle、pyflakes、mccabe とサードパーティのプラグインをまとめて、python コードのスタイルと品質をチェックするツールです
+- [gofumpt](/ja/gofumpt): より厳格な gofmt
+- [golangci-lint](/ja/golangci-lint): golangci-lint は高速な Go linter ランナーです
+- [lint-staged](/ja/lint-staged): git でステージしたファイルに対して linter を実行します
+- [oxlint](/ja/oxlint): Oxlint は、デフォルトで設定を必要とせず、誤ったコードや無用なコードを検出するように設計されています
+- [prettier](/ja/prettier): Prettier は固执なコードフォーマッタです
+- [ruff](/ja/ruff): 非常に高速な Python linter 兼コードフォーマッタ
+- [rum](/ja/rum): package.json のスクリプトを一覧・検索・実行する TUI
+- [sqlfmt](/ja/sqlfmt): SQL フォーマットツール
+- [stylua](/ja/stylua): Lua 5.1、5.2、5.3、5.4 と Luau 向けの opinionated コードフォーマッタ、full-moon で構築
+- [vale](/ja/vale): 速度と拡張性を重視して作られた、マークアップ対応の散文用 linter
+- [yapf](/ja/yapf): Python ファイルのフォーマッタ
+
+### ログ
+
+- [bartib](/ja/bartib): Bartib はコマンドライン向けの使いやすい時間追跡ツールです
+- [fblog](/ja/fblog): json ログファイルを表示するための小さなツールです
+- [goaccess](/ja/goaccess): GoAccess はオープンソースのリアルタイム Web ログ解析ツール兼対話型ビューアで、*nix システムではターミナルで、ブラウザ経由でも動作します
+- [hl](/ja/hl): JSON ログや logfmt ログを人間が読みやすい明快な形式に変換する、高速で強力なログビューア兼プロセッサです。
+- [lazyjournal](/ja/lazyjournal): journalctl、ファイルシステム、Docker、Podman、Kubernetes ポッドのログを表示する TUI です。
+- [lnav](/ja/lnav): ログファイルナビゲーター lnav は、ターミナル向けの高度なログファイルビューアです
+- [loggo](/ja/loggo): l'oGGo（Log & Go）は golang で書かれた高機能な端末ユーザーインターフェース（TUI）アプリで、JSON ベースのログストリームを解析するためにターミナルの Powers 活用します。
+- [logria](/ja/logria): 強力な CLI ツールで、ログ集約を指先に置いて扱えます。
+- [logss](/ja/logss): ログ分割用のシンプルな CLI
+- [rhit](/ja/rhit): nginx ログエクスプローラーです。
+- [tailspin](/ja/tailspin): ログファイル用ハイライターです。
+- [toolong](/ja/toolong): ログファイル（および JSONL）を閲覧・追跡・結合・検索するためのターミナルアプリケーションです。
+
+### Mac
+
+- [mackup](/ja/mackup): アプリケーションの設定を同期させます (OS X/Linux)
+- [macli](/ja/macli): AI エージェント向けの macOS システムツール。ネイティブ Apple フレームワークと JSON/TSV 出力 — SMC センサー、ストリーミング監視、EventKit のカレンダー/リマインダ、TTS/通知
+- [maclisten](/ja/maclisten): 軽量な macOS 音声認識 (ASR) CLI — ljh-sh エージェント IO スタックの「聴覚」レイヤー。ネイティブ Speech フレームワーク、多言語の自動選択、ストリーミング／ファイル文字起こし、コンパクトな JSON 出力
+- [macmlx](/ja/macmlx): macOS オンデバイス LLM CLI — ljh-sh エージェント IO スタックの「推論」レイヤー。Apple MLX フレームワークで MLX モデルと LoRA アダプターをローカル実行し、FIFO デーモンがモデルを常駐させ、コンパクトな JSON を出力。プライベートで API 費用も不要
+- [macvision](/ja/macvision): AI エージェント向けの macOS Vision CLI — ljh-sh エージェント IO スタックの「視覚」レイヤー。任意の画像をエージェント向けの JSON に変換し、多言語 OCR、顔・バーコード・書類検出、分類、際立ちの検出、特徴フィンガープリントに対応。オンデバイス実行でプライバシーを守ります
+- [mas](/ja/mas): スクリプトと自動化のために設計された Mac App Store 向けコマンドラインインターフェース。
+- [mole](/ja/mole): ターミナルから Mac の徹底清掃、アプリのアンインストール、最適化、ディスク分析、リアルタイム監視を行います。
+- [pumas](/ja/pumas): Apple Silicon Mac の電力使用量を監視する TUI ツール
+
+### Markdown/HTML
+
+- [decktape](/ja/decktape): DeckTape は HTML プレゼンテーションフレームワーク向けの高品質な PDF エクスポートツールです
+- [doctave](/ja/doctave): Doctave は頑固な姿勢で設計されたドキュメントサイトジェネレータで、Markdown ファイルを美しい開発者向けドキュメントサイトに変換します
+- [frogmouth](/ja/frogmouth): Textual で構築されたターミナル用 Markdown ビューア／ブラウザ
+- [hike](/ja/hike): Hike はターミナル向け Markdown ブラウザです。
+- [marked](/ja/marked): Markdown のパーサーとコンパイラ
+- [markitdown](/ja/markitdown): ファイルやオフィスドキュメントを Markdown に変換する Python ツール。
+- [marp-cli](/ja/marp-cli): Marp と Marpit をベースとしたコンバーターの CLI インターフェース
+- [mdcat](/ja/mdcat): ターミナルで markdown ドキュメントを表示する
+- [mdfried](/ja/mdfried): 画像と大きな見出し™を描画するターミナル用 Markdown ビューア
+- [mdtsql](/ja/mdtsql): SQL クエリを実行し、結果を Markdown テーブルに変換する CLI ツール
+- [mdtt](/ja/mdtt): Markdown テーブルを編集する TUI
+- [mermaid-ascii](/ja/mermaid-ascii): ターミナル内で Mermaid グラフを描画する
+- [minify](/ja/minify): Minify は Go で書かれたミニファイザパッケージです。HTML5、CSS3、JS、JSON、SVG、XML のミニファイザと、任意の他のミニファイザを実装するためのインターフェースを提供します
+- [monolith](/ja/monolith): 完全な Web ページを 1 つの HTML ファイルとして保存する CLI ツール
+- [readability-cli](/ja/readability-cli): ターミナルで Firefox のリーダーモード - Mozilla の Readability ライブラリを使ってウェブページから有用なテキストを取得
+- [rucola](/ja/rucola): Zettelkasten 形式のノートシステム向けに設計された、ターミナルベースの Markdown ノートマネージャー
+- [rumdl](/ja/rumdl): rumdl は Rust で書かれた Markdown のリンターおよびフォーマッタで、文書の問題を自動的に検出・修正できます。x-cmd でインストールするとドキュメントがすっきりします。
+- [stylelint](/ja/stylelint): CSS コードの解析ツールで、CSS コードの問題を見つけて修正します
+- [zoetic](/ja/zoetic): ウェブカメラを使った Markdown プレゼンテーション
+
+### マルチメディア
+
+- [BBDown](/ja/bbdown): コマンドライン版の Bilibili ダウンローダー
+- [LocalAI](/ja/localai): LocalAI はオープンソースの AI エンジンです。任意のモデル - LLM、画像認識、音声、画像、ビデオ - を任意のハードウェアで実行できます。GPU は不要です。
+- [agg](/ja/agg): asciinema gif ジェネレーター
+- [alsa-lib](/ja/alsa-lib): Linux オペレーティングシステムにオーディオと MIDI の機能を提供します
+- [aom](/ja/aom): AV1 ビデオストリームのエンコードとデコードを行う_codec_ライブラリ
+- [asak](/ja/asak): Rust で書かれた TUI 付きクロスプラットフォームの音声録音/再生 CLI ツール。
+- [ascii-image-converter](/ja/ascii-image-converter): 画像をアスキーアートに変換してコンソールに表示するクロスプラットフォームのコマンドラインツール
+- [asciinema](/ja/asciinema): ターミナルセッションの録画、配信、再生ツール
+- [beets](/ja/beets): Beets は音楽に執念した熱狂的な音楽ファンのための メディアライブラリ管理システムです
+- [bili_douyin_xhs_uploader](/ja/bili_douyin_xhs_uploader): 国内の動画サイト向けアップローダーで、動画の一括アップロードに使います
+- [cairo](/ja/cairo): Cairo は複数の出力デバイスに対応した 2D グラフィックスライブラリです
+- [carbon-now-cli](/ja/carbon-now-cli): Carbon はソースコードの美しい画像を作成して共有できます
+- [carbonyl](/ja/carbonyl): Carbonyl はターミナルで動作するように設計された Chromium ベースのブラウザです
+- [castero](/ja/castero): castero はターミナル向けの TUI ポッドキャストクライアントです。
+- [cava](/ja/cava): Cava はターミナルまたはデスクトップ向けのバー型オーディオスペクトラムビジュアライザ（SDL）です。
+- [cavif](/ja/cavif): AVIF 画像用のエンコーダ/コンバーター
+- [chafa](/ja/chafa): Chafa は、アニメーション GIF を含む画像データを、ターミナルでの表示に適したグラフィック形式や ANSI/Unicode 文字アートに変換するコマンドラインツールです。
+- [cmus](/ja/cmus): cmus は Unix 系オペレーティングシステム向けの小型で高速、かつ強力なコンソール音楽プレーヤーです。
+- [code2flow](/ja/code2flow): Code2flow は動的プログラミング言語の呼び出しグラフを生成します
+- [cwebp](/ja/cwebp): WebP エンコーダツール
+- [diagon](/ja/diagon): インタラクティブな ASCII アート図生成ツール
+- [doitlive](/ja/doitlive): doitlive はターミナルでライブプレゼンテーションを行うためのツールです
+- [draw](/ja/draw): SVG チャート描画をサービス、ライブラリ、CLI として提供 — pie/bar/hbar/line/area/radar/gauge/scatter/combo/sankey/qr、すべて同じパラメータ
+- [editly](/ja/editly): Editly は Node.js と ffmpeg を使った宣言型 NLE（非線形動画編集）のツールとフレームワークです。Editly はクリップ、画像、音声、タイトルの一式から、スムーズなトランジションと重ねられた音楽付きの動画をプログラムで作成できます
+- [epsilon](/ja/epsilon): EPSILON は強力なオープンソースのウェーブレット画像圧縮ツールです
+- [feh](/ja/feh): 画像ビューアとカタログツール
+- [ffmpeg](/ja/ffmpeg): ffmpeg はオーディオ、字幕、字幕 以及 関連メタデータなどのマルチメディアコンテンツを扱うためのライブラリとツールの集合です
+- [gallery-dl](/ja/gallery-dl): 複数の画像ホスティングサイトから画像ギャラリーとコレクションをダウンロードするコマンドラインプログラム
+- [gifski](/ja/gifski): libimagequant (pngquant) ベースの GIF エンコーダ
+- [gowall](/ja/gowall): 画像を任意の色スキーム / パレットに変換できるツールです。
+- [graniet-llm](/ja/graniet-llm): 複数の LLM、Agent、音声バックエンド (OpenAI、Claude、Gemini、Ollama、ElevenLabs...) を単一の拡張可能な API で統一しオーケストレーションする強力な Rust ライブラリと CLI ツール。構築、チェーン、評価...
+- [icloudpd](/ja/icloudpd): iCloud Photos Downloader は iCloud から写真をダウンロードするコマンドラインツールです
+- [imgcat](/ja/imgcat): ターミナルに画像と gif を表示します。
+- [imgp](/ja/imgp): JPEG と PNG 画像をリサイズ・回転させるコマンドラインツール
+- [jLink](/ja/jlink): jLink は Linux で Jabra のヘッドセットやドングルを管理するための最適なソリューションです。
+- [kbt](/ja/kbt): ターミナルで動作するキーボードテスター
+- [kew](/ja/kew): コマンドライン音楽プレーヤー
+- [magick](/ja/magick): magick はラスター画像とベクター画像ファイルの表示、変換、編集に使用されます
+- [mermaid-cli](/ja/mermaid-cli): Mermaid ライブラリのコマンドラインツールは、コマンドラインでフローチャート、シーケンス図、ガントチャートなどのさまざまな種類のグラフを生成するために使用されます。
+- [mlbt](/ja/mlbt): MLB Stats API のターミナルユーザーインターフェース。スコア、順位、統計を確認できます。ターミナルでベースボール試合を観戦することもできます! ⚾
+- [musikcube](/ja/musikcube): C++ で書かれたクロスプラットフォームのターミナルベース音楽プレーヤー、オーディオエンジン、メタデータインデクサー、サーバー
+- [mystmd](/ja/mystmd): MyST は、科学コミュニケーションを革新することを目指して設計された、オープンソースでコミュニティ主導のツールのエコシステムです
+- [nasa-cli](/ja/nasa-cli): NASA の「一日の天文写真」のための CLI
+- [ncspot](/ja/ncspot): ncspot は librepot を使用した Rust 製の ncurses ベースの Spotify クライアントです。
+- [ocrmypdf](/ja/ocrmypdf): PDF ドキュメント内の画像テキストを検索可能なテキスト (OCR) に変換するオープンソースツール
+- [pageres-cli](/ja/pageres-cli): Web サイトのスクリーンショットをさまざまな解像度で取得する
+- [pdfcpu](/ja/pdfcpu): pdfcpu は Go で書かれた暗号化対応の PDF 処理ライブラリです
+- [pdfminer](/ja/pdfminer): PDFMiner は PDF ドキュメントからテキストを抽出するツールです
+- [pls](/ja/pls): pls はプロのためのより美しく強力な ls(1) です。
+- [powersession](/ja/powersession): Windows Pseudo Console (ConPTY) に基づく Windows 向け asciinema の移植版
+- [pspdfutils](/ja/pspdfutils): PSUtils は PDF と PostScript のドキュメントを操作するためのユーティリティ集です
+- [pysentation](/ja/pysentation): pysentation は Python のスライドを表示するための CLI です。
+- [qpdf](/ja/qpdf): PDF ファイルを変換し検査するためのツール
+- [rustel](/ja/rustel): Strudel パターン言語のネイティブ Rust エンジン。ターミナルでライブコーディング音楽を実現
+- [silicon](/ja/silicon): ソースコードの美しい画像を作成します。
+- [silk](/ja/silk): WeChat SILK 音声コンバーター — Python 依存なしの単一 Rust バイナリ、SILK と WAV/MP3/Opus/AAC の相互変換、形式検出、バッチ処理
+- [slides](/ja/slides): ターミナルベースのプレゼンテーションツール
+- [spotify-tui](/ja/spotify-tui): Rust で書かれたターミナル向け Spotify クライアントです。
+- [spotui](/ja/spotui): spotui はターミナルの中の Spotify です。
+- [stego](/ja/stego): stego はステガノグラフィ用の多功能ナイフです
+- [streamtop](/ja/streamtop): streamtop は HLS、DASH、IPTV、WHEP ストリームを監視する Rust 製の TUI/CLI — ケーブルプローブ、TR 101 290、SCTE-35、linter スコア、Prometheus メトリクス、CI 向けのサマリー JSON。
+- [terminal-image-cli](/ja/terminal-image-cli): ターミナルに画像を表示する
+- [termsvg](/ja/termsvg): ターミナルをアニメーション SVG 画像として記録、共有、エクスポートする
+- [themer](/ja/themer): エディタ、ターミナル、壁紙など向けのカスタマイズ可能なテーマジェネレーター。
+- [tinify](/ja/tinify): Tinify (画像圧縮) API の Node.js クライアント。
+- [tintin](/ja/tintin): TinTin++ (別名 tt++) は Android、iOS、Linux、Mac OS X、Windows 向けの無料の MUD クライアントです。
+- [vhs](/ja/vhs): コマンドラインの録画ツールで、端末の操作を動画ファイルに記録します
+- [video-to-ascii](/ja/video-to-ascii): ASCII 文字を使ってターミナルで動画を再生するシンプルな Python パッケージ
+- [whisper](/ja/whisper): 大規模な弱教師学習による頑健な音声認識
+- [wiremix](/ja/wiremix): PipeWire向けのシンプルなTUIオーディオミキサー
+- [yewtube](/ja/yewtube): yewtube はターミナルベースの YouTube プレイヤー兼ダウンローダーです。
+
+### 自然言語
+
+- [deepl](/ja/deepl): DeepL 言語翻訳 API の公式 Python ライブラリ
+- [fanyi](/ja/fanyi): 中国語と英語の翻訳ツール。youDao/iciba/ChatGPTが対応しています
+- [franc-cli](/ja/franc-cli): テキストの言語を検出するCLI
+- [jieba](/ja/jieba): Jieba は中国語単語分割で、Python における最良の中国語単語分割コンポーネントとして構築されました
+- [nltk](/ja/nltk): NLTK（自然言語ツールキット）は、自然言語処理の研究と開発を支援するオープンソースの Python モジュール、データセット、チュートリアルの一式です。
+- [pypinyin](/ja/pypinyin): 漢字をピン音に変換します。漢字のルビ付け、並べ替え、検索に使用できます
+
+### ネットワーク
+
+- [adguardian-term](/ja/adguardian-term): 🛡️ AdGuard Home インスタンス向けのターミナルベースリアルタイムトラフィック監視と統計
+- [aim](/ja/aim): レジュームに対応したコマンドラインのダウンロード/アップロードツール。
+- [aria2](/ja/aria2): 高い圧縮率を保ちながら高速な圧縮と展開を提供する、効率的な圧縮アルゴリズムとツール
+- [asn](/ja/asn): ASN 検索ツールと traceroute サーバー
+- [bandwhich](/ja/bandwhich): bandwhich は、プロセス、接続、リモートの IP/ホスト名ごとに現在のネットワーク使用状況を表示する CLI ユーティリティです
+- [benthos](/ja/benthos): Benthos は、単純でチェーン状かつステートレスな処理ステップにより幅広いデータエンジニアリングの問題を解決する宣言的なデータストリーミングサービスです。
+- [bmon](/ja/bmon): 帯域使用量のモニターと速度推定ツール
+- [bore-cli](/ja/bore-cli): Rust で書かれたモダンでシンプルな TCP トンネル
+- [bore](/ja/bore): localhost へのトンネルを確立するためのシンプルな CLI ツール
+- [brook](/ja/brook): クロスプラットフォームでプログラム可能なネットワークツール
+- [buf](/ja/buf): buf CLI は Protocol Buffers を扱うためのツールです
+- [certbot](/ja/certbot): Certbot は Let's Encrypt から証明書を取得し、必要に応じてサーバー上で HTTPS を自動的に有効にする EFF のツールです。
+- [chiko](/ja/chiko): ターミナルで動作する最高の美しい gRPC クライアント!
+- [chisel](/ja/chisel): HTTP 上の高速な TCP/UDP トンネル
+- [cidr](/ja/cidr): IPv4/IPv6 CIDR ネットワークプレフィックスの管理を、件数カウント、重複チェック、説明、サブディビジョンで簡略化します。
+- [cloudflare-speed-cli](/ja/cloudflare-speed-cli): cloudflare 経由のインターネット速度テスト用 CLI
+- [copyparty](/ja/copyparty): 加速された再開可能アップロード、重複排除、WebDAV、FTP、TFTP、zeroconf、メディアインデクサー、サムネイルなどを外部依存なしで単一ファイルにまとめたポータブルファイルサーバー
+- [craftql](/ja/craftql): GraphQL スキーマを可視化し、グラフデータ構造を graphviz .dot 形式で出力する CLI ツール
+- [curl](/ja/curl): URL 構文を使ってデータを転送するコマンドラインツール
+- [curlie](/ja/curlie): Curlie は curl のフロントエンドで、機能とパフォーマンスを妥協なく httpie の使いやすさを追加します
+- [devzat](/ja/devzat): 開発者たちは devzat にいます、SSH でチャットしましょう!
+- [dig](/ja/dig): Knot DNS は高性能な権威 DNS サーバーです
+- [dns53](/ja/dns53): Amazon Route53 内の動的 DNS です。EC2 を迅速かつ簡単、そしてプライベートに公開できます。
+- [dnsglobe](/ja/dnsglobe): dnsglobe は世界中の 34 個のパブリックリゾルバで DNS レコードの伝播を確認する TUI で、NSID、EDNS Client Subnet、ウォッチモード、端末内の世界地図／回転する地球儀に対応しています。
+- [dnspyre](/ja/dnspyre): 高 QPS の DNS ベンチマーク用 CLI ツール
+- [dog](/ja/dog): dog はコマンドライン向けのオープンソース DNS クライアントです
+- [doggo](/ja/doggo): doggo は Golang で書かれた現代的なコマンドライン DNS クライアント（dig 風）です
+- [dstp](/ja/dstp): 自分のサイトに対して一般的なネットワークテストを実行します
+- [duckdns.sh](/ja/duckdns.sh): 自分の IP アドレス（自宅やデバイス上）を追跡する Posix Shell スクリプト（Bash 互換）
+- [duckduckgo_search](/ja/duckduckgo_search): DuckDuckGo.com 検索エンジンで単語、文書、画像、ニュース、地図、テキスト翻訳を検索します。ファイルと画像をローカルハードドライブにダウンロードできます。
+- [dug](/ja/dug): CLI ベースの DNS 伝播チェッカーで、美しい出力を備えています。
+- [easy-sharing](/ja/easy-sharing): Sharing は、CLI から iOS および Android デバイスへディレクトリやファイルを共有するためのコマンドラインツールで、追加のクライアントアプリは不要です
+- [endcord](/ja/endcord): 機能豊富な Discord TUI クライアント。
+- [enola](/ja/enola): Golang で書かれたモダンで光沢のある CLI ツール。🔎 ユーザー名でソーシャルメディアのアカウントを特定できます
+- [fast-cli](/ja/fast-cli): fast.com を使ってダウンロード速度とアップロード速度をテストする
+- [fli](/ja/fli): ⚙️ FLI は、直感的なコマンド、スマートなフィルター、自動注釈を使って AWS VPC Flow Logs の分析を簡単にする強力なコマンドラインツールで、生のネットワークデータを実行可能な洞察に変えます...
+- [frp](/ja/frp): frp は高速なリバースプロキシで、NAT やファイアウォールの内側にあるローカルサーバーをインターネットに公開できます
+- [globalping](/ja/globalping): Globalping CLI はネットワーク最適化に必要なオールインワンツールです
+- [godap](/ja/godap): LDAP のための完全なターミナルユーザーインターフェース (TUI)。
+- [google-hosts](/ja/google-hosts): Google ホストのジェネレーター
+- [gost](/ja/gost): Golang で書かれたシンプルなセキュアトンネル
+- [gping](/ja/gping): Ping ですがグラフ表示付き
+- [grpcurl](/ja/grpcurl): grpcurl は gRPC サーバーと対話できるコマンドラインツールです
+- [gruyere](/ja/gruyere): ✨ 待ち受け中のポートの表示と終了を行う小さな（そして rincónとした）プログラム
+- [gurk](/ja/gurk): ターミナル向け Signal Messenger クライアント
+- [har-viewer](/ja/har-viewer): HAR (HTTP Archive) ファイルを調べるためのターミナル UI
+- [havn](/ja/havn): 妥当なデフォルト値を持つ、高速で設定可能なポートスキャナ。
+- [httpmonitor](/ja/httpmonitor): 単一または複数のターゲットを監視する小さなTUIアプリケーション
+- [httpserver](/ja/httpserver): httpserver — ソフトウェアのインストール
+- [hulak](/ja/hulak): ageで暗号化されたシークレットと第一級のGraphQLサポートを備えた、軽量なファイルベースのCLI APIクライアント。
+- [hylafax](/ja/hylafax): HylaFAX™ は、ファックスの送受信および英数字ページの送信を行うためのエンタープライズ級のオープンソースシステムです。
+- [iftop](/ja/iftop): iftopは、インターフェース上の帯域幅使用量をホストごとに表示するツールです
+- [ipatool](/ja/ipatool): iOS App Storeでアプリパッケージ（ipaファイルとして知られる）を検索してダウンロードできるコマンドラインツール
+- [iperf3](/ja/iperf3): iperf3は、IPネットワークで達成可能な最大帯域幅を能動的に測定するツールで、TCP、UDP、SCTPに対応しています。
+- [ipfs](/ja/ipfs): IPFSは中央サーバーなしでデータを管理するオープンなシステムです。IPFSの汎用性は幅広い業界で光り輝いており、非中央化時代の万能ツールとなっています。
+- [iptraf-ng](/ja/iptraf-ng): IPTraf-ngは、IPトラフィックに関する情報を表示するLinux向けコンソールベースのネットワーク監視プログラムです。
+- [is-online-cli](/ja/is-online-cli): インターネット接続が有効かどうかを確認します
+- [is-up-cli](/ja/is-up-cli): ウェブサイトが稼働しているかダウンしているかを確認します
+- [jfrog](/ja/jfrog): JFrog CLIは、JFrog製品へのアクセスを自動化するシンプルなインターフェースを備えた小型でスマートなクライアントであり、自動化スクリプトを簡素化し、より読みやすく管理しやすくします
+- [json-server](/ja/json-server): コードを書くことなく、30秒もかからずに完全なREST APIモックを入手できます
+- [justray](/ja/justray): justrayはターミナルで動く現代のVPNクライアントです。TUIフロントエンドと組み込みのsing-boxコアを持つヘッドレスデーモンで構成され、VMess、VLESS、Trojan、WireGuard、Hysteria 1/2、TUIC、Shadowsocks、SOCKS5などに対応しています。
+- [jwt-cli](/ja/jwt-cli): jwt-cliはJSON Web Tokens (JWT)の扱いを助于コマンドラインツールです
+- [kanha](/ja/kanha): Rust で書かれたウェブアプリケーションのペンテストスイート。
+- [kplay](/ja/kplay): Kafka トピック内のメッセージを簡単かつ意図的に確認できます
+- [lexy](/ja/lexy): Lexy は「Learn X in Y Minutes」のプログラミングチュートリアルを直接ターミナルに取得する軽量な CLI ツールです。ワークスペースを離れずにコード例を検索、学習、参照できます。
+- [lftp](/ja/lftp): LFTP は複数のネットワークプロトコル (ftp、http、sftp、fish、torrent) に対応した高度なファイル転送プログラムです
+- [localtunnel](/ja/localtunnel): Localtunnel を使うと、DNS やファイアウォールの設定を変更することなく、ローカルの開発マシン上の Web サービスを簡単に共有できます
+- [ltunify](/ja/ltunify): Logitech Unifying 受信機とデバイスを扱うためのツール (mirror)
+- [magic-wormhole](/ja/magic-wormhole): wormhole を使うと、任意の大きさのファイルやディレクトリ (または短いテキスト片) を別のコンピューターへ転送できます
+- [mastui](/ja/mastui): Python で書かれた Mastodon の TUI クライアント
+- [mdns-scanner](/ja/mdns-scanner): ネットワークをスキャンし、mDNS ホスト名などの別名を含む IP アドレスと対応するホスト名のリストを作成します。
+- [microbin](/ja/microbin): Microbin は Rust で書かれたセルフホスト型の機能完備な pastebin とファイル共有サーバーで、スニペット、アップロード、URL 短縮、暗号化、有効期限に対応しています。
+- [miniserve](/ja/miniserve): HTTP 経由でファイルとディレクトリを提供する CLI ツール
+- [mitmproxy](/ja/mitmproxy): mitmproxy は無料でオープンソースの対話型 HTTPS プロキシです
+- [mkcert](/ja/mkcert): mkcert はローカルで信頼される開発用証明書を作成するためのシンプルなツールです
+- [mosquitto](/ja/mosquitto): MQTT プロトコルを実装したメッセージブローカー
+- [mq](/ja/mq): コマンドライン処理のための jq 風の Markdown クエリ言語
+- [mqttui](/ja/mqttui): ターミナルから MQTT トピックを購読したりメッセージを送信したりします
+- [mtr](/ja/mtr): mtr は 'traceroute' と 'ping' の機能を 1 つのネットワーク診断ツールに統合しました
+- [nali](/ja/nali): IP の地理情報と CDN プロバイダーを問い合わせるオフラインツール
+- [neoss](/ja/neoss): ネットワーク接続を表示するツール
+- [netscanner](/ja/netscanner): ネットワークスキャンと診断のツール
+- [netshow](/ja/netshow): サービス名が分かりやすい軽量で高速な対話型ネットワーク接続モニター
+- [netventory](/ja/netventory): NetVentory はターミナルとウェブの両方のインターフェースを備えた高速で美しいネットワーク探索ツールです。
+- [netwatch](/ja/netwatch): ターミナルでのリアルタイムネットワーク診断。コマンド1つ、設定不要、即座に可視化。
+- [nexttrace](/ja/nexttrace): NextTrace、可視化ルート追跡を行うオープンソースの CLI ツール
+- [nexus](/ja/nexus): REST と gRPC API に対応したターミナル用 HTTP クライアント
+- [ngrok](/ja/ngrok): ngrok はグローバルに分散されたリバースプロキシで、アプリケーションとネットワークサービスをどこに実行しても保護・暗号化し高速化します。
+- [nico](/ja/nico): リバースプロキシとシングルページアプリケーション向けの HTTP3 ウェブサーバー
+- [nload](/ja/nload): nload はネットワークトラフィックと帯域幅の使用状況をリアルタイムで監視するコンソールアプリケーションです。
+- [nmtui](/ja/nmtui): NetworkManager は Linux の標準的なネットワーク設定ツール群です。
+- [oq](/ja/oq): ターミナル向け OpenAPI Spec ビューア
+- [oryx](/ja/oryx): eBPF (extended Berkeley Packet Filter) を使用したネットワークトラフィックスニッパー。
+- [packemon](/ja/packemon): 任意の入力でパケットを送信し、どのネットワークインターフェースでもパケットを監視する TUI ツール (既定: eth0)。Windows/macOS/Linux
+- [pingtop](/ja/pingtop): 複数のサーバーに ping を実行し、top 風のターミナル UI に結果を表示する TUI ツール。
+- [prettyping](/ja/prettyping): Prettyping は標準の ping ツールのラッパーであり、出力をより美しく、よりカラフルに、よりコンパクトで読みやすくします
+- [public-ip-cli](/ja/public-ip-cli): 公開 IP アドレスを取得する
+- [q](/ja/q): UDP、TCP、DoT、DoH、DoQ、ODoH に対応した小さなコマンドライン DNS クライアント。
+- [qdns](/ja/qdns): UDP、TCP、DoT、DoH、DoQ、ODoH に対応した小さく機能豊富なコマンドライン DNS クライアント。
+- [quien](/ja/quien): より優れた whois とドメインインテリジェンスのツールキット。
+- [rustnet](/ja/rustnet): ターミナル向けにプロセス単位のネットワーク監視と深いパケット解析を提供します。クロスプラットフォーム、サンドボックス対応。
+- [serviceman](/ja/serviceman): Mac、Linux、Windows 向けのクロスプラットフォームなサービス管理。
+- [shadowsocks-rust](/ja/shadowsocks-rust): Shadowsocks はファイアウォールの回避に役立つ高速なトンネルプロキシです
+- [shodan](/ja/shodan): Shodan はインターネットに接続されたデバイスの検索エンジンです
+- [sing-box](/ja/sing-box): ユニバーサルプロキシプラットフォーム。
+- [slumber](/ja/slumber): Slumber は TUI (ターミナルユーザーインターフェース) の HTTP クライアントです。
+- [smassh](/ja/smassh): キーボードを叩く練習をする TUI ツール、Smassh。
+- [so](/ja/so): Stack Overflow のターミナルインターフェース
+- [socat](/ja/socat): 多機能なネットワークツール
+- [somo](/ja/somo): LinuxとmacOSでソケットとポートを監視するための、使いやすいnetstatの代替ツール。
+- [sot](/ja/sot): コマンドラインのシステム観測ツール
+- [speedtest-cli](/ja/speedtest-cli): speedtest.net を使ってインターネット帯域をテストするコマンドラインインターフェース
+- [sprofile](/ja/sprofile): ⚡ Spotifyの再生アクティビティを表示する超高速TUIアプリケーション。
+- [surge](/ja/surge): Goで書かれた超高速TUIダウンローダマネージャー。パワユーザー向け
+- [syswatch](/ja/syswatch): 単一ホストのシステム診断TUI。netwatchの姉妹ツール。12タブ、平易な言語での解説、セッションスクラッパー。macOS + Linux対応。
+- [t-get](/ja/t-get): tgetはTorrent用のwgetです
+- [tcping](/ja/tcping): TCP接続経由でpingを行うツール
+- [tcpterm](/ja/tcpterm): tcptermはTUIのパケット可視化ツールです。
+- [tcptrack](/ja/tcptrack): tcptrackは、ネットワークインターフェース上で検出されたTCP接続の情報を表示するパケットキャプチャツールです。
+- [termshark](/ja/termshark): Wiresharkから着想を得た、tsharkのターミナルUI
+- [tewi](/ja/tewi): Transmission BitTorrent デーモンのためのテキストベースのインターフェース。
+- [tldx](/ja/tldx): ドメイン可用性の調査ツール
+- [torra](/ja/torra): CLI を離れることなくTorrent を検索・ダウンロードできる Python ツール。
+- [tproxy](/ja/tproxy): TCP 接続のプロキシと解析を行う CLI ツール。
+- [traceroute](/ja/traceroute): 送信元ホストから宛先ホストまで数据包の経路を追跡するネットワーク診断ツール。
+- [trippy](/ja/trippy): Trippy は traceroute と ping の機能を組み合わせ、ネットワーク問題の分析を支援するために設計されています。
+- [trurl](/ja/trurl): trurl は tr と同様の精神で書かれた URL 用のツールです。
+- [tun2brook](/ja/tun2brook): Brook GUI の CLI バージョン。
+- [tunasync](/ja/tunasync): ミラージョブ管理ツール。
+- [unifly](/ja/unifly): 🌐 人間とエージェントのための Elegant な UniFi ネットワーク管理 CLI & TUI
+- [updo](/ja/updo): Updo は Web サイトの稼働時間とパフォーマンスを監視するコマンドラインツールです。
+- [vegeta](/ja/vegeta): Vegeta は一定のリクエストレートで HTTP サービスを検証する必要から生まれた、多角的な HTTP 負荷テストツールです。
+- [vortix](/ja/vortix): WireGuard と OpenVPN 向けのターミナル UI。リアルタイムテレメトリと漏洩防止 functionalities を備えます。
+- [wakey](/ja/wakey): Wake-on-LAN を使ってデバイスを管理・起動するための TUI。
+- [wavemon](/ja/wavemon): wavemon は Linux 上の無線ネットワークデバイスを監視する ncurses ベースのアプリケーションです。
+- [websocat](/ja/websocat): WebSockets 向けの Netcat、curl、socat。
+- [wetty](/ja/wetty): WeTTY = Web + TTY。http/https 経由でブラウザからターミナルにアクセス。
+- [wg-cmd](/ja/wg-cmd): WireGuard の設定ファイルを管理するための TUI
+- [whosthere](/ja/whosthere): Go で書かれた対話型 Terminal User Interface (TUI) を備えた Local Area Network 検出ツール。LAN を直感的に発見・探索・理解できます。Knock Knock.. 誰かいますか？ 🚪
+- [wifitui](/ja/wifitui): 高速で機能が豊富で親切な WiFi 用ターミナル UI
+- [wtfis](/ja/wtfis): ロボットではなく人間のための、ホスト名・ドメイン・IP のパッシブ検索ツール
+- [wuzz](/ja/wuzz): HTTP インスペクション用の対話型 CLI ツール
+- [xfr](/ja/xfr): ライブ TUI、マルチクライアントサーバー、QUIC サポートを備えた近代的な iperf3 の代替ツール、Rust で書かれました
+- [xh](/ja/xh): xh は HTTP リクエストを送信するための親しみやすい高速なツールです
+- [you-get](/ja/you-get): You-Get は Web からメディアコンテンツ（動画・音声・画像）をダウンロードするための小さなコマンドラインツールです
+- [yt-x](/ja/yt-x): ターミナル (fzf) やアプリランチャー (rofi) から YouTube などの yt-dlp 対応サイトを閲覧する POSIX スクリプト。プレビューは任意（bash、zsh、dash に対応）
+- [zigpy-cli](/ja/zigpy-cli): zigpy のコマンドラインインターフェース
+- [zoomeye](/ja/zoomeye): ブラウザを使ってネットワークデバイスを検索できるサイバー空間検索エンジン
+- [zoro](/ja/zoro): zoro はローカルサーバーを外部ネットワークに公開する助けになります
+
+### OS 管理
+
+- [CoreFreq](/ja/corefreq): 64 ビットプロセッサ向けに設計された CPU 監視・調整ソフトウェア。
+- [ad](/ja/ad): 適応性のあるテキストエディタ
+- [apw](/ja/apw): Apple Passwords（iCloud Keychain とも呼ばれます）の CLI ツール
+- [atop](/ja/atop): Atop は Linux 向けの ASCII フルスクリーン・パフォーマンスモニターです
+- [austin-tui](/ja/austin-tui): Austin 向けの top 風テキストベースのユーザーインターフェース
+- [bbrew](/ja/bbrew): Bold Brew (bbrew) - Homebrew の TUI マネージャー
+- [bh](/ja/bh): Bashhub はすべてのセッションとシステムで入力された端末コマンドを保存し、すべてのコマンドを横断する強力な検索を提供します
+- [bluetui](/ja/bluetui): Linux で Bluetooth を管理するための TUI。
+- [bluetuith](/ja/bluetuith): bluetuith は TUI ベースの Bluetooth 接続マネージャーで、Bluetooth アダプターやデバイスと対話できます。
+- [bottom](/ja/bottom): ターミナル向けのカスタマイズ可能なクロスプラットフォームのプロセス/システムモニター
+- [bpftop](/ja/bpftop): bpftop は実行中の eBPF プログラムを動的にリアルタイム表示します
+- [bpytop](/ja/bpytop): Linux/OSX/FreeBSD 用リソースモニター
+- [browsr](/ja/browsr): 🗂️ すべてのファイルシステムに対応した、ターミナルで使いやすいファイルブラウザー
+- [btop](/ja/btop): プロセッサ、メモリ、ディスク、ネットワーク、プロセスの使用状況と統計を表示するリソースモニター
+- [bttf](/ja/bttf): 日時演算、解析、フォーマットなどを行うコマンドラインツール
+- [cargo-seek](/ja/cargo-seek): cargo crate を検索・追加・インストールするためのターミナルユーザーインターフェース。
+- [chdig](/ja/chdig): TUI インターフェースで ClickHouse を深掘りする。
+- [claws](/ja/claws): k9s から着想を得た、vim スタイルのナビゲーションを備えた AWS リソース管理 TUI
+- [cliamp](/ja/cliamp): cliamp - Winamp にインスパイアされたターミナル音楽プレーヤー
+- [clipboard](/ja/clipboard): クロスプラットフォームのコマンドライン用クリップボードツール。
+- [clipse](/ja/clipse): Unix向けの設定可能なTUIクリップボードマネージャー
+- [comchan](/ja/comchan): シリアルプロッタ TUI などを備えた超高速・ミニマルなシリアルモニタ
+- [cpufetch](/ja/cpufetch): ターミナル上でコンピューターやサーバーのCPUアーキテクチャ情報を取得して表示するコマンドラインツール。
+- [cronboard](/ja/cronboard): ローカルやサーバー上でcronジョブを管理するためのターミナルベースのダッシュボード
+- [cyme](/ja/cyme): システムのUSBバスとデバイスを一覧表示するクロスプラットフォームなCLIツール。
+- [daemontools](/ja/daemontools): DaemontoolsはUNIXサービスの管理のためのツール集です
+- [deletor](/ja/deletor): 対話型TUIとスクリプト可能なCLIでファイルを効率的に管理・削除
+- [doas](/ja/doas): OpenBSD doasの移植版で、FreeBSD、Linux、NetBSD、illumosで動作します
+- [dotstate](/ja/dotstate): Rustで書かれたモダンで安全、使easy dotfileマネージャー
+- [durdraw](/ja/durdraw): Linux/Unix/macOSのターミナルで描画するための多機能なASCII・ANSIアートテキストエディタ。アニメーション、256色と16色、Unicode、CP437、カスタマイズ可能なテーマに対応
+- [dusage](/ja/dusage): 💾 ディスク使用情報を取得するコマンドラインツール。
+- [easy-rsa](/ja/easy-rsa): Easy-rsaはPKI CAを構築・管理するためのCLIユーティリティです
+- [ecscope](/ja/ecscope): ターミナルからAWS ECSリソースを監視
+- [envdiff](/ja/envdiff): 環境のスナップショット作成と差分比較を行い、重要な違いを見つけてくれるCLIツール
+- [envfetch](/ja/envfetch): 環境変数を扱うための軽量なクロスプラットフォームCLIツール。
+- [erldash](/ja/erldash): Rustで書かれたシンプルなターミナルベースのErlangダッシュボード
+- [exosphere](/ja/exosphere): Pythonで書かれた、リモートのUnixシステム向けにパッチレポートを提供するシンプルなCLI/TUIアプリケーション
+- [fastfetch](/ja/fastfetch): Fastfetchはneofetchに似た、システムの情報を取得してしているのですばやく表示するツール
+- [fkill-cli](/ja/fkill-cli): プロセスを souveränに終了する。クロスプラットフォーム。
+- [framework-tool-tui](/ja/framework-tool-tui): Rustで書かれた、Framework Computersのハードウェアを制御・監視するためのTUI
+- [gama](/ja/gama): 美しいUIでターミナルからGitHub Actionsを管理 🧪
+- [ggh](/ja/ggh): SSHセッション履歴を検索・再接続（SSH設定ファイルの検索も可能）
+- [ghfetch](/ja/ghfetch): :octocat: ghfetch は GitHub のユーザー情報を取得して neofetch のように表示する CLI ツールです。
+- [git-interactive-rebase-tool](/ja/git-interactive-rebase-tool): ネイティブでクロスプラットフォームな、git interactive rebase向けのフル機能のターミナルシーケンスエディタ
+- [gittop](/ja/gittop): htop/btopから着想を得た、Gitリポジトリの統計情報を見せる美しいターミナルUI
+- [gittype](/ja/gittype): ソースコードをタイピングチャレンジに変えるCLIタイピングゲーム
+- [gitv](/ja/gitv): gitv はターミナルベースの GitHub issues ビューアです。ターミナルから直接 GitHub issues を閲覧・管理できます。
+- [glances](/ja/glances): Glances はオープンソースのクロスプラットフォームシステム監視ツールです
+- [gotop](/ja/gotop): ターミナルベースのグラフィカルインターフェースでシステムリソースを監視するツール
+- [gtop](/ja/gtop): ターミナル向けのシステムモニタリングダッシュボード
+- [gtrash](/ja/gtrash): 高機能なCLIゴミ箱マネージャー。rmとtrash-cliの代替
+- [hapless](/ja/hapless): バックグラウンドプロセスの実行と管理
+- [hostctl](/ja/hostctl): /etc/hosts を管理するためのツール
+- [htop](/ja/htop): htop はクロスプラットフォームの対話型プロセスビューアです。
+- [httm](/ja/httm): ZFS/btrfs/nilfs2 向けの対話的なファイル単位の Time Machine 風ツール（Time Machine や Restic のバックアップにも対応）
+- [hwatch](/ja/hwatch): watch コマンドのモダンな代替で、実行結果の違いを記録し、後から確認できます。
+- [iamlive](/ja/iamlive): クライアント側モニタリング (CSM) または組み込みプロキシを使って、AWS、Azure、Google Cloud (GCP) の呼び出しから IAM ポリシーを生成します
+- [impala](/ja/impala): Linux で Wi-Fi を管理するための TUI。
+- [isd](/ja/isd): isd (interactive systemd) – systemd ユニットを扱うより良い方法
+- [ismc](/ja/ismc): 温度、ファン、バッテリー、電源、電圧、電流の情報をデコードして表示できる Apple SMC 用の CLI ツール
+- [joker](/ja/joker): Joker はプロセスをデーモンに変えることができます
+- [jolt](/ja/jolt): ⚡️ macOS と Linux 向けのターミナルベースのバッテリー・消費電力モニター。
+- [keep-alive](/ja/keep-alive): Keep-Alive はシステムのスリープを防ぐ軽量なクロスプラットフォームユーティリティです。途切れないダウンロード、継続的な接続、長時間の作業に最適です。
+- [killport](/ja/killport): killport は、特定のポートで待ち受けているプロセスを終了するためのコマンドラインユーティリティです
+- [kmon](/ja/kmon): Linux カーネルマネージャー兼アクティビティモニター。
+- [ktea](/ja/ktea): Kafka の TUI クライアント
+- [labcoat](/ja/labcoat): NixOS システムのデプロイ用 TUI
+- [lazyjj](/ja/lazyjj): Jujutsu/jj の TUI
+- [lazyssh](/ja/lazyssh): lazydocker と k9s に着想を得た端末ベースの SSH マネージャー - Go で書かれました
+- [macchina](/ja/macchina): システム情報を表示する
+- [macmon](/ja/macmon): Apple Silicon プロセッサー向けのサウンドなしパフォーマンス監視 CLI ツール
+- [mirrord](/ja/mirrord): ローカルのプロセスとクラウド環境を接続し、クラウド環境でローカルコードを実行します
+- [mprocs](/ja/mprocs): Mprocs は複数のコマンドを並行して実行し、各コマンドの出力を個別に表示します
+- [mult](/ja/mult): コマンドを複数回実行し、TUI 出力をひと目で確認します
+- [musl](/ja/musl): musl は Linux システムコール API の上に構築された C 標準ライブラリの実装で。基本言語規格、POSIX、広く合意された拡張で定義されたインターフェースを含みます
+- [neofetch](/ja/neofetch): bash 3.2+ で書かれたシステム情報を表示するコマンドラインツール
+- [nerdctl](/ja/nerdctl): containerd 向けの Docker 互換 CLI
+- [nerdlog](/ja/nerdlog): Nerdlog: 高速・リモートファーストな複数ホスト対応 TUI ログビューア。タイムラインヒストグラム付き、中央サーバー不要
+- [nethogs](/ja/nethogs): NetHogs は、プロセスごとにグループ化したネットワーク帯域幅の使用状況を表示する小さな「net top」ツールです。
+- [netop](/ja/netop): netop は、ネットワークトラフィックのフィルタルールをカスタマイズできるターミナルコマンドラインインターフェースです。
+- [nfpm](/ja/nfpm): nFPM は deb、rpm、apk、Arch Linux 向けの simplicity と依存なしの軽量なパッカーです。
+- [nmail](/ja/nmail): Linux と macOS 向けのターミナルメールクライアント
+- [nmon](/ja/nmon): nmon は Nigel's Performance Monitor の略で、Linux の POWER、x86、x86_64、Mainframe、そして现在的には ARM (Raspberry Pi) 向けです。
+- [nv-monitor](/ja/nv-monitor): 軽量な nVidia テレメトリーとターミナルシステムモニター — あらゆるアーキテクチャ向け — Jetson、GB10、GB200、H100
+- [nvitop](/ja/nvitop): 対話型の NVIDIA GPU プロセスビューア、そしてそれ以上。
+- [nvtop](/ja/nvtop): NVTOP は Neat Videocard TOP の略で、GPU とアクセラレータ向けの htop 風タスクモニターです。
+- [octoscope](/ja/octoscope): GitHub 向けのターミナルダッシュボード — フォロワー、スター、PR、issue をひと目で確認でき、自動的に更新されます
+- [osquery](/ja/osquery): osquery は SQL に対応した OS の計測・監視・分析フレームワークです
+- [otel-tui](/ja/otel-tui): otel-desktop-viewer に着想を得たターミナル OpenTelemetry ビューアー
+- [outside](/ja/outside): ターミナル向け多用途天気クライアント！
+- [pacsea](/ja/pacsea): pacman/AUR パッケージの検索・確認・キュー登録用の高速な TUI。
+- [pass-cli](/ja/pass-cli): 1password、bitwarden などの、安全で、クロスプラットフォームで、常に無料、オープンソースの代替。コマンドラインで暮らす人のためのパスワードと API キーのマネージャー。(CLI + TUI)
+- [pathos](/ja/pathos): PATH 環境変数を編集するための CLI。
+- [pctrl](/ja/pctrl): プロセスを管理するための親切なインターフェースを持つ、ターミナルベースのプロセスコントローラです。
+- [pgtree](/ja/pgtree): 特定のプロセスのUnixプロセス階層をツリーで表示するツールです。
+- [pik](/ja/pik): Process Interactive Killは、プロセスの検出と終了を支援するコマンドラインツールです。
+- [pomo](/ja/pomo): ASCIIアート、進捗バー、デスクトップ通知、生産性統計を備えたカスタマイズ可能なTUI ポモドーロタイマーです。
+- [procs](/ja/procs): Rustで書かれた ps のモダンな代替ツールです。
+- [proot](/ja/proot): PRoot の Rust 実装で、ptrace ベースのサンドボックスです。
+- [pstree](/ja/pstree): pstree はプロセスの一覧 (ps) をツリーとして表示する小さなプログラムです。
+- [psutilsql](/ja/psutilsql): gopsutil ライブラリを使って情報を取得し、SQL で処理します。
+- [pywal](/ja/pywal): Pywalは、画像内の主要な色からカラーパレットを生成するツールです。
+- [qmassa](/ja/qmassa): LinuxでGPUの統計を監視するためのRustツールです。
+- [quokka](/ja/quokka): ターミナルから USB 接続デバイスを調査・整理できます。ストレージ、アプリ、メディア、リアルタイムログビューアに対応。ジェイルブレイクも root も不要です。
+- [roumon](/ja/roumon): pprof と termui を使った汎用の goroutine モニターです。
+- [rovr](/ja/rovr): 必要な機能をすべて備えた、洗練されたターミナルファイルマネージャーです。
+- [rtx-cli](/ja/rtx-cli): Rtxは、プログラミング言語やツールのバージョンを管理するツールです。
+- [s-tui](/ja/s-tui): ターミナルベースの CPU ストレステストおよびモニタリングツールです。
+- [saidar](/ja/saidar): libstatgrab は、実行されているシステムの統計情報にクロスプラットフォームでアクセスできるライブラリです。
+- [sampler](/ja/sampler): シェルコマンドの実行、可視化、通知のためのツール
+- [sanitize](/ja/sanitize): Rust で書かれた、特定のホワイトリストに基づいてディレクトリをサニタイズするシンプルなコマンドラインツール
+- [screenfetch](/ja/screenfetch): screenFetch は [fastfetch](https://x-cmd.com/pkg/fastfetch) や [neofetch](https://x-cmd.com/install/neofetch) と同様に、ターミナル上でシステム情報をすばやく収集して表示するツールです。
+- [semverator](/ja/semverator): teaxyz/lib:semver.ts の純粋な Rust 実装、コマンドラインでの使用向け
+- [sidecar](/ja/sidecar): sidecar を CLI エージェントと併用すると、差分、ファイルツリー、会話履歴、td によるタスク管理ができます。
+- [sigye](/ja/sigye): ASCII アートフォントを使った美しいターミナル時計
+- [snipt](/ja/snipt): Snipt は強力なテキストスニペット展開ツールです!
+- [soundscope](/ja/soundscope): 周波数やラウドネス (LUFS) などの音声データを分析する TUI アプリ
+- [ssm](/ja/ssm): 高速なキーボード駆動型 TUI で、大規模環境でも既存の ~/.ssh/config を快適に扱えます。
+- [strace-tui](/ja/strace-tui): strace の出力を可視化して探索するための端末ユーザーインターフェース (TUI)
+- [stu](/ja/stu): Amazon S3 (AWS S3) を閲覧するための TUI エクスプローラーアプリケーション 🪣
+- [swaptop](/ja/swaptop): Rust で書かれた swap 使用量モニター
+- [systemctl-tui](/ja/systemctl-tui): systemd のサービスとそのログを操作するための高速でシンプルな TUI
+- [systemctl](/ja/systemctl): systemd は Linux システムのための基本的な構成要素の集合です
+- [systemd-manager-tui](/ja/systemd-manager-tui): systemd サービスを管理するための TUI アプリケーション。
+- [taproom](/ja/taproom): Homebrew 用の対話型 TUI
+- [tasktimer](/ja/tasktimer): Task Timer (tt) は非常にシンプルな TUI タスクタイマーです
+- [tatuin](/ja/tatuin): Tatuin (N 個のプロバイダー向けタスク集約 TUI)
+- [tegratop](/ja/tegratop): Nvidia Jetson ボードを監視するための TUI
+- [tempy](/ja/tempy): ターミナルに表示する簡潔で美しい天気予報
+- [termpicker](/ja/termpicker): termpicker は、truecolor 端末で色を視覚的に選択してプレビューできるカラーピッカーです。
+- [threatdeck](/ja/threatdeck): ターミナルベースの脅威インテリジェンス監視・アラートプラットフォーム
+- [tiptop](/ja/tiptop): top コマンドに倣ったコマンドラインシステム監視ツール。
+- [toast](/ja/toast): Toast はコンテナ上で作業するためのツールで、開発環境と継続的インテグレーション環境をコンテナ化できます
+- [toktop](/ja/toktop): ターミナル内の llm 使用量モニター
+- [toofan](/ja/toofan): ターミナル用のミニマルで超高速なタイピング TUI
+- [tracexec](/ja/tracexec): execve{,at} と pre-exec の動作を追跡する小さなユーティリティ。
+- [tracker](/ja/tracker): ターミナルベースのリアルタイム衛星追跡と軌道予測アプリケーション。
+- [trashy](/ja/trashy): trashy は Rust で書かれた、rm と trash-cli の代用となる、単純で高速な機能豊富なツールです。
+- [tredis](/ja/tredis): Redis (tredis) 用のターミナルUI - ターミナルベースの Redis データビューア兼マネージャー
+- [ttop](/ja/ttop): 履歴データサービス、トリガー、top 風 TUI を備えたシステムモニタリングツール
+- [tuistash](/ja/tuistash): Logstash 用のターミナルユーザーインターフェース。
+- [turm](/ja/turm): Slurm Workload Manager 用の TUI
+- [tz](/ja/tz): タイムゾーンヘルパー
+- [ugm](/ja/ugm): TUI 付きの CLI ツールで、マシンの UNIX ユーザーとグループの情報を確認できます
+- [viddy](/ja/viddy): watch コマンドのモダンな代替
+- [vivid](/ja/vivid): vivid は、ls、tree、fd、bfs、dust およびその他多くのツールのカラー出力を制御する環境変数 LS_COLORS のジェネレーターです
+- [vtop](/ja/vtop): コマンドライン用のグラフィックなアクティビティモニター。
+- [wikiman](/ja/wikiman): Wikiman は、man ページ、tldr-pages、ArchWiki、Gentoo Wiki、DevDocs、FreeBSD ドキュメントのための汎用のオフライン文書検索エンジンです
+- [wiper](/ja/wiper): ディスクの分析とクリーンアップツール
+- [witr](/ja/witr): なぜこれが動いているのか？ プロセス、ポート、コンテナ、ファイルを起動元まで追跡します（CLI と対話型 TUI）
+- [wtfutil](/ja/wtfutil): WTF はターミナル用の個人情報ダッシュボードです
+- [yr](/ja/yr): ターミナル上で天気予報を確認するためのコマンドラインツール。
+- [ytop](/ja/ytop): Rust で書かれた TUI システムモニター
+- [zenith](/ja/zenith): CPU、メモリ、ハードディスク、ネットワークなどのシステムリソースを監視するシステムリソースモニタリングツール
+- [zigfetch](/ja/zigfetch): Zigfetch は neofetch/fastfetch 風のミニマルなシステム情報ツールです
+
+### パッケージ管理
+
+- [apt](/ja/apt): apt は Debian とその派生ディストリビューションの主要なコマンドライン・パッケージマネージャーです
+- [aptitude](/ja/aptitude): Aptitude は Ncurses ベースでコマンドラインから動作する多数の Apt ライブラリのフロントエンドであり、Debian 標準のパッケージマネージャーである Apt でも使われます
+- [arkade](/ja/arkade): arkade は、開発者がお気に入りの CLI ツールや Kubernetes アプリの最新版をインストールする方法です
+- [asdf](/ja/asdf): asdf は、プロジェクトごとに複数の言語ランタイムバージョンを管理できる CLI ツールです
+- [aura](/ja/aura): Aura は Arch Linux のパッケージマネージャーです
+- [aurman](/ja/aurman): AUR ヘルパー
+- [aurutils](/ja/aurutils): AUR 用のヘルツール
+- [brew](/ja/brew): macOS（または Linux）に欠けているパッケージマネージャー
+- [cargo](/ja/cargo): Cargo は Rust のパッケージマネージャーです
+- [cocoapods](/ja/cocoapods): CocoaPods は Swift と Objective-C の Cocoa プロジェクト向けの依存関係マネージャーです
+- [conan](/ja/conan): Conan は C と C++ 言語向けの依存関係およびパッケージマネージャーです
+- [conda](/ja/conda): 複数の言語とプラットフォームにわたってパッケージとその依存関係をインストール、実行、更新するためのオープンソースのパッケージおよび環境管理システムです。科学計算やデータサイエンスで広く使われています
+- [dnf](/ja/dnf): Dandified YUM (DNF) は YUM の次のメジャーバージョンです
+- [dra](/ja/dra): GitHub のリリース資産をダウンロードするコマンドラインツール。
+- [eget](/ja/eget): GitHub リリースからビルド済みバイナリを簡単に入手・展開するためのコマンドラインツール。
+- [flatpak](/ja/flatpak): Flatpak は Linux 上でサンドボックス化されたデスクトップアプリケーションを構築・配布・実行するためのシステムです
+- [gust](/ja/gust): Rust で書かれた超高速な Swift パッケージおよびプロジェクトマネージャー。
+- [jenv](/ja/jenv): jEnv は、 JAVA_HOME 環境変数の設定方法を忘れるのを助于くれるコマンドラインツールです
+- [jsonnet-bundler](/ja/jsonnet-bundler): jsonnet パッケージマネージャー
+- [linglong-pica](/ja/linglong-pica): DEB パッケージを玲瓏パッケージに変換する機能を提供し、玲瓏アプリケーションの構築に必要な linglong.yaml ファイルを生成し、アプリケーションのビルドとエクスポートには LL-Builder を用います。
+- [ll-cli](/ja/ll-cli): Linglong は Fanxin Software が独自に開発したオープンソースのソフトウェアパッケージ形式です。DEB、RPM などのパッケージ管理ツールを置き換えるために使用され、アプリケーションパッケージの管理・配布、コンテナ、統合開発ツールなどの機能を実現します。
+- [luarocks](/ja/luarocks): LuaRocks は Lua モジュールのパッケージマネージャーです
+- [macports](/ja/macports): MacPorts はオープンソースソフトウェアをコンパイル・インストール・管理するための易于使うシステムです
+- [mise](/ja/mise): Mise (mise-en-place) は asdf に似た開発環境セットアップツールで、開発ツール/ランタイム (Node、Python、Terraform など) のインストールと管理、環境変数の管理、プロジェクトタスクの処理に使われます。
+- [msys2](/ja/msys2): MSYS2 は、ネイティブの Windows ソフトウェアを構築・インストール・実行するための易于使う環境を提供するツールとライブラリの集まりです
+- [nanobrew](/ja/nanobrew): Zig で書かれた超高速な macOS/Linux パッケージマネージャー — Homebrew のトップ 100  formulae と cask をネイティブにインストールするパイプライン（brew も Ruby も不要）でウォームインストールはミリ秒単位。コマンドは nb
+- [nix](/ja/nix): Nix は、パッケージ管理とシステム設定に独自のアプローチをとるツールです
+- [nvrs](/ja/nvrs): ソフトウェアの新しいバージョンを高速にチェックするツール 🚦 🦀
+- [oma](/ja/oma): oma (Oh My Ailurus) は libapt-pkg のパッケージマネージャフロントエンドです
+- [opam](/ja/opam): opam は OCaml 向けのソースコードベースのパッケージマネージャーです。
+- [pacaur](/ja/pacaur): ユーザー操作を最小限に抑える AUR ヘルパー
+- [pacman](/ja/pacman): Pacman は Linux でソフトウェアパッケージを管理するユーティリティです
+- [pacseek](/ja/pacseek): Arch Linux パッケージの検索とインストールを行う TUI です。
+- [pakku](/ja/pakku): AUR サポートなどの追加機能を備えた pacman のラッパーです
+- [paru](/ja/paru): Paru は pacman をラップする標準的な AUR ヘルパーで、豊富な機能と最小限の操作性を備えています
+- [pikaur](/ja/pikaur): 依存関係を抑えた AUR ヘルパー
+- [pipenv](/ja/pipenv): Pipenv は多くのシステムに対応した Python の仮想環境管理ツールで、pip、python（システムの python、pyenv、asdf）、virtualenv の間の隙間をうまく埋めます
+- [pixi](/ja/pixi): pixi は conda エコシステムを基盤とするクロスプラットフォームの多言語パッケージマネージャー兼ワークフローツールです
+- [pkgtop](/ja/pkgtop): GNU/Linux システム向けの対話型パッケージマネージャー兼リソースモニター
+- [pkgx](/ja/pkgx): Pkgx はあらゆるものを実行できる、的高速なスタンドアロン・クロスプラットフォームバイナリです
+- [pnpm](/ja/pnpm): 高速でディスク容量を節約するパッケージマネージャー
+- [rbenv](/ja/rbenv): rbenv は Unix 系システムで Ruby プログラミング言語のバージョンを管理するツールです
+- [rustup](/ja/rustup): rustup は公式リリースチャネルからプログラミング言語 Rust をインストールし、stable、beta、nightly コンパイラを簡単に切り替え最新版に保つことができます
+- [sdkman](/ja/sdkman): SDKMAN は、Unix ベースのシステム上で複数の Software Development Kit のバージョンを並行して管理するツールです
+- [snap-store](/ja/snap-store): Snap Store は Linux でスナップを見つけてインストールし管理するためのグラフィカルなデスクトップアプリケーションです
+- [snap](/ja/snap): Snaps はデスクトップ、クラウド、IoT 向けのアプリパッケージで、インストールが簡単かつ安全で、クロスプラットフォームかつ依存関係がありません
+- [stew](/ja/stew): コンパイル済みバイナリのための独立したパッケージマネージャー。
+- [topgrade](/ja/topgrade): すべてをアップグレードする
+- [trizen](/ja/trizen): 軽量な AUR パッケージマネージャー
+- [yarn](/ja/yarn): Yarn はパッケージマネージャーであり、プロジェクトマネージャーも兼ねる
+- [yay](/ja/yay): Go で書かれた AUR ヘルパー
+- [zerobrew](/ja/zerobrew): Homebrew の実験的な代替品で、5〜20倍高速で、macOS と Linux の Homebrew パッケージに uv 風のアーキテクチャをもたらす
+- [zypper](/ja/zypper): Zypper は libzypp を利用するコマンドラインのパッケージマネージャーです
+
+### プログラミング
+
+- [bacon](/ja/bacon): バックグラウンドのコードチェッカー
+- [bugstalker](/ja/bugstalker): Linux x86-64 用の Rust デバッガー
+- [cloc](/ja/cloc): cloc は多くのプログラミング言語で、空行、コメント行、ソースコードの物理行を数えます。
+- [httpstat](/ja/httpstat): httpstat は curl リクエストの統計情報をターミナルに視覚的に表示するコマンドラインツールです。
+- [nanoid](/ja/nanoid): JavaScript向けの小さな、安全でURLフレンドリーな一意な文字列IDジェネレーター
+- [patch-hub](/ja/patch-hub): patch-hub は、lore.kernel.org にアーカイブされたパッチと Linux 開発者がやり取りするのを簡素化する TUI です
+- [regname](/ja/regname): Rust で書かれた一括名変更 TUI
+- [rexi](/ja/rexi): 正規表現テスト用のターミナル UI
+- [runal](/ja/runal): ターミナル向けのクリエイティブコーディング環境 :fireworks:
+- [scc](/ja/scc): 非常に高速で正確なコードカウンター
+- [tofuref](/ja/tofuref): OpenTofu/Terraform プロバイダレジストリの TUI
+- [tokei](/ja/tokei): Tokei は Rust で書かれた行数カウントツールです
+- [tokui](/ja/tokui): tokei のコード統計を可視化する対話型 TUI。scc バックエンドも任意で利用可能
+
+### リーダー
+
+- [bbcli](/ja/bbcli): ターミナルで BBC News を閲覧するための TUI。
+- [bookokrat](/ja/bookokrat): EPUB、PDF、DJVU に対応したターミナル向け電子書籍リーダー。
+- [circumflex](/ja/circumflex): circumflex はターミナルで Hacker News を閲覧するためのコマンドラインツールです
+- [comrak](/ja/comrak): CommonMark + GFM 互換の Markdown パーサーとレンダラー
+- [delta](/ja/delta): git、diff、grep の出力の構文を強調表示するペーパー
+- [doxx](/ja/doxx): ターミナルを離れずに .docx ファイルの内容を確認できます。高速・安全・スマート — Office は不要です！
+- [eilmeldung](/ja/eilmeldung): eilmeldung は皮下な news-flash ライブラリに基づいた TUI RSS リーダーです。
+- [epr](/ja/epr): コマンドライン用の Epub リーダー
+- [glow](/ja/glow): glow はターミナルベースの markdown リーダーです
+- [haxor-news](/ja/haxor-news): コマンドラインから Hacker News を閲覧・絞り込みできます: 投稿、コメント、リンクされたウェブコンテンツ。
+- [hnterm](/ja/hnterm): HNTerm は C++ で書かれた Hacker News 用の小さなコンソールアプリケーションです。
+- [lue](/ja/lue): オーディオブック品質の音声合成に対応したターミナル向け電子書籍リーダー — EPUB、PDF、DOCX、HTML、RTF、TXT、MD に対応。
+- [miniflux](/ja/miniflux): ミニマルなセルフホスト型 RSS / Atom / JSON Feed リーダー。Go シングルバイナリ + PostgreSQL。
+- [navi](/ja/navi): コマンドライン用の対話式チートシートツール
+- [newsboat](/ja/newsboat): テキスト端末向けの RSS/Atom フィードリーダー
+- [nom](/ja/nom): ターミナル用の RSS リーダー
+- [patat](/ja/patat): Pandoc を使ったターミナルベースのプレゼンテーション
+- [pqviewer](/ja/pqviewer): pqviewer はターミナル上で Apache Parquet ファイルを直接閲覧する TUI ツールです。
+- [qman](/ja/qman): 私たちのターミナル向け、よりモダンな man ページビューア
+- [treemd](/ja/treemd): ツリー構造ナビゲーションを備えた (TUI/CLI) markdown ナビゲーター。
+- [wiki-tui](/ja/wiki-tui): wiki-tui は Rust で書かれたシンプルで使いやすい Wikipedia のテキストユーザーインターフェースです
+
+### 科学計算
+
+- [eb](/ja/eb): 指数バックオフでコマンドを実行するツール
+- [eva](/ja/eva): bc(1) に似た計算機 REPL
+- [fftw](/ja/fftw): FFTW は、1 次元または多次元で離散フーリエ変換 (DFT) を計算するための C 言語サブルーチンライブラリです
+- [kalker](/ja/kalker): ユーザー定義の変数と関数、複素数、微分と積分の推定に対応した数式構文を備えた科学計算機
+- [matplotlib](/ja/matplotlib): Matplotlib は、出版品質のグラフを作成するための Python ライブラリです
+- [nnd](/ja/nnd): Linux 用のデバッガ
+- [numpy](/ja/numpy): NumPy は科学計算のための Python ライブラリです
+- [scipy](/ja/scipy): SciPy はオープンソースの Python ライブラリ兼数学ツールキットです
+
+### SDKMAN
+
+- [activemq](/ja/activemq): 強力なオープンソースのメッセージングサーバー
+- [ant](/ja/ant): Java ビルドツール
+- [asciidoctorj](/ja/asciidoctorj): AsciidoctorJ は JVM 上で Asciidoctor を実行するための公式ライブラリです
+- [avro](/ja/avro): Apache Avro™ はレコードデータの主要シリアライゼーション形式であり、ストリーミングデータパイプラインの第一選択です
+- [ballerina](/ja/ballerina): ネットワーク分散アプリケーション向けのプログラミング言語
+- [bpipe](/ja/bpipe): バイオインフォマティクス・パイプラインを実行・管理するためのツール
+- [btrace](/ja/btrace): Java プラットフォーム向けの安全で動的なトレーシングツール
+- [chromedriver](/ja/chromedriver): WebDriver は、多くのブラウザでウェブアプリケーションを自動テストするためのオープンソースツールです
+- [concurnas](/ja/concurnas): Concurnas は、信頼性が高く、スケーラブルで高性能な並行・分散・並列システムを構築するために設計されたオープンソースのプログラミング言語です
+- [connor](/ja/connor): Kafka Connect ソースコネクタのオフセットをリセットするコマンドラインツール
+- [coursier](/ja/coursier): Coursier は Scala アプリケーションとアーティファクトのパッケージマネージャーです
+- [cxf](/ja/cxf): オープンソースのサービスフレームワークで、JAX-WS や JAX-RS などのフロントエンドプログラミング API を使ってサービスを構築し開発できます
+- [doctoolchain](/ja/doctoolchain): docToolchain は技術文書の作成を自動化することに特化したオープンソースプロジェクトです
+- [flink](/ja/flink): Apache Flink は、無制限および有制限のデータストリームに対するステートフル計算のためのフレームワークと分散処理エンジンです
+- [flutter](/ja/flutter): Flutter は Google の SDK で、単一のコードベースからモバイル、Web、デスクトップ向けの美しい高速なユーザー体験を実現します
+- [flyway](/ja/flyway): 自動化されたデータベース移行
+- [gaiden](/ja/gaiden): Gaiden は Markdown でドキュメント作成を簡単にするためのツールです
+- [gradle](/ja/gradle): 自動化（ビルド、テスト、デプロイ）ツール。Groovy または Kotlin
+- [grails](/ja/grails): Spring Boot の上に構築された、Groovy ベースの JVM 向け強力なウェブアプリケーションフレームワークです
+- [groovyserv](/ja/groovyserv): Groovy の起動アクセラレーター。
+- [hadoop](/ja/hadoop): Apache Hadoop は、市販のハードウェアで構成された大規模クラスタ上でアプリケーションを実行するためのフレームワークです
+- [infrastructor](/ja/infrastructor): Infrastructor は Groovy プログラミング言語で書かれたサーバープロビジョニングおよび構成管理ツールです
+- [jbake](/ja/jbake): JBake は、開発者とデザイナー向けの Java ベースのオープンソースな静的サイト／ブログジェネレーターです
+- [jbang](/ja/jbang): 学生、教育者、プロ開発者が、ソースのみの単独 Java プログラムをこれまで以上に簡単に作成、編集、実行できるようにします
+- [jmeter](/ja/jmeter): 負荷テストとパフォーマンス測定のためのアプリケーション
+- [jreleaser](/ja/jreleaser): JReleaser は Java および非 Java プロジェクト（Rust、Elixir、C# など）のリリース自動化ツールです
+- [karaf](/ja/karaf): Karaf は幅広いフレームワークと技術に対応したモジュール型ランタイムです
+- [ki](/ja/ki): Kotlin 言語の対話型シェル
+- [kobweb](/ja/kobweb): Kobweb は、Web サイトや Web アプリケーションを作成するための Kotlin ベースのフレームワークです
+- [kscript](/ja/kscript): kscript は、表現力豊かな構文、クロスプラットフォームサポート、豊富な標準ライブラリを備えた動的プログラミング言語です。主な目的は、特定のプラットフォームやオペレーティングシステムに依存するコードを必要とせず、どこでも実行できるプログラムを開発者が書けるようにすることです。
+- [ktx](/ja/ktx): kotlin と JVM 向けの npx、他のコマンドラインツールと同じように jar や kotlin スクリプトをインストールして実行します
+- [layrry](/ja/layrry): モジュール化された Java アプリケーション用のランチャーと API
+- [maven](/ja/maven): Java ベースのプロジェクト管理
+- [mcs](/ja/mcs): Maven Central Search、略して mcs は、コマンドラインから Maven Central を検索するための小さな CLI です
+- [micronaut](/ja/micronaut): micronaut は、軽量でモジュール化されたアプリケーションとマイクロサービスを構築するための JVM ベースのフレームワークです。Micronaut は事前コンパイル (AOT) 技術を使用し、起動速度の向上とメモリ消費の削減を図ります。従来の JVM フレームワークと比べて、より効率的で使いやすいです。micronaut は Java、Kotlin、Groovy などの複数の言語や GraalVM、AWS Lambda、Google Cloud などの複数のプラットフォームに対応しています。
+- [mulefd](/ja/mulefd): Mule フローの呼び出しグラフと図
+- [mvnd](/ja/mvnd): Gradle と Takari でよく知られた手法を用いて Maven ビルドを高速化
+- [mybatis_migrations](/ja/mybatis_migrations): MyBatis Migrations は、コマンドラインのデータベース移行ツールです
+- [neo4j_migrations](/ja/neo4j_migrations): Neo4j-Migrations は、スキーマ移行をできるだけ簡単にするためのツール群です
+- [pierrot](/ja/pierrot): マルチリポジトリの GitHub ガバナンスツール
+- [pomchecker](/ja/pomchecker): Maven POM 構文チェッカー
+- [quarkus](/ja/quarkus): Quarkus は、Java アプリケーションを書くためのクラウドネイティブな (Linux) コンテナファーストのフレームワークです
+- [sbt](/ja/sbt): Scala プロジェクトのためのビルドツール
+- [scala_cli](/ja/scala_cli): Scala CLI は Scala 言語と対話するためのコマンドラインツールです。Scala コードのコンパイル、実行、テスト、パッケージングができます
+- [schemacrawler](/ja/schemacrawler): SchemaCrawler はデータベーススキーマの検出と理解のための無料ツールです
+- [skeletal](/ja/skeletal): 同梱のテンプレートを使う、簡単なプロジェクト作成ツールです
+- [spark](/ja/spark): spark は、単一ノードのマシンやクラスタ上でデータエンジニアリング、データサイエンス、機械学習を実行する多言語エンジンです
+- [toolkit](/ja/toolkit): toolkit は複数の IoT プロトコルに対応したクライアント側コマンドラインツールです
+- [visualvm](/ja/visualvm): VisualVM は JDK のコマンドラインツールと軽量なプロファイリング機能を統合したビジュアルツールです
+- [webtau](/ja/webtau): WebTau（Web テスト自動化）は、ユニットテスト、統合テスト、エンドツーエンドテストを書くためのテスト API、コマンドラインツール、フレームワークです
+- [znai](/ja/znai): 機能的で、保守しやすく、見た目にも美しいユーザーガイドを生成するツールです。
+- [zookeeper](/ja/zookeeper): ZooKeeper は、設定情報の管理、名前付け、分散同期の提供、グループサービスの提供を行う集中型サービスです
+
+### セキュリティ
+
+- [acme](/ja/acme): ACME クライアントプロトコルを実装した純 Unix シェルスクリプトです
+- [age](/ja/age): age は、ファイル暗号化のためのシンプルでモダンかつ安全なツール、形式、Go ライブラリです
+- [arctic](/ja/arctic): Arctic は主要なプロバイダー向けの OAuth 2.0 クライアント群です。サポートされるのは認可コードフローのみです。
+- [bcrypt](/ja/bcrypt): Bcrypt はクロスプラットフォームのファイル暗号化ユーティリティです
+- [cariddi](/ja/cariddi): ドメインのリストを取り込み、URL をクロールして、エンドポイント、シークレット、API キー、ファイル拡張子、トークンなどをスキャンします
+- [cfssl](/ja/cfssl): cfssl は CloudFlare の PKI/TLS ツールキットで、TLS 証明書の署名、検証、バンドリングを行う HTTP API サーバーです
+- [checkov](/ja/checkov): Checkov は Infrastructure as Code (IaC) のための静的コード解析ツールであり、イメージやオープンソースパッケージ向けのソフトウェア構成分析 (SCA) ツールでもあります
+- [chmod-cli](/ja/chmod-cli): グラフィカルなターミナルインターフェースを通じて chmod コマンドの作成を簡略化する TUI および CLI ツールです
+- [cotp](/ja/cotp): インポート機能を備えた、信頼性が高く暗号化された TOTP/HOTP 認証アプリです。
+- [dalfox](/ja/dalfox): Dalfox は自動化に重点を置いたオープンソースの XSS スキャナーで、パラメータ解析と脆弱性の検出・検証のための高度なテストエンジンを備えています。
+- [dexios](/ja/dexios): Dexios はコマンドラインでのファイル暗号化ユーティリティで、クラウドサービスへアップロードする前にファイルを暗号化するのに適しています
+- [dirsearch](/ja/dirsearch): Web パスのスキャナー
+- [dnstwist](/ja/dnstwist): ホモグラフ型フィッシング攻撃、タイプスカッティング、ブランド偽装を検出するためのドメイン名排列エンジン
+- [easyrsa](/ja/easyrsa): easy-rsa は PKI CA の構築と管理を行う CLI ユーティリティです
+- [eddy](/ja/eddy): シンプルで高速な CLI ファイル暗号化ツールです。
+- [ezcheck](/ja/ezcheck): ハッシュ値の計算と検証ができるシンプルなツール
+- [flawz](/ja/flawz): flawz はセキュリティ脆弱性 (CVE とも呼ばれます) を閲覧するためのターミナルユーザーインターフェース (TUI) です
+- [gnupg](/ja/gnupg): GnuPG は RFC4880 で定義された OpenPGP 標準 (PGP とも呼ばれます) の完全かつ自由な実装です
+- [gobuster](/ja/gobuster): Gobuster はブルートフォース攻撃に使用されるツールです
+- [gopass](/ja/gopass): Unix 用パスワードマネージャー
+- [gosop](/ja/gosop): GopenPGP 向けのステートレス CLI
+- [gpg-tui](/ja/gpg-tui): gpg-tui は GnuPG の端末ユーザーインターフェースです
+- [grype](/ja/grype): コンテナイメージとファイルシステムの脆弱性スキャナー
+- [h5i](/ja/h5i): h5i は、Web 開発、Lean 4 による形式検証、レッドチーム手法を統合する Rust の Web フレームワークです。その CLI はブラウザ自動化、HTTP セキュリティテスト、偵察、サンドボックス化された AI エージェントを提供します。
+- [haiti](/ja/haiti): :key: ハッシュ種類の識別ツール（CLI とライブラリ）
+- [heretek](/ja/heretek): 豊富な知識を理解するための GDB TUI ダッシュボード
+- [horcrux](/ja/horcrux): 暗号化ファイルの作成と復元のためのツール
+- [inspect-cert-chain](/ja/inspect-cert-chain): TLS 証明書チェーンを調査・デバッグする（OpenSSL 不要）
+- [intermodal](/ja/intermodal): BitTorrent のトレントファイルの作成・検証などを行うコマンドラインユーティリティ
+- [kyanos](/ja/kyanos): パケットがカーネル内で過ごす時間を可視化し、コマンドラインで監視・分析します。
+- [lego](/ja/lego): Go で書かれた Let's Encrypt/ACME クライアント
+- [lynis](/ja/lynis): lynis は UNIX ベースのシステム向けのセキュリティ監査ツールです
+- [mc](/ja/mc): MinIO は GNU AGPL v3 と商用ライセンスの二重ライセンスです。ライセンスと商標に関するガイドラインについては Compliance ページをご覧ください
+- [ncat](/ja/ncat): ncat は命令行からネットワーク間でデータを読み書きする高機能なネットワークユーティリティです
+- [nmap](/ja/nmap): ネットワークの検出とセキュリティ監査のためのツール
+- [nping](/ja/nping): Nmap ツールスイートの一部であるネットワーク検出・分析ツール
+- [nuclei](/ja/nuclei): Nuclei は、現代的なアプリケーション、インフラストラ/cloud プラットフォーム、ネットワークを探索する高速な脆弱性スキャナーで、利用可能な脆弱性の特定と緩和を支援します
+- [openssl](/ja/openssl): openssl は現在最も使われている SSL 暗号ライブラリツールで、多用途で堅牢なフル-featured なツールキットを提供します
+- [osv-scanner](/ja/osv-scanner): https://osv.dev が提供するデータを使用する Go 製の脆弱性スキャナー
+- [otti](/ja/otti): ターミナル向けの一度限りの TUI パスワードマネージャー。
+- [p11-kit](/ja/p11-kit): PKCS#11 モジュールを読み込み、列挙するためのライブラリ
+- [pgen](/ja/pgen): コマンドライン用のパスフレーズ生成ツール
+- [pillager](/ja/pillager): ファイルシステムをスクレイプして機密情報を探します。
+- [pip-audit](/ja/pip-audit): 既知の脆弱性を探して Python 環境をスキャンするツール
+- [pwdsafety](/ja/pwdsafety): パスワードの安全性を確認するためのコマンドラインツール
+- [pwndbg](/ja/pwndbg): GDB と LLDB によるエクスプロイト開発とリバースエンジニアリングを簡単に
+- [rage](/ja/rage): rage はシンプルでモダンな安全なファイル暗号化ツールです
+- [recoverpy](/ja/recoverpy): ターミナルから対話的に削除または上書きされたファイルを検索して復元します
+- [rustscan](/ja/rustscan): モダンなポートスキャナー
+- [s3scanner](/ja/s3scanner): S3 互換 API 全体で不正に構成された S3 バケットをスキャンします！
+- [scapy](/ja/scapy): Scapy は Python で書かれた強力な対話型パケット操作ライブラリです
+- [scorecard](/ja/scorecard): OpenSSF Scorecard - オープンソースのセキュリティヘルスメトリクス
+- [skate](/ja/skate): skate は個人のキー値ストアツールです
+- [sniffnet](/ja/sniffnet): インターネットトラフィックを快適監視するアプリケーション
+- [snitch](/ja/snitch): ネットワーク接続を調べる、より优雅な方法
+- [snyk](/ja/snyk): Snyk は開発者ファーストのクラウドネイティブなセキュリティツールです
+- [sodium](/ja/sodium): Sodium は暗号化、復号、署名、パスワードハッシュなどに使える使いやすく現代的なソフトウェアライブラリです
+- [stegcloak](/ja/stegcloak): StegCloak は JavaScript で書かれたステガノグラフィツールで、秘密のメッセージをプレーンテキストに埋め込み、肉眼では見えないようにします。
+- [tfsec](/ja/tfsec): tfsec は Terraform コードの静的解析を行うセキュリティスキャナーです
+- [trivy](/ja/trivy): コンテナ、Kubernetes、コードリポジトリ、クラウドの中で脆弱性、セキュリティ問題、シークレットを検索
+- [tufw](/ja/tufw): ufw のターミナル UI
+- [yubikey-agent](/ja/yubikey-agent): yubikey-agent は YubiKey 用のシームレスな ssh-agent です
+- [yubikey-manager](/ja/yubikey-manager): Yubico が開発した YubiKey デバイスの設定と管理のためのツールです。PIN 管理、FIDO2、OTP、PIV 機能を含む YubiKey の設定変更用のインターフェースを提供します。複数のオペレーティングシステムに対応しており、ユーザーは特定のセキュリティニーズに合わせて YubiKey のセキュリティ機能をカスタマイズできます。
+- [zizmor](/ja/zizmor): GitHub Actions の静的解析
+
+### Shell
+
+- [ash](/ja/ash): Almquist shell（A Shell、ash、sh とも呼ばれます）は、1980年代後半に Kenneth Almquist が元々書いた軽量な Unix シェルです
+- [atuin](/ja/atuin): Atuin は既存のシェル履歴を SQLite データベースに置き換え、コマンドの追加コンテキストを記録します
+- [bash](/ja/bash): Bash は GNU プロジェクトの Bourne Again SHell です
+- [chsh](/ja/chsh): shadow-utils パッケージには、UNIX パスワードファイルを shadow パスワード形式に変換するために必要なプログラムと、ユーザーおよびグループアカウントを管理するためのプログラムが含まれます
+- [cmdperf](/ja/cmdperf): コマンドパフォーマンスのベンチマーク
+- [cy](/ja/cy): 🤖 ターミナルでのタイムトラベル
+- [dash](/ja/dash): DASH は POSIX 準拠の /bin/sh 実装で、可能な限り小さくなることを目指しています
+- [direnv](/ja/direnv): .profile を整理しましょう。direnv はシェル向けの拡張機能です。既存のシェルに、現在のディレクトリに応じて環境変数を読み込み・アンロードできる新機能を追加します。
+- [dotbins](/ja/dotbins): dotfiles 内のバイナリを最新の状態に保つ 🧰
+- [eg](/ja/eg): コマンドラインでの便利な例。
+- [elvish](/ja/elvish): Elvish は、表現力豊かなプログラミング言語と多機能な対話型シェルを、切れ目なく一つにまとめたパッケージです
+- [fish](/ja/fish): ユーザーフレンドリーなコマンドラインシェル
+- [gistui](/ja/gistui): GitHub Gist を管理するターミナル UI
+- [gita](/ja/gita): 多くの git リポジトリを冷静に管理できます
+- [goto](/ja/goto): 高度な機能を備えた使いやすいターミナル SSH マネージャー。バイナリ同梱! 😉
+- [hishtory](/ja/hishtory): シェルの履歴: 同期可能、検索可能、文脈つき
+- [hoard](/ja/hoard): コマンドの整理ツールを使えば、频繁に使うコマンドを保存できます。ただし複雑すぎたり長すぎて覚えていられないコマンドです。
+- [hstr](/ja/hstr): bash と zsh のコマンド履歴の候補ボックス。コマンド履歴を簡単に閲覧、移動、検索、管理できます
+- [intelli-shell](/ja/intelli-shell): IntelliSense のように、ただし shell 用です
+- [jiratui](/ja/jiratui): シェルから Atlassian Jira を操作するためのテキストユーザーインターフェース
+- [jsongrep](/ja/jsongrep): JSON、YAML、TOML などのシリアライズ形式のためのパスクエリ言語。
+- [lemurs](/ja/lemurs): Rust で書かれたカスタマイズ可能な TUI 表示/ログインマネージャー 🐒
+- [lnko](/ja/lnko): stow 風のシンプルな dotfile リンカー
+- [meteor](/ja/meteor): Conventional Commits を書くための高度に設定可能な CLI ツール
+- [murex](/ja/murex): 使いやすさ、セキュリティ、生産性のための高度な機能を備えた、より賢いシェルとスクリプト環境
+- [nushell](/ja/nushell): Nushell は新しい種類のシェルです
+- [omp-manager](/ja/omp-manager): Oh My Posh のインストーラー兼マネージャー。テーマの閲覧、フォントのインストール、シェルの設定に必要なすべてがここにあります
+- [parllama](/ja/parllama): Ollama やその他の LLM プロバイダー向け TUI
+- [pathman](/ja/pathman): Windows 10、Mac、Linux 上で PATH を管理するための PATH 管理ツール
+- [percol](/ja/percol): UNIX シェルの従来のパイプの概念にインタラクティブ絞り込みの flavour を加える
+- [pikpaktui](/ja/pikpaktui): PikPak クラウドストレージ向けの TUI および CLI クライアント — 純 Rust で実装。OpenClaw 対応。ターミナルからファイルの閲覧、ダウンロード、アップロード、ストリーミング、管理ができます。
+- [powerline-go](/ja/powerline-go): go で実装された Powerline スタイルのプロンプト
+- [ralph-tui](/ja/ralph-tui): ralph-tui は、定義されたタスクリストに基づいて動作し、AI エージェントを編成して順に処理させるターミナルツールです。
+- [shellcheck](/ja/shellcheck): shell スクリプトの静的解析ツール
+- [shellfirm](/ja/shellfirm): shellfirm はターミナルの安全ガードレールです。危険なシェルコマンドを実行前に短いチャレンジで遮断し、git、Kubernetes、Terraform、Docker、クラウド、データベースなど 100 以上のパターンに対応します。AI エージェント向けの MCP ツールとしても利用できます。シェルフックを入れるには一度 `shellfirm init` を実行してください。
+- [shfmt](/ja/shfmt): シェル用のパーサー、フォーマッタ、インタプリタ
+- [splashboard](/ja/splashboard): プラグイン型のデータソースを備えた、カスタマイズできるターミナルのスプラッシュスクリーン。
+- [thefuck](/ja/thefuck): ターミナルコマンドのデバッグツール
+- [tio](/ja/tio): シリアルデバイスの I/O ツール
+- [tock](/ja/tock): Tock はコマンドライン向けの強力な時間管理ツールです。活動ログをプレーンテキストファイルとして保存し、時間の確認ができる対話的なターミナル UI を提供します。
+- [wizu](/ja/wizu): Rust で書かれた高速でミニマルなディレクトリツリービューア。
+- [xonsh](/ja/xonsh): Python をベースにしたシェルで、コマンドラインで Python と shell のコマンドを自由に組み合わせられます
+- [zim](/ja/zim): Zim は Zsh 用の設定フレームワークで、プラグインマネージャー、便利なモジュール、多様なテーマをまとめつつも速度を犠牲にしません
+- [zx](/ja/zx): JavaScript でさまざまな種類のスクリプトを書くためのツール
+
+### SSH
+
+- [assh](/ja/assh): assh は SSH をしっかり包み込んで強化するように設計されたスマートなツールで、スーパーヒーローのスーツのようにさまざまな小型装置を備えています。
+- [lssh](/ja/lssh): SSH、クラウドの資産棚卸、プロバイダーのコネクタ、並列コマンド、mux ワークスペース、ファイル転送、監視のためのターミナルネイティブのリモートアクセス・スイート。
+- [mosh](/ja/mosh): Mosh は対話型 SSH ターミナルの代替です。Wi-Fi、モバイルネットワーク、長距離接続において、より安定性と応答性を備えています。
+- [openssh-client](/ja/openssh-client): openssh-server は OpenSSH 接続ツールのクライアントです
+- [openssh-server](/ja/openssh-server): openssh-server は OpenSSH 接続ツールのサーバー側です
+- [openssh](/ja/openssh): OpenSSH は SSH プロトコルによるリモートログインの主要ツールです
+- [putty](/ja/putty): PuTTY は Windows と Unix プラットフォーム向けの無料で使える SSH および Telnet の実装で、xterm 端末エミュレータも備えています
+- [sake](/ja/sake): sake はローカルおよびリモートホストでコマンドを実行するためのツールです。
+- [ssh-audit](/ja/ssh-audit): ssh-audit は ssh サーバーおよびクライアントの設定を監査するツールです。
+- [ssh3](/ja/ssh3): SSH3 は SSH プロトコルを完全に見直したもので、そのセマンティクスを HTTP の仕組みにマッピングしています
+- [sshclick](/ja/sshclick): Python と Click フレームワークを基盤に Rich と Textual UI を備えた SSH 設定端末マネージャー
+- [sshportal](/ja/sshportal): シンプルで楽しい透明性のある SSH（および Telnet） bastion です
+- [sshs](/ja/sshs): SSH 接続を管理するための TUI ツール
+- [sshx](/ja/sshx): エンドツーエンド暗号化を備えた、ウェブベースの高速な共同ライブターミナル共有ツール
+- [trzsz-ssh](/ja/trzsz-ssh): ssh クライアントの代替として、ログインプロンプト、trzsz ( trz / tsz )、一括ログイン、パスワードの保存、zmodem ( rz / sz ) などの便利な機能を提供します。
+- [xxh-xxh](/ja/xxh-xxh): xxh の使命は、root 権限やシステムインストールなしに ssh 経由でお好きなシェルをどこにでも持ち歩けるようにすることです。Xonsh shell、fish、zsh、osquery など
+
+### ターミナル/TUI
+
+- [adembc-lazyssh](/ja/adembc-lazyssh): lazydocker と k9s に着想を得た端末向け SSH マネージャー - Go で書かれました
+- [adguardian](/ja/adguardian): AdGuard Home のインスタンスを監視するためのターミナルツール
+- [adsb-tui](/ja/adsb-tui): ADS-B データを使って航空機を追跡するためのモダンで高速、そしてユーザーフレンドリーなターミナルインターフェース。国の旗や航路などを含む美しい表形式でリアルタイムの飛行情報を表示します。
+- [aic](/ja/aic): AI コーディングアシスタントの最新 changelog を取得する CLI — Claude Code、Codex、OpenCode、Gemini CLI、Openclaw 他
+- [alacritty](/ja/alacritty): Alacritty は既定値が妥当な設定を持つ現代的なターミナルエミュレーターで、豊富な設定が可能です
+- [amux](/ja/amux): 複数のコーディングエージェントを手軽に並行実行するための TUI
+- [ankitpokhrel-jira-cli](/ja/ankitpokhrel-jira-cli): 🔥 機能が豊富なインタラクティブな Jira コマンドライン。
+- [aptui](/ja/aptui): APT ベースの Linux ディストリビューション向けの TUI パッケージマネージャー
+- [asciigraph](/ja/asciigraph): 他の依存関係なしでコマンドラインアプリに軽量な ASCII 折れ線グラフ ╭┈╯ を作成できる Go パッケージ
+- [ashish0kumar-stormy](/ja/ashish0kumar-stormy): neofetch風のミニマルな天気CLI
+- [bgreenwell-lstr](/ja/bgreenwell-lstr): Rustで書かれた高速でミニマルなディレクトリツリー閲覧ツール。
+- [bitchat-tui](/ja/bitchat-tui): 🔒 ターミナルで動作する安全で匿名のP2P Bluetoothチャット。Rustで書かれたオフライン対応の暗号化TUIメッセンジャー。
+- [blink](/ja/blink): 最小のx86-64-linuxエミュレータ
+- [cfonts](/ja/cfonts): コンソール用の美しいANSIフォント
+- [chatuino](/ja/chatuino): 機能豊富なTUI Twitch IRCクライアント
+- [cheznav](/ja/cheznav): chezmoiのTUIフロントエンド
+- [clin](/ja/clin): Obsidianから着想を得たTUIノート管理アプリ
+- [coastalwhite-lemurs](/ja/coastalwhite-lemurs): Rustで書かれたカスタマイズ可能なTUI表示/ログインマネージャー🐒
+- [concord](/ja/concord): 機能豊富なDiscord TUIクライアント
+- [cowsay](/ja/cowsay): Neo Cowsay は Go で書かれています。この cowsay はオリジナルの cowsay を拡張しています。より楽しいオプションを追加し、ライブラリとしても使用できます
+- [cretezy-lazyjj](/ja/cretezy-lazyjj): Jujutsu/jjのTUIフロントエンド
+- [cull](/ja/cull): 対話型のTUIディスク使用量アナライザー
+- [darya](/ja/darya): TUIとライブツリーマップを備えたディスク使用量エクスプローラー
+- [daylight](/ja/daylight): 日の出と日の入り時刻を追跡するコマンドラインプログラム
+- [ddworken-hishtory](/ja/ddworken-hishtory): シェル履歴:同期・検索可能・コンテキスト対応
+- [dealve-tui](/ja/dealve-tui): ターミナルからゲームセールを探索 👾
+- [depsguard](/ja/depsguard): パッケージマネージャーの設定をサプライチェーン攻撃から強化します。
+- [dimonomid-nerdlog](/ja/dimonomid-nerdlog): Nerdlog:高速・リモート優先・マルチホスト対応のTUIログビューア。タイムラインヒストグラム搭載、中央サーバ不要
+- [envx](/ja/envx): 開発者向けの強力かつ安全な環境変数マネージャ。直感的なTUIと完全なコマンドラインインターフェースを備えています。
+- [eugeny-tabby](/ja/eugeny-tabby): TabbyはWindows標準のターミナル (conhost)、PowerShell ISE、PuTTY、macOS Terminal.app、iTermの代替となります
+- [filessh](/ja/filessh): リモートサーバー向けの高速で便利なTUIファイルブラウザー
+- [fm](/ja/fm): ターミナルベースのファイルマネージャー
+- [fnug](/ja/fnug): ターミナルでlint、テスト、その他のコマンドを並行実行するために設計されたTUI兼マルチプレクサ
+- [foot](/ja/foot): foot は wlroots をベースとした軽量で高速な Wayland ターミナルエミュレーターです。
+- [fztea](/ja/fztea): 🐬🧋 ローカルターミナルまたはSSH経由でflipperを遠隔操作
+- [ghostty](/ja/ghostty): Ghosttyは高速で機能豊か、クロスプラットフォームのターミナルエミュレーターで、プラットフォームネイティブのUIとGPUアクセラレーションを採用しています。
+- [gitpane](/ja/gitpane): ターミナル向けマルチリポジトリGitワークスペースダッシュボード
+- [gloomberb](/ja/gloomberb): 金融端末は、あなたのターミナルの中で。
+- [gnome-terminal](/ja/gnome-terminal): GNOME Terminal は GNOME デスクトップの標準ターミナルエミュレーターで、VTE ライブラリに基づいて構築されています。
+- [gocovsh](/ja/gocovsh): ターミナルで Go Coverage を確認：コマンドラインから Go Coverage レポートを閲覧するツール 💻
+- [gotz](/ja/gotz): シンプルなタイムゾーン情報 CLI ツール。
+- [graph-tui](/ja/graph-tui): ターミナル向けグラフ描画・エディター。直交する罫線エッジ、無限キャンバス、ズーム/パンに対応し、.gtui、.dot、JSON Canvas を読み込みます。
+- [guake](/ja/guake): Guake は GNOME デスクトップ環境のために作られた Python ベースのドロップダウンターミナルです
+- [gum](/ja/gum): Gum は Terminal UI の統合型コマンドラインツールで、ユーザーに親切なコマンドラインインターフェースでスクリプトを書けるようにします
+- [hazelnut](/ja/hazelnut): 🌰 Hazel にインスパイアされたターミナルベースの自動ファイル整理ツール。フォルダーを監視し、ルールでファイルを整理します。
+- [herdr](/ja/herdr): ターミナル内で動くエージェントのマルチプレクサ。
+- [hyper](/ja/hyper): Hyper は Electron ベースのターミナルです
+- [hzfind](/ja/hzfind): Hetzner 専用サーバーのオークションで最良の取引を探す TUI。PassMark CPU ベンチマークを内蔵しています
+- [jira-cli](/ja/jira-cli): 🔥 機能豊富な対話型 Jira コマンドラインツール
+- [jonas-grgt-ktea](/ja/jonas-grgt-ktea): Kafka 用の TUI クライアント
+- [jql](/ja/jql): JSON Query Language の CLI ツール
+- [kanban-python](/ja/kanban-python): Python で書かれた Productivity を高めるターミナル Kanban アプリケーション 🚀
+- [kaskade](/ja/kaskade): Kaskade は Apache Kafka のためのテキストユーザーインターフェース (TUI) です
+- [keyb](/ja/keyb): ターミナルで独自のホットキー早見表を作成・表示する
+- [kitty](/ja/kitty): 高速で機能豊富な GPU ベースのターミナルエミュレーター
+- [konsole](/ja/konsole): Konsole は KDE デスクトップの標準ターミナルエミュレータで、分割、タブ、プロファイルなど豊富な機能を備えています。
+- [lazycut](/ja/lazycut): 動画のトリミング用のシンプルなターミナル UI
+- [lazyenv](/ja/lazyenv): .env ファイルを管理するための TUI
+- [logmerger](/ja/logmerger): 複数のログファイルを統合したタイムラインで表示する TUI ユーティリティ
+- [lsix](/ja/lsix): 「ls」と似ていますが、画像用のツールです。sixel グラフィックスを使ってターミナルにサムネイルを表示します。
+- [lstr](/ja/lstr): Rust で書かれた高速でミニマルなディレクトリツリービューア。
+- [mac-cleanup-go](/ja/mac-cleanup-go): キャッシュとログをスキャンしてサイズとパスを表示し、ゴミ箱に入れる前に削除対象を選択できる macOS 用クリーンアップ TUI。
+- [macmod-godap](/ja/macmod-godap): LDAP向けの完全なターミナルユーザーインターフェース (TUI)。
+- [manly](/ja/manly): ターミナルで man ページを表示するための TUI。
+- [matheus-git-systemd-manager-tui](/ja/matheus-git-systemd-manager-tui): systemd サービスを管理するための TUI アプリケーション。
+- [mcp-probe](/ja/mcp-probe): Rust で書かれた Model Context Protocol (MCP) クライアントライブラリとデバッグツールキット。MCP 統合を構築するための本番対応 SDK と、インタラクティブデバッガーのコアアーキテクチャを兼ね备えています。
+- [models](/ja/models): AI モデル、ベンチマークコーディングエージェント、各 AI プロバイダーの状況を閲覧するための TUI と CLI。
+- [moribito](/ja/moribito): moribito は、ディレクトリツリー、レコード、カスタム LDAP クエリを参照するためのターミナルベースの LDAP エクスプローラです。
+- [msgvault](/ja/msgvault): 生涯のメールとチャットをアーカイブ。メッセージ履歴全体に対するオフライン検索、分析、AI クエリに対応。DuckDB ベース
+- [mufetch](/ja/mufetch): neofetch スタイルの音楽 CLI
+- [numbat](/ja/numbat): 物理次元と単位をファーストクラスでサポートする、科学計算向けの静的型プログラミング言語
+- [oh-my-posh](/ja/oh-my-posh): Oh My Posh は、関数や変数でプロンプト文字列を調整できるあらゆるシェル向けのカスタムプロンプトエンジンです
+- [otree](/ja/otree): TUI ツリーウィジェット内でオブジェクト (JSON/YAML/TOML) を閲覧するためのコマンドラインツール
+- [oyo](/ja/oyo): 差分比較とコードレビュー用のツール
+- [parqeye](/ja/parqeye): ターミナルから直接 Parquet ファイルの中身を覗く
+- [pproftui](/ja/pproftui): Go pprof データ向けのターミナルベースの診断ツール
+- [presenterm](/ja/presenterm): Markdown ベースのターミナル スライドショー ツール
+- [procmux](/ja/procmux): プロセス向けのターミナルマルチプレクサ。
+- [puffin](/ja/puffin): hledger 向けの美しいターミナルダッシュボード 💰
+- [reader](/ja/reader): reader は、現代のブラウザにおける「読みやすさ」表示がコマンドラインにとって持つものと同じです：Web ページ（および EML ファイル！）を CLI 上でより読みやすくする軽量なツールです。(https://codeberg.org/mr...
+- [redthread](/ja/redthread): terminal向けの付箋ピグボードTUI — ASCII corkboard上でメモをドラッグし、赤い糸で結び、名前付きボードを切り替えられます。マウス主体でGoで書かれています。
+- [rio](/ja/rio): Rio はどこでも動くように作られたターミナルです。Rust によるネイティブデスクトップアプリケーションとして、あるいは WebAssembly でブラウザ上でも動作します。
+- [screen](/ja/screen): Screen はフルスクリーンウィンドウマネージャで、1つの物理ターミナルを複数のプロセス（通常は対話型シェル）間で多重化します
+- [sdrtop](/ja/sdrtop): ソフトウェア無線向けのターミナルモニター兼測定ツール。リアルタイムのスペクトラム、ウォーターフォール、復調、測定、SigMF 記録に対応
+- [sharkdp-numbat](/ja/sharkdp-numbat): 物理次元と単位をファーストクラスでサポートする、科学計算向けの静的型プログラミング言語
+- [snowmachine](/ja/snowmachine): ターミナルで雪を降らせるための小さな、楽しくて簡単な方法
+- [spiel](/ja/spiel): リッチにスタイルされたターミナルプレゼンテーションを作成・発表するための CLI ツールとフレームワーク。
+- [ssh-list](/ja/ssh-list): 🧑‍💻 TUI インターフェースを備えた SSH 接続マネージャー
+- [st](/ja/st): st は suckless.org のミニマルな X11 端末エミュレータのソースコードです。ビルドとパッチ適用は手動で行います。
+- [starship](/ja/starship): あらゆるシェルに対応する、最小限で超高速、そして無限にカスタマイズできるプロンプト
+- [steamfetch](/ja/steamfetch): Steam 版の neofetch - ターミナルに Steam の統計を表示します
+- [stormy](/ja/stormy): neofetch 風のミニマルな天気 CLI
+- [t-rec](/ja/t-rec): Rust で書かれた超高速のターミナルレコーダで、ウェブ向けのアニメーション GIF を生成します
+- [tabby](/ja/tabby): Tabby は Electron ベースのクロスプラットフォーム端末で、SSH 接続マネージャー、シリアルポート、プラグインシステムを内蔵しています。
+- [tele](/ja/tele): tele はキーボードファーストの Telegram クライアントで、ターミナル向けです。vim 風ナビゲーション、インライン画像とボイスメモ、リアクションとチャットフォルダに加えて、アカウントを接続したまま維持し、ウィンドウを開かずにデスクトップ通知を送るデーモンモードも備えています。
+- [termframe](/ja/termframe): 📸 ターミナル出力を SVG 画像としてキャプチャするツール
+- [terminaltexteffects](/ja/terminaltexteffects): TerminalTextEffects (TTE) は、ターミナルの視覚効果エンジン、アプリケーション、Python ライブラリです。
+- [terrascope](/ja/terrascope): Braille 文字で国・都市名・リアルタイムの航空機・天気・レーダー・地震を描画する、端末上のインタラクティブ世界地図
+- [tiki](/ja/tiki): Markdown ベースの、形状不定なワークフロー ビルダー
+- [tmux](/ja/tmux): tmux はターミナルマルチプレクサです。
+- [tmuxp](/ja/tmuxp): tmux のセッションマネージャーで、簡単な設定ファイルを使って tmux セッションを保存して読み込めます
+- [tortuise](/ja/tortuise): ターミナルで Gaussian Splats を。
+- [try-rs](/ja/try-rs): 一時的な実験のための超高速な Rust ベースのワークスペースマネージャー。
+- [trzsz-go](/ja/trzsz-go): trzsz-go は、ローカルシェルをサポートするすべてのターミナルで trzsz ( trz / tsz ) が使えるようにします ( ( rz / sz ) に似ています)。tmux とも互換性があります
+- [ttyplot](/ja/ttyplot): 標準入力からデータを取り込むターミナル/コンソール用のリアルタイムプロットツール
+- [tuime](/ja/tuime): Rust で書かれたシンプルなターミナル用時計。
+- [typtea](/ja/typtea): ミニマルなターミナルタイピングテスター
+- [ugdb](/ja/ugdb): gdb の代替 TUI
+- [warp](/ja/warp): Warp は AI を組み込んだモダンな Rust ベースのターミナルで、あなたとチームが素晴らしいソフトウェアをより速く開発できます。
+- [wezterm](/ja/wezterm): WezTerm は @wez が编写し Rust で実装された強力なクロスプラットフォームのターミナルエミュレータ兼マルチプレクサ
+- [wintui](/ja/wintui): winget (Windows Package Manager) 向けの Go製 TUI フロントエンド — Bubble Tea、Bubbles、Lip Gloss で構築
+- [youplot](/ja/youplot): YouPlot はターミナル上にグラフを描画するコマンドラインツール
+- [zellij](/ja/zellij): 開発者、オペレーション担当者、そしてターミナルの好きな人々のためのターミナルマルチプレクサ
+- [zuse](/ja/zuse): ZUSE は Go と Bubbletea で書かれたターミナル用 IRC クライアント
+
+### テスト
+
+- [ali](/ja/ali): リアルタイム分析を実行できる負荷テストツール。
+- [cmocka](/ja/cmocka): C のための単体テストフレームワーク
+- [conftest](/ja/conftest): Open Policy Agent の Rego クエリ言語を使って構造化設定データに対してテストを書く
+- [fio](/ja/fio): fio (Flexible I/O Tester) は Jens Axboe による Linux 上の事実上の柔軟な I/O ベンチマークです。プラガブルな I/O エンジン、ブロックサイズ、キュー深度、読み書きパターンを変更でき、スループットとレイテンシのヒストグラムを出力します。`ljh-sh/fio` ディストリビューションは 5 つのターゲット (x86_64/aarch64 Linux musl、aarch64/x86_64 macOS、x86_64 Windows) 向けの静的バイナリを提供します。).
+- [goss](/ja/goss): Goss は YAML ベースのツールで、サーバーの構成を検証するための serverspec の代替です。現在のシステム状態からテストを生成できるため、テストを書くのが容易になります
+- [hey](/ja/hey): HTTP 負荷生成ツール、ApacheBench (ab) の代替
+- [hyperfine](/ja/hyperfine): コマンドラインのベンチマークツール。.
+- [lakefs](/ja/lakefs): オブジェクトストレージを Git のようなリポジトリに変換するオープンソースツール。.
+- [loadtest](/ja/loadtest): 選択した HTTP または WebSockets の URL に対して負荷テストを実行します
+- [locust](/ja/locust): Locust は HTTP およびその他のプロトコル向けのオープンソースな性能・負荷テストツールです
+- [octocov](/ja/octocov): コードメトリクスを収集するツールキット (コードカバレッジ、コードとテストの比率、テスト実行時間、独自のカスタムメトリクス)。).
+- [oha](/ja/oha): HTTP 負荷生成ツール
+- [py-spy](/ja/py-spy): py-spy は Python プログラムのサンプリングプロファイラです
+- [siege](/ja/siege): Siege はオープンソースの回帰テストおよびベンチマークユーティリティです
+- [wrk](/ja/wrk): モダンな HTTP ベンチマークツール
+
+### ソースコード管理
+
+- [changesets](/ja/changesets): マルチパッケージリポジトリに重点を置いた、バージョニングとチャangelog管理のツール
+- [dvc](/ja/dvc): DVCは既存のソフトウェアエンジニアリングツール群を活用するデータサイエンスツールです
+- [lore](/ja/lore): Loreは、データとチームの両方面で前例のない拡張性を実現するために設計されたオープンソースのバージョン控制系统です。
+- [mercurial](/ja/mercurial): Mercurialは無料の分散型ソースコード管理ツールです
+- [scm-workbench](/ja/scm-workbench): SCM WorkbenchはPySVN WorkBenchのスタイルでGit、Mercurial (hg)、Subversion (svn)リポジトリを容易に操作できるGUIです
+- [semantic-release](/ja/semantic-release): semantic-releaseは、次のバージョン番号の決定、リリースノートの生成、パッケージの公開を含む、パッケージリリースのワークフロー全体を自動化します
+- [subversion](/ja/subversion): 一般公众のためのエンタープライズ向け集中バージョン管理
+- [svn-workbench](/ja/svn-workbench): pysvn-workbench は Python 言語で書かれた Subversion 版管理システムのワークベンチ（グラフィカルクライアント）です
+
+### Git サービス
+
+- [act](/ja/act): GitHub Actions をローカルで実行します
+- [act3](/ja/act3): 直近 3 回の Github Actions の実行結果を表示するコマンドラインツール。
+- [act_runner](/ja/act_runner): Gitea Actions ランナー
+- [atomgit-cli](/ja/atomgit-cli): AtomGit のコマンドラインインターフェースで、リポジトリ・Issues・プルリクエスト・リリースを管理します
+- [gcli](/ja/gcli): 移植可能な Git(hub|lab|tea)/Forgejo/Bugzilla CLI ツール、パッチはここに送信してください: https://lists.sr.ht/~herrhotzenplotz/gcli-devel
+- [gh](/ja/gh): GitHub の公式コマンドラインツールで、コマンドラインから GitHub と対話します
+- [gitea](/ja/gitea): Git ホスティング、コードレビュー、チームコラボレーション、パッケージレジストリ、CI/CD を含む、簡単導入のセルフホスト型オールインワン開発サービス
+- [gitsocial](/ja/gitsocial): コード forge 横断的なコラボレーションプラットフォーム
+- [glab](/ja/glab): GitLab をコマンドラインにもたらす GitLab CLI ツール
+- [goreleaser](/ja/goreleaser): goreleaser は Go プロジェクト向けのリリース自動化ツールです
+- [octotype](/ja/octotype): monkeytype に着想し、カスタ_mucustomization_を重視した開発中の TUI タイピングトレーナー
+- [soft-serve](/ja/soft-serve): soft-serve はコマンドライン向けのセルフホスト可能な Git サーバーです
+- [tea](/ja/tea): Gitea サーバーと対話するための公式 CLI
+
+### Git ツール
+
+- [bit](/ja/bit): `bit` は git の上に構築された実験的な現代版 git CLI で、既定の値が切身で使いやすい設定を提供します
+- [bpb](/ja/bpb): bpb は git コミットを自動的に署名するためのツールで、その目的では gpg の代わりになります
+- [branchlet](/ja/branchlet): Branchlet: シンプルな CLI Git worktree マネージャー
+- [brows](/ja/brows): ターミナル用の GitHub リリースブラウザ
+- [bzr](/ja/bzr): Bazaar (bzr) は、開発者にも一般ユーザーにも扱いやすいように設計された分散型バージョン管理システムです
+- [clog-cli](/ja/clog-cli): clog はローカルの git メタデータから変更履歴を自動生成します
+- [cocogitto](/ja/cocogitto): Cocogitto は Conventional Commits 仕様と Semver 仕様に対応した CLI および GitOps ツールボックスです
+- [commitlint](/ja/commitlint): git のコミットメッセージを検証します
+- [convco](/ja/convco): Conventional Commits、changelog、バージョニング、検証
+- [critique](/ja/critique): git の変更をレビューするための TUI
+- [czg](/ja/czg): 標準化されたgitコミットメッセージを生成するインタラクティブCLI
+- [diffnav](/ja/diffnav): deltaベースのgit diffページャー、GitHub風のファイルツリー付き
+- [eureka](/ja/eureka): eurekaは、お好きなエディタですぐアイデアを書き留め、そのアイデアをコミットしてアイデア用gitリポジトリへプッシュできるCLIツールです
+- [forgit](/ja/forgit): fzfによる支援でGitを対話的に扱うためのユーティリティツール
+- [froggit](/ja/froggit): 視覚的なフィードバック、キーボード操作、スマートな体験でGitワークフローを簡素化します
+- [gfold](/ja/gfold): 複数のGitリポジトリを管理するのに役立つCLIツール
+- [gh-dash](/ja/gh-dash): 関心のあるフィルターでプルリクエストとイシューを表示するダッシュボードを提供するGitHub (gh) CLI拡張機能
+- [ghq](/ja/ghq): リモートリポジトリの管理を簡単にする
+- [git-absorb](/ja/git-absorb): git absorbは安全に修正できるコミットと、それぞれのコミットに属するステージ済みの変更を自動的に識別し、fixupコミットを書き出します
+- [git-annex](/ja/git-annex): git-annexはgitユーザー向けのコマンドライン管理ツールです
+- [git-branchless](/ja/git-branchless): git-branchlessは、多方面でGitを拡張するツール群です
+- [git-cc](/ja/git-cc): 慣習的なコミットの作成を支援するgit拡張機能
+- [git-chglog](/ja/git-chglog): Go (Golang)で実装されたCHANGELOGジェネレーター
+- [git-cinnabar](/ja/git-cinnabar): Git-cinnabarはmercurialリポジトリと対話するためのgitリモートヘルパーです
+- [git-commit-helper](/ja/git-commit-helper): AIを使ってgitメッセージを自動生成・コミットします
+- [git-gone](/ja/git-gone): プルリクエストの古い Git ブランチを整理する
+- [git-grab](/ja/git-grab): git リポジトリをドメイン名とパスで整理された標準的な場所にクローンする小さなツール。BSD、Linux、macOS、Windows などで動作する
+- [git-lfs](/ja/git-lfs): Git LFS は、Git で大容量ファイルを管理するためのコマンドライン拡張および仕様です。
+- [git-publish](/ja/git-publish): パッチのリビジョンを準備し、git タグとして保存する
+- [git-sizer](/ja/git-sizer): Git リポジトリのさまざまなサイズ指標を計算し、問題を引き起こす可能性のある指標を警告する
+- [git-split-diffs](/ja/git-split-diffs): ターミナルでシンタックスハイライト付きの GitHub 風スプリット（横並び）diff を表示する。
+- [git-tidy](/ja/git-tidy): 古い git ブランチを整理する
+- [git-trim](/ja/git-trim): git-trim は git fetch --prune に欠けている相棒であり、&lt;bash oneliner HERE> のより適切な安全で高速な代替となる。
+- [git-who](/ja/git-who): ファイルツリー向けの Git blame
+- [git](/ja/git): Git は、小規模から非常に大规模なプロジェクトまで高速かつ効率的に扱えるよう設計された、フリーでオープンソースの分散型バージョン管理システムです。
+- [gitifyhg](/ja/gitifyhg): git を mercurial リポジトリのクライアントとして使うためのツール
+- [gitleaks](/ja/gitleaks): gitleaks は、git リポジトリ内のパスワード、api キー、トークンのようなハードコードされた秘密を検出・防止する SAST ツールです
+- [gitlogue](/ja/gitlogue): ターミナル向けの映画的な Git コミット再生ツールで、Git の履歴を生きたアニメーション物語に変える。
+- [gitmoji-cli](/ja/gitmoji-cli): コミットメッセージで絵文字を使うための gitmoji クライアント
+- [gitnr](/ja/gitnr): テンプレートを使って .gitignore ファイルを作成するクロスプラットフォームの CLI ユーティリティ。
+- [gitopolis](/ja/gitopolis): 複数の Git リポジトリを簡単管理
+- [gitoxide](/ja/gitoxide): gitoxide は Rust で書かれた git の実装で、正当性とパフォーマンスを求めながら、驚くことのない自然な開発者体験を提供する将来に向けたアプリケーションの開発に適しています
+- [gitql](/ja/gitql): Git Query language は、.git ファイルに対してクエリを実行するための SQL 類似の言語で、グループ化、並べ替え、集計関数などほとんどの SQL 機能をサポートしています
+- [gitu](/ja/gitu): Magit から着想を得た TUI Git クライアント
+- [gitui](/ja/gitui): gitui は端末ベースの Git ユーザーインターフェースツールです
+- [gitweb](/ja/gitweb): 現在のリモートリポジトリをブラウザで開く
+- [gix](/ja/gix): 慣用的で、精簡、快速かつ安全な純粋な Rust による Git 実装
+- [gri](/ja/gri): Git/Gerrit Review Interface は、複数のサーバーからの変更リクエストを管理する助けになります。
+- [grv](/ja/grv): GRV は Git リポジトリを表示するための端末ベースのインターフェースです。
+- [husky](/ja/husky): Git フックを簡単に
+- [jj](/ja/jj): 簡素さと強力さを両立した Git 互換の VCS
+- [jjui](/ja/jjui): jjui は Jujutsu バージョン控制系统と対話するために設計された TUI です。
+- [koji](/ja/koji): conventional commit を作成するための対話型 CLI
+- [lazycelery](/ja/lazycelery): lazydocker と lazygit に着想を得た、Celery のワーカーとタスクを監視・管理するための端末 UI
+- [lazygit](/ja/lazygit): `git` コマンド用のシンプルな端末 UI
+- [lazyjira](/ja/lazyjira): Jira向けのLazygit
+- [lazyworktree](/ja/lazyworktree): ターミナルでGitワークツリーを易于管理するCLIとTUI。
+- [lefthook](/ja/lefthook): あらゆる类型的プロジェクトに対応する高速で強力なGitフックマネージャー
+- [mani](/ja/mani): maniは複数のリポジトリを管理するCLIツールで、マイクロサービス、マルチプロジェクトシステム、複数のリポジトリ、あらゆるリポジトリ集合において、一括プルとリポジトリ横断コマンドの実行を実現します。
+- [onefetch](/ja/onefetch): コマンドラインのGit情報ツール
+- [pre-commit](/ja/pre-commit): 多言語のpre-commitフックを管理・保守するためのフレームワーク。
+- [prs](/ja/prs): prs lets you stay updated on pull requests from your terminal.
+- [serie](/ja/serie): ターミナルで豊かなgitコミットグラフを描画するコマンドラインツール
+- [tig](/ja/tig): tigはncursesベースのgit用テキストモードインターフェースです
+- [worktrunk](/ja/worktrunk): Worktrunk は、AI エージェントを並列実行するための Git worktree 管理 CLI です。worktree をブランチと同じくらい簡単にし、インタラクティブなピッカー、フック、シェル統合、コピーオンライトのビルドキャッシュを提供します。
+
+### 仮想化
+
+- [cygwin](/ja/cygwin): Cygwin は GNU とオープンソースのツールの大規模な集合で、Windows 上で Linux ディストリビューションに似た機能を提供します
+- [kvm](/ja/kvm): KVM (Kernel-based Virtual Machine) は完全仮想化です
+- [microsandbox](/ja/microsandbox): 信頼できないワークロード向けの、簡単かつ高速なローカルマイクロVM
+- [mingw-w64](/ja/mingw-w64): Mingw-w64 は、Windows システム上で GCC コンパイラをサポートするために作られた、元の mingw.org プロジェクトの後継です
+- [nemu](/ja/nemu): QEMU の Ncurses UI
+- [qemu](/ja/qemu): 汎用的でオープンソースなマシンエミュレータと仮想化ツール
+- [smolvm](/ja/smolvm): ハードウェア分離によりローカルで Linux ワークロードを実行するための、移植性が高く軽量で自立した仮想マシン
+- [vagrant](/ja/vagrant): Vagrant は仮想マシンのライフサイクルを管理するコマンドラインユーティリティです
+- [virtualbox](/ja/virtualbox): VirtualBox はオープンソースの仮想マシンソフトウェアです
+
+### WebAssembly
+
+- [jco](/ja/jco): WebAssembly コンポーネントを扱うための JavaScript ツール
+- [wabt](/ja/wabt): WABT（読み方は「wabbit」）は WebAssembly のためのツール群です
+- [wasm-pack](/ja/wasm-pack): wasm-pack は Rust で生成された WebAssembly をビルドして使うためのツールで、JavaScript と簡単に統合できます。
+- [wasm-tools](/ja/wasm-tools): WebAssembly モジュールの低レベル操作のための CLI と Rust ライブラリ
+- [wasmedge](/ja/wasmedge): WasmEdge は、クラウドネイティブ、エッジ、分散型アプリケーション向けの軽量で高性能かつ拡張可能な WebAssembly ランタイムです
+- [wasmer](/ja/wasmer): Wasmer は超高速で安全な WebAssembly ランタイムです
+- [wasmtime](/ja/wasmtime): 高速で安全な WebAssembly ランタイム
+
+### Web
+
+- [blacksheep-cli](/ja/blacksheep-cli): BlackSheep プロジェクトを起動するための CLI
+- [blacksheep](/ja/blacksheep): BlackSheep は Python でイベント駆動型の Web アプリケーションを構築するための非同期 Web フレームワークです
+- [buku](/ja/buku): buku は強力なブックマークマネージャーであり、個人用のテキストミニウェブです
+- [coredns](/ja/coredns): CoreDNS は Go で書かれた DNS サーバー/フォワーダーで、プラグインを連鎖させます。各プラグインが (DNS) 機能を担います。
+- [ddev](/ja/ddev): DDEV は数分でローカルの Web 開発環境を立ち上げるオープンソースツールです。PHP と Node.js に対応しています。
+- [encore](/ja/encore): Encore は型安全なインフラを自動プロビジョニングする開発プラットフォームで、ローカルでの開発から AWS/GCP のクラウドでの本番スケールまでを支えます
+- [google-indexing-script](/ja/google-indexing-script): 48 時間以内にサイトを Google にインデックスさせます
+- [nextjs](/ja/nextjs): Next.js はフルスタックの Web アプリケーションを構築するための React フレームワークです。
+- [webtorrent-cli](/ja/webtorrent-cli): webtorrent-cli は node.js で使用するシンプルな torrent クライアントで、コマンドラインアプリケーションとして動作します
+
+### API ツール
+
+- [elements](/ja/elements): Elements は OpenAPI と Markdown (CommonMark) を活用し、既存のコンテンツ管理システムやシングルページアプリケーションに統合できる、美しくインタラクティブな API リファレンスドキュメントを提供する API ドキュメントツールキットです
+- [httpie](/ja/httpie): HTTPie は、現代のツールを作る人々にとって API をシンプルで直感的なものにします
+- [httplab](/ja/httplab): ターミナル上で HTTP リクエストを検査し、そのレスポンスをモックするインタラクティブな Web サーバー。
+- [httpx](/ja/httpx): Python 向けの次世代 HTTP クライアント
+- [httpyac](/ja/httpyac): *.http と *.rest ファイルを実行するためのコマンドラインインターフェース。
+- [hurl](/ja/hurl): シンプルなプレーンテキスト形式で定義された HTTP リクエストを実行する
+- [posting](/ja/posting): Posting は Postman や Insomnia に似た HTTP クライアントです。
+- [wireman](/ja/wireman): WireMan はユーザーが使いやすいインターフェースを備えたターミナルベースの gRPC クライアントです。
+
+### Web ブラウザー
+
+- [HolyClaude](/ja/holyclaude): AI コーディングワークステーション: Claude Code + Web UI + 7 つの AI CLI + ヘッドレスブラウザ + 50 以上のツール
+- [agent-browser](/ja/agent-browser): AI エージェント向けのブラウザ自動化 CLI
+- [amfora](/ja/amfora): Gemini プロトコル向けの端末向けブラウザ。
+- [arc](/ja/arc): Arc はマルチスペース・マルチペインの生産性向上ワークフローに特化した Chromium ブラウザです。
+- [brave](/ja/brave): Brave はプライバシーに重点を置いた Chromium ブラウザで、广告ブロック、アンチトラッキング、任意の VPN を内蔵しています。
+- [browser-run](/ja/browser-run): コマンドラインからブラウザ内でコードを実行する
+- [browser-use](/ja/browser-use): 🌐 Web サイトを AI エージェントから利用できるようにします。オンラインでのタスクを手軽に自動化できます。
+- [browsh](/ja/browsh): Browsh は完全にモダンなテキストベースのブラウザです。
+- [capture-website-cli](/ja/capture-website-cli): コマンドラインからウェブサイトのスクリーンショットを撮影する
+- [chromium](/ja/chromium): Chromium は Google Chrome のオープンソースアップストリームで、Google の独自サービスを含まず同じコードを提供します。
+- [ddgr](/ja/ddgr): ddgr はターミナルから DuckDuckGo（html 版）を検索するコマンドラインユーティリティです
+- [edge](/ja/edge): Microsoft Edge は Microsoft の Chromium ブラウザで、Windows と深く統合され、Copilot AI を内蔵しています。
+- [elinks](/ja/elinks): ELinks は、高度に成熟した機能豊富なテキストモードのウェブブラウザ（HTTP/FTP/..）です。
+- [firefox](/ja/firefox): Firefox は Mozilla Foundation とその子会社 Mozilla Corporation が開発した無料でオープンソースのウェブブラウザです
+- [google-chrome](/ja/google-chrome): Google Chrome は Google が開発した高速で安全なウェブブラウザで、Blink エンジンを搭載しています。
+- [gotty](/ja/gotty): ターミナルをウェブアプリケーションとして共有する
+- [jekyll](/ja/jekyll): Jekyll は単純でブログに対応した静的サイトジェネレーターで、個人・プロジェクト・組織のサイトに最適です。
+- [librewolf](/ja/librewolf): LibreWolf は Mozilla のトラッキングをすべて除去し、プライバシー設定を強化した、テレメトリーなしの Firefox フォークです。
+- [links](/ja/links): Links はグラフィックモードとテキストモードに対応したウェブブラウザです。
+- [lynx](/ja/lynx): Lynx は、カーソルでアドレス指定できる文字セル端末やエミュレータを介して Unix および VMS プラットフォームに接続するユーザー向けの、完全な機能を備えた World-Wide Web ブラウザです。
+- [obscura](/ja/obscura): Obscura は AI エージェントとウェブスクレイピング向けのオープンソースのヘッドレスブラウザエンジンで、Rust と組み込み V8 で書かれ、CDP / Puppeteer / Playwright に対応し、フィンガープリント防止とトラッカー遮断が内蔵されています。
+- [ollama-client](/ja/ollama-client): Ollama Client – ブラウザ内でローカル LLM と会話 軽量でプライバシーを重視した Chrome 拡張機能。Ollama、LM Studio、llama.cpp を通じてローカル LLM とチャットできます。ストリーミング、停止/再生成に対応...
+- [opera](/ja/opera): Opera は長い実績を持つ Chromium ブラウザで、広告ブロック、VPN、メッセージングアプリを内蔵しています。
+- [playwright](/ja/playwright): Playwright は Web テストと自動化のためのフレームワークです。単一の API で Chromium、Firefox、WebKit をテストできます
+- [safari](/ja/safari): Safari は WebKit エンジンを採用した Apple のウェブブラウザーで、macOS / iOS / iPadOS と深く統合されています。
+- [tor-browser](/ja/tor-browser): Tor Browser は Firefox を元にした派生ブラウザーで、トラフィックを Tor ネットワーク経由でルーティングし、匿名閲覧向けに設計されています。
+- [trafilatura](/ja/trafilatura): Web上のテキストを収集する Python パッケージとコマンドラインツール
+- [ttyd](/ja/ttyd): ttyd は Web 上でターミナルを共有するためのシンプルなコマンドラインツールです
+- [vivaldi](/ja/vivaldi): Vivaldi は、タブのタイル配置、ノート、メール、RSS リーダーを内蔵した高度にカスタマイズ可能な Chromium ブラウザです。
+- [zen](/ja/zen): Zen Browser は Firefox ベースのモダンな分割ビュー／ワークスペースブラウザーで、プライバシーとミニマルデザインに重点を置いています。
+
+### Web インフラ
+
+- [apache](/ja/apache): Apache HTTP Server Project は、UNIX や Windows を含む近代的なオペレーティングシステム向けのオープンソース HTTP サーバの開発と保守を行っています
+- [caddy](/ja/caddy): HTTPS を自動設定する高速なマルチプラットフォーム Web サーバー
+- [dufs](/ja/dufs): Dufs は、静的配信、アップロード、検索、アクセス制御、webdav に対応した独特な実用ファイルサーバーです...
+- [hugo](/ja/hugo): Hugo は Go で書かれた静的サイトジェネレーターです
+- [minio](/ja/minio): MinIO は S3 互換の高性能オブジェクトストレージです
+- [nginx](/ja/nginx): nginx は HTTP サーバー兼リバースプロキシ、メールプロキシ、汎用 TCP/UDP プロキシであり、Igor Sysoev によって最初に書かれたものです
+- [ngxtop](/ja/ngxtop): nginx サーバをリアルタイムで監視するツール
+- [rustfs-cli](/ja/rustfs-cli): Rust で書かれた S3 互換のコマンドラインクライアント
+- [rustfs](/ja/rustfs): Rust で構築された高性能な分散オブジェクトストレージシステム
+- [serve](/ja/serve): 静的サイト、シングルページアプリケーション、資産 (HTML、JavaScript、CSS、画像) を配信します
+- [tomcat](/ja/tomcat): Apache Tomcat
+- [zola](/ja/zola): すべての機能が組み込まれた単一バイナリの高速静的サイトジェネレーター
+
+### Web テンプレート
+
+- [htmx](/ja/htmx): htmx は属性を使って HTML 内で AJAX、CSS トランジション、WebSocket、Server Sent Events を直接利用できるようにするため、ハイパーテキストの簡潔さと力でモダンなユーザーインターフェースを構築できます
+- [hygen](/ja/hygen): hygen はプロジェクトの中で動く、シンプルで高速かつ拡張可能なコードジェネレーターです
+- [mako](/ja/mako): Jinja2 や Django のテンプレートエンジンに似た高性能なテンプレートエンジンで、Python アプリケーションで動的コンテンツを生成します
+- [mkdocs](/ja/mkdocs): MkDocs は高速で単純、そして実に美しい静的サイトジェネレーターで、プロジェクトドキュメントの構築を目的に設計されています
+- [yo](/ja/yo): Yeoman ジェネレーターを実行するための CLI ツール
+
+### その他
+
+- [halp](/ja/halp): CLI ツールの使い方を教えてくれる CLI ツール
+- [licensor](/ja/licensor): SPDX ID を指定すると、標準出力にライセンスを書き出します
+- [wut](/ja/wut): 直前のコマンドの出力を解説する CLI です。
+- [UxPlay](/ja/uxplay): Linux、macOS、Unix向けのAirPlayミラーおよびAirPlayオーディオサーバー
+- [aribb24](/ja/aribb24): ARIB STD-B24対応、JIS 8ビット文字のデコードとMPEG-TSストリームの解析を行うライブラリ
+- [bash-completion](/ja/bash-completion): bash-completion は Bash シェルのためのコマンドライン補完集です
+- [bash-preexec](/ja/bash-preexec): Zsh と同じように Bash の preexec と precmd 関数を提供します
+- [bcat](/ja/bcat): ブラウザにパイプで出力するユーティリティ
+- [carapace-bin](/ja/carapace-bin): Carapace-bin は複数のCLIコマンドの引数補完を提供し、POSIX・非POSIXのさまざまなシェルに対応しています
+- [cfn-lint](/ja/cfn-lint): AWS CloudFormation リソース仕様と追加チェックに基づいて AWS CloudFormation の yaml/json テンプレートを検証します
+- [coala](/ja/coala): coala は、使用するプログラミング言語にかかわらず、単一の設定ファイルでコードの lint と修正を行う統一されたインターフェースを提供します
+- [concat-md](/ja/concat-md): markdown ファイルを結合し、必要に応じて修正するためのCLIとAPI
+- [coreutils](/ja/coreutils): GNU Core Utilities は GNU オペレーティングシステムの基本的なファイル、シェル、テキスト操作ユーティリティです
+- [dav1d](/ja/dav1d): dav1d はオープンソースのクロスプラットフォーム AV1 デコーダーで、速度と正確性に注力しています
+- [dbus](/ja/dbus): アプリケーション間の通信を提供するメッセージバスシステム
+- [digon](/ja/digon): Markdown形式の式をASCIIアート表現に変換します
+- [discordo](/ja/discordo): Discordo は軽量で安全、機能豊富な Discord 用ターミナルクライアントです。開発途上のため、破壊的な変更が生じる可能性があります
+- [docbook-xsl](/ja/docbook-xsl): 表現に依存しない文書を作成するための XML ボキャブラリ
+- [docbook](/ja/docbook): DocBook は Relax NG、SGML、XML DTD、W3C XML Schema など複数の言語で利用できるスキーマで、OASIS の DocBook Technical Committee が保守しています
+- [dokuwiki](/ja/dokuwiki): DokuWiki はデータベースを必要としない、使いやすい非常に汎用性の高いオープンソースのウィキソフトウェアです
+- [emoj](/ja/emoj): コマンドラインのテキストから関係する絵文字を検索します
+- [envsubst](/ja/envsubst): Go 用の環境変数置換ツール
+- [firework-rs](/ja/firework-rs): ターミナルで動作するクロスプラットフォームの ASCII アート花火シミュレーター
+- [flamelens](/ja/flamelens): ターミナル内のインタラクティブなフレームグラフビューア。
+- [flameshow](/ja/flameshow): ターミナル内のフレームグラフビューア。
+- [funky](/ja/funky): Funky はシェル関数を次のレベルへ引き上げ、より定義しやすく、より柔軟で、より対話的にします
+- [gdb-dashboard](/ja/gdb-dashboard): GDB dashboard は Python API で書かれた単独の .gdbinit ファイルで、デバッグ中のプログラムに関する有用な情報を表示するモジュール式のインターフェースを提供します。
+- [gomuks](/ja/gomuks): Go で書かれた Matrix クライアント。
+- [googler](/ja/googler): ターミナルから Google Search、Google Site Search、Google News を利用できます（アーカイブ済み）
+- [halibut](/ja/halibut): Halibut はドキュメント生成システムです
+- [hicolor-icon-theme](/ja/hicolor-icon-theme): FreeDesktop.org アイコンテーマのフォールバックテーマ
+- [irssi](/ja/irssi): Irssi はモジュール式のテキストモードチャットクライアントで、IRC サポートが内蔵されています。
+- [iso-codes](/ja/iso-codes): このプロジェクトは、さまざまな ISO 標準（国、言語、文字体系、通貨名）のリストを一箇所にまとめています
+- [jupyterlab](/ja/jupyterlab): JupyterLab 計算環境
+- [kb](/ja/kb): ミニマルなコマンドラインのナレッジベースマネージャー
+- [keep](/ja/keep): Meta CLI ツールキット：個人のシェルコマンド管理とスニペット管理
+- [librist](/ja/librist): アプリケーションに RIST プロトコルを簡単に追加できるライブラリ
+- [libvdpau](/ja/libvdpau): オープンソースのビデオデコードおよびプレゼンテーション API ライブラリ
+- [lychee](/ja/lychee): Rust で書かれた高速な非同期リンクチェッカー。
+- [mapscii](/ja/mapscii): ASCII による世界地図レンダラー
+- [mcabber](/ja/mcabber): mcabber は小さな XMPP (Jabber) コンソールクライアントです。
+- [meli](/ja/meli): meli は、妥当なデフォルト設定を持つ設定可能で拡張可能なメールクライアントです。
+- [mesa-glu](/ja/mesa-glu): Mesa OpenGL ユーティリティライブラリ
+- [mutt](/ja/mutt): Mutt は、Unix 系オペレーティングシステム向けの小さくても非常に強力なテキストベースのメールクライアントです。
+- [nap](/ja/nap): コマンドラインインターフェース (CLI) とテキストユーザーインターフェース (TUI) を備えたターミナルベースのコードスニペットマネージャー
+- [nb.sh](/ja/nb.sh): 単一の移植可能なスクリプトで、CLI とローカル Web によるメモ、ブックマーク、アーカイブに加え、暗号化、検索、Git によるバージョン管理と同期、タグ付けなどを提供します。
+- [oh-my-bash](/ja/oh-my-bash): Oh-My-Bash は、BASH の設定を管理するためのオープンソースでコミュニティ主導のフレームワークです
+- [oh-my-fish](/ja/oh-my-fish): Fish Shell フレームワーク
+- [oh-my-zsh](/ja/oh-my-zsh): Oh My Zsh は、zsh の設定を管理するためのオープンソースでコミュニティ主導のフレームワークです
+- [omekasy](/ja/omekasy): omekasy は、入力の英数字を Unicode で定義されたさまざまなスタイルに変換するコマンドラインアプリケーションです
+- [pet](/ja/pet): pet はシンプルなコマンドライン用スニペットマネージャーです
+- [qrcp](/ja/qrcp): ターミナルを離れずに、QR コードをスキャンしてwifi経由で电脑からモバイルデバイスへファイルを転送できます
+- [qrencode](/ja/qrencode): データを QR コードシンボルにエンコードするためのオープンソースのコマンドラインツールとライブラリ
+- [qrtool](/ja/qrtool): QR コードをエンコードまたはデコードするユーティリティ
+- [revive](/ja/revive): Go 言語のコード品質検出ツール（golint の代替）で、設定可能でより美しい見た目です
+- [rover](/ja/rover): Rover は Apollo GraphOS でグラフを管理・保守するためのコマンドラインインターフェースです
+- [scli](/ja/scli): scli は Signal 用のシンプルなターミナルユーザーインターフェースです。signal-cli と urwid ライブラリを使用しています。
+- [shelljs](/ja/shelljs): Node.js 向けの移植可能な Unix シェルコマンド
+- [shx](/ja/shx): shx は Node.js プロジェクトでクロスプラットフォームな Unix コマンドを簡単に使用できるようにします。
+- [sncli](/ja/sncli): Simplenote CLI（Simplenote は、明快で直感的なノート管理体験を提供するように設計された、シンプルで軽量なノートアプリです）
+- [sunbeam](/ja/sunbeam): Sunbeam は汎用的なコマンドラインランチャーです。
+- [sup](/ja/sup): Sup は、複数のホスト上で指定されたコマンド群を並列に実行する、シンプルなデプロイツールです。
+- [terminal_velocity](/ja/terminal_velocity): (アーカイブ済み) UNIX 终端向けの高速なクロスプラットフォームのメモアプリ。Notational Velocity を参考にしています。
+- [tinboard](/ja/tinboard): pinboard.in のターミナルクライアント
+- [tiny](/ja/tiny): tiny は Rust で書かれた IRC クライアントです
+- [toot](/ja/toot): Toot は、コマンドラインから Mastodon（およびその他の互換インスタンス）と対話するための CLI および TUI ツールです。
+- [tsung](/ja/tsung): Tsung はマルチプロトコル対応の分散型負荷テストツールです
+- [tut](/ja/tut): tut は Vim をイメージしたキー操作を備えた Mastodon 用 TUI です。
+- [twitch-tui](/ja/twitch-tui): twitch-tui は、Twitch チャットのユーザーを読み取り、対話するための端末ユーザーインターフェース（TUI）です。
+- [typos](/ja/typos): ソースコードのスペルチェッカー
+- [ulp](/ja/ulp): Ulp は、指定した入力から URL を見つけて操作するために使えるコマンドラインツールです。
+- [w3m](/ja/w3m): テキストベースのウェブブラウザ
+- [wait-on](/ja/wait-on): wait-on は、ファイル、ポート、ソケット、http(s) リソースが利用可能になるまで待つ、クロスプラットフォームのコマンドラインツール兼 Node.js API です。
+- [watchexec](/ja/watchexec): watchexec は、パスを監視し、変更を検出するたびにコマンドを実行する、シンプルな独立系ツールです。
+- [weechat](/ja/weechat): WeeChat は、テキストベースのユーザーインターフェースを備えた高速で軽量、かつ拡張可能なチャットクライアントです。
+- [wego](/ja/wego): 端末用の天気アプリ
+- [xlings](/ja/xlings): プログラミング、学習、チュートリアル作成のための開発者ツールキット
+- [zrok](/ja/zrok): OpenZiti を基盤とした地理的スケール対応の次世代ピアツーピア共有プラットフォーム。
+- [zsh](/ja/zsh): Actually Portable Executables に対応した Zsh git://git.code.sf.net/p/zsh/code (upstream 保留中)
+
+### temp
+
+- [1panel](/ja/1panel): 1Panel はモダンでオープンソースな Linux サーバー運用・管理パネルです
+- [activerecord-migrations](/ja/activerecord-migrations): Rails 以外のプロジェクトで ActiveRecord のマイグレーションを簡略化する gem です
+- [atac](/ja/atac): ATAC は、言わずとも良いターミナル API クライアントです。Postman、Insomnia、Bruno などの有名なクライアントを参考にしていますが、特定のグラフィカル環境は必要とせず、ターミナル内で動作します。
+- [atomicparsley](/ja/atomicparsley): AtomicParsley は、MPEG-4 ファイルのメタデータの読み取り、解析、書き込みを行う軽量なコマンドラインツールです。特に iTunes 形式のメタデータに対応します
+- [awless](/ja/awless): awless は Amazon Web Services を管理するための、強力かつ革新的で軽量なコマンドラインインターフェース (CLI) です
+- [bingrep](/ja/bingrep): さまざまな OS やアーキテクチャのバイナリファイルを検索し、配色して表示します
+- [bloaty](/ja/bloaty): Bloaty: バイナリファイルのサイズプロファイラ
+- [bnfgen](/ja/bnfgen): BNFGen は文脈自由文法に基づくランダムテキスト生成器です
+- [boxercrab](/ja/boxercrab): Rust で実装された MySQL binlog パーサー
+- [chatbot-ui](/ja/chatbot-ui): あらゆるモデルに対応した AI チャット
+- [cidr-merge](/ja/cidr-merge): IP/IP CIDR/IP 範囲をマージするシンプルなユーティリティで、IPv4/IPv6 に対応しています
+- [coap-cli](/ja/coap-cli): CoAP-CLI は node.js と node-coap を基盤とした CoAP のコマンドラインインターフェースです
+- [gem-book](/ja/gem-book): Markdown ドキュメントをシングルページアプリケーション (SPA) に変換します
+- [gifsicle](/ja/gifsicle): GIF 画像とアニメーションの作成、編集、最適化を行います
+- [glance](/ja/glance): Glance は OpenStack プロジェクトで、起動可能なディスクイメージ、計算リソースの初期化密接に関連するその他のデータ、メタデータ定義を保存・閲覧・共有・配布・管理するためのサービスと関連ライブラリを提供します
+- [hancock](/ja/hancock): 複数のリモートサーバーを管理し、リモートでコマンドを実行します
+- [httpsever](/ja/httpsever): とてもシンプルな http 静的サーバー。テストのために必要になることがあります
+- [image2ascii](/ja/image2ascii): 画像を ASCII アートに変換し、使いやすいコマンドラインツールを提供するライブラリです
+- [jb](/ja/jb): jb = javascript + bash
+- [jilla](/ja/jilla): jilla は怠惰な人のための Jira クライアントです
+- [jira-cmd](/ja/jira-cmd): jilla に基づく Jira のコマンドラインインターフェース
+- [jumpserver](/ja/jumpserver): JumpServer は 4A 仕様に準拠した特権アクセス管理 (PAM) ソリューションです
+- [keypairs](/ja/keypairs): RSA、ECDSA、PEM、DER、JWK および JOSE スイートに対応したクロスプラットフォームのコマンドラインツールと Golang ライブラリです
+- [kramdown](/ja/kramdown): kramdown は何よりもまず、Markdown の拡張集合で書かれたテキストを HTML に変換するライブラリです
+- [liquibase](/ja/liquibase): Liquibase はデータベーススキーマ変更管理ソリューションで、開発から本番までデータベース変更をより速く安全に見直し、リリースできます
+- [mad](/ja/mad): 任意のドメインと任意の IP に対してルート CA と派生証明書を発行します
+- [markdown](/ja/markdown): Markdown コンバーター兼ドキュメントジェネレーター
+- [markdownlint-cli](/ja/markdownlint-cli): MarkdownLint のコマンドラインインターフェース
+- [markdownlint-cli2](/ja/markdownlint-cli2): markdownlint ライブラリを使って Markdown/CommonMark ファイルを lint する、高速で柔軟な設定ベースのコマンドラインインターフェースです
+- [markedpp](/ja/markedpp): markedpp は Markdown で書かれたドキュメントのプリプロセッサです
+- [md-fileserver](/ja/md-fileserver): ブラウザで markdown ファイルをローカル表示します
+- [mdless](/ja/mdless): mdless は、ターミナルで Markdown ファイルを整形してハイライト表示するユーティリティです
+- [mdp](/ja/mdp): コマンドラインベースの Markdown プレゼンテーションツール
+- [mindforger](/ja/mindforger): ノートブックと Markdown エディタ
+- [mongocli](/ja/mongocli): MongoDB CLI は、ターミナルから MongoDB サービスを管理できるモダンなコマンドラインインターフェースです
+- [mongodb-atlas](/ja/mongodb-atlas): ソフトウェア開発ライフサイクル全体（ローカル環境からクラウドまで）を通じて MongoDB Atlas を管理するために使用されます。
+- [mongosh](/ja/mongosh): MongoDB データベースと対話するための CLI
+- [multitail](/ja/multitail): MultiTail は、端末の複数ウィンドウでログファイルとコマンド出力を監視し、色付け、フィルタリング、マージできます
+- [newman](/ja/newman): Newman は Postman のコマンドライン コレクションランナーです
+- [pacvim](/ja/pacvim): PacVim は vim のコマンドを教えてくれるゲームです
+- [pingora](/ja/pingora): Pingora は、高速で信頼性が高くプログラム可能なネットワークシステムを構築するための Rust フレームワークです
+- [postman](/ja/postman): Postman CLI は Postman が開発し、サポートし、署名しているコマンドライン補助ツールです
+- [protoc-gen-go](/ja/protoc-gen-go): protoc-gen-go ツールは protocol buffer コンパイラの protoc のコンパイラプラグインです
+- [redis-commander](/ja/redis-commander): Redis-Commander は Redis データベースを表示、編集、管理するための Node.js Web アプリケーションです
+- [ru-cdc](/ja/ru-cdc): Rust で書かれた別の CDC ツール
+- [sclient](/ja/sclient): TLS（SSL とも呼ばれます）で保護されたサービスをローカルでプレーンテキスト接続として公開するセキュアクライアントです
+- [scrapy](/ja/scrapy): Scrapy は BSD ライセンスの高速で高レベルの Web クローリングおよび Web スクレイピングフレームワークで、Web サイトを巡回し、そのページから構造化データを抽出するために使われます。データマイニングから監視、自動化テストまで幅広い用途に利用できます
+- [sherlock](/ja/sherlock): Sherlock は Sherlock Project が提供する強力なコマンドラインツールで、多くのソーシャルネットワークでユーザー名を検索できます
+- [simple-http-server](/ja/simple-http-server): Rust で書かれたシンプルな http サーバー (Windows/Mac/Linux)
+- [sqitch](/ja/sqitch): Sqitch はデータベースの変更管理アプリケーションです
+- [stirling-pdf](/ja/stirling-pdf): ローカルでホストされる Web アプリケーションで、PDF ファイルに対してさまざまな操作を行えます
+- [tail](/ja/tail): BSD tail プログラムの機能を実現しようとした Go パッケージ
+- [tlrc](/ja/tlrc): tlrc は Rust で書かれた tldr クライアントです
