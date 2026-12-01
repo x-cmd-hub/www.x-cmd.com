@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/ja/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Mon, 30 Nov 2026 04:47:04 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 12:25:38 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -15,11 +15,11 @@
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[[261130] No Matter How Well Written a Project Is, Nobody Will Read a README Without Diagrams]]></title>
+            <title><![CDATA[[261130] プロジェクトがどれだけ丁寧に書かれようとも、図なしには誰もREADMEを読まない]]></title>
             <link>https://www.x-cmd.com/ja/blog/261130/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261130/</guid>
             <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Three Visuals</strong>: Architecture diagrams for structure, flowcharts for execution, and Tokei-backed stats for language breakdowns</li><li><strong>URL as Data</strong>: x-cmd Draw puts chart data in URL parameters for easy edits and script/CI sync</li><li><strong>AI Ready</strong>: Agents read URL data directly without vision and can generate ready-to-paste diagram Markdown from a repo</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261130/">続きを読む<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>3つのビジュアル</strong>：構造を把握するためのアーキテクチャ図、実行フローを示すフローチャート、言語内訳を示すTokeiを活用した統計</li><li><strong>URLをデータとして使う</strong>：x-cmd DrawはチャートデータをURLパラメーターに格納し、編集やスクリプトやCIとの同期を容易にする</li><li><strong>AI対応</strong>：エージェントは視覚認識を使わずにURLのデータを直接読み取り、リポジトリからそのまま貼り付けられる図のMarkdownを生成できる</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261130/">続きを読む<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

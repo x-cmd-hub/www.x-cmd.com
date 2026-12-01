@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/es/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Mon, 30 Nov 2026 04:46:36 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 12:25:05 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -15,11 +15,11 @@
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/es/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[[261130] No Matter How Well Written a Project Is, Nobody Will Read a README Without Diagrams]]></title>
+            <title><![CDATA[[261130] Por mucho que un proyecto esté bien escrito, nadie leerá un README sin diagramas]]></title>
             <link>https://www.x-cmd.com/es/blog/261130/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/es/blog/261130/</guid>
             <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Three Visuals</strong>: Architecture diagrams for structure, flowcharts for execution, and Tokei-backed stats for language breakdowns</li><li><strong>URL as Data</strong>: x-cmd Draw puts chart data in URL parameters for easy edits and script/CI sync</li><li><strong>AI Ready</strong>: Agents read URL data directly without vision and can generate ready-to-paste diagram Markdown from a repo</li></ul><p><a href="https://www.x-cmd.com/es/blog/261130/">Leer más<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Tres recursos visuales</strong>: diagramas de arquitectura para mostrar la estructura, diagramas de flujo para representar la ejecución y estadísticas respaldadas por Tokei para desglosar los lenguajes</li><li><strong>URL como datos</strong>: x-cmd Draw coloca los datos de los gráficos en los parámetros de la URL para facilitar las ediciones y la sincronización con scripts y CI</li><li><strong>Preparado para la IA</strong>: los agentes leen directamente los datos de la URL sin necesidad de interpretar visualmente las imágenes y pueden generar código Markdown de diagramas listo para pegar a partir de un repositorio</li></ul><p><a href="https://www.x-cmd.com/es/blog/261130/">Leer más<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

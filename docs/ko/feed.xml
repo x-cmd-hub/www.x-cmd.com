@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/ko/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Mon, 30 Nov 2026 04:48:02 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 12:26:46 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -15,11 +15,11 @@
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/ko/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[[261130] No Matter How Well Written a Project Is, Nobody Will Read a README Without Diagrams]]></title>
+            <title><![CDATA[[261130] 프로젝트가 아무리 잘 작성되어도, 다이어그램이 없는 README는 아무도 읽지 않습니다]]></title>
             <link>https://www.x-cmd.com/ko/blog/261130/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261130/</guid>
             <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Three Visuals</strong>: Architecture diagrams for structure, flowcharts for execution, and Tokei-backed stats for language breakdowns</li><li><strong>URL as Data</strong>: x-cmd Draw puts chart data in URL parameters for easy edits and script/CI sync</li><li><strong>AI Ready</strong>: Agents read URL data directly without vision and can generate ready-to-paste diagram Markdown from a repo</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261130/">더 읽기<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>시각 자료 3가지</strong>: 구조를 보여주는 아키텍처 다이어그램, 실행을 보여주는 플로우차트, Tokei를 활용한 언어 구성 통계</li><li><strong>URL이 곧 데이터</strong>: x-cmd Draw은 차트 데이터를 URL 파라미터에 넣어 쉽게 수정하고 스크립트/CI와 동기화할 수 있습니다.</li><li><strong>AI에 최적화</strong>: 에이전트는 비전 없이 URL 데이터를 직접 읽을 수 있으며, 저장소에서 바로 붙여 넣을 수 있는 다이어그램 Markdown을 생성할 수 있습니다.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261130/">더 읽기<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
