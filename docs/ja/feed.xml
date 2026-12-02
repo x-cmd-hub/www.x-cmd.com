@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/ja/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Tue, 01 Dec 2026 12:25:38 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 02:06:24 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,15 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[261202] How to Choose an AI Coding Agent? FrontierHarness Benchmarks Tell You]]></title>
+            <link>https://www.x-cmd.com/ja/blog/261202/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261202/</guid>
+            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Tiny Gap at the Top</strong>: Pass rates among top-tier Agents differ by less than 2 percentage points (ZCode leads at 61.94%), and Claude Code trails the leader by only about 3 percentage points.</li><li><strong>Models Drive Costs</strong>: Model differences account for ~93% of cost variance (Agents only ~2%), while 64.5% of inference spend goes to failed or timed-out tasks.</li><li><strong>No All-Rounder</strong>: Claude Code's rank swings widely from 2nd to 17th across models, whereas Codex CLI stays steady around 3rd–4th with the lowest timeout rate.</li><li><strong>Selection Strategy</strong>: Start with DeepSeek-V4.1-Flash to control costs, use Codex CLI for stability, evaluate cost per passing task on your own codebase, and test 2–3 pairs before switching.</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261202/">続きを読む<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[261130] プロジェクトがどれだけ丁寧に書かれようとも、図なしには誰もREADMEを読まない]]></title>
             <link>https://www.x-cmd.com/ja/blog/261130/</link>
@@ -2699,15 +2708,6 @@
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/250907/</guid>
             <pubDate>Sun, 07 Sep 2025 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>微软は近日、歴史的に価値のある6502 BASICのソースコードを正式にオープンソース化したと発表し、開発者が自由に調査、修正、共有できるようにした。今回のオープンソース化された6502 BASICは、微软の初期製品の核心であり、Commodore 64などの古典的な家庭用コンピュータを動作させ、Apple IIのApplesoft BASICの基盤となった。この举措はレトロコンピューティング文化への敬意であるだけでなく、現代の開発者に古典的なコードを学習し innovateする機会も 제공한다。</p><p><a href="https://www.x-cmd.com/ja/blog/250907/">続きを読む<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[[250906] CloudCanal 5.1.0.0 リリース：クラウドネイティブなデータ同期に新たなページが開く！]]></title>
-            <link>https://www.x-cmd.com/ja/blog/250906/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/250906/</guid>
-            <pubDate>Sat, 06 Sep 2025 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>CloudCanal 5.1.0.0 バージョンでは、データソースとターゲット側の両方で AWS MSK、Alibaba Cloud DLF、Apache Paimon（OSS/COSN）への対応が拡大され、SaaS クライアントの非同期ダウンロードSulutiongross、私有デプロイ版でのコミュニティ版ライセンスの自動有効化、達夢から StarRocks へのワイドテーブル構築など多数の新機能が導入されました。さらに、データ検証、型サポート、パフォーマンス最適化にも大量の改进が行われ、重要な問題が複数修正されることで、データ同期の柔軟性、安定性、利便性がさらに向上しています。</p><p><a href="https://www.x-cmd.com/ja/blog/250906/">続きを読む<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

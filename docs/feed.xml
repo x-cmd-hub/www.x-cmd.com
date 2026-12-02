@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Tue, 01 Dec 2026 12:27:18 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 02:08:17 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,15 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[261202] How to Choose an AI Coding Agent? FrontierHarness Benchmarks Tell You]]></title>
+            <link>https://www.x-cmd.com/blog/261202/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/blog/261202/</guid>
+            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Tiny Gap at the Top</strong>: Pass rates among top-tier Agents differ by less than 2 percentage points (ZCode leads at 61.94%), and Claude Code trails the leader by only about 3 percentage points.</li><li><strong>Models Drive Costs</strong>: Model differences account for ~93% of cost variance (Agents only ~2%), while 64.5% of inference spend goes to failed or timed-out tasks.</li><li><strong>No All-Rounder</strong>: Claude Code's rank swings widely from 2nd to 17th across models, whereas Codex CLI stays steady around 3rd–4th with the lowest timeout rate.</li><li><strong>Selection Strategy</strong>: Start with DeepSeek-V4.1-Flash to control costs, use Codex CLI for stability, evaluate cost per passing task on your own codebase, and test 2–3 pairs before switching.</li></ul><p><a href="https://www.x-cmd.com/blog/261202/">Read more<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[261130] No Matter How Well Written a Project Is, Nobody Will Read a README Without Diagrams]]></title>
             <link>https://www.x-cmd.com/blog/261130/</link>
@@ -2700,15 +2709,6 @@
             <guid isPermaLink="false">https://www.x-cmd.com/blog/250907/</guid>
             <pubDate>Sun, 07 Sep 2025 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Microsoft recently announced that it has officially open-sourced the source code for its historic 6502 BASIC, allowing developers to freely explore, modify, and share it. The 6502 BASIC being open-sourced was a core component of Microsoft's early products, powering classic home computers like the Commodore 64 and laying the foundation for Apple II's Applesoft BASIC. This move is not only a tribute to retro computing culture but also provides modern developers with an opportunity to learn from and innovate on classic code.</p><p><a href="https://www.x-cmd.com/blog/250907/">Read more<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[[250906] CloudCanal 5.1.0.0 Release: A New Chapter for Cloud-Native Data Synchronization!]]></title>
-            <link>https://www.x-cmd.com/blog/250906/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/blog/250906/</guid>
-            <pubDate>Sat, 06 Sep 2025 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>CloudCanal 5.1.0.0 extends support for AWS MSK, Alibaba Cloud DLF, and Apache Paimon (OSS/COSN) on both source and target ends. It introduces several new features, including asynchronous download for SaaS clients, automatic activation of community edition licenses for private deployments, and wide table construction from Dameng to StarRocks. Significant improvements have also been made in data validation, type support, and performance optimization, along with the resolution of multiple critical issues, further enhancing the flexibility, stability, and ease of use of data synchronization.</p><p><a href="https://www.x-cmd.com/blog/250906/">Read more<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
