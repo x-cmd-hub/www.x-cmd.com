@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/ko/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Wed, 02 Dec 2026 08:00:03 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 19:10:47 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -15,11 +15,11 @@
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/ko/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[[261202] How to Choose an AI Coding Agent? FrontierHarness Benchmarks Tell You]]></title>
+            <title><![CDATA[[261202] AI 코딩 에이전트는 어떻게 선택할까? FrontierHarness 벤치마크가 알려줍니다]]></title>
             <link>https://www.x-cmd.com/ko/blog/261202/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261202/</guid>
             <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Tiny Gap at the Top</strong>: Pass rates among top-tier Agents differ by less than 2 percentage points (ZCode leads at 61.94%), and Claude Code trails the leader by only about 3 percentage points.</li><li><strong>Models Drive Costs</strong>: Model differences account for ~93% of cost variance (Agents only ~2%), while 64.5% of inference spend goes to failed or timed-out tasks.</li><li><strong>No All-Rounder</strong>: Claude Code's rank swings widely from 2nd to 17th across models, whereas Codex CLI stays steady around 3rd–4th with the lowest timeout rate.</li><li><strong>Selection Strategy</strong>: Start with DeepSeek-V4.1-Flash to control costs, use Codex CLI for stability, evaluate cost per passing task on your own codebase, and test 2–3 pairs before switching.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261202/">더 읽기<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>상위권의 미세한 격차</strong>: 상위 에이전트들의 통과율 차이는 2%포인트 미만입니다(ZCode가 61.94%로 선두). Claude Code도 선두보다 약 3%포인트 뒤처질 뿐입니다.</li><li><strong>모델이 비용을 좌우함</strong>: 비용 차이의 약 93%는 모델 차이에서 발생하고(에이전트 차이는 약 2%), 추론 지출의 64.5%는 실패하거나 시간 초과된 작업에 사용됩니다.</li><li><strong>만능형 에이전트는 없음</strong>: Claude Code의 순위는 모델에 따라 2위에서 17위까지 크게 변동하지만, Codex CLI는 3위~4위권에 안정적으로 머물면서 가장 낮은 시간 초과율을 기록합니다.</li><li><strong>선택 전략</strong>: 비용을 관리하려면 DeepSeek-V4.1-Flash로 시작하고, 안정성이 필요하면 Codex CLI를 사용하세요. 직접 코드베이스에서 통과 작업당 비용을 평가한 뒤, 전환하기 전에 2~3가지 조합을 테스트해 보세요.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261202/">더 읽기<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
