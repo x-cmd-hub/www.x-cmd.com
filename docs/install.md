@@ -61,6 +61,7 @@ x install <package>
 - [ainovel-cli](/ainovel-cli): ✨多agent实现全自动AI小说生成
 - [aiwitch](/aiwitch): Multi-account manager for AI CLIs (Codex, Claude Code)
 - [anthropic-cli](/anthropic-cli): The CLI for the Claude API
+- [antigravity-cli](/antigravity-cli): Google's Antigravity CLI brings the Antigravity agent's multi-step reasoning, multi-file editing and tool calling into your terminal
 - [anything-llm](/anything-llm): Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience
 - [apm](/apm): APM (Agent Package Manager) is an open-source, community-driven dependency manager for AI coding agents. Declare agentic dependencies once in apm.yml and reproduce a fully configured setup across GitHub Copilot, Claude Code, Cursor, OpenCode, Codex, Gemini, Windsurf, Kiro, and more — with transitive resolution, a lockfile, policy enforcement, and SBOM export.
 - [architecture-diagram-generator](/architecture-diagram-generator): Cocoon-AI's open-source Claude Skill that turns plain-English system descriptions into professional dark-themed architecture diagrams as a self-contained HTML file, with built-in Copy/PNG/PDF export and iterative chat refinement.

@@ -61,6 +61,7 @@ x install <package>
 - [ainovel-cli](/ko/ainovel-cli): 멀티 에이전트 기반 완전 자동 AI 소설 생성 도구
 - [aiwitch](/ko/aiwitch): AI CLI(Codex, Claude Code)용 다중 계정 관리자
 - [anthropic-cli](/ko/anthropic-cli): Claude API용 CLI
+- [antigravity-cli](/ko/antigravity-cli): Google의 Antigravity CLI. Antigravity 에이전트의 다단계 추론, 여러 파일 편집, 도구 호출 기능을 터미널로 가져옵니다
 - [anything-llm](/ko/anything-llm): 지능을 빌리지 마세요. AnythingLLM으로 직접 소유하세요. 강력한 로컬 우선 에이전트 경험에 필요한 모든 것
 - [apm](/ko/apm): APM (Agent Package Manager)는 AI 코딩 에이전트를 위한 오픈소스 커뮤니티 주도 의존성 관리자입니다. 에이전트 의존성을 apm.yml에 한 번 선언하고 GitHub Copilot, Claude Code, Cursor, OpenCode, Codex, Gemini, Windsurf, Kiro 등에서 완전히 구성된 환경을 재현하세요. 전이적 해석, lockfile, 정책 강제, SBOM 내보내기를 지원합니다.
 - [architecture-diagram-generator](/ko/architecture-diagram-generator): Cocoon-AI의 오픈소스 Claude Skill으로 평문 시스템 설명을 어두운 테마의 전문 아키텍처 다이어그램으로 바꿔 하나의 자체 완결형 HTML 파일로 만듭니다. Copy/PNG/PDF 내보내기와 채팅을 통한 반복 다듬기를 지원합니다.
