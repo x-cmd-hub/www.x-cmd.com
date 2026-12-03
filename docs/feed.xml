@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Wed, 02 Dec 2026 19:11:34 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 02:08:06 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,15 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[261203] Why Did Ubuntu Replace cp, mv, and rm with Rust? Is It Really Just for Security?]]></title>
+            <link>https://www.x-cmd.com/blog/261203/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/blog/261203/</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Core Transition</strong>: Ubuntu 26.10 replaces <code>cp</code>, <code>mv</code>, and <code>rm</code> with uutils Coreutils in Rust, offering compile-time memory safety despite prior audits showing 113 issues.</li><li><strong>License Shift</strong>: The license moves from GPL-3.0 to MIT, sparking commercial debates, though officials stress security and resilience are the true drivers.</li><li><strong>Ecosystem Growth</strong>: Following <code>sudo-rs</code> and PGP tools, Rust expands into Ubuntu core components, while original GNU versions remain available.</li></ul><p><a href="https://www.x-cmd.com/blog/261203/">Read more<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[261202] How to Choose an AI Coding Agent? FrontierHarness Benchmarks Tell You]]></title>
             <link>https://www.x-cmd.com/blog/261202/</link>
@@ -2700,15 +2709,6 @@
             <guid isPermaLink="false">https://www.x-cmd.com/blog/250908/</guid>
             <pubDate>Mon, 08 Sep 2025 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Radicle 1.4.0 “Lily” has been released, focusing on fixing panics in serialization and SQLite reads, improving canonical reference calculation for better Git history control, enhancing Windows compatibility, and adding more ways to connect to bootstrap nodes. The <code>rad sync</code> and <code>rad cob log</code> commands have also seen functional and experiential optimizations.</p><p><a href="https://www.x-cmd.com/blog/250908/">Read more<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[[250907] Microsoft Open-Sources Classic 6502 BASIC, Reigniting Retro Computing Passion]]></title>
-            <link>https://www.x-cmd.com/blog/250907/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/blog/250907/</guid>
-            <pubDate>Sun, 07 Sep 2025 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Microsoft recently announced that it has officially open-sourced the source code for its historic 6502 BASIC, allowing developers to freely explore, modify, and share it. The 6502 BASIC being open-sourced was a core component of Microsoft's early products, powering classic home computers like the Commodore 64 and laying the foundation for Apple II's Applesoft BASIC. This move is not only a tribute to retro computing culture but also provides modern developers with an opportunity to learn from and innovate on classic code.</p><p><a href="https://www.x-cmd.com/blog/250907/">Read more<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

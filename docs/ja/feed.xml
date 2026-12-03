@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/ja/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Wed, 02 Dec 2026 19:09:09 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 02:06:10 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,15 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[261203] Why Did Ubuntu Replace cp, mv, and rm with Rust? Is It Really Just for Security?]]></title>
+            <link>https://www.x-cmd.com/ja/blog/261203/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261203/</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Core Transition</strong>: Ubuntu 26.10 replaces <code>cp</code>, <code>mv</code>, and <code>rm</code> with uutils Coreutils in Rust, offering compile-time memory safety despite prior audits showing 113 issues.</li><li><strong>License Shift</strong>: The license moves from GPL-3.0 to MIT, sparking commercial debates, though officials stress security and resilience are the true drivers.</li><li><strong>Ecosystem Growth</strong>: Following <code>sudo-rs</code> and PGP tools, Rust expands into Ubuntu core components, while original GNU versions remain available.</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261203/">続きを読む<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[261202] AIコーディングエージェントの選び方？FrontierHarnessのベンチマークが答えます]]></title>
             <link>https://www.x-cmd.com/ja/blog/261202/</link>
@@ -2699,15 +2708,6 @@
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/250908/</guid>
             <pubDate>Mon, 08 Sep 2025 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Radicle 1.4.0 “Lily” がリリースされ、シリアライゼーションと SQLite 読み込みにおける panic 問題の修正、规范参照計算の改善による Git 履歴に対するユーザーのコントロール強化、Windows 互換性の向上、そしてブートストラップノードへの接続方法の追加が重点的に行われました。<code>rad sync</code> と <code>rad cob log</code> コマンドも機能とユーザー体験の面で最適化されています。</p><p><a href="https://www.x-cmd.com/ja/blog/250908/">続きを読む<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[[250907] 微软が古典的な6502 BASICをオープンソース化、レトロコンピューティングへの熱意が再燃]]></title>
-            <link>https://www.x-cmd.com/ja/blog/250907/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/250907/</guid>
-            <pubDate>Sun, 07 Sep 2025 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>微软は近日、歴史的に価値のある6502 BASICのソースコードを正式にオープンソース化したと発表し、開発者が自由に調査、修正、共有できるようにした。今回のオープンソース化された6502 BASICは、微软の初期製品の核心であり、Commodore 64などの古典的な家庭用コンピュータを動作させ、Apple IIのApplesoft BASICの基盤となった。この举措はレトロコンピューティング文化への敬意であるだけでなく、現代の開発者に古典的なコードを学習し innovateする機会も 제공한다。</p><p><a href="https://www.x-cmd.com/ja/blog/250907/">続きを読む<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

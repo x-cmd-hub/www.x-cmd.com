@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/es/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Wed, 02 Dec 2026 19:08:22 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 02:05:33 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,15 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/es/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[261203] Why Did Ubuntu Replace cp, mv, and rm with Rust? Is It Really Just for Security?]]></title>
+            <link>https://www.x-cmd.com/es/blog/261203/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/es/blog/261203/</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Core Transition</strong>: Ubuntu 26.10 replaces <code>cp</code>, <code>mv</code>, and <code>rm</code> with uutils Coreutils in Rust, offering compile-time memory safety despite prior audits showing 113 issues.</li><li><strong>License Shift</strong>: The license moves from GPL-3.0 to MIT, sparking commercial debates, though officials stress security and resilience are the true drivers.</li><li><strong>Ecosystem Growth</strong>: Following <code>sudo-rs</code> and PGP tools, Rust expands into Ubuntu core components, while original GNU versions remain available.</li></ul><p><a href="https://www.x-cmd.com/es/blog/261203/">Leer más<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[261202] ¿Cómo elegir un agente de programación con IA? Los benchmarks de FrontierHarness te lo dicen]]></title>
             <link>https://www.x-cmd.com/es/blog/261202/</link>
@@ -2700,15 +2709,6 @@
             <guid isPermaLink="false">https://www.x-cmd.com/es/blog/250908/</guid>
             <pubDate>Mon, 08 Sep 2025 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Se ha publicado Radicle 1.4.0 «Lily», centrado en corregir los problemas de panic en la serialización y en la lectura con SQLite, mejorar el cálculo de las referencias canónicas para reforzar el control del usuario sobre el historial de Git, mejorar la compatibilidad con Windows y añadir nuevas formas de conectar con los nodos de arranque. Los comandos <code>rad sync</code> y <code>rad cob log</code> también han recibido mejoras tanto de funcionalidad como de experiencia de uso.</p><p><a href="https://www.x-cmd.com/es/blog/250908/">Leer más<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[[250907] Microsoft abre el código fuente del clásico 6502 BASIC y reaviva la pasión por la computación retro]]></title>
-            <link>https://www.x-cmd.com/es/blog/250907/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/es/blog/250907/</guid>
-            <pubDate>Sun, 07 Sep 2025 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Microsoft ha anunciado recientemente que abre oficialmente el código fuente de su histórico 6502 BASIC, lo que permite a los desarrolladores explorar, modificar y compartirlo libremente. El 6502 BASIC ahora publicado fue el núcleo de los primeros productos de Microsoft, impulsó 인재_classics como la Commodore 64 y sentó las bases del Applesoft BASIC para el Apple II. Este gesto no solo rinde homenaje a la cultura de la computación retro, sino que también ofrece a los desarrolladores modernos la oportunidad de aprender e innovar con código clásico.</p><p><a href="https://www.x-cmd.com/es/blog/250907/">Leer más<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
