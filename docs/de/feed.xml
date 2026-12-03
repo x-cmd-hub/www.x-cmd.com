@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/de/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Thu, 03 Dec 2026 02:06:49 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 22:52:48 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -15,11 +15,11 @@
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/de/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[[261203] Why Did Ubuntu Replace cp, mv, and rm with Rust? Is It Really Just for Security?]]></title>
+            <title><![CDATA[[261203] Warum hat Ubuntu cp, mv und rm durch Rust ersetzt? Geht es wirklich nur um Sicherheit?]]></title>
             <link>https://www.x-cmd.com/de/blog/261203/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261203/</guid>
             <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Core Transition</strong>: Ubuntu 26.10 replaces <code>cp</code>, <code>mv</code>, and <code>rm</code> with uutils Coreutils in Rust, offering compile-time memory safety despite prior audits showing 113 issues.</li><li><strong>License Shift</strong>: The license moves from GPL-3.0 to MIT, sparking commercial debates, though officials stress security and resilience are the true drivers.</li><li><strong>Ecosystem Growth</strong>: Following <code>sudo-rs</code> and PGP tools, Rust expands into Ubuntu core components, while original GNU versions remain available.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261203/">Weiterlesen<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Kernübergang</strong>: Ubuntu 26.10 ersetzt <code>cp</code>, <code>mv</code> und <code>rm</code> durch uutils Coreutils in Rust und bietet damit Speichersicherheit beim Kompilieren, obwohl vorherige Audits 113 Probleme offengelegt hatten.</li><li><strong>Lizenzwechsel</strong>: Die Lizenz wechselt von GPL-3.0 zu MIT und löst Diskussionen in der kommerziellen Welt aus, obwohl die Verantwortlichen betonen, dass Sicherheit und Robustheit die eigentlichen Treiber sind.</li><li><strong>Ökosystemwachstum</strong>: Nach <code>sudo-rs</code> und den PGP-Tools expandiert Rust sich in zentrale Ubuntu-Komponenten, während die ursprünglichen GNU-Versionen weiterhin verfügbar bleiben.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261203/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/ja/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Thu, 03 Dec 2026 02:06:10 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 22:52:07 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -15,11 +15,11 @@
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[[261203] Why Did Ubuntu Replace cp, mv, and rm with Rust? Is It Really Just for Security?]]></title>
+            <title><![CDATA[[261203] Ubuntuはなぜcp、mv、rmをRustで置き換えたのか？本当にセキュリティだけが理由なのか？]]></title>
             <link>https://www.x-cmd.com/ja/blog/261203/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261203/</guid>
             <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Core Transition</strong>: Ubuntu 26.10 replaces <code>cp</code>, <code>mv</code>, and <code>rm</code> with uutils Coreutils in Rust, offering compile-time memory safety despite prior audits showing 113 issues.</li><li><strong>License Shift</strong>: The license moves from GPL-3.0 to MIT, sparking commercial debates, though officials stress security and resilience are the true drivers.</li><li><strong>Ecosystem Growth</strong>: Following <code>sudo-rs</code> and PGP tools, Rust expands into Ubuntu core components, while original GNU versions remain available.</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261203/">続きを読む<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>中核的な移行</strong>: Ubuntu 26.10はcp、mv、rmをRustで書かれたuutils Coreutilsに置き換える。従来は監査で113件の問題が報告されていたが、コンパイル時のメモリ安全性を提供する。</li><li><strong>ライセンスの変更</strong>: ライセンスがGPL-3.0からMITへ移行し、商用利用をめぐる議論を呼ぶ。一方の関係者は、セキュリティとレジリエンスこそ本当の推進要因だと強調する。</li><li><strong>エコシステムの拡大</strong>: <code>sudo-rs</code>やPGPツールに続き、RustはUbuntuのコアコンポーネントへ拡大している。一方、GNUの従来版も引き続き利用できる。</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261203/">続きを読む<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
