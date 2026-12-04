@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Thu, 03 Dec 2026 22:54:06 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 02:07:21 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,15 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[261204] Analyzed 1,274 Open-Source Release Records: Some Release Like Clockwork, Others Firefight Within 6 Hours]]></title>
+            <link>https://www.x-cmd.com/blog/261204/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/blog/261204/</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Release Timing</strong>: Peaks on Thursday (26%) and UTC 16:00–20:00, reflecting team schedules</li><li><strong>Cadence Split</strong>: 6–8 day weekly cycles (Deno) vs. &lt;6h hotfixes (Ruff at 16%); Neovim mostly &gt;15 days</li><li><strong>Size Growth</strong>: Deno hit 42 MB and Bun 51.3 MB, raising CI, image, and bandwidth costs</li><li><strong>Release Notes</strong>: Wider communities drive automation (Bun/Ruff contributors surged) and tighter summaries (Neovim down to 5 items)</li></ul><p><a href="https://www.x-cmd.com/blog/261204/">Read more<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[261203] Why Did Ubuntu Replace cp, mv, and rm with Rust? Is It Really Just for Security?]]></title>
             <link>https://www.x-cmd.com/blog/261203/</link>
@@ -2700,15 +2709,6 @@
             <guid isPermaLink="false">https://www.x-cmd.com/blog/250909/</guid>
             <pubDate>Tue, 09 Sep 2025 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p><strong>Debian 13.1 has been released, with key updates including:</strong></p><ul><li><strong>Security Fixes:</strong> Numerous packages (such as the <code>linux</code> kernel, <code>git</code>, <code>imagemagick</code>, <code>postgresql-17</code>, etc.) have been updated to address known security vulnerabilities.</li><li><strong>Stability Improvements:</strong> Several critical issues have been resolved, and core components have been updated.</li><li><strong>No Reinstallation Required:</strong> Existing Debian 13 users can obtain these updates through system upgrades.</li><li><strong><code>guix</code> Package Removed:</strong> Removed due to being unsupported and having security concerns.</li><li><strong>Installation Images Updated:</strong> New installation images will be released soon.</li></ul><p><a href="https://www.x-cmd.com/blog/250909/">Read more<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[[250908] Radicle 1.4.0 “Lily” Released: Optimizing Core Features, Enhancing User Experience and Cross-Platform Compatibility]]></title>
-            <link>https://www.x-cmd.com/blog/250908/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/blog/250908/</guid>
-            <pubDate>Mon, 08 Sep 2025 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Radicle 1.4.0 “Lily” has been released, focusing on fixing panics in serialization and SQLite reads, improving canonical reference calculation for better Git history control, enhancing Windows compatibility, and adding more ways to connect to bootstrap nodes. The <code>rad sync</code> and <code>rad cob log</code> commands have also seen functional and experiential optimizations.</p><p><a href="https://www.x-cmd.com/blog/250908/">Read more<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

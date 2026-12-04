@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/ja/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Thu, 03 Dec 2026 22:52:07 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 02:05:52 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,15 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[261204] Analyzed 1,274 Open-Source Release Records: Some Release Like Clockwork, Others Firefight Within 6 Hours]]></title>
+            <link>https://www.x-cmd.com/ja/blog/261204/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261204/</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Release Timing</strong>: Peaks on Thursday (26%) and UTC 16:00–20:00, reflecting team schedules</li><li><strong>Cadence Split</strong>: 6–8 day weekly cycles (Deno) vs. &lt;6h hotfixes (Ruff at 16%); Neovim mostly &gt;15 days</li><li><strong>Size Growth</strong>: Deno hit 42 MB and Bun 51.3 MB, raising CI, image, and bandwidth costs</li><li><strong>Release Notes</strong>: Wider communities drive automation (Bun/Ruff contributors surged) and tighter summaries (Neovim down to 5 items)</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261204/">続きを読む<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[261203] Ubuntuはなぜcp、mv、rmをRustで置き換えたのか？本当にセキュリティだけが理由なのか？]]></title>
             <link>https://www.x-cmd.com/ja/blog/261203/</link>
@@ -2699,15 +2708,6 @@
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/250909/</guid>
             <pubDate>Tue, 09 Sep 2025 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p><strong>Debian 13.1 がリリースされました。主な更新内容は以下のとおりです。</strong></p><ul><li><strong>セキュリティ修正：</strong> 多数のソフトウェアパッケージ（<code>linux</code> カーネル、<code>git</code>、<code>imagemagick</code>、<code>postgresql-17</code> など）が、既知のセキュリティ脆弱性を修正するために更新されました。</li><li><strong>安定性の向上：</strong> 複数の重要な問題が解決され、コアコンポーネントの更新が行われました。</li><li><strong>再インストールは不要：</strong> 既存の Debian 13 ユーザーはシステムアップデートから取得できます。</li><li><strong><code>guix</code> パッケージの削除：</strong> サポート不可およびセキュリティ上の理由により削除されました。</li><li><strong>インストールイメージの更新：</strong> 新しいインストールraph Image はまもなく公開される予定です。</li></ul><p><a href="https://www.x-cmd.com/ja/blog/250909/">続きを読む<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[[250908] Radicle 1.4.0 “Lily” リリース：コア機能の最適化、ユーザー体験とクロスプラットフォーム互換性の向上]]></title>
-            <link>https://www.x-cmd.com/ja/blog/250908/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/250908/</guid>
-            <pubDate>Mon, 08 Sep 2025 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Radicle 1.4.0 “Lily” がリリースされ、シリアライゼーションと SQLite 読み込みにおける panic 問題の修正、规范参照計算の改善による Git 履歴に対するユーザーのコントロール強化、Windows 互換性の向上、そしてブートストラップノードへの接続方法の追加が重点的に行われました。<code>rad sync</code> と <code>rad cob log</code> コマンドも機能とユーザー体験の面で最適化されています。</p><p><a href="https://www.x-cmd.com/ja/blog/250908/">続きを読む<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

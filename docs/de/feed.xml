@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/de/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Thu, 03 Dec 2026 22:52:48 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 02:06:24 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,15 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/de/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[261204] Analyzed 1,274 Open-Source Release Records: Some Release Like Clockwork, Others Firefight Within 6 Hours]]></title>
+            <link>https://www.x-cmd.com/de/blog/261204/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261204/</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Release Timing</strong>: Peaks on Thursday (26%) and UTC 16:00–20:00, reflecting team schedules</li><li><strong>Cadence Split</strong>: 6–8 day weekly cycles (Deno) vs. &lt;6h hotfixes (Ruff at 16%); Neovim mostly &gt;15 days</li><li><strong>Size Growth</strong>: Deno hit 42 MB and Bun 51.3 MB, raising CI, image, and bandwidth costs</li><li><strong>Release Notes</strong>: Wider communities drive automation (Bun/Ruff contributors surged) and tighter summaries (Neovim down to 5 items)</li></ul><p><a href="https://www.x-cmd.com/de/blog/261204/">Weiterlesen<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[261203] Warum hat Ubuntu cp, mv und rm durch Rust ersetzt? Geht es wirklich nur um Sicherheit?]]></title>
             <link>https://www.x-cmd.com/de/blog/261203/</link>
@@ -2700,15 +2709,6 @@
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/250909/</guid>
             <pubDate>Tue, 09 Sep 2025 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p><strong>Debian 13.1 ist erschienen, die wichtigsten Neuerungen umfassen:</strong></p><ul><li><strong>Sicherheitsfixes:</strong> Eine Vielzahl von Paketen (wie der <code>linux</code>-Kernel, <code>git</code>, <code>imagemagick</code>, <code>postgresql-17</code> usw.) wurde aktualisiert, um bekannte Sicherheitslücken zu beheben.</li><li><strong>Stabilitätsverbesserungen:</strong> Mehrere kritische Probleme wurden gelöst und zentrale Komponenten aktualisiert.</li><li><strong>Keine Neuinstallation nötig:</strong> Bestehende Debian-13-Nutzer können die Updates über die Systemaktualisierung beziehen.</li><li><strong>Entfernung des Pakets <code>guix</code>:</strong> Es wurde wegen fehlender Unterstützung und Sicherheitsproblemen entfernt.</li><li><strong>Aktualisierte Installationsimages:</strong> Neue Installationsimages werden in Kürze veröffentlicht.</li></ul><p><a href="https://www.x-cmd.com/de/blog/250909/">Weiterlesen<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[[250908] Radicle 1.4.0 „Lily“ veröffentlicht: Kernfunktionen optimiert, Benutzererfahrung und plattformübergreifende Kompatibilität verbessert]]></title>
-            <link>https://www.x-cmd.com/de/blog/250908/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/250908/</guid>
-            <pubDate>Mon, 08 Sep 2025 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Radicle 1.4.0 „Lily“ ist erschienen – im Fokus standen die Behebung von Panic-Problemen bei der Serialisierung und beim Lesen aus SQLite, eine verbesserte Berechnung kanonischer Referenzen für mehr Kontrolle über die Git-Historie, eine gesteigerte Windows-Kompatibilität sowie zusätzliche Möglichkeiten zur Verbindung mit Bootstrap-Nodes. Auch die Befehle <code>rad sync</code> und <code>rad cob log</code> wurden funktional und hinsichtlich der Bedienung optimiert.</p><p><a href="https://www.x-cmd.com/de/blog/250908/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
