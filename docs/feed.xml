@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Sat, 05 Dec 2026 04:57:06 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 02:09:20 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,15 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[261206] Spending Half a Day Drawing Diagrams Before Coding Even Starts?]]></title>
+            <link>https://www.x-cmd.com/blog/261206/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/blog/261206/</guid>
+            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Fast AI Diagramming</strong>: Generate architecture, sequence, and state SVGs via x-cmd Draw from requirements to draft a one-page design doc in a few prompts</li><li><strong>Easy Iteration</strong>: Update diagram definitions through AI when requirements shift, skipping manual layout and connector rework</li><li><strong>URL as Data</strong>: x-cmd Draw encodes diagrams in URL parameters, letting AI Agents read/edit directly and teams maintain them via scripts and CI</li></ul><p><a href="https://www.x-cmd.com/blog/261206/">Read more<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[261204] Analyzed 1,274 Open-Source Release Records: Some Release Like Clockwork, Others Firefight Within 6 Hours]]></title>
             <link>https://www.x-cmd.com/blog/261204/</link>
@@ -2700,15 +2709,6 @@
             <guid isPermaLink="false">https://www.x-cmd.com/blog/250910/</guid>
             <pubDate>Wed, 10 Sep 2025 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Latvian AI company Tilde has launched its first open-source Large Language Model (LLM), TildeOpen LLM, which focuses on European languages, particularly those underrepresented in mainstream LLMs. Commissioned by the European Commission, the model aims to provide more accurate, secure, and EU data privacy-compliant solutions and is available for free on the Hugging Face platform.</p><p><a href="https://www.x-cmd.com/blog/250910/">Read more<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[[250909] Debian 13 (trixie) Releases First Major Update: Version 13.1 Brings Security Fixes and Stability Improvements]]></title>
-            <link>https://www.x-cmd.com/blog/250909/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/blog/250909/</guid>
-            <pubDate>Tue, 09 Sep 2025 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p><strong>Debian 13.1 has been released, with key updates including:</strong></p><ul><li><strong>Security Fixes:</strong> Numerous packages (such as the <code>linux</code> kernel, <code>git</code>, <code>imagemagick</code>, <code>postgresql-17</code>, etc.) have been updated to address known security vulnerabilities.</li><li><strong>Stability Improvements:</strong> Several critical issues have been resolved, and core components have been updated.</li><li><strong>No Reinstallation Required:</strong> Existing Debian 13 users can obtain these updates through system upgrades.</li><li><strong><code>guix</code> Package Removed:</strong> Removed due to being unsupported and having security concerns.</li><li><strong>Installation Images Updated:</strong> New installation images will be released soon.</li></ul><p><a href="https://www.x-cmd.com/blog/250909/">Read more<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

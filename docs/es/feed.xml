@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/es/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Sat, 05 Dec 2026 04:55:05 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 02:06:11 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,15 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/es/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[261206] Spending Half a Day Drawing Diagrams Before Coding Even Starts?]]></title>
+            <link>https://www.x-cmd.com/es/blog/261206/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/es/blog/261206/</guid>
+            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Fast AI Diagramming</strong>: Generate architecture, sequence, and state SVGs via x-cmd Draw from requirements to draft a one-page design doc in a few prompts</li><li><strong>Easy Iteration</strong>: Update diagram definitions through AI when requirements shift, skipping manual layout and connector rework</li><li><strong>URL as Data</strong>: x-cmd Draw encodes diagrams in URL parameters, letting AI Agents read/edit directly and teams maintain them via scripts and CI</li></ul><p><a href="https://www.x-cmd.com/es/blog/261206/">Leer más<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[261204] Analyzed 1,274 Open-Source Release Records: Some Release Like Clockwork, Others Firefight Within 6 Hours]]></title>
             <link>https://www.x-cmd.com/es/blog/261204/</link>
@@ -2700,15 +2709,6 @@
             <guid isPermaLink="false">https://www.x-cmd.com/es/blog/250910/</guid>
             <pubDate>Wed, 10 Sep 2025 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>La empresa letona de inteligencia artificial Tilde ha publicado su primer modelo de lenguaje (LLM) de código abierto, TildeOpen LLM, centrado en los idiomas europeos, en particular en aquellos que están poco representados en los LLM más extendidos. El modelo fue desarrollado por encargo del Consejo de Europa con el objetivo de ofrecer una solución más precisa, más segura y más conforme con los estándares europeos de privacidad de datos, y ya está disponible de forma gratuita en la plataforma Hugging Face.</p><p><a href="https://www.x-cmd.com/es/blog/250910/">Leer más<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[[250909] Debian 13 (trixie) lanza su primera actualización importante: la versión 13.1 trae correcciones de seguridad y mejoras de estabilidad]]></title>
-            <link>https://www.x-cmd.com/es/blog/250909/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/es/blog/250909/</guid>
-            <pubDate>Tue, 09 Sep 2025 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p><strong>Debian 13.1 ya está disponible y sus principales novedades son:</strong></p><ul><li><strong>Correcciones de seguridad:</strong> se han actualizado numerosos paquetes (como el kernel <code>linux</code>, <code>git</code>, <code>imagemagick</code>, <code>postgresql-17</code>, etc.) para corregir vulnerabilidades de seguridad conocidas.</li><li><strong>Mejoras de estabilidad:</strong> se han resuelto varios problemas críticos y se han actualizado componentes centrales.</li><li><strong>Sin necesidad de reinstalar:</strong> los usuarios actuales de Debian 13 pueden obtenerlo mediante las actualizaciones del sistema.</li><li><strong>Eliminación del paquete <code>guix</code>:</strong> se ha retirado debido a que no es soportado y presenta problemas de seguridad.</li><li><strong>Actualización de las imágenes de instalación:</strong> pronto se publicarán nuevas imágenes de instalación.</li></ul><p><a href="https://www.x-cmd.com/es/blog/250909/">Leer más<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

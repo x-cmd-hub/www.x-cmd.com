@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/ja/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Sat, 05 Dec 2026 04:55:35 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 02:06:58 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,15 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[261206] Spending Half a Day Drawing Diagrams Before Coding Even Starts?]]></title>
+            <link>https://www.x-cmd.com/ja/blog/261206/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261206/</guid>
+            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Fast AI Diagramming</strong>: Generate architecture, sequence, and state SVGs via x-cmd Draw from requirements to draft a one-page design doc in a few prompts</li><li><strong>Easy Iteration</strong>: Update diagram definitions through AI when requirements shift, skipping manual layout and connector rework</li><li><strong>URL as Data</strong>: x-cmd Draw encodes diagrams in URL parameters, letting AI Agents read/edit directly and teams maintain them via scripts and CI</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261206/">続きを読む<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[261204] Analyzed 1,274 Open-Source Release Records: Some Release Like Clockwork, Others Firefight Within 6 Hours]]></title>
             <link>https://www.x-cmd.com/ja/blog/261204/</link>
@@ -2699,15 +2708,6 @@
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/250910/</guid>
             <pubDate>Wed, 10 Sep 2025 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>ラトビアの AI 企業 Tilde は、最初のオープンソース大規模言語モデル (LLM) となる TildeOpen LLM をリリースした。このモデルはヨーロッパ言語、特に主流の LLM では存在感が薄い言語に焦点を当てている。欧州委員会の委託で開発され、より正確で、より安全で、EU のデータプライバシー基準への適合性が高いソリューションを提供することを目的としており、Hugging Face 上で無料公開されている。</p><p><a href="https://www.x-cmd.com/ja/blog/250910/">続きを読む<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[[250909] Debian 13 (trixie) 最初の重要なアップデートを発表：13.1 バージョンでセキュリティ修正と安定性の向上]]></title>
-            <link>https://www.x-cmd.com/ja/blog/250909/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/250909/</guid>
-            <pubDate>Tue, 09 Sep 2025 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p><strong>Debian 13.1 がリリースされました。主な更新内容は以下のとおりです。</strong></p><ul><li><strong>セキュリティ修正：</strong> 多数のソフトウェアパッケージ（<code>linux</code> カーネル、<code>git</code>、<code>imagemagick</code>、<code>postgresql-17</code> など）が、既知のセキュリティ脆弱性を修正するために更新されました。</li><li><strong>安定性の向上：</strong> 複数の重要な問題が解決され、コアコンポーネントの更新が行われました。</li><li><strong>再インストールは不要：</strong> 既存の Debian 13 ユーザーはシステムアップデートから取得できます。</li><li><strong><code>guix</code> パッケージの削除：</strong> サポート不可およびセキュリティ上の理由により削除されました。</li><li><strong>インストールイメージの更新：</strong> 新しいインストールraph Image はまもなく公開される予定です。</li></ul><p><a href="https://www.x-cmd.com/ja/blog/250909/">続きを読む<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
