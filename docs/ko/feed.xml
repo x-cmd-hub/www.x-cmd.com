@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/ko/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Sun, 06 Dec 2026 04:34:02 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 05:08:44 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -15,20 +15,20 @@
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/ko/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[[261206] Spending Half a Day Drawing Diagrams Before Coding Even Starts?]]></title>
+            <title><![CDATA[[261206] 코딩도 시작하기 전에 다이어그램을 그리는 데 반나절을 쓰고 있나요?]]></title>
             <link>https://www.x-cmd.com/ko/blog/261206/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261206/</guid>
             <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Fast AI Diagramming</strong>: Generate architecture, sequence, and state SVGs via x-cmd Draw from requirements to draft a one-page design doc in a few prompts</li><li><strong>Easy Iteration</strong>: Update diagram definitions through AI when requirements shift, skipping manual layout and connector rework</li><li><strong>URL as Data</strong>: x-cmd Draw encodes diagrams in URL parameters, letting AI Agents read/edit directly and teams maintain them via scripts and CI</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261206/">더 읽기<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>빠른 AI 다이어그램 작성</strong>: 요구사항에서 몇 번의 프롬프트만으로 x-cmd Draw를 통해 아키텍처, 시퀀스, 상태 SVG를 생성하고 한 페이지짜리 설계 문서 초안까지 완성</li><li><strong>간편한 반복 작업</strong>: 요구사항이 바뀌면 AI가 다이어그램 정의를 갱신해 수동 레이아웃 조정과 커넥터 재작업을 생략할 수 있음</li><li><strong>URL을 데이터로 활용</strong>: x-cmd Draw가 다이어그램을 URL 파라미터에 인코딩해 AI 에이전트가 직접 읽고 편집할 수 있으며, 팀은 스크립트와 CI를 통해 관리할 수 있음</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261206/">더 읽기<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[[261204] Analyzed 1,274 Open-Source Release Records: Some Release Like Clockwork, Others Firefight Within 6 Hours]]></title>
+            <title><![CDATA[[261204] 오픈소스 릴리스 기록 1,274건 분석: 일부는 시계처럼 규칙적으로, 일부는 6시간 이내에 긴급 대응]]></title>
             <link>https://www.x-cmd.com/ko/blog/261204/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261204/</guid>
             <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Release Timing</strong>: Peaks on Thursday (26%) and UTC 16:00–20:00, reflecting team schedules</li><li><strong>Cadence Split</strong>: 6–8 day weekly cycles (Deno) vs. &lt;6h hotfixes (Ruff at 16%); Neovim mostly &gt;15 days</li><li><strong>Size Growth</strong>: Deno hit 42 MB and Bun 51.3 MB, raising CI, image, and bandwidth costs</li><li><strong>Release Notes</strong>: Wider communities drive automation (Bun/Ruff contributors surged) and tighter summaries (Neovim down to 5 items)</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261204/">더 읽기<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>릴리스 타이밍</strong>: 팀 일정을 반영해 목요일(26%)과 UTC 16:00–20:00에 정점이 나타남</li><li><strong>주기 양분</strong>: 6–8일 주기(Deno)와 6시간 미만의 긴급 수정(Ruff에서 16%)이 공존하며, Neovim은 대부분 15일 초과</li><li><strong>크기 증가</strong>: Deno는 42 MB, Bun은 51.3 MB까지 증가하여 CI, 이미지, 대역폭 비용을 끌어올림</li><li><strong>릴리스 노트</strong>: 커뮤니티 확대로 자동화가 촉진되고(Bun/Ruff의 기여자 수 급증), 요약은 더 간결해짐(Neovim은 5개 항목으로 감소)</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261204/">더 읽기<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

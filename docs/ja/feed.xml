@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/ja/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Sun, 06 Dec 2026 04:33:04 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 05:07:12 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -15,20 +15,20 @@
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[[261206] Spending Half a Day Drawing Diagrams Before Coding Even Starts?]]></title>
+            <title><![CDATA[[261206] コーディングが始まる前から半日、図の描画に費やす？]]></title>
             <link>https://www.x-cmd.com/ja/blog/261206/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261206/</guid>
             <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Fast AI Diagramming</strong>: Generate architecture, sequence, and state SVGs via x-cmd Draw from requirements to draft a one-page design doc in a few prompts</li><li><strong>Easy Iteration</strong>: Update diagram definitions through AI when requirements shift, skipping manual layout and connector rework</li><li><strong>URL as Data</strong>: x-cmd Draw encodes diagrams in URL parameters, letting AI Agents read/edit directly and teams maintain them via scripts and CI</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261206/">続きを読む<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>AIによる高速な図生成</strong>：x-cmd Drawで要件からアーキテクチャ図、シーケンス図、状態図のSVGを生成し、数回のプロンプトで1ページの設計書ドラフトを作成できる</li><li><strong>容易なイテレーション</strong>：要件が変わったときはAIを使って図の定義を更新でき、手作業でのレイアウト調整やコネクタの作り直しを省ける</li><li><strong>URLをデータとして扱う</strong>：x-cmd Drawは図をURLパラメータにエンコードしており、AIエージェントが直接読み書きできるほか、チームはスクリプトやCIを通じて図を保守できる</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261206/">続きを読む<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[[261204] Analyzed 1,274 Open-Source Release Records: Some Release Like Clockwork, Others Firefight Within 6 Hours]]></title>
+            <title><![CDATA[[261204] 1,274件のオープンソースリリース記録を分析：周期的にリリースするプロジェクトも、6時間以内に修正版を出すプロジェクトも]]></title>
             <link>https://www.x-cmd.com/ja/blog/261204/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261204/</guid>
             <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Release Timing</strong>: Peaks on Thursday (26%) and UTC 16:00–20:00, reflecting team schedules</li><li><strong>Cadence Split</strong>: 6–8 day weekly cycles (Deno) vs. &lt;6h hotfixes (Ruff at 16%); Neovim mostly &gt;15 days</li><li><strong>Size Growth</strong>: Deno hit 42 MB and Bun 51.3 MB, raising CI, image, and bandwidth costs</li><li><strong>Release Notes</strong>: Wider communities drive automation (Bun/Ruff contributors surged) and tighter summaries (Neovim down to 5 items)</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261204/">続きを読む<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>リリースのタイミング</strong>：木曜日（26%）とUTC 16:00～20:00にピーク。チームの勤務時間を反映</li><li><strong>周期の分岐</strong>：6～8日周期（Deno）対6時間未満のホットフィックス（Ruffは16%）。Neovimは主に15日超</li><li><strong>サイズの増加</strong>：Denoは42 MB、Bunは51.3 MBに達し、CI・イメージ・帯域のコストが上昇</li><li><strong>リリースノート</strong>：コミュニティ拡大が自動化を進め（BunとRuffのコントリビューターが急増）、要約も簡潔化（Neovimは5項目に減少）</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261204/">続きを読む<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

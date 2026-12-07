@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/es/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Sun, 06 Dec 2026 04:32:36 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 05:06:27 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -15,20 +15,20 @@
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/es/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[[261206] Spending Half a Day Drawing Diagrams Before Coding Even Starts?]]></title>
+            <title><![CDATA[[261206] ¿Dedicas medio día a dibujar diagramas antes incluso de empezar a programar?]]></title>
             <link>https://www.x-cmd.com/es/blog/261206/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/es/blog/261206/</guid>
             <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Fast AI Diagramming</strong>: Generate architecture, sequence, and state SVGs via x-cmd Draw from requirements to draft a one-page design doc in a few prompts</li><li><strong>Easy Iteration</strong>: Update diagram definitions through AI when requirements shift, skipping manual layout and connector rework</li><li><strong>URL as Data</strong>: x-cmd Draw encodes diagrams in URL parameters, letting AI Agents read/edit directly and teams maintain them via scripts and CI</li></ul><p><a href="https://www.x-cmd.com/es/blog/261206/">Leer más<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Diagramación rápida con IA</strong>: genera diagramas de arquitectura, secuencia y estado en SVG mediante x-cmd Draw, y convierte los requisitos en un borrador de documento de diseño de una página con solo unas pocas instrucciones</li><li><strong>Iteración sencilla</strong>: actualiza las definiciones de los diagramas mediante IA cuando cambian los requisitos, sin tener que rehacer manualmente la distribución ni los conectores</li><li><strong>La URL como datos</strong>: x-cmd Draw codifica los diagramas en parámetros de URL, lo que permite que los agentes de IA los lean y editen directamente y que los equipos los mantengan mediante scripts y CI</li></ul><p><a href="https://www.x-cmd.com/es/blog/261206/">Leer más<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[[261204] Analyzed 1,274 Open-Source Release Records: Some Release Like Clockwork, Others Firefight Within 6 Hours]]></title>
+            <title><![CDATA[[261204] Analicé 1.274 registros de lanzamientos de código abierto: algunos publican como un reloj y otros apagan incendios en menos de 6 horas]]></title>
             <link>https://www.x-cmd.com/es/blog/261204/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/es/blog/261204/</guid>
             <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Release Timing</strong>: Peaks on Thursday (26%) and UTC 16:00–20:00, reflecting team schedules</li><li><strong>Cadence Split</strong>: 6–8 day weekly cycles (Deno) vs. &lt;6h hotfixes (Ruff at 16%); Neovim mostly &gt;15 days</li><li><strong>Size Growth</strong>: Deno hit 42 MB and Bun 51.3 MB, raising CI, image, and bandwidth costs</li><li><strong>Release Notes</strong>: Wider communities drive automation (Bun/Ruff contributors surged) and tighter summaries (Neovim down to 5 items)</li></ul><p><a href="https://www.x-cmd.com/es/blog/261204/">Leer más<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Momento de los lanzamientos</strong>: Picos los jueves (26 %) y de 16:00 a 20:00 UTC, lo que refleja los horarios de los equipos</li><li><strong>División de la cadencia</strong>: ciclos semanales de 6–8 días (Deno) frente a parches críticos de menos de 6 h (Ruff, con un 16 %); Neovim, en su mayoría, más de 15 días</li><li><strong>Crecimiento del tamaño</strong>: Deno alcanzó los 42 MB y Bun los 51,3 MB, lo que incrementa los costes de CI, de las imágenes y del ancho de banda</li><li><strong>Notas de lanzamiento</strong>: Las comunidades más grandes impulsan la automatización (los colaboradores de Bun/Ruff se dispararon) y los resúmenes más concisos (Neovim bajó a 5 elementos)</li></ul><p><a href="https://www.x-cmd.com/es/blog/261204/">Leer más<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
