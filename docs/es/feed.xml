@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/es/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Tue, 08 Dec 2026 00:15:38 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 03:31:30 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,15 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/es/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[261208] Ditch Messy Project Plans and Let AI Generate Gantt Charts in One Click]]></title>
+            <link>https://www.x-cmd.com/es/blog/261208/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/es/blog/261208/</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>AI-Generated Gantt Charts</strong>: Turn AI task breakdowns and estimates into previewable Markdown Gantt charts via x-cmd Draw without manual copying</li><li><strong>Timeline Clarity</strong>: See dependencies, parallel tasks, and milestones at once, and regenerate quickly when plans shift</li><li><strong>Cross-Scenario Fit</strong>: Works for software feature schedules as well as everyday plans like product promotions</li><li><strong>Datalink Portability</strong>: Tasks, dates, and durations live in the URL so AI reads exact data without parsing images, and edited links stay shareable</li></ul><p><a href="https://www.x-cmd.com/es/blog/261208/">Leer más<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[261206] ¿Dedicas medio día a dibujar diagramas antes incluso de empezar a programar?]]></title>
             <link>https://www.x-cmd.com/es/blog/261206/</link>
@@ -2700,15 +2709,6 @@
             <guid isPermaLink="false">https://www.x-cmd.com/es/blog/250911/</guid>
             <pubDate>Thu, 11 Sep 2025 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>La biblioteca oficial de cliente Rust de Google Cloud se lanza en su versión 1.0, lo que marca que la biblioteca ha alcanzado un estado listo para producción. La nueva versión ofrece soporte asíncrono para más de 140 servicios de Google Cloud, incluidos Cloud Storage, Vertex AI y otros, e integra una potente biblioteca de autenticación y una serie de funcionalidades prácticas, como reintentos automáticos, manejo de errores y soporte para streaming.</p><p><a href="https://www.x-cmd.com/es/blog/250911/">Leer más<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[[250910] Tilde lanza TildeOpen LLM: el modelo de inteligencia artificial de código abierto creado para los idiomas europeos]]></title>
-            <link>https://www.x-cmd.com/es/blog/250910/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/es/blog/250910/</guid>
-            <pubDate>Wed, 10 Sep 2025 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>La empresa letona de inteligencia artificial Tilde ha publicado su primer modelo de lenguaje (LLM) de código abierto, TildeOpen LLM, centrado en los idiomas europeos, en particular en aquellos que están poco representados en los LLM más extendidos. El modelo fue desarrollado por encargo del Consejo de Europa con el objetivo de ofrecer una solución más precisa, más segura y más conforme con los estándares europeos de privacidad de datos, y ya está disponible de forma gratuita en la plataforma Hugging Face.</p><p><a href="https://www.x-cmd.com/es/blog/250910/">Leer más<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

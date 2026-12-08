@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Tue, 08 Dec 2026 00:19:10 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 03:35:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,15 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[261208] Ditch Messy Project Plans and Let AI Generate Gantt Charts in One Click]]></title>
+            <link>https://www.x-cmd.com/blog/261208/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/blog/261208/</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>AI-Generated Gantt Charts</strong>: Turn AI task breakdowns and estimates into previewable Markdown Gantt charts via x-cmd Draw without manual copying</li><li><strong>Timeline Clarity</strong>: See dependencies, parallel tasks, and milestones at once, and regenerate quickly when plans shift</li><li><strong>Cross-Scenario Fit</strong>: Works for software feature schedules as well as everyday plans like product promotions</li><li><strong>Datalink Portability</strong>: Tasks, dates, and durations live in the URL so AI reads exact data without parsing images, and edited links stay shareable</li></ul><p><a href="https://www.x-cmd.com/blog/261208/">Read more<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[261206] Spending Half a Day Drawing Diagrams Before Coding Even Starts?]]></title>
             <link>https://www.x-cmd.com/blog/261206/</link>
@@ -2700,15 +2709,6 @@
             <guid isPermaLink="false">https://www.x-cmd.com/blog/250911/</guid>
             <pubDate>Thu, 11 Sep 2025 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Google Cloud's official Rust client libraries have officially released version 1.0, marking the libraries as production-ready. The new version offers asynchronous support for over 140 Google Cloud services, including Cloud Storage and Vertex AI, and integrates powerful authentication libraries and a suite of useful features like automatic retries, error handling, and streaming support.</p><p><a href="https://www.x-cmd.com/blog/250911/">Read more<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[[250910] Tilde Releases TildeOpen LLM: An Open-Source AI Model Tailored for European Languages]]></title>
-            <link>https://www.x-cmd.com/blog/250910/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/blog/250910/</guid>
-            <pubDate>Wed, 10 Sep 2025 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Latvian AI company Tilde has launched its first open-source Large Language Model (LLM), TildeOpen LLM, which focuses on European languages, particularly those underrepresented in mainstream LLMs. Commissioned by the European Commission, the model aims to provide more accurate, secure, and EU data privacy-compliant solutions and is available for free on the Hugging Face platform.</p><p><a href="https://www.x-cmd.com/blog/250910/">Read more<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
