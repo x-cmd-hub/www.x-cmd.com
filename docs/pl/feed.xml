@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/pl/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Wed, 09 Dec 2026 00:28:02 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 08:39:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -15,11 +15,11 @@
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/pl/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[[261208] Ditch Messy Project Plans and Let AI Generate Gantt Charts in One Click]]></title>
+            <title><![CDATA[[261208] Zrezygnuj z chaotycznych planów projektów i pozwól AI jednym kliknięciem generować wykresy Gantta]]></title>
             <link>https://www.x-cmd.com/pl/blog/261208/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/pl/blog/261208/</guid>
             <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>AI-Generated Gantt Charts</strong>: Turn AI task breakdowns and estimates into previewable Markdown Gantt charts via x-cmd Draw without manual copying</li><li><strong>Timeline Clarity</strong>: See dependencies, parallel tasks, and milestones at once, and regenerate quickly when plans shift</li><li><strong>Cross-Scenario Fit</strong>: Works for software feature schedules as well as everyday plans like product promotions</li><li><strong>Datalink Portability</strong>: Tasks, dates, and durations live in the URL so AI reads exact data without parsing images, and edited links stay shareable</li></ul><p><a href="https://www.x-cmd.com/pl/blog/261208/">Czytaj dalej<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Wykresy Gantta generowane przez AI</strong>: Zamień rozbicie zadań i szacunki wykonane przez AI w gotowe do wyświetlenia wykresy Gantta w Markdownie za pomocą x-cmd Draw, bez ręcznego kopiowania</li><li><strong>Jasność harmonogramu</strong>: Zobacz w jednym miejscu zależności, zadania równoległe i kamienie milowe oraz szybko wygeneruj nowy wykres, gdy plan się zmieni</li><li><strong>Uniwersalność zastosowań</strong>: Działa zarówno dla harmonogramów funkcji oprogramowania, jak i codziennych planów, takich jak promocje produktów</li><li><strong>Przenośność dzięki Datalink</strong>: Zadania, daty i czasy trwania znajdują się w linku, więc AI odczytuje dokładne dane bez analizowania obrazu, a edytowane linki można nadal udostępniać</li></ul><p><a href="https://www.x-cmd.com/pl/blog/261208/">Czytaj dalej<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

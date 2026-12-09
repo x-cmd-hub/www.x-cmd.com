@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/ja/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Wed, 09 Dec 2026 00:26:24 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 08:36:55 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -15,11 +15,11 @@
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[[261208] Ditch Messy Project Plans and Let AI Generate Gantt Charts in One Click]]></title>
+            <title><![CDATA[[261208] 雑然としたプロジェクト計画をやめて、AIにワンクリックでガントチャートを作らせよう]]></title>
             <link>https://www.x-cmd.com/ja/blog/261208/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261208/</guid>
             <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>AI-Generated Gantt Charts</strong>: Turn AI task breakdowns and estimates into previewable Markdown Gantt charts via x-cmd Draw without manual copying</li><li><strong>Timeline Clarity</strong>: See dependencies, parallel tasks, and milestones at once, and regenerate quickly when plans shift</li><li><strong>Cross-Scenario Fit</strong>: Works for software feature schedules as well as everyday plans like product promotions</li><li><strong>Datalink Portability</strong>: Tasks, dates, and durations live in the URL so AI reads exact data without parsing images, and edited links stay shareable</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261208/">続きを読む<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>AI生成ガントチャート</strong>：x-cmd Drawを使って、AIによるタスクの分解と見積もりを、手動でコピーすることなくプレビュー可能なMarkdownガントチャートに変換</li><li><strong>タイムラインの明快さ</strong>：依存関係、並列タスク、マイルストーンを一目で確認でき、計画が変更された場合もすばやく再生成できる</li><li><strong>さまざまなシナリオへの適合</strong>：ソフトウェア機能のスケジュールだけでなく、新商品プロモーションなどの日常的な計画にも最適</li><li><strong>Datalinkの可搬性</strong>：タスク、日付、期間はURLに保持されるため、AIが画像を解析しなくても正確なデータを読み取れます。編集したリンクも共有可能</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261208/">続きを読む<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
