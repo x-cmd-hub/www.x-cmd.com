@@ -335,6 +335,7 @@ x install <package>
 - [whispercpp](/ko/whispercpp): OpenAI의 Whisper 모델을 C/C++로 포팅한 것
 - [whisperlivekit](/ko/whisperlivekit): 초저지연 자체 호스팅 음성 인식 기능으로 화자 식별도 지원합니다
 - [yai](/ko/yai): OpenAI ChatGPT를 사용해 명령을 만들어 실행해 주는 터미널용 어시스턴트.
+- [zoetrope](/ko/zoetrope): Claude Code나 Codex 세션을 실시간 플로우 그래프로 바꾸는 터미널 UI. 메인 에이전트, 서브에이전트, 모든 도구 호출을 보여줍니다
 
 ### GUI 앱
 
@@ -966,6 +967,7 @@ x install <package>
 - [textual-paint](/ko/textual-paint): :art: 터미널에서 즐기는 MS Paint.
 - [tuios](/ko/tuios): 터미널 UI 운영체제 (터미널 멀티플렉서)
 - [vim](/ko/vim): Vim은 오래된 UNIX 편집기 Vi를 크게 개선한 버전입니다
+- [vl](/ko/vl): 터미널에서 VS Code처럼 코드를 읽고, Git diff를 검토하고, 빠르게 편집하세요
 - [wordgrinder](/ko/wordgrinder): 방해하지 않고 일에 집중하게 해 주는 워드 프로세서
 - [ytm-player](/ko/ytm-player): vim 키바인딩, 동기화된 가사, 크로스 플랫폼 미디어 키를 지원하는 YouTube Music TUI 클라이언트
 - [zf](/ko/zf): 파일 경로 필터링을 위한 명령줄 퍼지 파인더 및 zig 모듈
@@ -1538,11 +1540,13 @@ x install <package>
 - [spotui](/ko/spotui): spotui는 터미널 속의 Spotify입니다.
 - [stego](/ko/stego): stego는 스테가노그래피를 위한 만능 칼입니다
 - [streamtop](/ko/streamtop): streamtop는 HLS, DASH, IPTV, WHEP 스트림을 모니터링하는 Rust 기반 TUI/CLI 입니다 — 와이어 프로브, TR 101 290, SCTE-35, linter 점수, Prometheus 메트릭, CI 친화적 요약 JSON.
+- [tdl-next](/ko/tdl-next): 빠르고 재개 가능한 Telegram 다운로더·업로더·익스포터, CLI와 전체 화면 TUI 지원
 - [terminal-image-cli](/ko/terminal-image-cli): 터미널에 이미지 표시
 - [termsvg](/ko/termsvg): 터미널을 애니메이션 SVG 이미지로 기록, 공유 및 내보내기
 - [themer](/ko/themer): 편집기, 터미널, 배경화면 등을 위한 사용자 지정 가능한 테마 생성기.
 - [tinify](/ko/tinify): Tinify(이미지 압축) API용 Node.js 클라이언트.
 - [tintin](/ko/tintin): TinTin++ (tt++라고도 함)는 Android, iOS, Linux, Mac OS X, Windows용 무료 MUD 클라이언트입니다.
+- [tubetui](/ko/tubetui): 터미널에서 YouTube와 내 동영상·음악을: 탭, kitty에 삽입된 영상, 구독과 재생목록, 이어서 보기, 다운로드, SponsorBlock, 챕터, 댓글, 브라우저 로그인 지원
 - [vhs](/ko/vhs): 터미널 동작을 비디오 파일로 기록하는 명령줄 녹화 도구
 - [video-to-ascii](/ko/video-to-ascii): ASCII 문자를 사용해 터미널에서 동영상을 재생하는 간단한 파이썬 패키지
 - [whisper](/ko/whisper): 대규모 약한 지도 학습을 통한 강력한 음성 인식
@@ -1687,6 +1691,7 @@ x install <package>
 - [traceroute](/ko/traceroute): 원본 호스트에서 대상 호스트까지 데이터 패킷의 경로를 추적하는 네트워크 진단 도구입니다.
 - [trippy](/ko/trippy): Trippy는 traceroute와 ping의 기능을 결합하여 네트워크 문제 분석을 지원하도록 설계되었습니다.
 - [trurl](/ko/trurl): trurl은 tr과 같은 취지에서 만들어졌지만 URL을 위한 도구입니다.
+- [ttl](/ko/ttl): 더 나은 mtr. 실시간 TUI, 홉별 손실·지연 통계, ASN 및 지리 조회, ECMP 경로 탐지, MPLS 라벨 파싱을 갖춘 빠르고 현대적인 traceroute
 - [tun2brook](/ko/tun2brook): Brook GUI의 CLI 버전입니다.
 - [tunasync](/ko/tunasync): 미러 작업 관리 도구입니다.
 - [unifly](/ko/unifly): 🌐 사람과 에이전트를 위한 우아한 UniFi 네트워크 관리 CLI & TUI
@@ -1963,6 +1968,7 @@ x install <package>
 - [qman](/ko/qman): 우리 터미널을 위한 더 현대적인 man 페이지 뷰어
 - [treemd](/ko/treemd): 트리 구조 탐색을 지원하는 (TUI/CLI) markdown 탐색기.
 - [wiki-tui](/ko/wiki-tui): wiki-tui는 Rust로 작성된 간단하고 사용하기 쉬운 Wikipedia 텍스트 사용자 인터페이스입니다
+- [zlib](/ko/zlib): 당신과 AI 에이전트를 위한 Z-Library CLI: 전자책 검색·다운로드, 표지와 메타데이터 확인, Kindle·WeRead 전송 지원, 전체 화면 TUI와 로컬 OPDS 카탈로그 서버 포함
 
 ### 과학 계산
 
@@ -2338,6 +2344,7 @@ x install <package>
 - [convco](/ko/convco): 컨벤셔널 커밋, 체인지로그, 버전 관리, 검증
 - [critique](/ko/critique): git 변경 사항을 검토하기 위한 TUI
 - [czg](/ko/czg): 표준화된 git 커밋 메시지를 생성하는 대화형 CLI
+- [diff-tour](/ko/diff-tour): git 변경을 가이드 투어로 바꿔, 숙련된 엔지니어가 diff를 읽는 것처럼 한 걸음씩 안내하는 읽기 전용 TUI
 - [diffnav](/ko/diffnav): delta를 기반으로 한 git diff 페이지저, GitHub 스타일 파일 트리 제공
 - [eureka](/ko/eureka): eureka는 선호하는 편집기로 아이디어를 빠르게 기록한 뒤 해당 아이디어를 커밋하고 아이디어 git 저장소에 푸시할 수 있게 해 주는 CLI 도구입니다
 - [forgit](/ko/forgit): fzf로 구동되어 Git을 대화형으로 사용하기 위한 유틸리티 도구

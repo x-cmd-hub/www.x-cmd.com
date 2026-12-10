@@ -335,6 +335,7 @@ x install <package>
 - [whispercpp](/whispercpp): Port of OpenAI's Whisper model in C/C++
 - [whisperlivekit](/whisperlivekit): Ultra-low-latency, self-hosted speech-to-text with speaker identification
 - [yai](/yai): An assistant for your terminal, using OpenAI ChatGPT to build and run commands for you.
+- [zoetrope](/zoetrope): A terminal UI that turns a Claude Code or Codex session into a live flow graph: the main agent, its subagents, and every tool call
 
 ### GUI Application
 
@@ -966,6 +967,7 @@ x install <package>
 - [textual-paint](/textual-paint): :art: MS Paint in your terminal.
 - [tuios](/tuios): Terminal UI OS (Terminal Multiplexer)
 - [vim](/vim): Vim is a greatly improved version of the good old UNIX editor Vi
+- [vl](/vl): Read code, review Git diffs, and make quick edits right in your terminal, just like in VS Code
 - [wordgrinder](/wordgrinder): A word processor which gets the hell out of your way and lets you get some work done.
 - [ytm-player](/ytm-player): YouTube Music TUI client with vim keybindings, synced lyrics, and cross-platform media keys
 - [zf](/zf): a commandline fuzzy finder and zig module designed for filtering filepaths
@@ -1538,11 +1540,13 @@ x install <package>
 - [spotui](/spotui): spotui is Spotify in the terminal.
 - [stego](/stego): stego is a steganographic swiss army knife
 - [streamtop](/streamtop): streamtop is a Rust TUI/CLI for monitoring HLS, DASH, IPTV and WHEP streams — wire probes, TR 101 290, SCTE-35, linter score, Prometheus metrics and CI-friendly summary JSON.
+- [tdl-next](/tdl-next): A fast, resumable Telegram downloader, uploader and exporter with a CLI and a full-screen TUI
 - [terminal-image-cli](/terminal-image-cli): Display images in the terminal
 - [termsvg](/termsvg): Record, share and export your terminal as a animated SVG image
 - [themer](/themer): Customizable theme generator for editors, terminals, wallpaper, and more.
 - [tinify](/tinify): Node.js client for the Tinify (Compression Image) API.
 - [tintin](/tintin): TinTin++ (aka tt++) is a free Mud client for Android, iOS, Linux, Mac OS X and Windows.
+- [tubetui](/tubetui): YouTube and your own videos and music in the terminal: tabs, video embedded in kitty, subscriptions and playlists, resume, downloads, SponsorBlock, chapters, comments and browser login
 - [vhs](/vhs): Command line recording tool, used to record terminal operations into video files
 - [video-to-ascii](/video-to-ascii): A simple python package for playing videos in the terminal using ASCII characters
 - [whisper](/whisper): Robust Speech Recognition via Large-Scale Weak Supervision
@@ -1687,6 +1691,7 @@ x install <package>
 - [traceroute](/traceroute): A network diagnostic tool used to track the path of data packets from the source host to the target host
 - [trippy](/trippy): Trippy combines the functionality of traceroute and ping and is designed to assist with the analysis of networking issues
 - [trurl](/trurl): trurl is a tool in a similar spirit of tr but for URLs
+- [ttl](/ttl): A better mtr: a fast, modern traceroute with a real-time TUI, per-hop loss and latency stats, ASN and geo lookups, ECMP path discovery, and MPLS label parsing
 - [tun2brook](/tun2brook): The CLI version of Brook GUI
 - [tunasync](/tunasync): Mirror job management tool
 - [unifly](/unifly): 🌐 Elegant UniFi network management CLI & TUI - for humans and agents
@@ -1963,6 +1968,7 @@ x install <package>
 - [qman](/qman): A more modern man page viewer for our terminals
 - [treemd](/treemd): A (TUI/CLI) markdown navigator with tree-based structural navigation.
 - [wiki-tui](/wiki-tui): wiki-tui is a simple and easy-to-use Wikipedia text user interface written in rust
+- [zlib](/zlib): A Z-Library CLI for you and your AI agents: search and download e-books, view covers and metadata, send them to Kindle or WeRead, plus a full-screen TUI and a local OPDS catalog server
 
 ### Scientific Computing
 
@@ -2338,6 +2344,7 @@ x install <package>
 - [convco](/convco): Conventional commits, changelog, versioning, validation
 - [critique](/critique): TUI for reviewing git changes
 - [czg](/czg): Interactive CLI that generate standardized git commit messages
+- [diff-tour](/diff-tour): Turns a git change into a guided tour: a read-only TUI that walks you through a diff the way a senior engineer reads it
 - [diffnav](/diffnav): A git diff pager based on delta but with a file tree, à la GitHub.
 - [eureka](/eureka): eureka is a CLI tool that allows you to quickly write down an idea using your preferred editor, and then have the idea committed and pushed to your idea git repository
 - [forgit](/forgit): A utility tool powered by fzf for using Git interactively.

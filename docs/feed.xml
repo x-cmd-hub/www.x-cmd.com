@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Thu, 10 Dec 2026 08:48:14 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 12:19:05 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -205,12 +205,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[200,000 High-Scoring Tech Posts Show: The More Mature the Technology, the Less People Discuss It]]></title>
+            <title><![CDATA[200,000 High-Scoring Tech Posts Show: The More Mature the Technology, the Less Often It Shows Up on Trending Lists]]></title>
             <link>https://www.x-cmd.com/blog/261210-mature-tech-discussion/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/blog/261210-mature-tech-discussion/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[AI Took Over the Conversation: The share of titles containing AI/LLM climbed from 2.44% in 2022 to 16.49% in 2026, and has been the single most... (2026-12-10 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>AI Took Over the Conversation</strong>: The share of titles containing AI/LLM climbed from 2.44% in 2022 to 16.49% in 2026, and has been the single most common term since 2023</li><li><strong>Python Slipped Away Quietly</strong>: Its share of high-scoring post titles fell from 1.68% in 2012 all the way down to 0.38% in 2026</li><li><strong>Older Tools Are the Same</strong>: Docker peaked at 0.53% in 2014 and Kubernetes at 0.40% in 2018; by 2026 they are down to 0.12% and 0.07%</li><li><strong>Not Every Topic Is Discussed Alike</strong>: Posts with a question in the title collect the most comments, while Show HN posts collect the fewest</li><li><strong>The Bar Keeps Rising</strong>: The median score needed to crack the daily top ten has gone from 171 in 2012 to 408 in 2026</li></ul><p><a href="https://www.x-cmd.com/blog/261210-mature-tech-discussion/">Read more<a/></p>]]></content:encoded>
+            <description><![CDATA[Mature Tech Steps Aside: Python's share of high-scoring post titles fell from 1.68% in 2012 to 0.38% in 2026, and Docker and Kubernetes are long past... (2026-12-10 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Mature Tech Steps Aside</strong>: Python's share of high-scoring post titles fell from 1.68% in 2012 to 0.38% in 2026, and Docker and Kubernetes are long past their hype</li><li><strong>AI Takes Over</strong>: Titles containing AI/LLM were under 3% in 2022 and had reached 16.49% by 2026</li><li><strong>AI Posts Are More Numerous and Score Higher</strong>: Such posts grew from 266 in 2016 to 2,209 in 2026, and their median score sits 33 points above that of other posts</li><li><strong>Points Are Not Discussion</strong>: In an 800-post sample, posts with a question in the title collected a median of 197.5 comments, while a ceasefire story with 605 points triggered 2,031 comments</li><li><strong>The Bar Keeps Rising</strong>: The median score for tenth place on the daily chart went from 171 in 2012 to 408 in 2026</li></ul><p><a href="https://www.x-cmd.com/blog/261210-mature-tech-discussion/">Read more<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -275,12 +275,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Stop Staring at the Cloud and AI: The Subsea Cables Carrying 99% of Cross-Border Traffic Are Nearing Retirement]]></title>
+            <title><![CDATA[Submarine Cables Are Ageing: Nearly Half of Them Have Been in Service for Over 15 Years]]></title>
             <link>https://www.x-cmd.com/blog/261210-submarine-cable-retirement/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/blog/261210-submarine-cable-retirement/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Nearly Half Are Already Old: Of 516 cable systems, 49.8% have been in service for more than 15 years and the median age is 15 years; the oldest... (2026-12-10 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Nearly Half Are Already Old</strong>: Of 516 cable systems, 49.8% have been in service for more than 15 years and the median age is 15 years; the oldest routes trace back to 1989</li><li><strong>Designed for Only 25 Years</strong>: A transoceanic route often takes years to build and hundreds of millions of dollars to fund, while software updates ship in weeks</li><li><strong>The Trunks Are the Oldest</strong>: Of the 27 trunk cables at least 15,000 km long, 12 entered service before 2005; at the same time 53% of all cables are shorter than 1,000 km</li><li><strong>Just a Few Chokepoints</strong>: 29 systems land on the two sides of the Singapore Strait, 33 run through the Red Sea corridor, 16 at Mumbai, and 15 at Batam</li><li><strong>86% of Faults Are Human</strong>: Roughly 200 cable faults occur worldwide each year, with fishing responsible for 57% and ship anchors for 29%</li></ul><p><a href="https://www.x-cmd.com/blog/261210-submarine-cable-retirement/">Read more<a/></p>]]></content:encoded>
+            <description><![CDATA[Nearly Half Are Already Old: About 49.8% of the world's cables have been in service for over 15 years, the median service age is 15 years, and some... (2026-12-10 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Nearly Half Are Already Old</strong>: About 49.8% of the world's cables have been in service for over 15 years, the median service age is 15 years, and some routes trace back to 1989</li><li><strong>Lengths Vary Widely</strong>: More than half of all cable length is under 1,000 km; among transoceanic routes, SEA-ME-WE 3 runs about 39,000 km and 2Africa about 45,000 km</li><li><strong>The Chokepoints Are Few</strong>: Singapore, Mumbai, Batam and other landing hubs carry large numbers of cables; the Matsu Islands off Taiwan saw their outbound cables cut 27 times between 2018 and 2022</li><li><strong>86% of Faults Come from People and Boats</strong>: Around 200 cable faults occur worldwide each year, and 86% are tied to fishing activity and ship anchors</li><li><strong>Faults Raise Latency and Repairs Are Expensive</strong>: Around the Rubymar incident the median latency between Singapore and London rose by about 13 ms, and a single repair runs 500,000 to 1 million dollars</li></ul><p><a href="https://www.x-cmd.com/blog/261210-submarine-cable-retirement/">Read more<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -295,7 +295,7 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Draw a Diagram to See What a PR Changed at a Glance]]></title>
+            <title><![CDATA[No Need to Read a Complex PR File by File: A Few Diagrams Make It Clear]]></title>
             <link>https://www.x-cmd.com/blog/261210/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/blog/261210/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>

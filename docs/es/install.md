@@ -335,6 +335,7 @@ x install <package>
 - [whispercpp](/es/whispercpp): Port del modelo Whisper de OpenAI a C/C++
 - [whisperlivekit](/es/whisperlivekit): Conversión de voz a texto con latencia ultrabaja, autoalojada e identificación del hablante
 - [yai](/es/yai): Un asistente para tu terminal que usa OpenAI ChatGPT para crear y ejecutar comandos por ti.
+- [zoetrope](/es/zoetrope): Una UI de terminal que convierte una sesión de Claude Code o Codex en un grafo de flujo en vivo: el agente principal, sus subagentes y cada llamada a herramientas
 
 ### Aplicaciones GUI
 
@@ -966,6 +967,7 @@ x install <package>
 - [textual-paint](/es/textual-paint): :art: MS Paint en tu terminal.
 - [tuios](/es/tuios): Sistema operativo con interfaz de terminal (multiplexor de terminal)
 - [vim](/es/vim): Vim es una versión muy mejorada del buen y viejo editor de UNIX Vi
+- [vl](/es/vl): Lee código, revisa diffs de Git y haz ediciones rápidas directamente en la terminal, igual que en VS Code
 - [wordgrinder](/es/wordgrinder): Un procesador de texto que no se estorba y te deja hacer trabajo de verdad.
 - [ytm-player](/es/ytm-player): Cliente TUI de YouTube Music con atajos de teclado de vim, letras sincronizadas y teclas multimedia multiplataforma
 - [zf](/es/zf): Un buscador difuso de línea de comandos y módulo zig diseñado para filtrar rutas de archivos
@@ -1538,11 +1540,13 @@ x install <package>
 - [spotui](/es/spotui): spotui es Spotify en el terminal.
 - [stego](/es/stego): stego es un cuchillo multifunción de esteganografía
 - [streamtop](/es/streamtop): streamtop es una TUI/CLI en Rust para supervisar transmisiones HLS, DASH, IPTV y WHEP — sondas de cable, TR 101 290, SCTE-35, puntuación del linter, métricas de Prometheus y JSON de resumen compatible con CI.
+- [tdl-next](/es/tdl-next): Un descargador, uploader y exportador de Telegram rápido y reanudable, con CLI y TUI a pantalla completa
 - [terminal-image-cli](/es/terminal-image-cli): Mostrar imágenes en la terminal
 - [termsvg](/es/termsvg): Grabar, compartir y exportar tu terminal como una imagen SVG animada
 - [themer](/es/themer): Generador de temas personalizable para editores, terminales, fondos de pantalla y más.
 - [tinify](/es/tinify): Cliente de Node.js para la API de Tinify (compresión de imágenes).
 - [tintin](/es/tintin): TinTin++ (también conocido como tt++) es un cliente MUD gratuito para Android, iOS, Linux, Mac OS X y Windows.
+- [tubetui](/es/tubetui): YouTube y tus propios vídeos y música en la terminal: pestañas, vídeo incrustado en kitty, suscripciones y listas de reproducción, continuar donde lo dejaste, descargas, SponsorBlock, capítulos, comentarios e inicio de sesión con el navegador
 - [vhs](/es/vhs): Herramienta de grabación desde la línea de comandos, usada para grabar las operaciones del terminal en archivos de vídeo
 - [video-to-ascii](/es/video-to-ascii): Un paquete de python sencillo para reproducir vídeos en la terminal usando caracteres ASCII
 - [whisper](/es/whisper): Reconocimiento de voz robusto mediante supervisión débil a gran escala
@@ -1687,6 +1691,7 @@ x install <package>
 - [traceroute](/es/traceroute): Una herramienta de diagnóstico de red para rastrear la ruta de los paquetes de datos desde el host de origen al host de destino
 - [trippy](/es/trippy): Trippy combina la funcionalidad de traceroute y ping, y está diseñado para ayudar en el análisis de problemas de red
 - [trurl](/es/trurl): trurl es una herramienta en el mismo espíritu que tr, pero para URLs
+- [ttl](/es/ttl): Un mtr mejor: traceroute rápido y moderno con TUI en tiempo real, estadísticas de pérdida y latencia por salto, consultas de ASN y geolocalización, detección de rutas ECMP y análisis de etiquetas MPLS
 - [tun2brook](/es/tun2brook): La versión CLI de Brook GUI
 - [tunasync](/es/tunasync): Herramienta de gestión de trabajos de espejo
 - [unifly](/es/unifly): 🌐 CLI y TUI elegantes para la gestión de redes UniFi, para personas y agentes
@@ -1963,6 +1968,7 @@ x install <package>
 - [qman](/es/qman): Un visor de páginas de manual más moderno para nuestros terminales
 - [treemd](/es/treemd): Un navegador de markdown (TUI/CLI) con navegación estructural basada en árbol.
 - [wiki-tui](/es/wiki-tui): wiki-tui es una interfaz de usuario de texto de Wikipedia simple y fácil de usar escrita en Rust
+- [zlib](/es/zlib): Una CLI de Z-Library para ti y tus agentes de IA: busca y descarga libros electrónicos, consulta portadas y metadatos, envíalos a Kindle o WeRead, además de una TUI a pantalla completa y un servidor local de catálogo OPDS
 
 ### Computación científica
 
@@ -2338,6 +2344,7 @@ x install <package>
 - [convco](/es/convco): Commits convencionales, changelog, versionado, validación
 - [critique](/es/critique): TUI para revisar cambios en git
 - [czg](/es/czg): CLI interactiva que genera mensajes de commit de git estandarizados
+- [diff-tour](/es/diff-tour): Convierte un cambio de git en un recorrido guiado: una TUI de solo lectura que te lleva por el diff como lo leería un ingeniero sénior
 - [diffnav](/es/diffnav): Un paginador de git diff basado en delta pero con un árbol de archivos al estilo de GitHub
 - [eureka](/es/eureka): eureka es una herramienta de CLI que te permite escribir rápidamente una idea con tu editor preferido y luego hacer que esa idea se confirme y se publique en tu repositorio git de ideas
 - [forgit](/es/forgit): Una herramienta bazada en fzf para usar Git de forma interactiva

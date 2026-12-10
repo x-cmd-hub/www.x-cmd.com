@@ -335,6 +335,7 @@ x install <package>
 - [whispercpp](/pl/whispercpp): Port modelu Whisper firmy OpenAI do C/C++
 - [whisperlivekit](/pl/whisperlivekit): Konwersja mowy na tekst z ultraniskim opóźnieniem, hostowana samodzielnie, z identyfikacją mówcy
 - [yai](/pl/yai): Asystent terminala, który używa OpenAI ChatGPT do tworzenia i uruchamiania poleceń za Ciebie.
+- [zoetrope](/pl/zoetrope): Terminalowe UI, które zamienia sesję Claude Code lub Codexu w żywy graf przepływu: głównego agenta, jego subagentów i każde wywołanie narzędzia
 
 ### Aplikacje GUI
 
@@ -966,6 +967,7 @@ x install <package>
 - [textual-paint](/pl/textual-paint): :art: MS Paint w Twoim terminalu.
 - [tuios](/pl/tuios): System operacyjny z interfejsem terminalowym (multiplexer terminala)
 - [vim](/pl/vim): Vim to znacznie ulepszona wersja starego dobrego edytora UNIX Vi
+- [vl](/pl/vl): Czytaj kod, przeglądaj diffy Git i szybko edytuj pliki w terminalu, tak jak w VS Code
 - [wordgrinder](/pl/wordgrinder): Edytor tekstu, który nie przeszkadza i pozwala Ci spokojnie pracować.
 - [ytm-player](/pl/ytm-player): Klient TUI YouTube Music z przypisaniami klawiszy vim, zsynchronizowanym tekstem piosenek i klawiszami multimedialnymi działającymi na różnych platformach
 - [zf](/pl/zf): Wiersz poleceń fuzzy finder i moduł zig do filtrowania ścieżek plików
@@ -1538,11 +1540,13 @@ x install <package>
 - [spotui](/pl/spotui): spotui to Spotify w terminalu.
 - [stego](/pl/stego): stego to uniwersalny nóż steganograficzny
 - [streamtop](/pl/streamtop): streamtop to TUI/CLI w Rustie do monitorowania strumieni HLS, DASH, IPTV i WHEP — sondy przewodowe, TR 101 290, SCTE-35, wynik lintera, metryki Prometheus i podsumowanie JSON przyjazne CI.
+- [tdl-next](/pl/tdl-next): Szybki, wznowialny pobieracz, wysyłacz i eksporter dla Telegrama, z CLI i pełnoekranowym TUI
 - [terminal-image-cli](/pl/terminal-image-cli): Wyświetlanie obrazów w terminalu
 - [termsvg](/pl/termsvg): Nagrywaj, udostępniaj i eksportuj terminal jako animowany obraz SVG
 - [themer](/pl/themer): Konfigurowalny generator motywów dla edytorów, terminali, tapet i nie tylko.
 - [tinify](/pl/tinify): Klient Node.js dla API Tinify (kompresja obrazów).
 - [tintin](/pl/tintin): TinTin++ (znany też jako tt++) to darmowy klient MUD dla systemów Android, iOS, Linux, Mac OS X i Windows.
+- [tubetui](/pl/tubetui): YouTube i własne filmy i muzyka w terminalu: zakładki, wideo osadzone w kitty, subskrypcje i playlisty, wstrzymanie od miejsca, pobieranie, SponsorBlock, rozdziały, komentarze i logowanie przez przeglądarkę
 - [vhs](/pl/vhs): Narzędzie do nagrywania z wiersza poleceń, służące do zapisywania operacji terminala w plikach wideo
 - [video-to-ascii](/pl/video-to-ascii): Prosty pakiet python do odtwarzania filmów w terminalu za pomocą znaków ASCII
 - [whisper](/pl/whisper): Solidne rozpoznawanie mowy za pomocą nadzorowanego uczenia na dużą skalę
@@ -1687,6 +1691,7 @@ x install <package>
 - [traceroute](/pl/traceroute): Narzędzie diagnostyczne sieci służące do śledzenia ścieżki pakietów danych od hosta źródłowego do hosta docelowego
 - [trippy](/pl/trippy): Trippy łączy funkcje traceroute i ping i został zaprojektowany, aby pomagać w analizie problemów z siecią
 - [trurl](/pl/trurl): trurl jest narzędziem w duchu podobnym do tr, ale dla URL
+- [ttl](/pl/ttl): Lepsze mtr: szybki, nowoczesny traceroute z TUI w czasie rzeczywistym, statystykami utraty i opóźnienia dla każdego hopu, wyszukiwaniem ASN i geolokalizacji, wykrywaniem ścieżek ECMP oraz parsowaniem etykiet MPLS
 - [tun2brook](/pl/tun2brook): Wersja CLI Brook GUI
 - [tunasync](/pl/tunasync): Narzędzie do zarządzania zadaniami mirror
 - [unifly](/pl/unifly): 🌐 Eleganckie CLI i TUI do zarządzania siecią UniFi – dla ludzi i agentów
@@ -1963,6 +1968,7 @@ x install <package>
 - [qman](/pl/qman): Bardziej nowoczesna przeglądarka stron man dla naszych terminali
 - [treemd](/pl/treemd): Nawigator markdown (TUI/CLI) z nawigacją strukturalną opartą na drzewie.
 - [wiki-tui](/pl/wiki-tui): wiki-tui to prosty i łatwy w użyciu tekstowy interfejs użytkownika Wikipedii napisany w Rust
+- [zlib](/pl/zlib): CLI Z-Library dla Ciebie i Twoich agentów AI: wyszukuj i pobieraj e-booki, oglądaj okładki i metadane, wysyłaj je do Kindle lub WeRead, a także pełnoekranowy TUI i lokalny serwer katalogu OPDS
 
 ### Obliczenia naukowe
 
@@ -2338,6 +2344,7 @@ x install <package>
 - [convco](/pl/convco): Konwencjonalne commity, changelog, wersjonowanie, walidacja
 - [critique](/pl/critique): TUI do przeglądania zmian git
 - [czg](/pl/czg): Interaktywne CLI generujące standaryzowane wiadomości commitów git
+- [diff-tour](/pl/diff-tour): Zamienia zmianę w git w przewodnik po diffie: TUI tylko do odczytu, który przeprowadza Cię przez diff tak, jak zrobiłby to doświadczony inżynier
 - [diffnav](/pl/diffnav): Paginator git diff oparty na delta, ale z drzewem plików w stylu GitHuba
 - [eureka](/pl/eureka): eureka to narzędzie CLI, które pozwala szybko zapisać pomysł w preferowanym edytorze, a następnie zatwierdzić go i wypchnąć do Twojego repozytorium git z pomysłami
 - [forgit](/pl/forgit): Narzędzie wspierane przez fzf do interaktywnej pracy z Gitem

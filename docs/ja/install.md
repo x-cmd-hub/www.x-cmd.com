@@ -335,6 +335,7 @@ x install <package>
 - [whispercpp](/ja/whispercpp): OpenAI の Whisper モデルを C/C++ に移植したもの
 - [whisperlivekit](/ja/whisperlivekit): 超低遅延のセルフホスト型音声認識で、話者の識別にも対応します
 - [yai](/ja/yai): OpenAI ChatGPT を使ってコマンドを構築・実行する、ターミナル用のアシスタント。
+- [zoetrope](/ja/zoetrope): Claude Code や Codex のセッションをリアルタイムのフローグラフにするターミナル UI。メインエージェント、サブエージェント、各ツール呼び出しを表示します
 
 ### GUI アプリ
 
@@ -966,6 +967,7 @@ x install <package>
 - [textual-paint](/ja/textual-paint): :art: ターミナルでMS Paint。
 - [tuios](/ja/tuios): ターミナルUI OS (ターミナルマルチプレクサー)
 - [vim](/ja/vim): Vim は古き良き UNIX エディタ Vi の大きく改良されたバージョンです
+- [vl](/ja/vl): ターミナル内で VS Code と同じようにコードの閲覧、Git diff のレビュー、素早い編集ができる
 - [wordgrinder](/ja/wordgrinder): 邪魔をせず作業に集中させてくれるワープロソフト
 - [ytm-player](/ja/ytm-player): vimのキーバインド、同期歌詞、クロスプラットフォームのメディアキーに対応したYouTube Music TUIクライアント
 - [zf](/ja/zf): ファイルパスのフィルタリング的命令ライン模糊検索ツール兼zigモジュール
@@ -1538,11 +1540,13 @@ x install <package>
 - [spotui](/ja/spotui): spotui はターミナルの中の Spotify です。
 - [stego](/ja/stego): stego はステガノグラフィ用の多功能ナイフです
 - [streamtop](/ja/streamtop): streamtop は HLS、DASH、IPTV、WHEP ストリームを監視する Rust 製の TUI/CLI — ケーブルプローブ、TR 101 290、SCTE-35、linter スコア、Prometheus メトリクス、CI 向けのサマリー JSON。
+- [tdl-next](/ja/tdl-next): 高速でレジューム対応な Telegram ダウンローダー・アップローダー・エクスポートツール。CLI とフルスクリーン TUI を搭載
 - [terminal-image-cli](/ja/terminal-image-cli): ターミナルに画像を表示する
 - [termsvg](/ja/termsvg): ターミナルをアニメーション SVG 画像として記録、共有、エクスポートする
 - [themer](/ja/themer): エディタ、ターミナル、壁紙など向けのカスタマイズ可能なテーマジェネレーター。
 - [tinify](/ja/tinify): Tinify (画像圧縮) API の Node.js クライアント。
 - [tintin](/ja/tintin): TinTin++ (別名 tt++) は Android、iOS、Linux、Mac OS X、Windows 向けの無料の MUD クライアントです。
+- [tubetui](/ja/tubetui): ターミナルで YouTube とローカルの動画・音楽を：タブ、kitty 内への動画埋め込み、登録チャンネルとプレイリスト、続きから再生、ダウンロード、SponsorBlock、章、コメント、ブラウザでのログインに対応
 - [vhs](/ja/vhs): コマンドラインの録画ツールで、端末の操作を動画ファイルに記録します
 - [video-to-ascii](/ja/video-to-ascii): ASCII 文字を使ってターミナルで動画を再生するシンプルな Python パッケージ
 - [whisper](/ja/whisper): 大規模な弱教師学習による頑健な音声認識
@@ -1687,6 +1691,7 @@ x install <package>
 - [traceroute](/ja/traceroute): 送信元ホストから宛先ホストまで数据包の経路を追跡するネットワーク診断ツール。
 - [trippy](/ja/trippy): Trippy は traceroute と ping の機能を組み合わせ、ネットワーク問題の分析を支援するために設計されています。
 - [trurl](/ja/trurl): trurl は tr と同様の精神で書かれた URL 用のツールです。
+- [ttl](/ja/ttl): より良い mtr。リアルタイム TUI、ホップごとの損失・レイテンシ統計、ASN とジオ-IP 照会、ECMP 経路の検出、MPLS ラベル解析を備えた高速な traceroute
 - [tun2brook](/ja/tun2brook): Brook GUI の CLI バージョン。
 - [tunasync](/ja/tunasync): ミラージョブ管理ツール。
 - [unifly](/ja/unifly): 🌐 人間とエージェントのための Elegant な UniFi ネットワーク管理 CLI & TUI
@@ -1963,6 +1968,7 @@ x install <package>
 - [qman](/ja/qman): 私たちのターミナル向け、よりモダンな man ページビューア
 - [treemd](/ja/treemd): ツリー構造ナビゲーションを備えた (TUI/CLI) markdown ナビゲーター。
 - [wiki-tui](/ja/wiki-tui): wiki-tui は Rust で書かれたシンプルで使いやすい Wikipedia のテキストユーザーインターフェースです
+- [zlib](/ja/zlib): あなたと AI エージェントのための Z-Library CLI：電子書籍の検索・ダウンロード、表紙とメタデータの表示、Kindle や WeRead への送信に対応。フルスクリーン TUI とローカルの OPDS カタログサーバーも搭載
 
 ### 科学計算
 
@@ -2338,6 +2344,7 @@ x install <package>
 - [convco](/ja/convco): Conventional Commits、changelog、バージョニング、検証
 - [critique](/ja/critique): git の変更をレビューするための TUI
 - [czg](/ja/czg): 標準化されたgitコミットメッセージを生成するインタラクティブCLI
+- [diff-tour](/ja/diff-tour): git の変更をガイド付きツアーに変換。経験あるエンジニアが diff を読むのと同じように、一歩ずつ带你浏览的只读 TUI
 - [diffnav](/ja/diffnav): deltaベースのgit diffページャー、GitHub風のファイルツリー付き
 - [eureka](/ja/eureka): eurekaは、お好きなエディタですぐアイデアを書き留め、そのアイデアをコミットしてアイデア用gitリポジトリへプッシュできるCLIツールです
 - [forgit](/ja/forgit): fzfによる支援でGitを対話的に扱うためのユーティリティツール
