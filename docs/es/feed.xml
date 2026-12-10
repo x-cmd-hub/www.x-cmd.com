@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/es/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Thu, 10 Dec 2026 02:05:37 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 08:45:21 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -235,22 +235,22 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[OpenAI Lost $10.9 Billion in a Single Quarter: With a $750 Billion Compute Bill Attached, How Does It Sell More and Lose More?]]></title>
+            <title><![CDATA[OpenAI Lost $13.5 Billion in a Single Quarter: With a $750 Billion Compute Bill Attached, How Does It Sell More and Lose More?]]></title>
             <link>https://www.x-cmd.com/es/blog/261210-openai-loss-capex/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/es/blog/261210-openai-loss-capex/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[The same quarter: OpenAI booked about $10 billion of revenue and an operating loss of about $13.5 billion; Anthropic booked nearly $17 billion of... (2026-12-10 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>The same quarter</strong>: OpenAI booked about $10 billion of revenue and an operating loss of about $13.5 billion; Anthropic booked nearly $17 billion of revenue and a loss of $567 million.</li><li><strong>ARR has stalled</strong>: Annualized revenue is about $50 billion, barely up from the end of September and roughly 20% below the internal Q4 target.</li><li><strong>The hole is growing faster</strong>: Revenue went from $3.7 billion in 2024 to a projected $35 billion in 2026, while the operating loss went from $8.8 billion to $20.9 billion over the same period.</li><li><strong>The compute bill</strong>: About $750 billion in compute purchase commitments through 2030, equal to 15 years of revenue at the current ARR.</li></ul><p><a href="https://www.x-cmd.com/es/blog/261210-openai-loss-capex/">Leer más<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>The same quarter</strong>: OpenAI booked about $10 billion of revenue and an operating loss of about $13.5 billion; Anthropic booked nearly $17 billion of revenue and a loss of $567 million.</li><li><strong>ARR has stalled</strong>: Annualized revenue is about $50 billion, barely up from the end of September and roughly 20% below the internal Q4 target.</li><li><strong>Losses grow faster than sales</strong>: From 2024 to 2025, revenue rose from $3.7 billion to $13.1 billion while the operating loss rose from $8.8 billion to $20.9 billion; projected cash burn for 2026 is $45 billion.</li><li><strong>The compute bill</strong>: About $750 billion in compute purchase commitments through 2030, equal to 15 years of revenue at the current ARR.</li></ul><p><a href="https://www.x-cmd.com/es/blog/261210-openai-loss-capex/">Leer más<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[The Bot Wars, December Edition: Meta Muse Blocked by Amazon, ByteDance Retreats to a Standalone App, Telegram Just Arrived]]></title>
+            <title><![CDATA[The Bot Wars, December Edition: Meta Muse Stopped by Amazon, ByteDance Retreats to a Standalone App, Telegram Just Arrived]]></title>
             <link>https://www.x-cmd.com/es/blog/261210-personal-ai-agent-landscape/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/es/blog/261210-personal-ai-agent-landscape/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Two clashes: Muse was blocked by Amazon from buying on its behalf less than two weeks after launch, and the Doubao phone assistant had its simulated... (2026-12-10 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Two clashes</strong>: Muse was blocked by Amazon from buying on its behalf less than two weeks after launch, and the Doubao phone assistant had its simulated clicks caught by risk controls.</li><li><strong>Scale</strong>: More than 10 million users have set up Muse, and 17 personal agents are already live outside China.</li><li><strong>The cost and the workaround</strong>: An E2B machine running around the clock costs about $162 per user per month against $20 subscriptions for Plus and Muse's paid tier; Dictator runs inside its own virtual machine and is read-only by default.</li></ul><p><a href="https://www.x-cmd.com/es/blog/261210-personal-ai-agent-landscape/">Leer más<a/></p>]]></content:encoded>
+            <description><![CDATA[Two clashes: Less than two weeks after launch, Amazon stopped Muse from buying on users' behalf, and the Doubao phone assistant's simulated clicks... (2026-12-10 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Two clashes</strong>: Less than two weeks after launch, Amazon stopped Muse from buying on users' behalf, and the Doubao phone assistant's simulated clicks were caught by risk controls.</li><li><strong>Scale</strong>: More than 10 million users have set up Muse, and 17 personal agents are already live outside China.</li><li><strong>The cost</strong>: At retail prices, one cloud computer per user running around the clock costs about $162 a month, while the dots and Muse plans both cost $20.</li><li><strong>Telegram sidesteps the conflict</strong>: Dictator only acts inside Telegram's own client, runs in its own virtual machine and is read-only by default.</li></ul><p><a href="https://www.x-cmd.com/es/blog/261210-personal-ai-agent-landscape/">Leer más<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -275,16 +275,6 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Site-Wide Traffic and SEO Audit: Headline Clicks Are Up 8%, but Real Developer Traffic Has Been Flat Since March]]></title>
-            <link>https://www.x-cmd.com/es/blog/261210-site-traffic-seo-audit/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/es/blog/261210-site-traffic-seo-audit/</guid>
-            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Growth on the Surface, Flat Reality: www logged 25,113 clicks in 28 days, but only 3,757 survive once mistyped-search noise is removed — a real CTR... (2026-12-10 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Growth on the Surface, Flat Reality</strong>: <code>www</code> logged 25,113 clicks in 28 days, but only 3,757 survive once mistyped-search noise is removed — a real CTR of 0.40%.</li><li><strong>85% of the Clicks Are Noise</strong>: Four utility pages (xxd, xxh-xxh, xh, mod/hub) swallow 21,356 clicks on their own.</li><li><strong>The Chinese Site Is Ebbing</strong>: <code>cn</code> clicks fell 22.4% over 90 days, sliding from a daily peak of 200 down to 64–65.</li><li><strong>Technical Debt Is Piling Up</strong>: 35%–67% of internal links lack the trailing slash, and Google has indexed 2,619 slash-less URLs.</li><li><strong>The Quick Wins Are Obvious</strong>: Rebuilding titles, unifying trailing slashes, and completing the 301s all land in the high-gain × low-cost quadrant.</li></ul><p><a href="https://www.x-cmd.com/es/blog/261210-site-traffic-seo-audit/">Leer más<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
             <title><![CDATA[Stop Staring at the Cloud and AI: The Subsea Cables Carrying 99% of Cross-Border Traffic Are Nearing Retirement]]></title>
             <link>https://www.x-cmd.com/es/blog/261210-submarine-cable-retirement/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/es/blog/261210-submarine-cable-retirement/</guid>
@@ -305,12 +295,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Draw a Diagram to See What a PR Changed at a Glance]]></title>
+            <title><![CDATA[Dibuja un diagrama para ver de un vistazo qué cambió en un PR]]></title>
             <link>https://www.x-cmd.com/es/blog/261210/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/es/blog/261210/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Architecture & Flows: Compare before/after architecture and key component workflows faster than reading diffs; Change Volume: Use Tokei charts to... (2026-12-10 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Architecture &amp; Flows</strong>: Compare before/after architecture and key component workflows faster than reading diffs</li><li><strong>Change Volume</strong>: Use Tokei charts to break down code, comment, and blank lines alongside structural shifts</li><li><strong>Multi-Chart Embeds</strong>: Pick architecture, flow, sequence, Sankey, or Tokei diagrams by scenario for PRs and docs</li><li><strong>Datalink URLs</strong>: Encode diagram data in links with zero server storage or re-uploads, live editing/annotation, and token-free Agent data extraction</li></ul><p><a href="https://www.x-cmd.com/es/blog/261210/">Leer más<a/></p>]]></content:encoded>
+            <description><![CDATA[Arquitectura y flujos: Compara la arquitectura antes y después y los flujos de trabajo de los componentes clave de forma más rápida que leyendo las... (2026-12-10 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Arquitectura y flujos</strong>: Compara la arquitectura antes y después y los flujos de trabajo de los componentes clave de forma más rápida que leyendo las diferencias</li><li><strong>Volumen de cambios</strong>: Usa gráficos de Tokei para desglosar las líneas de código, de comentarios y en blanco junto con los cambios estructurales</li><li><strong>Incrustaciones de varios gráficos</strong>: Elige diagramas de arquitectura, flujo, secuencia, Sankey o Tokei según el escenario, tanto para PR como para documentación</li><li><strong>URLs de Datalink</strong>: Codifica los datos de los diagramas en enlaces sin almacenamiento en el servidor ni recargas, permite la edición y anotación en vivo y facilita la extracción de datos por agentes sin consumir tokens</li></ul><p><a href="https://www.x-cmd.com/es/blog/261210/">Leer más<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -3009,6 +2999,16 @@
             <pubDate>Sun, 12 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[El lenguaje OCaml ha publicado la versión 5.4.0, que trae varias actualizaciones importantes. Entre ellas se incluyen nuevas características del... (2025-10-12 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>El lenguaje OCaml ha publicado la versión 5.4.0, que trae varias actualizaciones importantes. Entre ellas se incluyen nuevas características del lenguaje, como las tuplas etiquetadas, la sintaxis de literales de arrays inmutables y los campos de registro atómicos, así como la ampliación de la biblioteca estándar, la optimización de los sistemas de ejecución y la generación de código, y numerosas correcciones de errores. Esta actualización busca mejorar la expresividad, la seguridad y el rendimiento del lenguaje.</p><p><a href="https://www.x-cmd.com/es/blog/251012/">Leer más<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[¡Julia 1.12 se lanza oficialmente: rendimiento, concurrencia y experiencia de desarrollo mejorados en todos los aspectos!]]></title>
+            <link>https://www.x-cmd.com/es/blog/251011/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/es/blog/251011/</guid>
+            <pubDate>Sat, 11 Oct 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[La versión 1.12 de Julia llega con importantes novedades, entre ellas una mayor velocidad de compilación (la función --trim), una redefinición más... (2025-10-11 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>La versión 1.12 de Julia llega con importantes novedades, entre ellas una mayor velocidad de compilación (la función <code>--trim</code>), una redefinición más flexible de constantes y structs, un soporte de concurrencia y multihilo mejorado (hilo interactivo por defecto, afinidad de CPU), un proceso de construcción optimizado (BOLT), operaciones atómicas más potentes, una gestión de paquetes mejorada (Workspace, Apps) y un entorno de pruebas más fácil de depurar. Estas actualizaciones buscan mejorar la eficiencia del desarrollo, el rendimiento y la experiencia del usuario.</p><p><a href="https://www.x-cmd.com/es/blog/251011/">Leer más<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
