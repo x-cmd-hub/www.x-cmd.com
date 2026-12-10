@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/pl/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Wed, 09 Dec 2026 15:33:25 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 02:08:03 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -301,6 +301,16 @@
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[The Terminal's Job Has Changed: AI agents like Claude Code and Codex have become the terminal's heaviest users — several agents running side by side... (2026-12-10 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>The Terminal's Job Has Changed</strong>: AI agents like Claude Code and Codex have become the terminal's heaviest users — several agents running side by side and log output scrolling by nonstop is now routine.</li><li><strong>Two Dimensions Decide It</strong>: Setup friction and day-to-day experience. Rendering speed and stability are the floor; working out of the box is the efficiency.</li><li><strong>Ghostty Leads on Experience</strong>: Its 88 is the highest of any terminal measured, and its setup score of 65 is not punishing either.</li><li><strong>The Tinker-Heavy Pair</strong>: WezTerm (experience 72, friction 20) and Kitty (experience 70, friction 35) both land in the &quot;tinker-heavy but worth it&quot; quadrant.</li><li><strong>The Out-of-the-Box Camp</strong>: Warp (friction 88, experience 66) and Wave Terminal (friction 75, experience 62) lean the other way, toward working out of the box.</li></ul><p><a href="https://www.x-cmd.com/pl/blog/261210-terminal-for-ai-builders/">Czytaj dalej<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Draw a Diagram to See What a PR Changed at a Glance]]></title>
+            <link>https://www.x-cmd.com/pl/blog/261210/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/pl/blog/261210/</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Architecture & Flows: Compare before/after architecture and key component workflows faster than reading diffs; Change Volume: Use Tokei charts to... (2026-12-10 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Architecture &amp; Flows</strong>: Compare before/after architecture and key component workflows faster than reading diffs</li><li><strong>Change Volume</strong>: Use Tokei charts to break down code, comment, and blank lines alongside structural shifts</li><li><strong>Multi-Chart Embeds</strong>: Pick architecture, flow, sequence, Sankey, or Tokei diagrams by scenario for PRs and docs</li><li><strong>Datalink URLs</strong>: Encode diagram data in links with zero server storage or re-uploads, live editing/annotation, and token-free Agent data extraction</li></ul><p><a href="https://www.x-cmd.com/pl/blog/261210/">Czytaj dalej<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -2999,16 +3009,6 @@
             <pubDate>Sun, 12 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Język OCaml doczekał się wydania w wersji 5.4.0, które przynosi liczne istotne aktualizacje, m.in. nowe funkcje języka, takie jak etykietowane... (2025-10-12 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Język OCaml doczekał się wydania w wersji 5.4.0, które przynosi liczne istotne aktualizacje, m.in. nowe funkcje języka, takie jak etykietowane krotki, składnia literałów niezmiennych tablic i atomowe pola rekordów. Rozszerzono również bibliotekę standardową, zoptymalizowano system środowiska uruchomieniowego oraz generowanie kodu i naprawiono wiele błędów. Aktualizacja ma na celu zwiększenie ekspresyjności, bezpieczeństwa i wydajności języka.</p><p><a href="https://www.x-cmd.com/pl/blog/251012/">Czytaj dalej<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Julia 1.12 oficjalnie wydany: kompleksowa aktualizacja wydajności, współbieżności i środowiska deweloperskiego!]]></title>
-            <link>https://www.x-cmd.com/pl/blog/251011/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/pl/blog/251011/</guid>
-            <pubDate>Sat, 11 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Wersja Julia 1.12 ujrzała światło dziennie, przynosząc szereg kluczowych ulepszeń: szybsze kompilowanie (funkcja --trim), bardziej elastyczne... (2025-10-11 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Wersja Julia 1.12 ujrzała światło dziennie, przynosząc szereg kluczowych ulepszeń: szybsze kompilowanie (funkcja <code>--trim</code>), bardziej elastyczne redefiniowanie stałych i struktur, wzmocnioną współbieżność i obsługę wielowątkowości (domyślny wątek interaktywny, powinowitność CPU), zoptymalizowany proces budowania (BOLT), potężniejsze operacje atomowe, ulepszone zarządzanie pakietami (Workspace, Apps) oraz łatwiejsze do debugowania środowisko testowe. Aktualizacje te mają na celu poprawę wydajności pracy deweloperskiej, wydajności programów i komfortu użytkownika.</p><p><a href="https://www.x-cmd.com/pl/blog/251011/">Czytaj dalej<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

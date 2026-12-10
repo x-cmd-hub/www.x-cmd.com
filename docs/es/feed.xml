@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/es/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Wed, 09 Dec 2026 15:30:33 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 02:05:37 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -301,6 +301,16 @@
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[The Terminal's Job Has Changed: AI agents like Claude Code and Codex have become the terminal's heaviest users — several agents running side by side... (2026-12-10 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>The Terminal's Job Has Changed</strong>: AI agents like Claude Code and Codex have become the terminal's heaviest users — several agents running side by side and log output scrolling by nonstop is now routine.</li><li><strong>Two Dimensions Decide It</strong>: Setup friction and day-to-day experience. Rendering speed and stability are the floor; working out of the box is the efficiency.</li><li><strong>Ghostty Leads on Experience</strong>: Its 88 is the highest of any terminal measured, and its setup score of 65 is not punishing either.</li><li><strong>The Tinker-Heavy Pair</strong>: WezTerm (experience 72, friction 20) and Kitty (experience 70, friction 35) both land in the &quot;tinker-heavy but worth it&quot; quadrant.</li><li><strong>The Out-of-the-Box Camp</strong>: Warp (friction 88, experience 66) and Wave Terminal (friction 75, experience 62) lean the other way, toward working out of the box.</li></ul><p><a href="https://www.x-cmd.com/es/blog/261210-terminal-for-ai-builders/">Leer más<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Draw a Diagram to See What a PR Changed at a Glance]]></title>
+            <link>https://www.x-cmd.com/es/blog/261210/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/es/blog/261210/</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Architecture & Flows: Compare before/after architecture and key component workflows faster than reading diffs; Change Volume: Use Tokei charts to... (2026-12-10 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Architecture &amp; Flows</strong>: Compare before/after architecture and key component workflows faster than reading diffs</li><li><strong>Change Volume</strong>: Use Tokei charts to break down code, comment, and blank lines alongside structural shifts</li><li><strong>Multi-Chart Embeds</strong>: Pick architecture, flow, sequence, Sankey, or Tokei diagrams by scenario for PRs and docs</li><li><strong>Datalink URLs</strong>: Encode diagram data in links with zero server storage or re-uploads, live editing/annotation, and token-free Agent data extraction</li></ul><p><a href="https://www.x-cmd.com/es/blog/261210/">Leer más<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -2999,16 +3009,6 @@
             <pubDate>Sun, 12 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[El lenguaje OCaml ha publicado la versión 5.4.0, que trae varias actualizaciones importantes. Entre ellas se incluyen nuevas características del... (2025-10-12 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>El lenguaje OCaml ha publicado la versión 5.4.0, que trae varias actualizaciones importantes. Entre ellas se incluyen nuevas características del lenguaje, como las tuplas etiquetadas, la sintaxis de literales de arrays inmutables y los campos de registro atómicos, así como la ampliación de la biblioteca estándar, la optimización de los sistemas de ejecución y la generación de código, y numerosas correcciones de errores. Esta actualización busca mejorar la expresividad, la seguridad y el rendimiento del lenguaje.</p><p><a href="https://www.x-cmd.com/es/blog/251012/">Leer más<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[¡Julia 1.12 se lanza oficialmente: rendimiento, concurrencia y experiencia de desarrollo mejorados en todos los aspectos!]]></title>
-            <link>https://www.x-cmd.com/es/blog/251011/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/es/blog/251011/</guid>
-            <pubDate>Sat, 11 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[La versión 1.12 de Julia llega con importantes novedades, entre ellas una mayor velocidad de compilación (la función --trim), una redefinición más... (2025-10-11 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>La versión 1.12 de Julia llega con importantes novedades, entre ellas una mayor velocidad de compilación (la función <code>--trim</code>), una redefinición más flexible de constantes y structs, un soporte de concurrencia y multihilo mejorado (hilo interactivo por defecto, afinidad de CPU), un proceso de construcción optimizado (BOLT), operaciones atómicas más potentes, una gestión de paquetes mejorada (Workspace, Apps) y un entorno de pruebas más fácil de depurar. Estas actualizaciones buscan mejorar la eficiencia del desarrollo, el rendimiento y la experiencia del usuario.</p><p><a href="https://www.x-cmd.com/es/blog/251011/">Leer más<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
