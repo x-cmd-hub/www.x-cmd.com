@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/ja/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Thu, 10 Dec 2026 12:15:56 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 04:09:25 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -25,7 +25,7 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Why AI Hasn't Sent Programmers Home Early]]></title>
+            <title><![CDATA[The Faster AI Writes Code, the More Tired Programmers Get: The Truth Hidden by the Productivity Hype]]></title>
             <link>https://www.x-cmd.com/ja/blog/261210-ai-coding-work-time/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261210-ai-coding-work-time/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -35,12 +35,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Which Jobs Is AI Taking Over? How Everyone Else Should Plan a Career]]></title>
+            <title><![CDATA[AI Is Eliminating These Occupations — Check Whether Your Job Is Still in the Safe Zone!]]></title>
             <link>https://www.x-cmd.com/ja/blog/261210-ai-taking-over-jobs/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261210-ai-taking-over-jobs/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[43 Occupations on One Chart: The x-axis is the AI applicability score and the y-axis is annual salary. Translators…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>43 Occupations on One Chart</strong>: The x-axis is the AI applicability score and the y-axis is annual salary. Translators top the list at 0.492, while home helpers (0.008) and builders (0.03) sit at the bottom.</li><li><strong>Money and AI Do Not Share a Corner</strong>: The best-paid occupation, pilots at 400,000 CNY a year, has an AI applicability of just 0.099; brokerage roles pay 250,000 CNY at 0.278.</li><li><strong>Applicability Is Not Replacement</strong>: The score only measures how much of the job AI could help with. It does not factor in whether companies want to adopt AI, whether the technology is there yet, or what the law and industry rules say.</li><li><strong>Tasks Split, Responsibility Does Not</strong>: Take a reporter. Research, first drafts, polishing, and analysis go to AI; trust, verification, and accountability for the story stay with the human.</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261210-ai-taking-over-jobs/">続きを読む<a/></p>]]></content:encoded>
+            <description><![CDATA[The 43-Occupation Chart: Translators, customer service and telesales, and social media editors lose the most work t…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>The 43-Occupation Chart</strong>: Translators, customer service and telesales, and social media editors lose the most work to AI; welders, home helpers, elder carers, and builders, the jobs that need hands on site, lose the least.</li><li><strong>AI Cannot Take the Work That Carries Responsibility</strong>: Take a reporter. Research, first drafts, polishing, and analysis go to AI, but building trust, judging whether information is real, and answerability for the story still have to be handled by a person.</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261210-ai-taking-over-jobs/">続きを読む<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -55,22 +55,22 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[China Enters the Very High Human Development Tier]]></title>
+            <title><![CDATA[Global Development Is Running 30 Years Late, and Education Put China in the Very High Tier First]]></title>
             <link>https://www.x-cmd.com/ja/blog/261210-china-extreme-hdi/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261210-china-extreme-hdi/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[A first for the very high group: China's HDI reached 0.813 in 2025, ranking 74th in the world, and China is the fir…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>A first for the very high group</strong>: China's HDI reached 0.813 in 2025, ranking 74th in the world, and China is the first country in the index's recorded history to move straight from the low tier into the very high tier.</li><li><strong>35 years to cover a long stretch</strong>: From 0.492 in 1990 to 0.813 in 2025, entering the high tier in 2009 and crossing the very high threshold in 2022.</li><li><strong>The world was dragged down</strong>: Global HDI grew by just 0.001 in 2025, the smallest increase on record outside the pandemic years, and the very high tier may not arrive worldwide until around 2060.</li><li><strong>Health is already close to the top group</strong>: Life expectancy in China is 78.4 years, close to the 79.2 average of the very high group and well above the 73.7 world average.</li><li><strong>Education still holds a generational dividend</strong>: Mean years of schooling in China is 8.3 years and expected years of schooling is 15.9, a full generation apart.</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261210-china-extreme-hdi/">続きを読む<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>A first for the very high group</strong>: China's HDI reached 0.813 in 2025, ranking 74th in the world, and China is the first country in the index's recorded history to move straight from the low tier into the very high tier.</li><li><strong>35 years to cover a long stretch</strong>: From 0.492 in 1990 to 0.813 in 2025, entering the high tier in 2009 and crossing the very high threshold in 2022.</li><li><strong>The world was dragged down</strong>: Global HDI grew by just 0.001 in 2025, the smallest increase on record outside the pandemic years, and the very high tier may not arrive worldwide until around 2060.</li><li><strong>Education is the fastest-moving dimension</strong>: Basic education coverage and higher-education expansion over the past 35 years pulled China's HDI score up directly, and the younger generation is expected to spend well above the current average in school.</li><li><strong>Health is already close to the top group</strong>: China's health outcome is close to the very high group's average, and its education and income dimensions are still closing in on that group.</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261210-china-extreme-hdi/">続きを読む<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[An Hour of Weekend Training May Not Beat a 3-Minute Brisk Commute Every Day]]></title>
+            <title><![CDATA[You Don't Need a Gym Membership: A Few Minutes a Day Can Exceed Expectations]]></title>
             <link>https://www.x-cmd.com/ja/blog/261210-daily-walk-vs-weekend-workout/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261210-daily-walk-vs-weekend-workout/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[Risk Reduction: 3–5 minutes of vigorous activity a day may cut all-cause mortality risk by 44% and major cardiovasc…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Risk Reduction</strong>: 3–5 minutes of vigorous activity a day may cut all-cause mortality risk by 44% and major cardiovascular events by 38%</li><li><strong>More Time, Bigger Drop</strong>: 1–3 minutes a day maps to a 34% risk reduction, and at 5–10 minutes the reduction may reach 52%</li><li><strong>Intensity Threshold</strong>: Climbing stairs fast is about 8.8 MET and running about 8.3 MET, while an ordinary brisk commute at 4.3 MET is usually not enough</li><li><strong>A Caveat</strong>: The study covers people who do no recreational exercise, so what it shows is an association rather than causation, and the cancer figures come from a separate study</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261210-daily-walk-vs-weekend-workout/">続きを読む<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Risk Reduction</strong>: 3–5 minutes of vigorous activity a day may cut all-cause mortality risk by 44% and major cardiovascular events by 38%</li><li><strong>More Time, Bigger Drop</strong>: 1–3 minutes a day maps to a 34% risk reduction, and at 5–10 minutes the reduction may reach 52%</li><li><strong>Intensity Threshold</strong>: Climbing stairs fast is about 8.8 MET and running about 8.3 MET, while an ordinary brisk commute at 4.3 MET is usually not enough</li><li><strong>A Caveat</strong>: The study covers people who do no recreational exercise, so what it shows is an association rather than causation, and the cancer figures come from a separate study</li><li><strong>Starting From Zero Is Fine</strong>: A few minutes of daily movement cannot replace regular training, but for people who barely exercise, adding a few minutes a day is a good place to start</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261210-daily-walk-vs-weekend-workout/">続きを読む<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -105,17 +105,17 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[The Strongest El Niño in 76 Years Has Formed: Guard Against Freezing Rain This Winter, Floods Next Year]]></title>
+            <title><![CDATA[Freezing Rain for South China This Winter, Floods on the Yangtze Next Year: The Strongest El Niño in 76 Years Is Here]]></title>
             <link>https://www.x-cmd.com/ja/blog/261210-el-nino-commodities/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261210-el-nino-commodities/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[A Record-Breaking Strength: Sea-surface temperature anomalies in the equatorial Pacific have hit +3.4°C, and +5.9°C…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>A Record-Breaking Strength</strong>: Sea-surface temperature anomalies in the equatorial Pacific have hit +3.4°C, and +5.9°C off Peru — the record falls roughly two months earlier than in 2015.</li><li><strong>China's Winter Risk Zones</strong>: East and Southwest China through northern South China is the freezing-rain and ice zone; Heilongjiang, Inner Mongolia, and Jilin run cold with heavy snow; North China, the Huai–Yellow river belt, and the middle Yellow River face blizzards, stagnant air, and ice-jam floods.</li><li><strong>Next Year's Flood Season</strong>: After the strong El Niños of 1998 and 2016, the Yangtze basin saw serious flooding both times. For 2027, keep a close watch on the middle and lower Yangtze, Taihu, and the Songhua basin.</li><li><strong>Commodities Have Already Moved</strong>: Between April and October 2026, European natural gas rose 84.9%, cocoa 69.1%, raw sugar 34.4%, and Thai rice 21.3%, while Malaysian palm oil went the other way and fell 5.2%.</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261210-el-nino-commodities/">続きを読む<a/></p>]]></content:encoded>
+            <description><![CDATA[Freezing rain in the south this winter: East and Southwest China through northern South China is the freezing-rain…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Freezing rain in the south this winter</strong>: East and Southwest China through northern South China is the freezing-rain and ice zone; Heilongjiang, Jilin and Inner Mongolia run cold with heavy snow, and the North China Plain faces blizzards and ice-jam floods.</li><li><strong>Floods on the Yangtze next year</strong>: After the strong El Niños of 1998 and 2016, the Yangtze basin flooded badly both times; for the 2027 flood season, watch the middle and lower Yangtze, Taihu and the Songhua basin.</li><li><strong>The strongest in 76 years</strong>: The equatorial Pacific anomaly has hit +3.4°C, the highest since records began in 1950, breaking the record about two months earlier than the 2015 event.</li><li><strong>Prices are already rising</strong>: From April to October 2026, cocoa rose 69.1%, raw sugar 34.4% and Thai rice 21.3%; the hit to palm oil and coffee output is still months away.</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261210-el-nino-commodities/">続きを読む<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[The Software Under Your Server May Have Been Out of Support for Years]]></title>
+            <title><![CDATA[Is Your Server a Security Risk? Nearly 90% of the Versions Have Already Expired]]></title>
             <link>https://www.x-cmd.com/ja/blog/261210-eol-software-support/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261210-eol-software-support/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -155,17 +155,17 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Rust Overtakes Go, Front End Jobs Shrink 75%: Technical Hiring Is Being Dealt a New Hand]]></title>
+            <title><![CDATA[Overseas Developer Hiring Fell by Two-Thirds in 5 Years. Front End Is Down to 7%, and Half of All Jobs Require AI]]></title>
             <link>https://www.x-cmd.com/ja/blog/261210-hn-hiring-trends/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261210-hn-hiring-trends/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[The Jobs Are Shrinking: Monthly job posts on HN fell from 857 in 2021 to 287 in 2026, back to where they were more…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>The Jobs Are Shrinking</strong>: Monthly job posts on HN fell from 857 in 2021 to 287 in 2026, back to where they were more than a decade ago.</li><li><strong>The Candidates Are Growing</strong>: In 2026, job-seeker posts averaged 524 monthly comments, overtaking the 442 on job posts for the first time.</li><li><strong>AI Is Now the Bar</strong>: The share of job posts mentioning AI rose from 7.3% to 48.0%, and the mention rate for AI Agents (14.8%) now beats Machine Learning and LLM.</li><li><strong>The Role Mix Has Shifted</strong>: Front End fell from 27.2% of posts to 6.6%, a drop of more than 75%, while Rust at 8.2% overtakes Go at 7.4%.</li><li><strong>Experience Now Carries More Weight</strong>: Senior roles take 33.2% of posts, Junior just 2.0%.</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261210-hn-hiring-trends/">続きを読む<a/></p>]]></content:encoded>
+            <description><![CDATA[Hiring is down two-thirds: Monthly job posts on Hacker News fell from 857 in 2021 to 287 in 2026, about the same as…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Hiring is down two-thirds</strong>: Monthly job posts on Hacker News fell from 857 in 2021 to 287 in 2026, about the same as in 2013.</li><li><strong>More people are looking</strong>: In 2026, job-seeker posts averaged 524 comments a month, overtaking the 442 on job posts for the first time in a decade.</li><li><strong>Front end is down to 7%</strong>: Front End's share of job posts fell from 27.2% in early 2022 to 6.6%.</li><li><strong>Half of all jobs require AI</strong>: The share of job posts mentioning AI rose from 7.3% to 48.0%, and AI Agents now beat Machine Learning and LLM.</li><li><strong>Staff roles nearly quadrupled</strong>: Staff rose from 3.2% in 2019 to 12.5%, while Junior has stayed around 2% throughout.</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261210-hn-hiring-trends/">続きを読む<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Jensen Huang Resigned Under Pressure, the Stock Halved, and He Was Asked Back Within a Month]]></title>
+            <title><![CDATA[A Strange "Spy Case" Forces Jensen Huang to Resign, the Stock Halves, and Within a Month He Is Asked Back Overnight]]></title>
             <link>https://www.x-cmd.com/ja/blog/261210-jensen-huang-resignation/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261210-jensen-huang-resignation/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -205,7 +205,7 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[200,000 High-Scoring Tech Posts Show: The More Mature the Technology, the Less Often It Shows Up on Trending Lists]]></title>
+            <title><![CDATA[Is the Technology You Know Still in Demand? 200,000 High-Scoring Posts Reveal the Shift]]></title>
             <link>https://www.x-cmd.com/ja/blog/261210-mature-tech-discussion/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261210-mature-tech-discussion/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -235,22 +235,22 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[OpenAI Lost $13.5 Billion in a Single Quarter: With a $750 Billion Compute Bill Attached, How Does It Sell More and Lose More?]]></title>
+            <title><![CDATA[OpenAI Loses $1.35 for Every $1 It Sells. Is the AI Bubble About to Burst?]]></title>
             <link>https://www.x-cmd.com/ja/blog/261210-openai-loss-capex/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261210-openai-loss-capex/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[The same quarter: OpenAI booked about $10 billion of revenue and an operating loss of about $13.5 billion; Anthropi…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>The same quarter</strong>: OpenAI booked about $10 billion of revenue and an operating loss of about $13.5 billion; Anthropic booked nearly $17 billion of revenue and a loss of $567 million.</li><li><strong>ARR has stalled</strong>: Annualized revenue is about $50 billion, barely up from the end of September and roughly 20% below the internal Q4 target.</li><li><strong>Losses grow faster than sales</strong>: From 2024 to 2025, revenue rose from $3.7 billion to $13.1 billion while the operating loss rose from $8.8 billion to $20.9 billion; projected cash burn for 2026 is $45 billion.</li><li><strong>The compute bill</strong>: About $750 billion in compute purchase commitments through 2030, equal to 15 years of revenue at the current ARR.</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261210-openai-loss-capex/">続きを読む<a/></p>]]></content:encoded>
+            <description><![CDATA[Selling more, losing more: In Q3, OpenAI booked about $10 billion of revenue and an operating loss of about $13.5 b…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Selling more, losing more</strong>: In Q3, OpenAI booked about $10 billion of revenue and an operating loss of about $13.5 billion; Anthropic booked nearly $17 billion and lost only $567 million.</li><li><strong>Revenue has stalled</strong>: Annualized revenue is about $50 billion, flat since the end of September and roughly 20% below the internal Q4 target.</li><li><strong>The valuation is sliding</strong>: The new round's target was cut from $30 billion to $20 billion, the valuation from at least $1.4 trillion to $1.25 trillion, and the IPO has slipped to the first half of 2027.</li><li><strong>Suppliers feel it</strong>: About $750 billion of compute contracts through 2030 sit on chipmakers and data centers; when the revenue stall was reported, SoftBank and SK hynix fell 6% to 7% in a day.</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261210-openai-loss-capex/">続きを読む<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[The Bot Wars, December Edition: Meta Muse Stopped by Amazon, ByteDance Retreats to a Standalone App, Telegram Just Arrived]]></title>
+            <title><![CDATA[Big Tech Is Rushing Into AI Assistants. Which One Actually Saves You Time?]]></title>
             <link>https://www.x-cmd.com/ja/blog/261210-personal-ai-agent-landscape/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261210-personal-ai-agent-landscape/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Two clashes: Less than two weeks after launch, Amazon stopped Muse from buying on users' behalf, and the Doubao pho…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Two clashes</strong>: Less than two weeks after launch, Amazon stopped Muse from buying on users' behalf, and the Doubao phone assistant's simulated clicks were caught by risk controls.</li><li><strong>Scale</strong>: More than 10 million users have set up Muse, and 17 personal agents are already live outside China.</li><li><strong>The cost</strong>: At retail prices, one cloud computer per user running around the clock costs about $162 a month, while the dots and Muse plans both cost $20.</li><li><strong>Telegram sidesteps the conflict</strong>: Dictator only acts inside Telegram's own client, runs in its own virtual machine and is read-only by default.</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261210-personal-ai-agent-landscape/">続きを読む<a/></p>]]></content:encoded>
+            <description><![CDATA[What you can try in China: ByteDance's Xiaodou, Alibaba's Qwen Go! and Ant Group's Lingguang, all by invitation or…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>What you can try in China</strong>: ByteDance's Xiaodou, Alibaba's Qwen Go! and Ant Group's Lingguang, all by invitation or application. Outside China, Muse and dots cost $20 a month, and Telegram's Dictator beta is already available to download.</li><li><strong>What got blocked</strong>: Amazon stopped Muse at checkout, and the Doubao phone assistant was flagged by WeChat's and banks' risk controls.</li><li><strong>What really saves time</strong>: Chores that need constant watching, such as filing receipts, tracking price drops and finding claims. Making calls and placing orders fail the most.</li><li><strong>The cost</strong>: A cloud computer running all day costs about $162 a month, eight times the price of the plan.</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261210-personal-ai-agent-landscape/">続きを読む<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -265,7 +265,7 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Drive Traffic to Your Site and Make Your Content the Answer AI Gives]]></title>
+            <title><![CDATA[A New Way to Drive Traffic to Your Site: Let AI Do the Advertising and Bring the Visitors]]></title>
             <link>https://www.x-cmd.com/ja/blog/261210-seo-aeo-traffic/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261210-seo-aeo-traffic/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -275,7 +275,7 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Submarine Cables Are Ageing: Nearly Half of Them Have Been in Service for Over 15 Years]]></title>
+            <title><![CDATA[Nearly Half the World's Submarine Cables Are Ageing, and Network Latency Risk Is Rising]]></title>
             <link>https://www.x-cmd.com/ja/blog/261210-submarine-cable-retirement/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261210-submarine-cable-retirement/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -285,7 +285,7 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Which Terminal Emulator Is Best for AI Builders?]]></title>
+            <title><![CDATA[Terminal Emulators for More Efficient AI Agents: A Hands-On Comparison of the Mainstream Tools and How to Pick One]]></title>
             <link>https://www.x-cmd.com/ja/blog/261210-terminal-for-ai-builders/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261210-terminal-for-ai-builders/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
