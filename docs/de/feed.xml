@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/de/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Fri, 11 Dec 2026 04:10:18 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 09:57:46 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,16 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/de/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Google Estimates a 21-Second Bitcoin Key Crack, Cold Wallets Too]]></title>
+            <link>https://www.x-cmd.com/de/blog/261211-google-quantum-bitcoin/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261211-google-quantum-bitcoin/</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Never spent, still safe today: The paper needs 13 networked quantum computers with under 500,000 physical qubits each. Not one such machine exists... (2026-12-11 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Never spent, still safe today</strong>: The paper needs 13 networked quantum computers with under 500,000 physical qubits each. Not one such machine exists today.</li><li><strong>Unsafe the moment you pay</strong>: A payment reveals your public key for about 10 minutes while it waits to confirm. The paper calculates that 13 quantum computers could derive the private key in 21 seconds and steal the coins first 96.6% of the time.</li><li><strong>A third of all coins can be stolen without waiting for a payment</strong>: About 6.9 million BTC already have public keys on the blockchain, so a machine could work on them directly once it exists. About 1.7 million of them are Satoshi-era coins whose owners will never upgrade.</li><li><strong>The fix is still a draft</strong>: Nine Bitcoin Core developers aim to deliver a post-quantum signature proposal by the end of January 2027. Activation and migration will take years after that.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261211-google-quantum-bitcoin/">Weiterlesen<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[Why Is Ad Revenue Falling? And Where Should the Next Budget Go?]]></title>
             <link>https://www.x-cmd.com/de/blog/261210-ad-revenue-budget/</link>
@@ -95,12 +105,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[The Grid's "Duck Curve": Why the Midday Price Goes Negative]]></title>
+            <title><![CDATA[Paid to Use Power at Midday? Understanding the Grid's Duck Curve]]></title>
             <link>https://www.x-cmd.com/de/blog/261210-duck-curve-negative-price/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261210-duck-curve-negative-price/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Scale: In 2025, 23 provincial spot markets saw zero or negative prices, and 5 provinces spent more than 2000 hours a year that way; Shape: Zero and... (2026-12-10 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Scale</strong>: In 2025, 23 provincial spot markets saw zero or negative prices, and 5 provinces spent more than 2000 hours a year that way</li><li><strong>Shape</strong>: Zero and negative prices cluster into three windows — the midday solar peak, the overnight demand trough, and holidays where demand collapses — with the longest single run lasting 48 hours</li><li><strong>Cause and Transmission</strong>: Wind and solar capacity passed thermal power for the first time, and the mismatch is a mismatch in time; households pay a regulated tariff while the losses from negative prices are shared by industrial and commercial users</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-duck-curve-negative-price/">Weiterlesen<a/></p>]]></content:encoded>
+            <description><![CDATA[Scale: In 2025, 23 provincial spot markets saw zero or negative prices, and 5 provinces spent more than 2000 hours a year that way; Clustered at... (2026-12-10 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Scale</strong>: In 2025, 23 provincial spot markets saw zero or negative prices, and 5 provinces spent more than 2000 hours a year that way</li><li><strong>Clustered at midday</strong>: The cheap hours sit mainly around midday, when solar output is high but demand has not grown with it</li><li><strong>The cause is a timing mismatch</strong>: At the end of 2025 wind and solar made up 47.3% of installed capacity but only 21.7% of generation</li><li><strong>Peak shifting</strong>: Time-of-use tariffs reward moving some demand from the evening to midday, which raises renewable utilisation and eases the evening peak</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-duck-curve-negative-price/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -115,7 +125,7 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Is Your Server a Security Risk? Nearly 90% of the Versions Have Already Expired]]></title>
+            <title><![CDATA[Your Server's Security Risk! Nearly 90% of Versions Are Already Expired]]></title>
             <link>https://www.x-cmd.com/de/blog/261210-eol-software-support/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261210-eol-software-support/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -125,12 +135,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[The Most Exhausting Workout Is Not the Best for Weight Loss: 34 Activities Measured]]></title>
+            <title><![CDATA[Which Exercises Feel Easy but Still Burn Fat? 34 Everyday Activities Compared]]></title>
             <link>https://www.x-cmd.com/de/blog/261210-exercise-calorie-efficiency/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261210-exercise-calorie-efficiency/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Harder Does Not Mean More Burn: Across 34 activities, the correlation between the fatigue rating and the net burn of a single session is just -0.07... (2026-12-10 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Harder Does Not Mean More Burn</strong>: Across 34 activities, the correlation between the fatigue rating and the net burn of a single session is just -0.07, which is to say almost nothing.</li><li><strong>Intensity Is the Real Dividing Line</strong>: Swimming ranges from 371 kcal/hour for a recreational breaststroke to 966 for the butterfly, and jump rope from 581 at a slow pace to 861 at a fast one.</li><li><strong>Half an Hour of Jogging</strong>: 263 kcal, while one full-sugar milk tea is 450 and a fast-food burger combo is 750, so both take a much longer session to work off.</li><li><strong>The Most Exhausting Option Is the Worst Deal</strong>: Burpee HIIT scores 9 out of 10 for fatigue but burns only 154 kcal per session; fast stair climbing scores 8 and burns 86.8 kcal.</li><li><strong>What You Can Keep Doing Is What Counts</strong>: Holding a moderate intensity you can sustain beats pushing to exhaustion once in a while, and it opens a calorie deficit far more easily.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-exercise-calorie-efficiency/">Weiterlesen<a/></p>]]></content:encoded>
+            <description><![CDATA[Tired Does Not Mean Fat Lost: Across the 34 activities, the fatigue rating and the calories burned are almost unrelated; Intensity Is the Dividing... (2026-12-10 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Tired Does Not Mean Fat Lost</strong>: Across the 34 activities, the fatigue rating and the calories burned are almost unrelated.</li><li><strong>Intensity Is the Dividing Line</strong>: The same activity can burn two or three times as much per hour once you change the intensity.</li><li><strong>A Fast-Food Meal Outweighs an Hour of Exercise</strong>: Calories from everyday food are harder to work off than people expect.</li><li><strong>The Hardest Workouts Are Not the Best Deal</strong>: Fast jump rope and burpee HIIT score high on fatigue yet show no clear advantage per session.</li><li><strong>What You Can Stick With Is What Counts</strong>: Controlling your diet and picking exercises you can sustain is what folds training into daily life.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-exercise-calorie-efficiency/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -145,12 +155,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Which Industries Are Hiring While Their Pay Keeps Falling?]]></title>
+            <title><![CDATA[Which Industries Are Hiring, While Workers' Real Income Keeps Shrinking]]></title>
             <link>https://www.x-cmd.com/de/blog/261210-hiring-industry-profit/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261210-hiring-industry-profit/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[Hiring and pay are moving in opposite directions: 13 of 19 industries are adding jobs, and administrative and support services gained 2.9% employment... (2026-12-10 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Hiring and pay are moving in opposite directions</strong>: 13 of 19 industries are adding jobs, and administrative and support services gained 2.9% employment while real income fell 4.0%.</li><li><strong>Real income has split sharply</strong>: After stripping out CPI, water supply and waste management leads at +11.4%, while agriculture, forestry and fishing (-4.7%) and administrative and support services (-4.0%) sit at the bottom.</li><li><strong>The losers are not all low-barrier industries</strong>: Real income is down 3.4% in real estate, 2.8% in accommodation and food services, and 0.4% in transportation and warehousing.</li><li><strong>The slowdown is widespread</strong>: Income growth in administrative and support services went from +12.6% in 2024 to -1.4% in 2025; real estate fell from +19.4% to -0.8%.</li><li><strong>The hardest-hit employer is still paying more</strong>: Mining shed 7.2% of its jobs, yet its real income still grew 1.3%.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-hiring-industry-profit/">Weiterlesen<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Hiring and pay are moving in opposite directions</strong>: 13 of 19 industries are adding jobs, and administrative and support services gained 2.9% employment while real income fell 4.0%.</li><li><strong>Real income has split sharply</strong>: After stripping out CPI, water supply and waste management leads at +11.4%, while agriculture, forestry and fishing (-4.7%) and administrative and support services (-4.0%) sit at the bottom.</li><li><strong>The losers are not all low-barrier industries</strong>: Real income is down 3.4% in real estate, 2.8% in accommodation and food services, and 0.4% in transportation and warehousing.</li><li><strong>The slowdown is widespread</strong>: Income growth in administrative and support services went from +12.6% in 2024 to -1.4% in 2025; real estate fell from +19.4% to -0.8%.</li><li><strong>Fast growers can turn negative too</strong>: Income trajectories are clearly diverging, and more jobs does not mean more pay.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-hiring-industry-profit/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -195,12 +205,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Paying 80 Times More for 1.8 Times the Capability: Are You Still Using Flagship Models by Default?]]></title>
+            <title><![CDATA[The Flagship Premium: 80 Times the Price, Only 1.8 Times the Capability]]></title>
             <link>https://www.x-cmd.com/de/blog/261210-llm-inference-price-latency/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261210-llm-inference-price-latency/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[The price gap is enormous: A single call to a flagship model can cost 80 times a call to an entry-tier model, while the composite intelligence index... (2026-12-10 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>The price gap is enormous</strong>: A single call to a flagship model can cost 80 times a call to an entry-tier model, while the composite intelligence index is only about 1.8 times higher.</li><li><strong>The cuts went to the wrong tier</strong>: Price drops over the past two years concentrated in the entry tier, while OpenAI's flagship output price climbed from $10 to $40 and Gemini Pro went from $10 to $15.</li><li><strong>The wait got longer</strong>: Qwen3.8 27B at its Xhigh tier takes 109.5 seconds to the first answer, and Claude Opus 5.5 at its Max tier takes 368 seconds.</li><li><strong>Output costs more</strong>: Output is typically priced 3 to 5 times higher than input on mainstream models, and for GPT-5.1 the multiple reaches 8.</li><li><strong>Cost depends on the task</strong>: Flagships cost 80 times more than entry-tier models for short Q&amp;A and batch classification, but the gap narrows to 40 times for codebase analysis.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-llm-inference-price-latency/">Weiterlesen<a/></p>]]></content:encoded>
+            <description><![CDATA[A Wide Gap: A flagship model can cost 80 times an entry-level model per call, while its overall intelligence index is only about 1.8 times higher... (2026-12-10 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>A Wide Gap</strong>: A flagship model can cost 80 times an entry-level model per call, while its overall intelligence index is only about 1.8 times higher.</li><li><strong>Price Cuts Missed the Top</strong>: Price cuts over the past two years concentrated in the entry tier; flagship prices have risen instead, and the gap between the two ends keeps widening.</li><li><strong>Waiting Stretches Out</strong>: The Xhigh tier of Qwen3.8 27B waits 109.5 seconds for a first token, the Max tier of Claude Opus 5.5 waits 368 seconds.</li><li><strong>Output Costs More</strong>: Output usually costs 3–5 times input on mainstream models, and with long documents even a small output can add up.</li><li><strong>Cost Depends on the Task</strong>: Flagship models cost 80 times entry-level ones in short Q&amp;A, long-document summarisation and bulk classification, while heavy-input tasks such as codebase analysis narrow the gap.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-llm-inference-price-latency/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -2999,16 +3009,6 @@
             <pubDate>Sun, 12 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Die Sprache OCaml hat mit der Version 5.4.0 eine Reihe wichtiger Neuerungen erhalten, darunter neue Sprachfeatures wie gelabelte Tupel, eine... (2025-10-12 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Die Sprache OCaml hat mit der Version 5.4.0 eine Reihe wichtiger Neuerungen erhalten, darunter neue Sprachfeatures wie gelabelte Tupel, eine Literalsyntax für unveränderliche Arrays und atomare Record-Felder. Zudem wurde die Standardbibliothek erweitert, das Laufzeitsystem und die Codeerzeugung optimiert und eine Vielzahl von Bugs behoben. Das Update soll die Ausdruckskraft, die Sicherheit und die Performance der Sprache verbessern.</p><p><a href="https://www.x-cmd.com/de/blog/251012/">Weiterlesen<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Julia 1.12 ist offiziell erschienen: Performance, Nebenläufigkeit und Developer-Erfahrung auf ganzer Linie verbessert!]]></title>
-            <link>https://www.x-cmd.com/de/blog/251011/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/251011/</guid>
-            <pubDate>Sat, 11 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Julia 1.12 ist mit einer Reihe wichtiger Verbesserungen erschienen: schnellere Kompilierzeiten (--trim-Funktion), flexiblere Neubestimmung von... (2025-10-11 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Julia 1.12 ist mit einer Reihe wichtiger Verbesserungen erschienen: schnellere Kompilierzeiten (<code>--trim</code>-Funktion), flexiblere Neubestimmung von Konstanten und Strukturen, verbesserte Nebenläufigkeit und Multithreading-Unterstützung (Interaktiv-Thread per Default, CPU-Affinität), optimierte Build-Prozesse (BOLT), leistungsfähigere atomare Operationen, verbesserte Paketverwaltung (Workspace, Apps) sowie eine einfachere zu debuggende Testumgebung. Diese Updates sollen Entwicklungseffizienz, Performance und Benutzererfahrung steigern.</p><p><a href="https://www.x-cmd.com/de/blog/251011/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
