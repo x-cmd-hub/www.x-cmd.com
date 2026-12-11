@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/ko/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Fri, 11 Dec 2026 09:58:23 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 13:33:31 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,36 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/ko/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Which AI Agent Tasks Cost the Most? 3 Quadrillion Tokens Across 40 Task Types Measured]]></title>
+            <link>https://www.x-cmd.com/ko/blog/261211-ai-agent-task-cost/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261211-ai-agent-task-cost/</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Media Generation Has the Highest Unit Price: Speech-to-text, text-to-speech, video, and image generation cost far more per million tokens than text... (2026-12-11 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Media Generation Has the Highest Unit Price</strong>: Speech-to-text, text-to-speech, video, and image generation cost far more per million tokens than text tasks, with video generation standing out per call</li><li><strong>Software Development Runs on Volume</strong>: Code implementation and debugging are cheap per token but burn huge token volumes, so total spend is driven by usage rather than unit price</li><li><strong>Retrieval and Text Tasks Add Up</strong>: Classification, embeddings, and reranking are cheap per token but appear across many workflow steps, so repeated processing raises long-term costs</li><li><strong>Three Factors Set the Bill</strong>: Total cost comes down to unit price, token volume, and call frequency — looking at any one alone can mislead you</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261211-ai-agent-task-cost/">더 읽기<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[How Much Lower Can AI Coding Costs Go? 17x Price Gap for the Same Model, 84% Drop in Avg. Token Price]]></title>
+            <link>https://www.x-cmd.com/ko/blog/261211-ai-coding-cost-drop/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261211-ai-coding-cost-drop/</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Token Prices Fell 84% in a Year: The blended price per million paid tokens dropped from $0.88 in January to $0.14 in November, driven mainly by... (2026-12-11 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Token Prices Fell 84% in a Year</strong>: The blended price per million paid tokens dropped from $0.88 in January to $0.14 in November, driven mainly by caching and open-weight models</li><li><strong>A 17x Gap for the Same Model</strong>: DeepSeek V4.1 Flash ranges from $0.0064 to $0.107 per million tokens depending on the API provider</li><li><strong>Chinese Models Take 34% of Coding Spend</strong>: Anthropic's share of paid coding spend fell from 74% to 39%, while the top three Chinese providers reached 34% combined</li><li><strong>Agents Burn 79% of Tokens</strong>: Agents account for just 21% of requests but consume 79% of tokens and 54% of paid spend</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261211-ai-coding-cost-drop/">더 읽기<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Global Debt Tops $114 Trillion: Governments Quietly Tax Your Savings and Paychecks]]></title>
+            <link>https://www.x-cmd.com/ko/blog/261211-global-debt-crisis/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261211-global-debt-crisis/</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The debt keeps rolling: fiscal deficit → issue bonds → repay principal and interest at maturity → no surplus, issue more debt; Interest rates reach... (2026-12-11 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>The debt keeps rolling</strong>: fiscal deficit → issue bonds → repay principal and interest at maturity → no surplus, issue more debt.</li><li><strong>Interest rates reach your mortgage first</strong>: higher bond yields push up borrowing costs for businesses and households alike, making mortgages, business investment, hiring and consumer spending more expensive.</li><li><strong>The debt lands on you</strong>: governments can raise taxes, cut public services, keep borrowing, or dilute the debt through inflation — every one of those four routes is paid for out of an ordinary person's pocket.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261211-global-debt-crisis/">더 읽기<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[Google Estimates a 21-Second Bitcoin Key Crack, Cold Wallets Too]]></title>
             <link>https://www.x-cmd.com/ko/blog/261211-google-quantum-bitcoin/</link>
@@ -75,7 +105,7 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[You Don't Need a Gym Membership: A Few Minutes a Day Can Exceed Expectations]]></title>
+            <title><![CDATA[Gym Memberships Are a Waste of Money: A Few Minutes of These Exercises Can Also Help You Lose Weight]]></title>
             <link>https://www.x-cmd.com/ko/blog/261210-daily-walk-vs-weekend-workout/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261210-daily-walk-vs-weekend-workout/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -125,7 +155,7 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Your Server's Security Risk! Nearly 90% of Versions Are Already Expired]]></title>
+            <title><![CDATA[Your Server's Security Risk! Nearly 90% of Versions Have Expired]]></title>
             <link>https://www.x-cmd.com/ko/blog/261210-eol-software-support/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261210-eol-software-support/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -155,7 +185,7 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Which Industries Are Hiring, While Workers' Real Income Keeps Shrinking]]></title>
+            <title><![CDATA[Career Traps! Which Industries Are Hiring While Employees' Real Income Keeps Shrinking]]></title>
             <link>https://www.x-cmd.com/ko/blog/261210-hiring-industry-profit/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261210-hiring-industry-profit/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -185,12 +215,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[TypeScript Is the Standard Work Language, Zig Is Purely a Weekend Language: 13 Languages Measured]]></title>
+            <title><![CDATA[What Are Developers Grinding on Weekends? 13 Programming Languages, an 8x Gap]]></title>
             <link>https://www.x-cmd.com/ko/blog/261210-language-weekend-commits/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261210-language-weekend-commits/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[A 7.9x Gap: TypeScript lands 3.73% of its commits on weekends, Zig lands 29.41%; Network Baseline: 23.67% on weekends, 19.60% in the small hours, and... (2026-12-10 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>A 7.9x Gap</strong>: TypeScript lands 3.73% of its commits on weekends, Zig lands 29.41%</li><li><strong>Network Baseline</strong>: 23.67% on weekends, 19.60% in the small hours, and a peak-to-trough ratio of only 1.67</li><li><strong>The Sample</strong>: 1,040 repositories, 17 months of human push events from January 2024 to May 2025</li><li><strong>Not a Sampling Artifact</strong>: Switch to the full-pool measure and the absolute values rise by roughly 4.6 points, while the rank correlation still sits at 0.95</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261210-language-weekend-commits/">더 읽기<a/></p>]]></content:encoded>
+            <description><![CDATA[An Almost 8x Gap: TypeScript lands just 3.73% of its commits on weekends, while Zig reaches 29.41%; Different Daily Rhythms: TypeScript and Go... (2026-12-10 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>An Almost 8x Gap</strong>: TypeScript lands just 3.73% of its commits on weekends, while Zig reaches 29.41%</li><li><strong>Different Daily Rhythms</strong>: TypeScript and Go cluster in regular working hours, while Zig and Lua see more late-night commits</li><li><strong>Later on Weekends</strong>: Most languages shift their commits later on weekends than on weekdays, with Go showing the sharpest change</li><li><strong>Busier Means More Weekday-Bound</strong>: Across all 13 languages, the 40 most active repositories have a lower weekend share than the rest</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261210-language-weekend-commits/">더 읽기<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -215,7 +245,7 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Is the Technology You Know Still in Demand? 200,000 High-Scoring Posts Reveal the Shift]]></title>
+            <title><![CDATA[Is Your Technology Still in Demand? 200,000 High-Scoring Posts Reveal the Shift]]></title>
             <link>https://www.x-cmd.com/ko/blog/261210-mature-tech-discussion/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261210-mature-tech-discussion/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -225,12 +255,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Which Niche Programming Languages Pay the Most? 30,000 Developer Salaries Have the Answer]]></title>
+            <title><![CDATA[Which Programming Languages Pay the Most? 30,000 Developer Salaries Reveal the Answer]]></title>
             <link>https://www.x-cmd.com/ko/blog/261210-niche-language-salary/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261210-niche-language-salary/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Overall Median: 9,360 developers reported an annual salary in 2026, with a median of $80,078; Rarer Does Not Mean Richer: Across 20 languages the... (2026-12-10 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Overall Median</strong>: 9,360 developers reported an annual salary in 2026, with a median of $80,078</li><li><strong>Rarer Does Not Mean Richer</strong>: Across 20 languages the correlation between usage share and salary is only +0.27, and between developer sentiment and salary it is just +0.09</li><li><strong>The Spread Inside the Niche Tier Is Wider</strong>: Ruby leads with a median of $110,000 while Dart sits at $54,294; Rust and PHP have nearly identical usage but salaries 31% apart</li><li><strong>Experience Is the Hardest Lever</strong>: Median salary runs from $39,899 at 1–5 years of experience to $106,371 at 16+ years, a 2.67x spread</li><li><strong>The Premium Is Fading</strong>: The salary index is falling for Erlang, Elixir, Scala, and Rust, and rising for TypeScript, SQL, and C#</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261210-niche-language-salary/">더 읽기<a/></p>]]></content:encoded>
+            <description><![CDATA[Ruby Leads, Dart Trails: Ruby tops the list with a median annual salary of $110,000, while Dart sits at $54,294; Rust and PHP have similar usage... (2026-12-10 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Ruby Leads, Dart Trails</strong>: Ruby tops the list with a median annual salary of $110,000, while Dart sits at $54,294; Rust and PHP have similar usage rates but salaries 31% apart</li><li><strong>Sentiment Is Not Pay</strong>: Groovy has a developer sentiment of just 21.8% yet a median salary of $92,762; Rust scores 67.4% in sentiment but pays less than Groovy</li><li><strong>Rust Draws the Most Interest</strong>: Potential learning demand for Rust covers 14.2% of all responses, alongside strong developer sentiment and learning momentum</li><li><strong>A Wide Experience Gap</strong>: Median pay rises from $39,899 at 1–5 years of experience to $106,371 at 16+ years, a 2.67x gap; Ruby, Rust, Swift, and Scala pay well early on</li><li><strong>The High-Pay Landscape Is Shifting</strong>: Erlang, Elixir, Scala, and Rust have seen their salary advantage narrow, while TypeScript, SQL, and C# are catching up</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261210-niche-language-salary/">더 읽기<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -269,8 +299,8 @@
             <link>https://www.x-cmd.com/ko/blog/261210-quantum-cryptography-timeline/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261210-quantum-cryptography-timeline/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Benchmark Hardware: The 2026 edition of the Hive Systems table uses 16× RTX 5090 with bcrypt (cost 10) as the cracking baseline; Short Passwords Fail... (2026-12-10 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Benchmark Hardware</strong>: The 2026 edition of the Hive Systems table uses 16× RTX 5090 with bcrypt (cost 10) as the cracking baseline</li><li><strong>Short Passwords Fail First</strong>: An 8-digit numeric password takes about 27 hours on a single RTX 3060, and about 24 minutes on 8× RTX 5090</li><li><strong>Two Extra Characters Beat a Bigger Alphabet</strong>: 8 characters across the full set take about 132 years, 10 take about 645,000 years, 12 take about 3 billion years</li><li><strong>The Storage Algorithm Is Worth Tens of Millions of Times</strong>: The same 8-character password takes about 83 seconds under MD5, about 10.5 minutes under SHA-256, and about 132 years under bcrypt</li><li><strong>Different Threats, Different Answers</strong>: RSA and ECC have to answer Shor's algorithm, while hashes and symmetric encryption face Grover's theoretical speedup</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261210-quantum-cryptography-timeline/">더 읽기<a/></p>]]></content:encoded>
+            <description><![CDATA[Compute Baseline: The Hive Systems 2026 password table benchmarks 16× RTX 5090 GPUs with bcrypt (cost 10); Length Is the First Line of Defense... (2026-12-10 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Compute Baseline</strong>: The Hive Systems 2026 password table benchmarks 16× RTX 5090 GPUs with bcrypt (cost 10)</li><li><strong>Length Is the First Line of Defense</strong>: Growing compute hits short passwords hardest; even 1,024 RTX 5090s struggle with a complex 12-character password</li><li><strong>Storage Algorithms Differ by Tens of Millions of Times</strong>: Fast hashes like MD5 and SHA-256 are unfit for passwords; bcrypt and Argon2id raise cracking costs sharply</li><li><strong>Public-Key Schemes Face an Upgrade</strong>: Shor's algorithm threatens RSA and ECC, and NIST has released post-quantum standards; Grover speeds up search, but length and hashing still matter</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261210-quantum-cryptography-timeline/">더 읽기<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -2979,36 +3009,6 @@
             <pubDate>Wed, 15 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[claude-container 프로젝트가 1.3.0 버전을 출시했습니다. 이번 업데이트의 핵심 하이라이트는 Datasette를 통합하여 Claude Code API의 요청 로그에 시각화 및 분석 기능을 제공한다는 점입니다. 사용자는 간단한 명령으로 Datasette를... (2025-10-15 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p><code>claude-container</code> 프로젝트가 1.3.0 버전을 출시했습니다. 이번 업데이트의 핵심 하이라이트는 Datasette를 통합하여 Claude Code API의 요청 로그에 시각화 및 분석 기능을 제공한다는 점입니다. 사용자는 간단한 명령으로 Datasette를 시작하고 Web 인터페이스를 통해 API 요청 데이터를 직관적으로 살펴보며, 사용자 정의 쿼리와 내보내기를 수행할 수 있습니다. 이를 통해 로그 분석의 편의성과 효율성이 크게 향상되었습니다. 또한 새 버전에서는 Dashboard 구성과 CLI 코드 완성 기능도 개선되었습니다.</p><p><a href="https://www.x-cmd.com/ko/blog/251015/">더 읽기<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[OpenCQRS 1.0 정식 출시: CQRS와 이벤트 소싱을 품어 더 견고한 JVM 애플리케이션 구축]]></title>
-            <link>https://www.x-cmd.com/ko/blog/251014/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/251014/</guid>
-            <pubDate>Tue, 14 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[OpenCQRS는 CQRS와 이벤트 소싱 패턴을 적용한 시스템 구축을 위해 설계된 JVM 기반 오픈소스 애플리케이션 프레임워크입니다. EventSourcingDB와 깊게 통합되어 명령, 이벤트, 애그리거트, 프로젝션, 테스트 등 핵심 빌딩 블록을 제공하며... (2025-10-14 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>OpenCQRS는 CQRS와 이벤트 소싱 패턴을 적용한 시스템 구축을 위해 설계된 JVM 기반 오픈소스 애플리케이션 프레임워크입니다. EventSourcingDB와 깊게 통합되어 명령, 이벤트, 애그리거트, 프로젝션, 테스트 등 핵심 빌딩 블록을 제공하며, 애플리케이션의 가독성, 테스트 가능성, 유지보수성을 높이도록 설계되었습니다. 최신 1.0.0 릴리스에서는 문서, 핵심 컴포넌트, 이벤트 처리가 개선되었습니다.</p><p><a href="https://www.x-cmd.com/ko/blog/251014/">더 읽기<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Ubuntu 25.10 "Questing Quokka" 출시: 새로운 기능과 업그레이드 하이라이트를 빠르게 살펴보기!]]></title>
-            <link>https://www.x-cmd.com/ko/blog/251013/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/251013/</guid>
-            <pubDate>Mon, 13 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Ubuntu 25.10 Questing Quokka가 정식 출시되었습니다. Linux 커널 6.17, 기본 sudo-rs, rust-coreutils, GNOME 49 등 중요한 업데이트가 여러 가지 포함되어 있습니다. 새 버전은 데스크톱, 서버, 보안, 플랫폼 지원... (2025-10-13 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Ubuntu 25.10 &quot;Questing Quokka&quot;가 정식 출시되었습니다. Linux 커널 6.17, 기본 sudo-rs, rust-coreutils, GNOME 49 등 중요한 업데이트가 여러 가지 포함되어 있습니다. 새 버전은 데스크톱, 서버, 보안, 플랫폼 지원 면에서 눈에 띄는 개선을 이루었으며, TPM 백업 전체 디스크 암호화 기능도 도입되었습니다. 동시에 Nvidia 드라이버 호환성, Wayland 성능 등 알려진 문제도 존재하며, 공식 발표에서는 이에 대한 상세한 해결책과 주의 사항을 제공합니다.</p><p><a href="https://www.x-cmd.com/ko/blog/251013/">더 읽기<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[OCaml 5.4.0 정식 출시: 라벨링된 튜플, 불변 배열 등 역량 강화 신기능 심층 분석]]></title>
-            <link>https://www.x-cmd.com/ko/blog/251012/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/251012/</guid>
-            <pubDate>Sun, 12 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[OCaml 언어는 5.4.0 버전 출시를 맞아 여러 가지 중요한 업데이트를VMs带来了. 라벨링된 튜플, 불변 배열 리터럴 문법, 원자적 레코드 필드 등의 새로운 언어 기능을 도입하고, 표준 라이브러리를 확장했으며, 런타임 시스템과 코드 생성을 최적화하고 수많은 버그를... (2025-10-12 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>OCaml 언어는 5.4.0 버전 출시를 맞아 여러 가지 중요한 업데이트를VMs带来了. 라벨링된 튜플, 불변 배열 리터럴 문법, 원자적 레코드 필드 등의 새로운 언어 기능을 도입하고, 표준 라이브러리를 확장했으며, 런타임 시스템과 코드 생성을 최적화하고 수많은 버그를 수정했다. 이번 업데이트는 언어의 표현력, 안전성, 성능 향상을 목표로 한다.</p><p><a href="https://www.x-cmd.com/ko/blog/251012/">더 읽기<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
