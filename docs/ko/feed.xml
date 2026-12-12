@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/ko/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Fri, 11 Dec 2026 13:33:31 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 04:18:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -45,12 +45,22 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Google Estimates a 21-Second Bitcoin Key Crack, Cold Wallets Too]]></title>
+            <title><![CDATA[Google Cracks a Bitcoin Private Key in 21 Seconds, Cold Wallets Too]]></title>
             <link>https://www.x-cmd.com/ko/blog/261211-google-quantum-bitcoin/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261211-google-quantum-bitcoin/</guid>
             <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Never spent, still safe today: The paper needs 13 networked quantum computers with under 500,000 physical qubits each. Not one such machine exists... (2026-12-11 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Never spent, still safe today</strong>: The paper needs 13 networked quantum computers with under 500,000 physical qubits each. Not one such machine exists today.</li><li><strong>Unsafe the moment you pay</strong>: A payment reveals your public key for about 10 minutes while it waits to confirm. The paper calculates that 13 quantum computers could derive the private key in 21 seconds and steal the coins first 96.6% of the time.</li><li><strong>A third of all coins can be stolen without waiting for a payment</strong>: About 6.9 million BTC already have public keys on the blockchain, so a machine could work on them directly once it exists. About 1.7 million of them are Satoshi-era coins whose owners will never upgrade.</li><li><strong>The fix is still a draft</strong>: Nine Bitcoin Core developers aim to deliver a post-quantum signature proposal by the end of January 2027. Activation and migration will take years after that.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261211-google-quantum-bitcoin/">더 읽기<a/></p>]]></content:encoded>
+            <description><![CDATA[Never spent, still safe today: Google's paper needs 13 networked quantum computers with under 500,000 physical qubits each. Not one such machine... (2026-12-11 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Never spent, still safe today</strong>: Google's paper needs 13 networked quantum computers with under 500,000 physical qubits each. Not one such machine exists today.</li><li><strong>Unsafe the moment you pay</strong>: A payment reveals your public key for about 10 minutes while it waits to confirm. The paper calculates that 13 quantum computers could derive the private key in 21 seconds and steal the coins first 96.6% of the time.</li><li><strong>A third of all coins can be stolen without waiting for a payment</strong>: About 6.9 million BTC already have public keys on the blockchain, so a machine could work on them directly once it exists. About 1.7 million of them are Satoshi-era coins whose owners will never upgrade.</li><li><strong>The fix is still a draft</strong>: Nine Bitcoin Core developers aim to deliver a post-quantum signature proposal by the end of January 2027. Activation and migration will take years after that.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261211-google-quantum-bitcoin/">더 읽기<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Wikipedia's Traffic Is Drained Dry: The Smarter AI Gets, the Faster the Free Encyclopedia Shrinks]]></title>
+            <link>https://www.x-cmd.com/ko/blog/261211-wikipedia-traffic/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261211-wikipedia-traffic/</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Traffic keeps sliding down: human traffic to Wikipedia has been falling since early 2025, down to 12.5 billion views a month in October 2026 — nearly... (2026-12-11 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Traffic keeps sliding down</strong>: human traffic to Wikipedia has been falling since early 2025, down to 12.5 billion views a month in October 2026 — nearly 30% below the 17.2 billion of January 2020.</li><li><strong>Bots are taking a bigger share</strong>: the bot share of all traffic went from 23% in January 2020 to 59% in October 2026, with automated scraping for AI models rising from zero to 10.1 billion views a month.</li><li><strong>AI answers eat the search clicks</strong>: in the regions where Google AI Overviews are on by default, search traffic to English Wikipedia fell 5.45% (arXiv:2602.18455).</li><li><strong>The money comes from readers</strong>: cash donations of $184.1 million make up 88% of the Foundation's revenue, while API income from AI customers is just $8.3 million, or 4%.</li><li><strong>Volunteer-written knowledge is bleeding</strong>: 250,000 volunteer editors making 324 edits a minute hold up 66 million articles, and Wikipedia is read by humans about 15 billion times a month.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261211-wikipedia-traffic/">더 읽기<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -105,7 +115,7 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Gym Memberships Are a Waste of Money: A Few Minutes of These Exercises Can Also Help You Lose Weight]]></title>
+            <title><![CDATA[Gym Memberships Are a Waste of Money? These Exercises Can Also Help You Lose Weight in Minutes]]></title>
             <link>https://www.x-cmd.com/ko/blog/261210-daily-walk-vs-weekend-workout/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261210-daily-walk-vs-weekend-workout/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -175,7 +185,7 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[After a GitHub Project Goes Viral, Why Does the Attention Fade So Fast?]]></title>
+            <title><![CDATA[After a GitHub Project Goes Viral, Why Do Some Bloom and Fade While Others Keep Growing?]]></title>
             <link>https://www.x-cmd.com/ko/blog/261210-github-project-fame-fade/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261210-github-project-fame-fade/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -2999,16 +3009,6 @@
             <pubDate>Thu, 16 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Litestream v0.5.0-v0.5.2 시리즈 업데이트:; v0.5.0: litestream-test 프레임워크 도입, 로그 제어 개선, AWS SDK를 v2로 업그레이드, CGO-free 빌드 구현; v0.5.1: 보존 정책 실행 문제 수정, 복제본 위치가... (2025-10-16 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p><strong>Litestream v0.5.0-v0.5.2 시리즈 업데이트:</strong></p><ul><li><strong>v0.5.0</strong>: <code>litestream-test</code> 프레임워크 도입, 로그 제어 개선, AWS SDK를 v2로 업그레이드, CGO-free 빌드 구현.</li><li><strong>v0.5.1</strong>: 보존 정책 실행 문제 수정, 복제본 위치가 복구 후에도 손실되지 않도록 보장, S3 호환성 향상.</li><li><strong>v0.5.2</strong>: 복제본 복구 시 디렉터리 생성 개선, 로컬 LTX 파일을 제거하도록 보존 정책 최적화, 테스트 스크립트 및 MinIO S3 지원 강화.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/251016/">더 읽기<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[번거로운 로그告别! claude-container 1.3.0이 Datasette 시각화 분석을 도입해 Claude API 호출을 한눈에 확인]]></title>
-            <link>https://www.x-cmd.com/ko/blog/251015/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/251015/</guid>
-            <pubDate>Wed, 15 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[claude-container 프로젝트가 1.3.0 버전을 출시했습니다. 이번 업데이트의 핵심 하이라이트는 Datasette를 통합하여 Claude Code API의 요청 로그에 시각화 및 분석 기능을 제공한다는 점입니다. 사용자는 간단한 명령으로 Datasette를... (2025-10-15 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p><code>claude-container</code> 프로젝트가 1.3.0 버전을 출시했습니다. 이번 업데이트의 핵심 하이라이트는 Datasette를 통합하여 Claude Code API의 요청 로그에 시각화 및 분석 기능을 제공한다는 점입니다. 사용자는 간단한 명령으로 Datasette를 시작하고 Web 인터페이스를 통해 API 요청 데이터를 직관적으로 살펴보며, 사용자 정의 쿼리와 내보내기를 수행할 수 있습니다. 이를 통해 로그 분석의 편의성과 효율성이 크게 향상되었습니다. 또한 새 버전에서는 Dashboard 구성과 CLI 코드 완성 기능도 개선되었습니다.</p><p><a href="https://www.x-cmd.com/ko/blog/251015/">더 읽기<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
