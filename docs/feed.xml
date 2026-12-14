@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Sun, 13 Dec 2026 10:58:33 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 01:54:33 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,16 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Double Your Linux Efficiency with These Must-Know Features]]></title>
+            <link>https://www.x-cmd.com/blog/261214/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/blog/261214/</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[History & Search: Reuse commands via history, Ctrl + R, and !!, or filter complex ones with fzf or Atuin; Quick Docs: Check man, --help, tldr, or... (2026-12-14 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>History &amp; Search</strong>: Reuse commands via <code>history</code>, <code>Ctrl + R</code>, and <code>!!</code>, or filter complex ones with <code>fzf</code> or <code>Atuin</code></li><li><strong>Quick Docs</strong>: Check <code>man</code>, <code>--help</code>, <code>tldr</code>, or <code>apropos</code>, and use <code>x tldr</code> or <code>x man</code> for Chinese, color, and interactive lookup</li><li><strong>Tab Completion</strong>: Rely on Shell Tab completion and x-cmd <code>advise</code> for live hints across 3,000+ commands and multiple languages</li><li><strong>AI Commands</strong>: Generate commands and flag explanations from plain text, and check risky delete, permission, or disk actions first</li></ul><p><a href="https://www.x-cmd.com/blog/261214/">Read more<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[Which AI Agent Tasks Cost the Most? 3 Quadrillion Tokens Across 40 Task Types Measured]]></title>
             <link>https://www.x-cmd.com/blog/261211-ai-agent-task-cost/</link>
@@ -2999,16 +3009,6 @@
             <pubDate>Fri, 17 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Anthropic has released its latest small model, Claude Haiku 4.5, which significantly reduces costs and improves speed while maintaining near... (2025-10-17 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Anthropic has released its latest small model, Claude Haiku 4.5, which significantly reduces costs and improves speed while maintaining near cutting-edge performance. It excels in coding tasks, even surpassing the previous Sonnet 4 model in some aspects, making it ideal for low-latency applications like chatbots, customer service, and code assistance. The introduction of Haiku 4.5 offers developers a more cost-effective option and supports more complex model collaboration modes.</p><p><a href="https://www.x-cmd.com/blog/251017/">Read more<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Litestream v0.5.x Series Release: Enhanced Stability and Features]]></title>
-            <link>https://www.x-cmd.com/blog/251016/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/blog/251016/</guid>
-            <pubDate>Thu, 16 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Litestream v0.5.0-v0.5.2 Series Updates:; v0.5.0: Introduced the litestream-test framework, optimized log control, upgraded AWS SDK to v2, and... (2025-10-16 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p><strong>Litestream v0.5.0-v0.5.2 Series Updates:</strong></p><ul><li><strong>v0.5.0</strong>: Introduced the <code>litestream-test</code> framework, optimized log control, upgraded AWS SDK to v2, and implemented CGO-free builds.</li><li><strong>v0.5.1</strong>: Fixed retention policy execution issues, ensured replica locations are not lost after recovery, and improved S3 compatibility.</li><li><strong>v0.5.2</strong>: Improved directory creation during replica recovery, optimized retention policies to remove local LTX files, enhanced test scripts, and added MinIO S3 support.</li></ul><p><a href="https://www.x-cmd.com/blog/251016/">Read more<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

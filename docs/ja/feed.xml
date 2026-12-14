@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/ja/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Sun, 13 Dec 2026 10:55:41 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 01:51:15 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,16 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Double Your Linux Efficiency with These Must-Know Features]]></title>
+            <link>https://www.x-cmd.com/ja/blog/261214/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261214/</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[History & Search: Reuse commands via history, Ctrl + R, and !!, or filter complex ones with fzf or Atuin；Quick Docs…（2026-12-14 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>History &amp; Search</strong>: Reuse commands via <code>history</code>, <code>Ctrl + R</code>, and <code>!!</code>, or filter complex ones with <code>fzf</code> or <code>Atuin</code></li><li><strong>Quick Docs</strong>: Check <code>man</code>, <code>--help</code>, <code>tldr</code>, or <code>apropos</code>, and use <code>x tldr</code> or <code>x man</code> for Chinese, color, and interactive lookup</li><li><strong>Tab Completion</strong>: Rely on Shell Tab completion and x-cmd <code>advise</code> for live hints across 3,000+ commands and multiple languages</li><li><strong>AI Commands</strong>: Generate commands and flag explanations from plain text, and check risky delete, permission, or disk actions first</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261214/">続きを読む<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[Which AI Agent Tasks Cost the Most? 3 Quadrillion Tokens Across 40 Task Types Measured]]></title>
             <link>https://www.x-cmd.com/ja/blog/261211-ai-agent-task-cost/</link>
@@ -2998,16 +3008,6 @@
             <pubDate>Fri, 17 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Anthropic は最新の小型モデル Claude Haiku 4.5 をリリースした。このモデルは先駆的な性能水準を維持しながら、コストを大幅に削減し、速度を向上させている。コーディングタスクで優れた性能を示し、一部の側面では…（2025-10-17 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Anthropic は最新の小型モデル Claude Haiku 4.5 をリリースした。このモデルは先駆的な性能水準を維持しながら、コストを大幅に削減し、速度を向上させている。コーディングタスクで優れた性能を示し、一部の側面では以前の Sonnet 4 モデルを上回る甚至している。特にチャットアシスタント、カスタマーサポート、コード支援など、低遅延が求められるアプリケーションに Benn適している。Haiku 4.5 の登場により、開発者IEWにはよりコストranzovichな選択肢が提供され、より複雑なモデル協調の動作モードも可能になった。</p><p><a href="https://www.x-cmd.com/ja/blog/251017/">続きを読む<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Litestream v0.5.x シリーズリリース：安定性と機能の強化]]></title>
-            <link>https://www.x-cmd.com/ja/blog/251016/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/251016/</guid>
-            <pubDate>Thu, 16 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Litestream v0.5.0〜v0.5.2 シリーズアップデート：；v0.5.0: litestream-test フレームワークを導入し、ログ制御を最適化し、AWS SDK を v2 にアップグレード、CGO フリーなビル…（2025-10-16 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p><strong>Litestream v0.5.0〜v0.5.2 シリーズアップデート：</strong></p><ul><li><strong>v0.5.0</strong>: <code>litestream-test</code> フレームワークを導入し、ログ制御を最適化し、AWS SDK を v2 にアップグレード、CGO フリーなビルドを実現。</li><li><strong>v0.5.1</strong>: 保持ポリシーの実行に関する問題を修正し、復元後にレプリカの位置が失われないようにして S3 互換性を向上。</li><li><strong>v0.5.2</strong>: レプリカ復元時のディレクトリ作成を整備し、保持ポリシーを最適化してローカルの LTX ファイルを削除、テストスクリプトと MinIO S3 サポートを強化。</li></ul><p><a href="https://www.x-cmd.com/ja/blog/251016/">続きを読む<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
