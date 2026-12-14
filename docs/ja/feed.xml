@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/ja/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Mon, 14 Dec 2026 01:51:15 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 11:28:02 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -15,12 +15,32 @@
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[Double Your Linux Efficiency with These Must-Know Features]]></title>
+            <title><![CDATA[AI Lets Anyone Create: How Do You Make Work People Still Want to Watch?]]></title>
+            <link>https://www.x-cmd.com/ja/blog/261214-ai-content-cooling/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261214-ai-content-cooling/</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Backlash Is Growing: From May to November 2025, younger listeners' net sentiment toward AI film fell from −6% to −1…（2026-12-14 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Backlash Is Growing</strong>: From May to November 2025, younger listeners' net sentiment toward AI film fell from −6% to −13%, and toward AI music from −6% to −16%.</li><li><strong>The Closer to a Human Voice, the More Uncomfortable</strong>: 29% felt strongly uncomfortable with AI-written lyrics, 32% with an original song composed by AI, and 34% with an original song sung in an AI voice.</li><li><strong>Trust Is Caught in the Middle</strong>: When a work uses AI but is passed off as fully human-made, the backlash is no longer only about quality — it becomes a question of trust.</li><li><strong>Efficiency Is AI's Job, Distinctiveness Is Yours</strong>: Topic choice, expression, taste, and the use of real voices and faces still need the creator's own judgement.</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261214-ai-content-cooling/">続きを読む<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[AI Agent Costs Are Plunging: GPT-6.3 Astra Costs a Quarter per Task]]></title>
+            <link>https://www.x-cmd.com/ja/blog/261214-gpt-6-3-astra-agent-cost/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261214-gpt-6-3-astra-agent-cost/</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[One Point Apart, 4.3x Apart on Cost: Astra's Intelligence Index is nearly level with Fable 5.2, while its cost per…（2026-12-14 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>One Point Apart, 4.3x Apart on Cost</strong>: Astra's Intelligence Index is nearly level with Fable 5.2, while its cost per task is only a quarter — a gap that comes mostly from producing less output.</li><li><strong>Cache Traffic Is the Big Cost</strong>: It accounts for nearly 70% of Astra's cost per task, and the context overhead keeps accumulating across long agent runs.</li><li><strong>The Top Tier Stops Being Worth It</strong>: Moving from xhigh to max multiplies cost by 2.2 for 2 extra points.</li><li><strong>Hallucination Is Worse, Not Better</strong>: In AA-Omniscience v1.1, Astra's hallucination rate is 64%, five points above both GPT-6.2 Astra and Fable 5.2.</li><li><strong>Long Context Has a Price Cliff</strong>: Past 272K input tokens, input and cache prices double and output rises 50%, adding roughly 93% to the whole request.</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261214-gpt-6-3-astra-agent-cost/">続きを読む<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Linuxの作業効率を2倍にする！必ず押さえておきたい機能]]></title>
             <link>https://www.x-cmd.com/ja/blog/261214/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/261214/</guid>
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[History & Search: Reuse commands via history, Ctrl + R, and !!, or filter complex ones with fzf or Atuin；Quick Docs…（2026-12-14 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>History &amp; Search</strong>: Reuse commands via <code>history</code>, <code>Ctrl + R</code>, and <code>!!</code>, or filter complex ones with <code>fzf</code> or <code>Atuin</code></li><li><strong>Quick Docs</strong>: Check <code>man</code>, <code>--help</code>, <code>tldr</code>, or <code>apropos</code>, and use <code>x tldr</code> or <code>x man</code> for Chinese, color, and interactive lookup</li><li><strong>Tab Completion</strong>: Rely on Shell Tab completion and x-cmd <code>advise</code> for live hints across 3,000+ commands and multiple languages</li><li><strong>AI Commands</strong>: Generate commands and flag explanations from plain text, and check risky delete, permission, or disk actions first</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261214/">続きを読む<a/></p>]]></content:encoded>
+            <description><![CDATA[履歴と検索: history、Ctrl + R、!!でコマンドを再利用し、fzfやAtuinで複雑なコマンドを絞り込める；クイックドキュメント: man、--help、tldr、aproposで内容を確認でき、x tldrやx m…（2026-12-14 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>履歴と検索</strong>: <code>history</code>、<code>Ctrl + R</code>、<code>!!</code>でコマンドを再利用し、<code>fzf</code>や<code>Atuin</code>で複雑なコマンドを絞り込める</li><li><strong>クイックドキュメント</strong>: <code>man</code>、<code>--help</code>、<code>tldr</code>、<code>apropos</code>で内容を確認でき、<code>x tldr</code>や<code>x man</code>なら中国語・カラー・対話式で参照できる</li><li><strong>Tab補完</strong>: シェルのTab補完とx-cmdの<code>advise</code>を使えば、3,000以上のコマンドを複数言語でリアルタイムにヒント表示できる</li><li><strong>AIコマンド</strong>: 文章からコマンドとフラグの説明を生成し、削除・権限変更・ディスク操作の実行前にリスクを確認できる</li></ul><p><a href="https://www.x-cmd.com/ja/blog/261214/">続きを読む<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -2988,26 +3008,6 @@
             <pubDate>Sun, 19 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Apache Tomcat 11.0.13 バージョンがリリースされた。今回の更新は主に暗号化ソフトウェアの輸出規制ポリシーに対するコンプライアンスの説明が中心であり、米国商務省的相关規定に適合していること、および ENC TSU…（2025-10-19 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Apache Tomcat 11.0.13 バージョンがリリースされた。今回の更新は主に暗号化ソフトウェアの輸出規制ポリシーに対するコンプライアンスの説明が中心であり、米国商務省的相关規定に適合していること、および ENC TSU 例外に基づいて輸出できることが強調されている。また、 المزيدの情報を得るためのリンクも_sw_Providesされている。</p><p><a href="https://www.x-cmd.com/ja/blog/251019/">続きを読む<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[さよなら待ち時間！Zed for Windows 正式リリース、WSL と深く統合し、パフォーマンスと拡張性が全面的にアップグレード]]></title>
-            <link>https://www.x-cmd.com/ja/blog/251018/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/251018/</guid>
-            <pubDate>Sat, 18 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[高性能なコードエディター Zed が正式に Windows プラットフォームに登場し、macOS 版や Linux 版と一貫した開発体験を提供します。新バージョンでは Windows Subsystem for Linux (WS…（2025-10-18 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>高性能なコードエディター Zed が正式に Windows プラットフォームに登場し、macOS 版や Linux 版と一貫した開発体験を提供します。新バージョンでは Windows Subsystem for Linux (WSL) と SSH リモート接続を深く統合し、すべての Zed 拡張に対応するとともに、AI 機能も全面的に互換*/,Windows ユーザーに強力な開発ツールをもたらします。</p><p><a href="https://www.x-cmd.com/ja/blog/251018/">続きを読む<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[AI 性能の新基準！Claude Haiku 4.5 登場、速度とコストの完璧なバランス]]></title>
-            <link>https://www.x-cmd.com/ja/blog/251017/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/ja/blog/251017/</guid>
-            <pubDate>Fri, 17 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Anthropic は最新の小型モデル Claude Haiku 4.5 をリリースした。このモデルは先駆的な性能水準を維持しながら、コストを大幅に削減し、速度を向上させている。コーディングタスクで優れた性能を示し、一部の側面では…（2025-10-17 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Anthropic は最新の小型モデル Claude Haiku 4.5 をリリースした。このモデルは先駆的な性能水準を維持しながら、コストを大幅に削減し、速度を向上させている。コーディングタスクで優れた性能を示し、一部の側面では以前の Sonnet 4 モデルを上回る甚至している。特にチャットアシスタント、カスタマーサポート、コード支援など、低遅延が求められるアプリケーションに Benn適している。Haiku 4.5 の登場により、開発者IEWにはよりコストranzovichな選択肢が提供され、より複雑なモデル協調の動作モードも可能になった。</p><p><a href="https://www.x-cmd.com/ja/blog/251017/">続きを読む<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Mon, 14 Dec 2026 01:54:33 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 11:30:22 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,26 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[AI Lets Anyone Create: How Do You Make Work People Still Want to Watch?]]></title>
+            <link>https://www.x-cmd.com/blog/261214-ai-content-cooling/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/blog/261214-ai-content-cooling/</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Backlash Is Growing: From May to November 2025, younger listeners' net sentiment toward AI film fell from −6% to −13%, and toward AI music from −6%... (2026-12-14 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Backlash Is Growing</strong>: From May to November 2025, younger listeners' net sentiment toward AI film fell from −6% to −13%, and toward AI music from −6% to −16%.</li><li><strong>The Closer to a Human Voice, the More Uncomfortable</strong>: 29% felt strongly uncomfortable with AI-written lyrics, 32% with an original song composed by AI, and 34% with an original song sung in an AI voice.</li><li><strong>Trust Is Caught in the Middle</strong>: When a work uses AI but is passed off as fully human-made, the backlash is no longer only about quality — it becomes a question of trust.</li><li><strong>Efficiency Is AI's Job, Distinctiveness Is Yours</strong>: Topic choice, expression, taste, and the use of real voices and faces still need the creator's own judgement.</li></ul><p><a href="https://www.x-cmd.com/blog/261214-ai-content-cooling/">Read more<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[AI Agent Costs Are Plunging: GPT-6.3 Astra Costs a Quarter per Task]]></title>
+            <link>https://www.x-cmd.com/blog/261214-gpt-6-3-astra-agent-cost/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/blog/261214-gpt-6-3-astra-agent-cost/</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[One Point Apart, 4.3x Apart on Cost: Astra's Intelligence Index is nearly level with Fable 5.2, while its cost per task is only a quarter — a gap... (2026-12-14 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>One Point Apart, 4.3x Apart on Cost</strong>: Astra's Intelligence Index is nearly level with Fable 5.2, while its cost per task is only a quarter — a gap that comes mostly from producing less output.</li><li><strong>Cache Traffic Is the Big Cost</strong>: It accounts for nearly 70% of Astra's cost per task, and the context overhead keeps accumulating across long agent runs.</li><li><strong>The Top Tier Stops Being Worth It</strong>: Moving from xhigh to max multiplies cost by 2.2 for 2 extra points.</li><li><strong>Hallucination Is Worse, Not Better</strong>: In AA-Omniscience v1.1, Astra's hallucination rate is 64%, five points above both GPT-6.2 Astra and Fable 5.2.</li><li><strong>Long Context Has a Price Cliff</strong>: Past 272K input tokens, input and cache prices double and output rises 50%, adding roughly 93% to the whole request.</li></ul><p><a href="https://www.x-cmd.com/blog/261214-gpt-6-3-astra-agent-cost/">Read more<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[Double Your Linux Efficiency with These Must-Know Features]]></title>
             <link>https://www.x-cmd.com/blog/261214/</link>
@@ -2989,26 +3009,6 @@
             <pubDate>Sun, 19 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Apache Tomcat 11.0.13 has been released. This update primarily involves compliance statements regarding encryption software export control policies... (2025-10-19 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Apache Tomcat 11.0.13 has been released. This update primarily involves compliance statements regarding encryption software export control policies, emphasizing its compliance with relevant U.S. Department of Commerce regulations and its eligibility for export under the ENC TSU exception. The article also provides links for more information.</p><p><a href="https://www.x-cmd.com/blog/251019/">Read more<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Goodbye Waiting! Zed for Windows Officially Released, Deeply Integrates WSL, Comprehensive Upgrade in Performance and Extensibility]]></title>
-            <link>https://www.x-cmd.com/blog/251018/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/blog/251018/</guid>
-            <pubDate>Sat, 18 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[The high-performance code editor Zed is officially available on the Windows platform, offering a development experience consistent with its macOS and... (2025-10-18 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>The high-performance code editor Zed is officially available on the Windows platform, offering a development experience consistent with its macOS and Linux versions. The new version deeply integrates Windows Subsystem for Linux (WSL) and SSH remote connections, supports all Zed extensions, and is fully compatible with its AI features, bringing a powerful development tool to Windows users.</p><p><a href="https://www.x-cmd.com/blog/251018/">Read more<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[New Benchmark in AI Performance! Claude Haiku 4.5 Debuts, Perfect Balance of Speed and Cost]]></title>
-            <link>https://www.x-cmd.com/blog/251017/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/blog/251017/</guid>
-            <pubDate>Fri, 17 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Anthropic has released its latest small model, Claude Haiku 4.5, which significantly reduces costs and improves speed while maintaining near... (2025-10-17 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Anthropic has released its latest small model, Claude Haiku 4.5, which significantly reduces costs and improves speed while maintaining near cutting-edge performance. It excels in coding tasks, even surpassing the previous Sonnet 4 model in some aspects, making it ideal for low-latency applications like chatbots, customer service, and code assistance. The introduction of Haiku 4.5 offers developers a more cost-effective option and supports more complex model collaboration modes.</p><p><a href="https://www.x-cmd.com/blog/251017/">Read more<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
