@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/de/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Mon, 14 Dec 2026 21:17:09 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 12:05:06 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,16 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/de/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[ByteDance's Doubao Phone Shut Down for Good, Jointly Blocked by 155 Apps]]></title>
+            <link>https://www.x-cmd.com/de/blog/261215-doubao-phone-agent-shutdown/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261215-doubao-phone-agent-shutdown/</guid>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The feature that let AI operate your phone is gone: At 22:00 on December 14, the Doubao phone assistant shut down its system-level agent. The Nubia... (2026-12-15 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>The feature that let AI operate your phone is gone</strong>: At 22:00 on December 14, the Doubao phone assistant shut down its system-level agent. The Nubia M153 and NaviX Ultra can no longer compare prices, place orders, or book tickets across apps for you. Chat in the Doubao app and the voice assistant still work.</li><li><strong>155 apps refused to let it operate them</strong>: The first opt-out list, published October 14, included 66 Tencent apps and 23 Alibaba apps, with WeChat, Taobao, Meituan, and Xiaohongshu among them. The November 18 version had grown to 175 entries.</li><li><strong>378 days from launch to shutdown</strong>: The first model launched on December 1, 2025, and the next day users were already being kicked off WeChat. The second model started at ¥5,999 and lost its core feature 89 days after going on sale.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261215-doubao-phone-agent-shutdown/">Weiterlesen<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[AI Lets Anyone Create: How Do You Make Work People Still Want to Watch?]]></title>
             <link>https://www.x-cmd.com/de/blog/261214-ai-content-cooling/</link>
@@ -25,12 +35,22 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[AI Agent Costs Are Plunging: GPT-6.3 Astra Costs a Quarter per Task]]></title>
+            <title><![CDATA[Hackers Breach Fridges at 700 French Supermarkets, Sparking 15 Fires]]></title>
+            <link>https://www.x-cmd.com/de/blog/261214-french-supermarket-fridge-hack/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261214-french-supermarket-fridge-hack/</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[700 supermarkets' fridges failed overnight: On the night of October 11, 2026, hackers remotely switched fridges at about 700 French supermarkets into... (2026-12-14 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>700 supermarkets' fridges failed overnight</strong>: On the night of October 11, 2026, hackers remotely switched fridges at about 700 French supermarkets into defrost mode. French media reported temperatures inside reaching around 50°C, some equipment caught fire, and losses hit tens of millions of euros in a single day.</li><li><strong>The EU responded with sanctions</strong>: The EU counts at least 15 fires from the campaign, including at small hydroelectric plants. On December 14, it sanctioned Shahid Kaveh, a cyber unit of Iran's Islamic Revolutionary Guard Corps (IRGC), along with 3 individuals.</li><li><strong>Fridges exposed online, using default passwords</strong>: That is how the head of the UK's National Cyber Security Centre put it. On the day of the attack, 1,825 Danfoss fridge consoles in France could be found on the public internet.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261214-french-supermarket-fridge-hack/">Weiterlesen<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[GPT-6.3 Astra in Practice: Agent Costs Drop 4x, but the Hallucination Rate Hits 64%]]></title>
             <link>https://www.x-cmd.com/de/blog/261214-gpt-6-3-astra-agent-cost/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261214-gpt-6-3-astra-agent-cost/</guid>
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[One Point Apart, 4.3x Apart on Cost: Astra's Intelligence Index is nearly level with Fable 5.2, while its cost per task is only a quarter — a gap... (2026-12-14 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>One Point Apart, 4.3x Apart on Cost</strong>: Astra's Intelligence Index is nearly level with Fable 5.2, while its cost per task is only a quarter — a gap that comes mostly from producing less output.</li><li><strong>Cache Traffic Is the Big Cost</strong>: It accounts for nearly 70% of Astra's cost per task, and the context overhead keeps accumulating across long agent runs.</li><li><strong>The Top Tier Stops Being Worth It</strong>: Moving from xhigh to max multiplies cost by 2.2 for 2 extra points.</li><li><strong>Hallucination Is Worse, Not Better</strong>: In AA-Omniscience v1.1, Astra's hallucination rate is 64%, five points above both GPT-6.2 Astra and Fable 5.2.</li><li><strong>Long Context Has a Price Cliff</strong>: Past 272K input tokens, input and cache prices double and output rises 50%, adding roughly 93% to the whole request.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261214-gpt-6-3-astra-agent-cost/">Weiterlesen<a/></p>]]></content:encoded>
+            <description><![CDATA[4x cheaper: for comparable tasks, Astra costs a quarter of Claude Fable 5.2 per task while the composite score is 1 point apart; The gap is output... (2026-12-14 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>4x cheaper</strong>: for comparable tasks, Astra costs a quarter of Claude Fable 5.2 per task while the composite score is 1 point apart.</li><li><strong>The gap is output volume</strong>: Fable produces 6 times what Astra does and scores only 1 point more.</li><li><strong>Cache traffic is the big cost</strong>: nearly 70% of Astra's cost per task, and the thing to watch in multi-turn agents.</li><li><strong>The top tier is poor value</strong>: from xhigh to max, cost goes up 2.2 times for 2 extra points.</li><li><strong>64% hallucination rate</strong>: above both GPT-6.2 Astra and Fable 5.2, so factual work needs extra checking.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261214-gpt-6-3-astra-agent-cost/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -145,12 +165,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Gym Memberships Are a Waste of Money? These Exercises Can Also Help You Lose Weight in Minutes]]></title>
+            <title><![CDATA[3–5 Minutes of Stairs or a Brisk Walk a Day Cuts All-Cause Mortality Risk by 44%]]></title>
             <link>https://www.x-cmd.com/de/blog/261210-daily-walk-vs-weekend-workout/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261210-daily-walk-vs-weekend-workout/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Risk Reduction: 3–5 minutes of vigorous activity a day may cut all-cause mortality risk by 44% and major cardiovascular events by 38%; More Time... (2026-12-10 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Risk Reduction</strong>: 3–5 minutes of vigorous activity a day may cut all-cause mortality risk by 44% and major cardiovascular events by 38%</li><li><strong>More Time, Bigger Drop</strong>: 1–3 minutes a day maps to a 34% risk reduction, and at 5–10 minutes the reduction may reach 52%</li><li><strong>Intensity Threshold</strong>: Climbing stairs fast is about 8.8 MET and running about 8.3 MET, while an ordinary brisk commute at 4.3 MET is usually not enough</li><li><strong>A Caveat</strong>: The study covers people who do no recreational exercise, so what it shows is an association rather than causation, and the cancer figures come from a separate study</li><li><strong>Starting From Zero Is Fine</strong>: A few minutes of daily movement cannot replace regular training, but for people who barely exercise, adding a few minutes a day is a good place to start</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-daily-walk-vs-weekend-workout/">Weiterlesen<a/></p>]]></content:encoded>
+            <description><![CDATA[44% lower risk: people who do 3–5 minutes of vigorous activity at a time had 44% lower all-cause mortality risk and 38% lower major cardiovascular... (2026-12-10 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>44% lower risk</strong>: people who do 3–5 minutes of vigorous activity at a time had 44% lower all-cause mortality risk and 38% lower major cardiovascular event risk.</li><li><strong>More time, bigger drop</strong>: 1–3 minutes per session maps to 34% lower risk; reaching 5–10 minutes a day takes it to 52%.</li><li><strong>Intensity is measured in MET</strong>: fast stair climbing is about 8.8 MET and running about 8.3 MET — both vigorous — while an ordinary brisk commute is about 4.3 MET, which is moderate.</li><li><strong>No need to schedule a workout</strong>: commuting, lunch breaks and stairs all count; what matters is the accumulated total.</li><li><strong>The caveat</strong>: the study covers people with no recreational exercise habit, and the cancer figures come from a separate study with a different statistical basis.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-daily-walk-vs-weekend-workout/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -175,12 +195,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Paid to Use Power at Midday? Understanding the Grid's Duck Curve]]></title>
+            <title><![CDATA[Get Paid to Use Power at Midday? Inside the Grid's Duck Curve]]></title>
             <link>https://www.x-cmd.com/de/blog/261210-duck-curve-negative-price/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261210-duck-curve-negative-price/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Scale: In 2025, 23 provincial spot markets saw zero or negative prices, and 5 provinces spent more than 2000 hours a year that way; Clustered at... (2026-12-10 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Scale</strong>: In 2025, 23 provincial spot markets saw zero or negative prices, and 5 provinces spent more than 2000 hours a year that way</li><li><strong>Clustered at midday</strong>: The cheap hours sit mainly around midday, when solar output is high but demand has not grown with it</li><li><strong>The cause is a timing mismatch</strong>: At the end of 2025 wind and solar made up 47.3% of installed capacity but only 21.7% of generation</li><li><strong>Peak shifting</strong>: Time-of-use tariffs reward moving some demand from the evening to midday, which raises renewable utilisation and eases the evening peak</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-duck-curve-negative-price/">Weiterlesen<a/></p>]]></content:encoded>
+            <description><![CDATA[What negative prices are: midday prices sometimes fall below zero — on the spot market, a generator may have to pay in order to sell the power it... (2026-12-10 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>What negative prices are</strong>: midday prices sometimes fall below zero — on the spot market, a generator may have to pay in order to sell the power it produced.</li><li><strong>Not an isolated quirk</strong>: in 2025 this was already showing up in 23 provincial spot markets, with some provinces seeing more than 2,000 hours of zero or negative prices and Zhejiang bottoming out at −0.2 CNY per kWh.</li><li><strong>The cause is solar</strong>: at the end of 2025 wind and solar made up 47.3% of installed capacity but only 21.7% of generation, with solar output peaking at midday.</li><li><strong>Negative hours sit in the daytime</strong>: about 15.9% of Shandong's spot-market hours carried a negative price, and national curtailment of wind and solar mostly happens in daylight too.</li><li><strong>Households cannot cash in</strong>: negative prices in the spot market do not mean residents get free power or get paid for using it.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-duck-curve-negative-price/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -195,12 +215,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Your Server's Security Risk! Nearly 90% of Versions Have Expired]]></title>
+            <title><![CDATA[Is Your Server Still Secure? Nearly 90% of Software Versions Are Out of Support]]></title>
             <link>https://www.x-cmd.com/de/blog/261210-eol-software-support/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261210-eol-software-support/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Share Expired: As of November 30, 2026, 86% of the versions in our survey of 17 software ecosystems and 400 release records have already stopped... (2026-12-10 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Share Expired</strong>: As of November 30, 2026, 86% of the versions in our survey of 17 software ecosystems and 400 release records have already stopped receiving security updates</li><li><strong>Support Clusters Early</strong>: Of the 128 versions released between 2020 and 2024, 105 have already lost their support</li><li><strong>Channel Gap</strong>: MySQL's rapid-iteration channel supports a version for as little as 2.7 months while its LTS channel runs as long as 96 months, a gap of 35 times</li><li><strong>Half-Maintained</strong>: Of the 28 versions still inside their support window in this survey, 15 have already moved into the security-patch-only phase, or 54%</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-eol-software-support/">Weiterlesen<a/></p>]]></content:encoded>
+            <description><![CDATA[86% are out of support: across a few hundred version records for a dozen-odd common pieces of software, 86% have already stopped receiving security... (2026-12-10 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>86% are out of support</strong>: across a few hundred version records for a dozen-odd common pieces of software, 86% have already stopped receiving security updates.</li><li><strong>Same software, 35 times the gap</strong>: some MySQL releases get as little as two or three months of support, while LTS versions get years.</li><li><strong>Still in support can mean patches only</strong>: of 28 versions still inside their support window, 15 have already moved to the security-patch-only phase — and every Redis version currently in support is in it.</li><li><strong>The further behind you are, the costlier the upgrade</strong>: dependencies, configuration formats and APIs all shift over several major versions.</li><li><strong>Upgrade before support ends</strong>: Ubuntu 22.04 ends standard support in June 2027, and Ubuntu Pro's extended security maintenance is the fallback.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-eol-software-support/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -215,12 +235,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[After a GitHub Project Goes Viral, Why Do Some Bloom and Fade While Others Keep Growing?]]></title>
+            <title><![CDATA[The Open-Source Projects You Depend On Have Already Stalled: The Real Story Behind the Stars]]></title>
             <link>https://www.x-cmd.com/de/blog/261210-github-project-fame-fade/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261210-github-project-fame-fade/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Speed to Fame: Of 150 projects, 39 reach their peak within 3 months of going public, while the slowest takes more than 8 years; Decay After the Peak... (2026-12-10 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Speed to Fame</strong>: Of 150 projects, 39 reach their peak within 3 months of going public, while the slowest takes more than 8 years</li><li><strong>Decay After the Peak</strong>: Only 26.6% of the popularity survives 12 weeks past the peak, and among projects observed for a full year the median one-year remainder is 20%</li><li><strong>Release Week Effect</strong>: In 131 projects, 100 collect more new Stars during their release week than in an ordinary week, with a median lift of roughly 18%</li><li><strong>Domain Differences</strong>: One year after the peak, programming-language projects retain a median 8.1% of their popularity and developer tools 33.3%, a gap of about fourfold</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-github-project-fame-fade/">Weiterlesen<a/></p>]]></content:encoded>
+            <description><![CDATA[Speed Has Little to Do With Quality: Playwright took about 14,000 Stars on launch day off a Hacker News thread, while Deno spent two years before... (2026-12-10 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Speed Has Little to Do With Quality</strong>: Playwright took about 14,000 Stars on launch day off a Hacker News thread, while Deno spent two years before shipping 1.0 — going viral fast mostly means catching a moment.</li><li><strong>A Year Later, About 20% Is Left</strong>: Only 17 of the projects observed for a full year still hold more than half of their peak popularity, and the overall figure sits at about 20% of the peak.</li><li><strong>A Release Brings About 18% More Stars</strong>: Around three quarters of the qualifying projects collected more Stars in their release week, but a release is a reminder, not magic.</li><li><strong>Developer Tools Hold On Better</strong>: A year after the peak, developer tools keep about four times the popularity of programming-language projects.</li><li><strong>Stars Are Not Maintenance</strong>: Qwen3 adds about 161 Stars a week with a maintenance index of 33.9, while whisper.cpp adds about 96 a week with an index of 43.5.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-github-project-fame-fade/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -355,12 +375,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Nearly Half the World's Submarine Cables Are Ageing, and Network Latency Risk Is Rising]]></title>
+            <title><![CDATA[Global Networks Sound the Alarm: Beyond Hackers, Trawlers and Ageing Cables]]></title>
             <link>https://www.x-cmd.com/de/blog/261210-submarine-cable-retirement/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261210-submarine-cable-retirement/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Nearly Half Are Already Old: About 49.8% of the world's cables have been in service for over 15 years, the median service age is 15 years, and some... (2026-12-10 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Nearly Half Are Already Old</strong>: About 49.8% of the world's cables have been in service for over 15 years, the median service age is 15 years, and some routes trace back to 1989</li><li><strong>Lengths Vary Widely</strong>: More than half of all cable length is under 1,000 km; among transoceanic routes, SEA-ME-WE 3 runs about 39,000 km and 2Africa about 45,000 km</li><li><strong>The Chokepoints Are Few</strong>: Singapore, Mumbai, Batam and other landing hubs carry large numbers of cables; the Matsu Islands off Taiwan saw their outbound cables cut 27 times between 2018 and 2022</li><li><strong>86% of Faults Come from People and Boats</strong>: Around 200 cable faults occur worldwide each year, and 86% are tied to fishing activity and ship anchors</li><li><strong>Faults Raise Latency and Repairs Are Expensive</strong>: Around the Rubymar incident the median latency between Singapore and London rose by about 13 ms, and a single repair runs 500,000 to 1 million dollars</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-submarine-cable-retirement/">Weiterlesen<a/></p>]]></content:encoded>
+            <description><![CDATA[Nearly Half Is Already Old: About 49.8% of the world's cables have been in service for more than 15 years, the median service age is 15 years, and... (2026-12-10 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Nearly Half Is Already Old</strong>: About 49.8% of the world's cables have been in service for more than 15 years, the median service age is 15 years, and some routes trace back to 1989.</li><li><strong>Lengths Vary Widely</strong>: More than half of all cable length is under 1,000 km; among the transoceanic routes, SEA-ME-WE 3 runs about 39,000 km and 2Africa about 45,000 km.</li><li><strong>Chokepoints in a Few Straits</strong>: Singapore, Mumbai and Batam carry large numbers of cables; the Matsu Islands saw their outbound cables cut 27 times between 2018 and 2022.</li><li><strong>86% of Faults Are Human</strong>: Around 200 cable faults occur worldwide each year, with fishing activity and ship anchors accounting for 86%.</li><li><strong>Faults Raise Latency and Repairs Are Expensive</strong>: The median latency between Singapore and London rose by about 13 ms around the Rubymar incident; a single repair runs $500,000 to $1 million.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-submarine-cable-retirement/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -2989,26 +3009,6 @@
             <pubDate>Tue, 21 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Node.js v25.0.0 ist offiziell erschienen und bringt ein Upgrade der V8-Engine auf 14.1 mit, das die Performance von JSON.stringify deutlich... (2025-10-21 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Node.js v25.0.0 ist offiziell erschienen und bringt ein Upgrade der V8-Engine auf 14.1 mit, das die Performance von <code>JSON.stringify</code> deutlich verbessert, sowie Base64-/Hex-Konvertierungen für <code>Uint8Array</code>. Die neue Version stärkt zudem die Sicherheit und die Unterstützung von Web-Standards – etwa durch die neue Berechtigung <code>--allow-net</code>, standardmäßig aktiviertes Web Storage und die Entfernung zahlreicher veralteter APIs. Das Ziel ist ein stabileres und sichereres Entwicklungserlebnis.</p><p><a href="https://www.x-cmd.com/de/blog/251021/">Weiterlesen<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[PyTorch 2.9 veröffentlicht: Neue Paradigmen für die Multi-GPU-Programmierung, Performance und Kompatibilität rundum verbessert!]]></title>
-            <link>https://www.x-cmd.com/de/blog/251020/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/251020/</guid>
-            <pubDate>Mon, 20 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[PyTorch 2.9 ist erschienen und bringt ein Update der stabilen ABI für C++/CUDA-Erweiterungen, Unterstützung für symmetrischen Speicher in der... (2025-10-20 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>PyTorch 2.9 ist erschienen und bringt ein Update der stabilen ABI für C++/CUDA-Erweiterungen, Unterstützung für symmetrischen Speicher in der Multi-GPU-Programmierung, die Steuerung von Graph-Breaks in <code>torch.compile</code>, eine breitere Unterstützung für Hardwarebeschleunigung (ROCm, XPU, CUDA 13) sowie Optimierungen für FlexAttention auf Intel GPUs und X86-CPUs – und verbessert zugleich Performance und Abdeckung auf der Arm-Plattform.</p><p><a href="https://www.x-cmd.com/de/blog/251020/">Weiterlesen<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Tomcat 11.0.13 ist offiziell erschienen – zum Thema Export von Verschlüsselungssoftware]]></title>
-            <link>https://www.x-cmd.com/de/blog/251019/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/251019/</guid>
-            <pubDate>Sun, 19 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Die Version Apache Tomcat 11.0.13 ist erschienen. Bei diesem Update handelt es sich im Wesentlichen um eine Compliance-Erklärung zu den... (2025-10-19 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Die Version Apache Tomcat 11.0.13 ist erschienen. Bei diesem Update handelt es sich im Wesentlichen um eine Compliance-Erklärung zu den Exportkontrollvorschriften für Verschlüsselungssoftware. Es wird betont, dass sie den entsprechenden Vorschriften des US-Wirtschaftsministeriums entspricht und gemäß der ENC-TSU-Ausnahme exportiert werden darf. Außerdem enthält der Artikel Links zu weiteren Informationen.</p><p><a href="https://www.x-cmd.com/de/blog/251019/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
