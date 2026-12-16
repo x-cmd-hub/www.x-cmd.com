@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/pl/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Tue, 15 Dec 2026 20:25:19 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 10:01:45 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -25,12 +25,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[AI Lets Anyone Create: How Do You Make Work People Still Want to Watch?]]></title>
+            <title><![CDATA[AI Made Everyone a Creator: How Do You Make Work That Gets Traffic?]]></title>
             <link>https://www.x-cmd.com/pl/blog/261214-ai-content-cooling/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/pl/blog/261214-ai-content-cooling/</guid>
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Backlash Is Growing: From May to November 2025, younger listeners' net sentiment toward AI film fell from −6% to −13%, and toward AI music from −6%... (2026-12-14 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Backlash Is Growing</strong>: From May to November 2025, younger listeners' net sentiment toward AI film fell from −6% to −13%, and toward AI music from −6% to −16%.</li><li><strong>The Closer to a Human Voice, the More Uncomfortable</strong>: 29% felt strongly uncomfortable with AI-written lyrics, 32% with an original song composed by AI, and 34% with an original song sung in an AI voice.</li><li><strong>Trust Is Caught in the Middle</strong>: When a work uses AI but is passed off as fully human-made, the backlash is no longer only about quality — it becomes a question of trust.</li><li><strong>Efficiency Is AI's Job, Distinctiveness Is Yours</strong>: Topic choice, expression, taste, and the use of real voices and faces still need the creator's own judgement.</li></ul><p><a href="https://www.x-cmd.com/pl/blog/261214-ai-content-cooling/">Czytaj dalej<a/></p>]]></content:encoded>
+            <description><![CDATA[More output, more dislike: a 2,000-listener tracking survey puts younger audiences' net acceptance of AI music down from −6% to −16% in six months... (2026-12-14 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>More output, more dislike</strong>: a 2,000-listener tracking survey puts younger audiences' net acceptance of AI music down from −6% to −16% in six months.</li><li><strong>The closer to a human voice, the stronger the backlash</strong>: AI lyrics draw the least dislike, a fully AI-composed song more, and an AI voice singing it reaches 34%.</li><li><strong>Short video still lives on content design</strong>: topic, cover, presentation and narration all relate to spread, while length matters less.</li><li><strong>Search is the other half of traffic</strong>: 70% of Xiaohongshu users search monthly, 600 million times a day, and tech content on Bilibili has steady demand.</li><li><strong>Do not hide AI to chase traffic</strong>: correct labelling is not throttled, and being open avoids the feeling of having been deceived.</li></ul><p><a href="https://www.x-cmd.com/pl/blog/261214-ai-content-cooling/">Czytaj dalej<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -45,12 +45,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[GPT-6.3 Astra in Practice: Agent Costs Drop 4x, but the Hallucination Rate Hits 64%]]></title>
+            <title><![CDATA[GPT-6.3 Astra Shows Off: Rebuilding the Old Summer Palace, Generating 3D Games — How Do the Scores and Costs Hold Up?]]></title>
             <link>https://www.x-cmd.com/pl/blog/261214-gpt-6-3-astra-agent-cost/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/pl/blog/261214-gpt-6-3-astra-agent-cost/</guid>
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[4x cheaper: for comparable tasks, Astra costs a quarter of Claude Fable 5.2 per task while the composite score is 1 point apart; The gap is output... (2026-12-14 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>4x cheaper</strong>: for comparable tasks, Astra costs a quarter of Claude Fable 5.2 per task while the composite score is 1 point apart.</li><li><strong>The gap is output volume</strong>: Fable produces 6 times what Astra does and scores only 1 point more.</li><li><strong>Cache traffic is the big cost</strong>: nearly 70% of Astra's cost per task, and the thing to watch in multi-turn agents.</li><li><strong>The top tier is poor value</strong>: from xhigh to max, cost goes up 2.2 times for 2 extra points.</li><li><strong>64% hallucination rate</strong>: above both GPT-6.2 Astra and Fable 5.2, so factual work needs extra checking.</li></ul><p><a href="https://www.x-cmd.com/pl/blog/261214-gpt-6-3-astra-agent-cost/">Czytaj dalej<a/></p>]]></content:encoded>
+            <description><![CDATA[Multimodal is native: Astra treats audio and video as native tokens, so reading text off a keystroke or picking details out of a video needs no... (2026-12-14 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Multimodal is native</strong>: Astra treats audio and video as native tokens, so reading text off a keystroke or picking details out of a video needs no transcription-and-frames detour.</li><li><strong>A quarter of the cost for agent tasks</strong>: scores are close, cost differs by 4.3 times, and Astra hits the cache more often, with cache reads at a twentieth of ordinary input.</li><li><strong>The tiers differ a lot</strong>: medium costs barely more than a dollar a task; high beats Claude Opus 5.5 at its top tier for a fifth of the price; max adds two or three points while cost and time multiply.</li><li><strong>Persistent is for big engineering</strong>: up to 24 hours of sustained reasoning, clear gains on hard maths and kernel work, but around three times max and twenty-odd minutes per task.</li><li><strong>The hallucination rate still needs checking</strong>: above the previous generation and Fable 5.2 on AA-Omniscience, so key facts and production actions need cross-verification.</li></ul><p><a href="https://www.x-cmd.com/pl/blog/261214-gpt-6-3-astra-agent-cost/">Czytaj dalej<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -105,7 +105,7 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Wikipedia's Traffic Is Drained Dry: The Smarter AI Gets, the Faster the Free Encyclopedia Shrinks]]></title>
+            <title><![CDATA[Wikipedia's Traffic Is Drained Dry: The Smarter AI Gets, the Faster the Free Knowledge Base Shrinks]]></title>
             <link>https://www.x-cmd.com/pl/blog/261211-wikipedia-traffic/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/pl/blog/261211-wikipedia-traffic/</guid>
             <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
