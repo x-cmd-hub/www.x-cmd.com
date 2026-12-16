@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/ko/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Wed, 16 Dec 2026 10:00:50 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 11:45:07 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,26 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/ko/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Full Speed on the Business Layer, Careful on the Foundations: Go Cracks Down on AI Code]]></title>
+            <link>https://www.x-cmd.com/ko/blog/261216-go-ai-code-rules/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261216-go-ai-code-rules/</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[More submissions, fewer merges: occasional contributions to Go projects tripled, while the merge rate fell from around 60% to 30%; Slop eats... (2026-12-16 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>More submissions, fewer merges</strong>: occasional contributions to Go projects tripled, while the merge rate fell from around 60% to 30%.</li><li><strong>Slop eats maintainer time</strong>: AI-generated contributions that look fine but fail review are called Slop, and sorting them out is the real cost.</li><li><strong>AI tends to complicate things</strong>: the Go team notes LLMs lack the ability to judge and balance across several kinds of software quality.</li><li><strong>Two rules</strong>: read and understand the code before submitting, and do not list the AI as a co-author — AI may write the code, but a human signs for it.</li><li><strong>Software engineering is splitting in two</strong>: business work values delivery speed, infrastructure values whether every change holds up.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261216-go-ai-code-rules/">더 읽기<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[An iPhone Privacy Flaw: One Malicious App Can Dig Through Your Photos]]></title>
+            <link>https://www.x-cmd.com/ko/blog/261216-ios-sandbox-escape/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261216-ios-sandbox-escape/</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The sandbox is bypassed: Hotd0g affects iOS 15.0 through 27.3 RC; an app denied photo access may still reach your library; Not just photos: a... (2026-12-16 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>The sandbox is bypassed</strong>: Hotd0g affects iOS 15.0 through 27.3 RC; an app denied photo access may still reach your library.</li><li><strong>Not just photos</strong>: a malicious app may also read parts of other apps' local files and some system configuration.</li><li><strong>140 days after the report</strong>: the researcher filed with Apple on 2026-07-24 and nothing was fixed by 12-11, past the usual 90-day disclosure deadline.</li><li><strong>There are still limits</strong>: keychain passwords, core privacy controls, health data and the kernel stay protected, and ordinary apps did not get top-level privileges.</li><li><strong>Three things to do now</strong>: install fewer apps of unknown provenance, watch for the follow-up security update, and do not install so-called vulnerability checkers.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261216-ios-sandbox-escape/">더 읽기<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[ByteDance's Doubao Phone Shut Down for Good, Jointly Blocked by 155 Apps]]></title>
             <link>https://www.x-cmd.com/ko/blog/261215-doubao-phone-agent-shutdown/</link>
@@ -2989,26 +3009,6 @@
             <pubDate>Thu, 23 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[X-CMD v0.7.1 Beta가 출시되었습니다!; claude router와 claude skill를 추가하여 다중 모델 연동과 스킬 관리를 지원합니다; claude, codex, gemini 모듈이 모두 skill 메커니즘을 도입했습니다; uptime과... (2025-10-23 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>X-CMD v0.7.1 Beta가 출시되었습니다!</p><ul><li><code>claude router</code>와 <code>claude skill</code>를 추가하여 다중 모델 연동과 스킬 관리를 지원합니다.</li><li>claude, codex, gemini 모듈이 모두 <code>skill</code> 메커니즘을 도입했습니다.</li><li><code>uptime</code>과 <code>whisper</code> 모듈의 사용 경험을 개선했습니다.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/251023/">더 읽기<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[bat v0.26.0 출시: 새 플랫폼 지원부터 문법 강화까지, 한 번의 전면 업그레이드]]></title>
-            <link>https://www.x-cmd.com/ko/blog/251022/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/251022/</guid>
-            <pubDate>Wed, 22 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[bat 오픈소스 도구가 v0.26.0 버전을 출시했다. 이번 업데이트는 기능, 버그 수정, 의존 라이브러리 업그레이드, 문법 지원 측면에서 모두 눈에 띄는 개선을 이루었으며, 새로운 Windows ARM64 빌드 추가, 줄 범위 표시 최적화, UTF-8 BOM 문제... (2025-10-22 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p><code>bat</code> 오픈소스 도구가 v0.26.0 버전을 출시했다. 이번 업데이트는 기능, 버그 수정, 의존 라이브러리 업그레이드, 문법 지원 측면에서 모두 눈에 띄는 개선을 이루었으며, 새로운 Windows ARM64 빌드 추가, 줄 범위 표시 최적화, UTF-8 BOM 문제 수정, 더 많은 프로그래밍 언어와 테마 지원 등을 포함한다. 이는 사용자가 코드를 열람하고 관리하는 경험을 향상시키는 것을 목표로 한다.</p><p><a href="https://www.x-cmd.com/ko/blog/251022/">더 읽기<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Node.js v25 출시: V8 엔진 업그레이드, 보안 기능 강화!]]></title>
-            <link>https://www.x-cmd.com/ko/blog/251021/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/251021/</guid>
-            <pubDate>Tue, 21 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Node.js v25.0.0이 정식 출시되었으며, V8 엔진이 14.1로 업그레이드되면서 JSON.stringify 성능이 크게 향상되었고, Uint8Array의 Base64/Hex 변환 기능이 도입되었다. 신버전은 보안성과 Web 표준 지원을 더욱 강화하여... (2025-10-21 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Node.js v25.0.0이 정식 출시되었으며, V8 엔진이 14.1로 업그레이드되면서 <code>JSON.stringify</code> 성능이 크게 향상되었고, <code>Uint8Array</code>의 Base64/Hex 변환 기능이 도입되었다. 신버전은 보안성과 Web 표준 지원을 더욱 강화하여 <code>--allow-net</code> 권한 추가, Web Storage 기본 활성화, 대량의 폐기된 API 제거 등을 진행했으며, 더 안정적이고 안전한 개발 경험을 제공할HORNGUx는 것을 목표로 한다.</p><p><a href="https://www.x-cmd.com/ko/blog/251021/">더 읽기<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
