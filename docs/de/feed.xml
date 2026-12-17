@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/de/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Thu, 17 Dec 2026 08:50:33 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 12:57:26 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -15,12 +15,42 @@
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/de/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
+            <title><![CDATA[AI Job Scams Are Targeting New Grads and Workers: 3 Minutes of Reading to Avoid the Trap]]></title>
+            <link>https://www.x-cmd.com/de/blog/261217-ai-job-scam/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261217-ai-job-scam/</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[AI packages the whole pitch: stolen logos, AI-generated job ads and invitation scripts tailored to your resume — the old rule of thumb that a sloppy... (2026-12-17 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>AI packages the whole pitch</strong>: stolen logos, AI-generated job ads and invitation scripts tailored to your resume — the old rule of thumb that a sloppy layout means a scammer no longer holds.</li><li><strong>Keep an eye on the three things the scammers want</strong>: your money, your personal data and your permissions. Verify the recruiter, keep unknown tools off your main machine, never pay or front a deposit — four lines of defense stop most of it.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261217-ai-job-scam/">Weiterlesen<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
             <title><![CDATA[Everyone Says Chips Should Decouple, Yet 90% of the Goods Never Leave Asia]]></title>
             <link>https://www.x-cmd.com/de/blog/261217-chip-trade-flows/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261217-chip-trade-flows/</guid>
             <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[92.7% lands in East & Southeast Asia: in 2023, the eight major exporters shipped a combined $786.7 billion in integrated circuits, and only 4.2% went... (2026-12-17 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>92.7% lands in East &amp; Southeast Asia</strong>: in 2023, the eight major exporters shipped a combined $786.7 billion in integrated circuits, and only 4.2% went to North America — policy advances in the news, while the flow of goods hasn't moved an inch on the map.</li><li><strong>97.8% of Taiwan's exports stay in Asia</strong>: Taiwan ships $154.9 billion in integrated circuits, 97.8% of it flowing to East &amp; Southeast Asia; Mainland China follows with $119.8 billion.</li><li><strong>Hong Kong is a transit point, not a destination</strong>: the $187.7 billion flowing out of Hong Kong accounts for 23.9%; plenty of goods cross the border on paper through Hong Kong first before being distributed — read that flow as hub throughput, not an end market.</li><li><strong>Scope</strong>: HS 8542 integrated circuits, the top ten destinations of each exporter grouped by region, data from World Bank WITS / UN Comtrade; long-tail destinations are not shown in the charts.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261217-chip-trade-flows/">Weiterlesen<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Is the EU Banning AI Layoffs?]]></title>
+            <link>https://www.x-cmd.com/de/blog/261217-eu-quality-jobs-act-ai-dismissal/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261217-eu-quality-jobs-act-ai-dismissal/</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A human must decide to fire a worker: On December 15, the European Commission proposed the Quality Jobs Act. Dismissals, suspensions, fines and... (2026-12-17 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>A human must decide to fire a worker</strong>: On December 15, the European Commission proposed the Quality Jobs Act. Dismissals, suspensions, fines and transfers cannot be decided by AI or algorithms alone.</li><li><strong>Workers can ask for a human review</strong>: Workers can ask the company to explain an AI decision and have a person review it. The proposal also bans companies from using AI to process workers' brain data or predict their behaviour.</li><li><strong>Layoffs from replacing jobs with AI are not covered</strong>: European unions say the proposal is too weak. It still needs approval from the European Parliament and member states, followed by a two-year transition period.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261217-eu-quality-jobs-act-ai-dismissal/">Weiterlesen<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[The Rhythm of Defence Has Changed: Attacks Are Over Before the Vulnerability Is Public]]></title>
+            <link>https://www.x-cmd.com/de/blog/261217-exploit-window-zero/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261217-exploit-window-zero/</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The exploitation window has hit zero: the average time from disclosure to exploitation fell from 2.3 years in 2018 to 21.5 days in 2025, and in 2026... (2026-12-17 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>The exploitation window has hit zero</strong>: the average time from disclosure to exploitation fell from 2.3 years in 2018 to 21.5 days in 2025, and in 2026 it drops below zero.</li><li><strong>Zero-day is now the norm</strong>: vulnerabilities exploited on the day of disclosure or earlier went from 18.7% to 81.4%.</li><li><strong>Remediation is getting slower</strong>: the median time to fix a confirmed-exploited vulnerability rose from 32 to 43 days, with only 26% fully remediated.</li><li><strong>Personal projects are targets too</strong>: test backends on 0.0.0.0, over-privileged tokens and plaintext keys are all entry points an automated scan will find.</li><li><strong>Four settings cover most of it</strong>: bind locally by default, scope tokens, isolate unfamiliar scripts, automate dependency updates.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261217-exploit-window-zero/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -85,7 +115,7 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[ByteDance's Doubao Phone Shut Down for Good, Jointly Blocked by 155 Apps]]></title>
+            <title><![CDATA[ByteDance's Doubao Phone Shut Down for Good, Jointly Blocked by Rival Apps]]></title>
             <link>https://www.x-cmd.com/de/blog/261215-doubao-phone-agent-shutdown/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261215-doubao-phone-agent-shutdown/</guid>
             <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
@@ -110,7 +140,7 @@
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261214-french-supermarket-fridge-hack/</guid>
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[700 supermarkets' fridges failed overnight: On the night of October 11, 2026, hackers remotely switched fridges at about 700 French supermarkets into... (2026-12-14 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>700 supermarkets' fridges failed overnight</strong>: On the night of October 11, 2026, hackers remotely switched fridges at about 700 French supermarkets into defrost mode. French media reported temperatures inside reaching around 50°C, some equipment caught fire, and losses hit tens of millions of euros in a single day.</li><li><strong>The EU responded with sanctions</strong>: The EU counts at least 15 fires from the campaign, including at small hydroelectric plants. On December 14, it sanctioned Shahid Kaveh, a cyber unit of Iran's Islamic Revolutionary Guard Corps (IRGC), along with 3 individuals.</li><li><strong>Fridges exposed online, using default passwords</strong>: That is how the head of the UK's National Cyber Security Centre put it. On the day of the attack, 1,825 Danfoss fridge consoles in France could be found on the public internet.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261214-french-supermarket-fridge-hack/">Weiterlesen<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>700 supermarkets' fridges failed overnight</strong>: On the night of October 11, 2026, hackers remotely switched fridges at about 700 French supermarkets into defrost mode. French media reported temperatures inside reaching around 50°C, some equipment caught fire, and losses hit tens of millions of euros in a single day.</li><li><strong>The EU responded with sanctions</strong>: The EU counts at least 15 fires from the campaign, including at small hydroelectric plants. On December 14, it sanctioned the Iranian hacker group behind it and 3 of its leaders.</li><li><strong>Fridges exposed online, using default passwords</strong>: That is how the head of the UK's National Cyber Security Centre put it. On the day of the attack, 1,825 Danfoss fridge consoles in France could be found on the public internet.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261214-french-supermarket-fridge-hack/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -2979,36 +3009,6 @@
             <pubDate>Sat, 01 Nov 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Fedora Linux 43 „Questing Quokka“ ist offiziell erschienen und bringt eine neue Standard-Installationsoberfläche als Anaconda WebUI, den... (2025-11-01 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Fedora Linux 43 „Questing Quokka“ ist offiziell erschienen und bringt eine neue Standard-Installationsoberfläche als Anaconda WebUI, den Wayland-only-Modus von GNOME 49, Sicherheitsverbesserungen in RPM 6.0 sowie eine neue Update-Methode für Fedora CoreOS-OCI-Images. Die neue Version enthält außerdem eine Fülle von Paket-Upgrades und Verbesserungen und kündigt die virtuelle Release-Party am 21. November an.</p><p><a href="https://www.x-cmd.com/de/blog/251101/">Weiterlesen<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[TIOBE-Index Oktober 2025: Der erbitterte Kampf um Platz zwei und Pythons anhaltende Führung]]></title>
-            <link>https://www.x-cmd.com/de/blog/251031/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/251031/</guid>
-            <pubDate>Fri, 31 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Der TIOBE-Index für Oktober zeigt: Python bleibt unangefochten an der Spitze, während sich C, C++ und Java um den zweiten Platz ein erbittertes... (2025-10-31 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Der TIOBE-Index für Oktober zeigt: Python bleibt unangefochten an der Spitze, während sich C, C++ und Java um den zweiten Platz ein erbittertes Gefecht liefern – C führt dank der Veröffentlichung von C23 vorläufig. C# folgt dicht dahinter und zeigt eine kräftige Aufwärtsdynamik.</p><p><a href="https://www.x-cmd.com/de/blog/251031/">Weiterlesen<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Tor Browser 15.0 veröffentlicht: Effizienz auf dem Desktop, mehr Sicherheit für Android!]]></title>
-            <link>https://www.x-cmd.com/de/blog/251030/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/251030/</guid>
-            <pubDate>Thu, 30 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Tor Browser veröffentlicht Version 15.0, basierend auf Firefox ESR 140. Sie bringt Funktionen wie vertikale Tabs, Tab-Gruppen und eine... (2025-10-30 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Tor Browser veröffentlicht Version 15.0, basierend auf Firefox ESR 140. Sie bringt Funktionen wie vertikale Tabs, Tab-Gruppen und eine vereinheitlichte Suchschaltfläche für den Desktop sowie Sicherheitsverbesserungen durch Bildschirmsperre für Android. Gleichzeitig wurde die Unterstützung für einige ältere Android-Versionen und für x86-Linux-Systeme eingestellt und die Verwaltung von WebAssembly angepasst.</p><p><a href="https://www.x-cmd.com/de/blog/251030/">Weiterlesen<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Mehr als nur ein Versionssprung! Welchen disruptiven Verbesserungen bringt Patina v13.0.0?]]></title>
-            <link>https://www.x-cmd.com/de/blog/251029/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/251029/</guid>
-            <pubDate>Wed, 29 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Das Patina-Projekt hat die Version v13.0.0 veröffentlicht. Das Update konzentriert sich hauptsächlich auf Performance-Optimierung, Code-Refactoring... (2025-10-29 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Das Patina-Projekt hat die Version v13.0.0 veröffentlicht. Das Update konzentriert sich hauptsächlich auf Performance-Optimierung, Code-Refactoring, Sicherheit und Dokumentationsverbesserungen. Die wichtigsten Highlights sind die Performance-Steigerung von <code>uefi_allocators</code>, die Integration des <code>FromHob</code>-derive-Makros mit <code>zerocopy</code>, die Einführung von <code>PageAllocatorStub</code> sowie die Erweiterung der Tests zur Nutzung der UEFI-Speicherabbildung. Diese Updates sollen die Robustheit, Effizienz und Wartbarkeit von Patina verbessern und eine zuverlässigere Grundlage für die Entwicklung von Systemsoftware auf niedriger Ebene bieten.</p><p><a href="https://www.x-cmd.com/de/blog/251029/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
