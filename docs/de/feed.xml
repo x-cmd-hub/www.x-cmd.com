@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/de/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Wed, 16 Dec 2026 13:19:22 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 08:50:33 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -15,22 +15,72 @@
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/de/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[Full Speed on the Business Layer, Careful on the Foundations: Go Cracks Down on AI Code]]></title>
-            <link>https://www.x-cmd.com/de/blog/261216-go-ai-code-rules/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261216-go-ai-code-rules/</guid>
-            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[More submissions, fewer merges: occasional contributions to Go projects tripled, while the merge rate fell from around 60% to 30%; Slop eats... (2026-12-16 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>More submissions, fewer merges</strong>: occasional contributions to Go projects tripled, while the merge rate fell from around 60% to 30%.</li><li><strong>Slop eats maintainer time</strong>: AI-generated contributions that look fine but fail review are called Slop, and sorting them out is the real cost.</li><li><strong>AI tends to complicate things</strong>: the Go team notes LLMs lack the ability to judge and balance across several kinds of software quality.</li><li><strong>Two rules</strong>: read and understand the code before submitting, and do not list the AI as a co-author — AI may write the code, but a human signs for it.</li><li><strong>Software engineering is splitting in two</strong>: business work values delivery speed, infrastructure values whether every change holds up.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261216-go-ai-code-rules/">Weiterlesen<a/></p>]]></content:encoded>
+            <title><![CDATA[Everyone Says Chips Should Decouple, Yet 90% of the Goods Never Leave Asia]]></title>
+            <link>https://www.x-cmd.com/de/blog/261217-chip-trade-flows/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261217-chip-trade-flows/</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[92.7% lands in East & Southeast Asia: in 2023, the eight major exporters shipped a combined $786.7 billion in integrated circuits, and only 4.2% went... (2026-12-17 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>92.7% lands in East &amp; Southeast Asia</strong>: in 2023, the eight major exporters shipped a combined $786.7 billion in integrated circuits, and only 4.2% went to North America — policy advances in the news, while the flow of goods hasn't moved an inch on the map.</li><li><strong>97.8% of Taiwan's exports stay in Asia</strong>: Taiwan ships $154.9 billion in integrated circuits, 97.8% of it flowing to East &amp; Southeast Asia; Mainland China follows with $119.8 billion.</li><li><strong>Hong Kong is a transit point, not a destination</strong>: the $187.7 billion flowing out of Hong Kong accounts for 23.9%; plenty of goods cross the border on paper through Hong Kong first before being distributed — read that flow as hub throughput, not an end market.</li><li><strong>Scope</strong>: HS 8542 integrated circuits, the top ten destinations of each exporter grouped by region, data from World Bank WITS / UN Comtrade; long-tail destinations are not shown in the charts.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261217-chip-trade-flows/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[An iPhone Privacy Flaw: One Malicious App Can Dig Through Your Photos]]></title>
+            <title><![CDATA[Seven Days on the Qinghai–Gansu Grand Loop: All the Salt Lakes and Danxia for 6,700 per Person]]></title>
+            <link>https://www.x-cmd.com/de/blog/261217-qinghai-gansu-loop/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261217-qinghai-gansu-loop/</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Everything hinges on one ticket: Mogao Caves Type A tickets are released 30 days ahead, only 6,000 per day, and in peak season they sell out the... (2026-12-17 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Everything hinges on one ticket</strong>: Mogao Caves Type A tickets are released 30 days ahead, only 6,000 per day, and in peak season they sell out the moment booking opens; miss it, and the whole route has to be re-planned around the Type B emergency ticket (4 caves, no guide).</li><li><strong>The seven-day skeleton</strong>: the first three days in Qinghai, day 4 in Dachaidan, day 5 into Dunhuang, day 6 the fullest (Mogao Caves → Jiayuguan Pass → Zhangye), day 7 over the Qilian Mountains back to Xining, with the flight home the next morning.</li><li><strong>Go clockwise</strong>: roughly 2,300 km strings eight stops together, putting the higher-altitude lakes and salt lakes in the first half when your body is at its best, and dropping into the Dunhuang basin mid-trip to catch your breath.</li><li><strong>About 6,700 per person</strong>: flights 1,600, lodging 1,500, and the chartered car 1,400 take just over 60%, and the nine tickets total about 1,020 yuan; small-town rooms are scarce in peak season, so both rooms and tickets need to be booked early.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261217-qinghai-gansu-loop/">Weiterlesen<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[When Alerts Reach the Internal Network, the Nature of the Incident Changes]]></title>
+            <link>https://www.x-cmd.com/de/blog/261217-security-monthly-report/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261217-security-monthly-report/</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Alert counts can't tell you whether you're secure: string the alerts into an attack-chain chart, and account compromise leading into lateral movement... (2026-12-17 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Alert counts can't tell you whether you're secure</strong>: string the alerts into an attack-chain chart, and account compromise leading into lateral movement means someone is already inside the internal network — that's not &quot;having alerts,&quot; that's &quot;being under attack.&quot; This line belongs at the top of the monthly report.</li><li><strong>Six charts, six questions</strong>: threat trends, type distribution, attack chains, IP geographic distribution, vulnerability blast radius, and alert sources — each answers one must-answer question of a monthly report, and what to emphasize is settled by the distribution shares.</li><li><strong>The caveats must be written into the report</strong>: IP geolocation does not reflect an attacker's real location; more affected assets does not mean most dangerous; attack chains must come from actual investigation results, not from alerts that merely happened to fire together.</li><li><strong>Edit the link and it's ready to submit</strong>: all six charts are X-CMD Draw URL templates — swap the sample numbers for this week's intel items and alert counts, and the new chart comes out ready-made.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261217-security-monthly-report/">Weiterlesen<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[AI Scams Are Targeting Your Family: 5 New Scams and How to Stop Them]]></title>
+            <link>https://www.x-cmd.com/de/blog/261216-ai-fraud/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261216-ai-fraud/</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[One in five consumers has now been hit by AI: the London Stock Exchange Group's 2026 Asia-Pacific Consumer Fraud Survey found that around 20% of... (2026-12-16 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>One in five consumers has now been hit by AI</strong>: the London Stock Exchange Group's 2026 Asia-Pacific Consumer Fraud Survey found that around 20% of consumers ran into scams built on AI-generated content over the past year.</li><li><strong>The bar is now a few seconds of audio</strong>: a couple of public photos and a few seconds of a familiar voice are enough for AI to clone the person you trust most. Scammers no longer need to rehearse a script.</li><li><strong>Five new scam patterns</strong>: a fake family member, a face-swapped boss, a romance con, a fabricated celebrity and a bypassed face check.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261216-ai-fraud/">Weiterlesen<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Go Cracks Down on AI Code: Full Speed in the Business Layer, Braking in the Foundations]]></title>
+            <link>https://www.x-cmd.com/de/blog/261216-go-ai-code-rules/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261216-go-ai-code-rules/</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[More submissions, fewer merges: Go's code submissions tripled, while the merge rate fell from around 60% to 30%; Slop eats maintainer time... (2026-12-16 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>More submissions, fewer merges</strong>: Go's code submissions tripled, while the merge rate fell from around 60% to 30%.</li><li><strong>Slop eats maintainer time</strong>: AI-generated contributions that look fine but fail review are called Slop, and sorting them out is the real cost.</li><li><strong>AI tends to complicate things</strong>: the Go team notes LLMs lack the ability to judge and balance across several kinds of software quality.</li><li><strong>Two rules</strong>: read and understand the code before submitting, and do not list the AI as a co-author — AI may write the code, but a human signs for it.</li><li><strong>Software engineering is splitting in two</strong>: business work values delivery speed, infrastructure values whether every change holds up.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261216-go-ai-code-rules/">Weiterlesen<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Urgent: Hackers Are Exploiting the iPhone Flaw — Your Photos and Privacy May Be Read]]></title>
             <link>https://www.x-cmd.com/de/blog/261216-ios-sandbox-escape/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261216-ios-sandbox-escape/</guid>
             <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[The sandbox is bypassed: Hotd0g affects iOS 15.0 through 27.3 RC; an app denied photo access may still reach your library; Not just photos: a... (2026-12-16 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>The sandbox is bypassed</strong>: Hotd0g affects iOS 15.0 through 27.3 RC; an app denied photo access may still reach your library.</li><li><strong>Not just photos</strong>: a malicious app may also read parts of other apps' local files and some system configuration.</li><li><strong>140 days after the report</strong>: the researcher filed with Apple on 2026-07-24 and nothing was fixed by 12-11, past the usual 90-day disclosure deadline.</li><li><strong>There are still limits</strong>: keychain passwords, core privacy controls, health data and the kernel stay protected, and ordinary apps did not get top-level privileges.</li><li><strong>Three things to do now</strong>: install fewer apps of unknown provenance, watch for the follow-up security update, and do not install so-called vulnerability checkers.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261216-ios-sandbox-escape/">Weiterlesen<a/></p>]]></content:encoded>
+            <description><![CDATA[A hole in the permission model: Hotd0g affects iOS 15.0 through 27.3 RC; an app denied photo access may still read your library; Two components make... (2026-12-16 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>A hole in the permission model</strong>: Hotd0g affects iOS 15.0 through 27.3 RC; an app denied photo access may still read your library.</li><li><strong>Two components make up the chain</strong>: a handle from <code>siriactionsd</code>, then path traversal through <code>PhotosFileProvider</code> — no jailbreak, no extra permission.</li><li><strong>Five months without a fix</strong>: reported on 2026-07-24, still unfixed on 12-11, past the usual 90-day deadline.</li><li><strong>The edges stay clear</strong>: keychain, privacy database, live health data and kernel privileges are out of reach.</li><li><strong>Three things you can do</strong>: install fewer apps of unknown provenance, watch for the security update, and be careful with so-called vulnerability checkers.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261216-ios-sandbox-escape/">Weiterlesen<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Rust in Linux After Four Years: Just 0.48% of the Kernel]]></title>
+            <link>https://www.x-cmd.com/de/blog/261216-opensource-anatomy/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261216-opensource-anatomy/</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[0.48% is a stock, not a slope: four years after Rust landed in Linux, it accounts for just 0.48% by bytes — but first-party code has grown from 765... (2026-12-16 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>0.48% is a stock, not a slope</strong>: four years after Rust landed in Linux, it accounts for just 0.48% by bytes — but first-party code has grown from 765 lines to 64,000; Binder's old C implementation was deleted outright, making it the first core component in the tree with a Rust-only implementation.</li><li><strong>git is the only exception</strong>: the only repo of the seven where the &quot;second language&quot; outranks the main language itself — Shell with 319,000 lines of test scripts versus 307,000 lines of C core; the ranking depends on how you count header files.</li><li><strong>The tail often rivals the body</strong>: curl's product is pure C while its repo is a mixed bag; SQLite, Redis, and PostgreSQL all grew their test scripts into second languages, and Redis's Tcl accounts for 31.7% of the repo's bytes.</li><li><strong>Comment ratio is engineering culture</strong>: PostgreSQL pairs every 100 lines of code with 42.6 lines of comments, and the kernel sits at the bottom with 16.2 — yet 646,000 lines of docs live in Documentation/; to guess a project's culture, first look at where it puts its comments.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261216-opensource-anatomy/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -65,12 +115,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[GPT-6.3 Astra Shows Off: Rebuilding the Old Summer Palace, Generating 3D Games — How Do the Scores and Costs Hold Up?]]></title>
+            <title><![CDATA[Why GPT-6.3 Astra Performs Like This: From Video Polygraphs to Rebuilding the Old Summer Palace]]></title>
             <link>https://www.x-cmd.com/de/blog/261214-gpt-6-3-astra-agent-cost/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261214-gpt-6-3-astra-agent-cost/</guid>
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Multimodal is native: Astra treats audio and video as native tokens, so reading text off a keystroke or picking details out of a video needs no... (2026-12-14 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Multimodal is native</strong>: Astra treats audio and video as native tokens, so reading text off a keystroke or picking details out of a video needs no transcription-and-frames detour.</li><li><strong>A quarter of the cost for agent tasks</strong>: scores are close, cost differs by 4.3 times, and Astra hits the cache more often, with cache reads at a twentieth of ordinary input.</li><li><strong>The tiers differ a lot</strong>: medium costs barely more than a dollar a task; high beats Claude Opus 5.5 at its top tier for a fifth of the price; max adds two or three points while cost and time multiply.</li><li><strong>Persistent is for big engineering</strong>: up to 24 hours of sustained reasoning, clear gains on hard maths and kernel work, but around three times max and twenty-odd minutes per task.</li><li><strong>The hallucination rate still needs checking</strong>: above the previous generation and Fable 5.2 on AA-Omniscience, so key facts and production actions need cross-verification.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261214-gpt-6-3-astra-agent-cost/">Weiterlesen<a/></p>]]></content:encoded>
+            <description><![CDATA[Great demos, and it works too: the real edge is bringing multimodal understanding and coding ability into long-running tasks while keeping execution... (2026-12-14 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Great demos, and it works too</strong>: the real edge is bringing multimodal understanding and coding ability into long-running tasks while keeping execution cost low.</li><li><strong>A quarter off the bill</strong>: composite scores 1 point apart, but the cost per task is a quarter of Fable 5.2's, which produces six times the output for that single point.</li><li><strong>The cache advantage grows on long tasks</strong>: a higher hit rate and reads at a twentieth of ordinary input, with cache charges near 70% of Astra's cost per task.</li><li><strong>Match the tier to the work</strong>: high scores 61, above Opus 5.5 max at 59 for about a fifth of the price; xhigh to max costs 2.2 times for 2 points.</li><li><strong>64% hallucination rate</strong>: above GPT-6.2 Astra and Fable 5.2 at 59, so key data and production actions still need checking.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261214-gpt-6-3-astra-agent-cost/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -175,6 +225,16 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
+            <title><![CDATA[One Extra Yuan in Bonus, 2,309 Yuan Less Take-Home]]></title>
+            <link>https://www.x-cmd.com/de/blog/261210-annual-bonus-tax/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261210-annual-bonus-tax/</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[One yuan more, 2,309.1 yuan less: a 36,001 yuan bonus takes home 2,309.1 yuan less than a 36,000 one; the trap comes from the separate-taxation rule... (2026-12-10 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>One yuan more, 2,309.1 yuan less</strong>: a 36,001 yuan bonus takes home 2,309.1 yuan less than a 36,000 one; the trap comes from the separate-taxation rule of divide-by-12 bracket picking, with the rate applied to the full amount.</li><li><strong>There's more than one trap</strong>: the seven-bracket table has six thresholds, each with a range above it where a bigger bonus means less take-home; the sixth is the worst — 960,000 yuan plus one yuan costs 87,999.5, with break-even at 1.12 million.</li><li><strong>2,566.7 yuan to break even</strong>: past the bracket jump, every extra yuan only adds 0.9 to your take-home, and it takes 38,567 yuan to catch up with what 36,000 pays.</li><li><strong>Run the numbers twice before payout</strong>: compute it once under separate taxation and once merged into comprehensive annual income, then take whichever pays more; the policy window runs through December 31, 2027, and next year's annual reconciliation leaves you one more chance to change your mind.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-annual-bonus-tax/">Weiterlesen<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
             <title><![CDATA[Global Development Is Running 30 Years Late, and Education Put China in the Very High Tier First]]></title>
             <link>https://www.x-cmd.com/de/blog/261210-china-extreme-hdi/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261210-china-extreme-hdi/</guid>
@@ -195,22 +255,22 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[The Database Ladder, 2026-11: Oracle Dropped 143.63 Points in a Year, and PostgreSQL Is Just 3.84 Behind Third Place]]></title>
+            <title><![CDATA[Top-Ranked Oracle Fell 143.63 Points in a Year — Should You Still Pick It?]]></title>
             <link>https://www.x-cmd.com/de/blog/261210-database-ladder/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261210-database-ladder/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Popularity Is Not Install Base: A normalized average of six signals — search, Q&A, job postings, social media. Oracle's 1096 points are roughly 1.6... (2026-12-10 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Popularity Is Not Install Base</strong>: A normalized average of six signals — search, Q&amp;A, job postings, social media. Oracle's 1096 points are roughly 1.6 times PostgreSQL's.</li><li><strong>The Cliff Is Real</strong>: Oracle sits alone in the thousand-point tier, MongoDB is 323 points below fourth, and a break separates the top four from everyone else.</li><li><strong>The Tide Is Going Out</strong>: Eight of the top 12 lost ground, and the top-12 total shrank by 147.90 points over the year. Databricks gained 45.26, the largest rise anywhere on the board.</li><li><strong>PostgreSQL Is Closing In</strong>: PostgreSQL added 38.32 points and now trails SQL Server by only 3.84 — the narrowest gap between the two in 14 years.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-database-ladder/">Weiterlesen<a/></p>]]></content:encoded>
+            <description><![CDATA[Popularity Is Not Install Base: The DB-Engines score blends six signals and measures discussion volume. Oracle fell 143.63 and is still No. 1... (2026-12-10 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Popularity Is Not Install Base</strong>: The DB-Engines score blends six signals and measures discussion volume. Oracle fell 143.63 and is still No. 1, leading MySQL by 272.92, with AI orders booking its capacity out for years to come.</li><li><strong>The Ladder Has a Fault Line</strong>: Oracle alone occupies the thousand-point tier, and fifth-place MongoDB sits 323 points below fourth. Below the fault line, Snowflake, Databricks, and Redis are rising — the four climbers are exactly cloud analytics and open-source infrastructure.</li><li><strong>PostgreSQL Has Been Chasing for 169 Months</strong>: PostgreSQL gained 38.33 in a year and now trails SQL Server by just 3.84 — the gap has never been this small in 14 years. The 14-year chart shows three tracks down (Oracle, SQL Server, MySQL) and one track up (PostgreSQL).</li><li><strong>Changing Places Is Not Changing Install Base</strong>: A score swap brings no existing customers or revenue along, but the hiring pool, community answers, and tutorial supply all follow the buzz — next time someone throws the leaderboard into a tech-selection debate, you'll know how to answer.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-database-ladder/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Discord's Message Store: From 12 Cassandra Nodes to 177 in Five Years]]></title>
+            <title><![CDATA[How a Top Discord Engineer Migrated a Trillion-Message Database]]></title>
             <link>https://www.x-cmd.com/de/blog/261210-discord-cassandra-migration/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261210-discord-cassandra-migration/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Scale: Cassandra nodes went from 12 in 2017 to 177 by early 2022, roughly 14.75x in five years; Dual write: One write lands in two databases... (2026-12-10 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Scale</strong>: Cassandra nodes went from 12 in 2017 to 177 by early 2022, roughly 14.75x in five years.</li><li><strong>Dual write</strong>: One write lands in two databases, doubling the load on the database side; reads are not duplicated, and the canary shifts 75 to 25.</li><li><strong>Backfill</strong>: The curve shoots to 77% early on, then the last 8% takes four weeks, because backfill is chasing an increment that is still being written.</li><li><strong>Cutover</strong>: p99 write latency drops from the thirty-something milliseconds to about 4 ms, and the reason is simple: reads are fully on the new database and writes to the old one have stopped.</li><li><strong>A note on the data</strong>: Only the first chart uses Discord's real numbers. The other three are illustrative templates.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-discord-cassandra-migration/">Weiterlesen<a/></p>]]></content:encoded>
+            <description><![CDATA[12 Nodes to 177: Discord moved its message store from Cassandra to ScyllaDB — trillions of messages with zero downtime along the way. The... (2026-12-10 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>12 Nodes to 177</strong>: Discord moved its message store from Cassandra to ScyllaDB — trillions of messages with zero downtime along the way. The retrospective's own words call it a high-toil system, with GC pauses spiking the latency.</li><li><strong>Dual Write</strong>: Write amplification doubles, and what it buys is a rollback path at any moment. Reads split 75/25 with no duplication. The reconciliation job — full or sampled, how often it runs, which side gets repaired — must be written into the design; leave it out and review bounces the doc on the spot.</li><li><strong>Backfill</strong>: The curve races to 77% early on, then the last 8% takes four full weeks — the chase stops once the backfill rate closes in on the increment rate. Backfill moves a snapshot, and catching up is not being consistent, so reconciliation always follows.</li><li><strong>Cutover</strong>: Reads run fully on the new database and are verified before writes to the old one stop; p99 write latency drops from the thirty-something milliseconds to about 4 ms. Keep the old database read-only for a week or two — that is the last card you hold for rolling back.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-discord-cassandra-migration/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -305,12 +365,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[The LLM Ladder, 2026-11: Who Is Strongest, Who Is Priciest, Who Is Fastest]]></title>
+            <title><![CDATA[Half Your Model Bill Is Money for Nothing]]></title>
             <link>https://www.x-cmd.com/de/blog/261210-llm-arena-leaderboard/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261210-llm-arena-leaderboard/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[The Leader Is Also the Priciest and the Slowest: Claude Fable 5.2 buys 1449 points for $17.39 and 33.3 minutes, which makes it both the most... (2026-12-10 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>The Leader Is Also the Priciest and the Slowest</strong>: Claude Fable 5.2 buys 1449 points for $17.39 and 33.3 minutes, which makes it both the most expensive and the largest bubble on the chart.</li><li><strong>The Bargain End Is on the Other Side</strong>: DeepSeek-V4.1-Flash costs $0.14 per task, about 1/124 of the most expensive model. The best-scoring open-source model, GLM-5.3, is still 139 points short of the last place in the top 12.</li><li><strong>Efficiency Is the Other Extreme</strong>: Claude Opus 5.5 (High) gets 1275 points for $1.79 and 3.6 minutes, one of the smallest bubbles in the field.</li><li><strong>The Tiers Break Apart</strong>: Fable 5.2 leads the runner-up by 107 points and holds the S tier alone. Eight models crowd above 1270 points with a smallest gap of just 3 points, and the top open-source model, Qwen4-Max, sits on 1190.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-llm-arena-leaderboard/">Weiterlesen<a/></p>]]></content:encoded>
+            <description><![CDATA[Tied at 1275, Nearly Double the Price: Opus 5.5 (High) at $1.79 versus GPT-6.2 Astra at $3.37 — same score, nearly double the price; Reputation Is... (2026-12-10 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Tied at 1275, Nearly Double the Price</strong>: Opus 5.5 (High) at $1.79 versus GPT-6.2 Astra at $3.37 — same score, nearly double the price.</li><li><strong>Reputation Is Not Quality</strong>: Score and price are two separate systems. The price dividing line falls between &quot;under $3&quot; and &quot;over $5&quot;, capped at $17 — when picking a model, first ask what score your work actually needs.</li><li><strong>Rank Is Not a Buy Signal</strong>: The A tier is packed with 8 models and the smallest gap is 3 points. Fable 5.2 leads second place by 107 points and holds the S tier alone; Qwen4-Max, first among open-source models, is 80 points short of the A tier.</li><li><strong>First Place Is Not Best Value</strong>: Fable 5.2 is the priciest and the slowest, last on the board at 43.5 points per minute; Opus 5.5 (High) leads the field at 354 points per minute — winning on score doesn't mean winning on speed.</li><li><strong>Within a Band, Pick the Cheapest</strong>: In the 1275 band take Opus 5.5 (High); in the 1240 band take GPT-6.2 Sol ($1.03) — run your own usage volume through it before you conclude.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261210-llm-arena-leaderboard/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -2949,66 +3009,6 @@
             <pubDate>Wed, 29 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Das Patina-Projekt hat die Version v13.0.0 veröffentlicht. Das Update konzentriert sich hauptsächlich auf Performance-Optimierung, Code-Refactoring... (2025-10-29 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Das Patina-Projekt hat die Version v13.0.0 veröffentlicht. Das Update konzentriert sich hauptsächlich auf Performance-Optimierung, Code-Refactoring, Sicherheit und Dokumentationsverbesserungen. Die wichtigsten Highlights sind die Performance-Steigerung von <code>uefi_allocators</code>, die Integration des <code>FromHob</code>-derive-Makros mit <code>zerocopy</code>, die Einführung von <code>PageAllocatorStub</code> sowie die Erweiterung der Tests zur Nutzung der UEFI-Speicherabbildung. Diese Updates sollen die Robustheit, Effizienz und Wartbarkeit von Patina verbessern und eine zuverlässigere Grundlage für die Entwicklung von Systemsoftware auf niedriger Ebene bieten.</p><p><a href="https://www.x-cmd.com/de/blog/251029/">Weiterlesen<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Sicherheitslücken behoben und zahlreiche Verbesserungen: Kiwi TCMS 15.1 ist veröffentlicht und unterstützt Ihren Testprozess]]></title>
-            <link>https://www.x-cmd.com/de/blog/251028/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/251028/</guid>
-            <pubDate>Tue, 28 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Das Open-Source-Testmanagement-System Kiwi TCMS hat Version 15.1 veröffentlicht. Das Update konzentriert sich in erster Linie auf Verbesserungen der... (2025-10-28 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Das Open-Source-Testmanagement-System <strong>Kiwi TCMS</strong> hat Version 15.1 veröffentlicht. Das Update konzentriert sich in erster Linie auf Verbesserungen der Sicherheit, darunter ein Django-Update zur Behebung schwerwiegender und geringfügiger Sicherheitslücken. Darüber hinaus bringt die Version eine Reihe von Funktionsverbesserungen, Erweiterungen von API-Methoden und aktualisierte Übersetzungen in mehrere Sprachen mit.</p><p><a href="https://www.x-cmd.com/de/blog/251028/">Weiterlesen<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[X-CMD veröffentlicht v0.7.2 Beta: Entwicklung mit Specs, Abschied vom „Vibe Coding"!]]></title>
-            <link>https://www.x-cmd.com/de/blog/251027/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/251027/</guid>
-            <pubDate>Mon, 27 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Neues speckit Modul: Führt den „Spec-Driven Development-Ansatz ein, arbeitet mit KI zusammen und macht den Entwicklungsprozess weniger vage – die... (2025-10-27 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ol><li><strong>Neues <code>speckit</code> Modul</strong>: Führt den „Spec-Driven Development&quot;-Ansatz ein, arbeitet mit KI zusammen und macht den Entwicklungsprozess weniger vage – die Ergebnisse werden planbarer.</li><li><strong>Neues <code>openspec</code> Modul</strong>: Ein schlankes Framework, das die Zusammenarbeit mit den verschiedensten KI-Coding-Assistenten koordiniert – ganz ohne API Key.</li><li><strong><code>claude</code> Modul erweitert</strong>: Neue Befehle wie <code>deepseek</code> und <code>kimi</code> – KI-Modelle per Knopfdruck wechseln, Tests effizienter durchführen.</li></ol><p><a href="https://www.x-cmd.com/de/blog/251027/">Weiterlesen<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Typst 0.14 veröffentlicht: Vom Entwurf bis zur produktionsreifen Abgabe – das typesetting-Wunder erlebt eine epische Evolution]]></title>
-            <link>https://www.x-cmd.com/de/blog/251026/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/251026/</guid>
-            <pubDate>Sun, 26 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Die Version Typst 0.14 ist offiziell erschienen – ein Meilenstein-Update, das Typsts entscheidenden Schritt von einem akademischen Werkzeug hin zu... (2025-10-26 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Die Version Typst 0.14 ist offiziell erschienen – ein Meilenstein-Update, das Typsts entscheidenden Schritt von einem akademischen Werkzeug hin zu einer produktionsreifen Satzmaschine markiert. Die neue Version aktiviert standardmäßig die Barrierefreiheit für PDF (Tagged PDF) und unterstützt den internationalen Standard PDF/UA-1, wodurch Nutzer den zunehmend strengeren globalen Anforderungen an Barrierefreiheit mühelos gerecht werden können. Darüber hinaus unterstützt die neue Version nativ das Einbetten von PDF-Dateien als Bilder direkt, was die Verarbeitung komplexer Diagramme erheblich erleichtert. Zudem kommt eine „Ausrichtung auf Zeichenebene“ hinzu, die sogar LaTeX übertrifft und einen feineren, ansprechenderen Absatzsatz ermöglicht. Auch die HTML-Exportfunktion wurde deutlich verbessert und eröffnet neue Möglichkeiten für die Erstellung von Web-Inhalten.</p><p><a href="https://www.x-cmd.com/de/blog/251026/">Weiterlesen<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Boa v0.21 offiziell veröffentlicht: Riesiger Performance-Sprung, deutlich bessere Kompatibilität – möglicherweise die beste JS-Engine für Rust]]></title>
-            <link>https://www.x-cmd.com/de/blog/251025/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/251025/</guid>
-            <pubDate>Sat, 25 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Boa v0.21 ist eine in Rust geschriebene JavaScript-Engine, die bei Performance, Developer Experience und Standardkonformität gewaltige Fortschritte... (2025-10-25 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Boa v0.21 ist eine in Rust geschriebene JavaScript-Engine, die bei Performance, Developer Experience und Standardkonformität gewaltige Fortschritte erzielt.<strong>Die wichtigsten Highlights:</strong></p><ul><li>Performance-Sprung durch <strong>NaN Boxing</strong> und eine <strong>Register-VM</strong>;</li><li>Überarbeitete Async-API, die die Komplexität beim Umgang mit asynchronen JS-Operationen in Rust enorm vereinfacht;</li><li>Neue, seit Langem erwartete Funktion für <strong>Fehler-Backtraces</strong> sowie eine Reihe <strong>praktischer Makros</strong>, die die Entwicklungs- und Debugging-Effizienz deutlich steigern;</li><li>Die Kompatibilität mit der offiziellen ECMAScript-Testsuite (Test262) stieg von 89,92 % auf <strong>94,12 %</strong> – insbesondere die Unterstützung der <code>Temporal</code>-API ist nahezu vollständig.</li></ul><p><a href="https://www.x-cmd.com/de/blog/251025/">Weiterlesen<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[OpenBSD 7.8 offiziell veröffentlicht: native Unterstützung für Raspberry Pi 5, Parallelisierung des TCP-Protokollstacks sorgt für Leistungsexplosion!]]></title>
-            <link>https://www.x-cmd.com/de/blog/251024/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/251024/</guid>
-            <pubDate>Fri, 24 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[OpenBSD 7.8 ist offiziell erschienen – ein umfassendes, grundlegendes Update, das Performance, Hardwareunterstützung, Sicherheit und... (2025-10-24 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>OpenBSD 7.8 ist offiziell erschienen – ein umfassendes, grundlegendes Update, das Performance, Hardwareunterstützung, Sicherheit und Entwicklererfahrung abdeckt.Die wichtigsten Highlights:</p><ul><li>Deutliche Steigerung der Netzwerkperformance auf Multicore-Systemen (SMP) durch Verbesserungen wie die Parallelisierung des TCP-Protokollstacks;</li><li>erstmals native Unterstützung für neue Hardware wie Raspberry Pi 5 und Qualcomm Snapdragon X Elite;</li><li>im Bereich der Virtualisierung wurden Unterstützung für Confidential Computing mit AMD SEV-ES eingeführt, was die Sicherheit von virtuellen Maschinen verbessert;</li><li>zugleich wurden zentrale Systemkomponenten wie OpenSSH 10.2 und LibreSSL 4.2.0 важig aktualisiert.</li></ul><p><a href="https://www.x-cmd.com/de/blog/251024/">Weiterlesen<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[X-CMD veröffentlicht v0.7.1 Beta: Ein-Klick-Wechsel des Modell-Anbieters, brandneuer Skill-Erweiterungsmechanismus!]]></title>
-            <link>https://www.x-cmd.com/de/blog/251023/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/251023/</guid>
-            <pubDate>Thu, 23 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[X-CMD veröffentlicht v0.7.1 Beta!; Neu sind claude router und claude skill, die Unterstützung für mehrere Modelle und die Skill-Verwaltung bieten... (2025-10-23 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>X-CMD veröffentlicht v0.7.1 Beta!</p><ul><li>Neu sind <code>claude router</code> und <code>claude skill</code>, die Unterstützung für mehrere Modelle und die Skill-Verwaltung bieten;</li><li>Die Module claude, codex und gemini führen nun gemeinsam den <code>skill</code>-Mechanismus ein.</li><li>Die Nutzungserfahrung der Module <code>uptime</code> und <code>whisper</code> wurde optimiert.</li></ul><p><a href="https://www.x-cmd.com/de/blog/251023/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
