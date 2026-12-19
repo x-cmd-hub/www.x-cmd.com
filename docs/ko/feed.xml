@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/ko/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Fri, 18 Dec 2026 11:53:31 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 03:01:23 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,16 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/ko/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[One Bug for a House: How Exactly Do White-Hat Hackers and Geeks Make Big Money Finding Bugs?]]></title>
+            <link>https://www.x-cmd.com/ko/blog/261218-bug-bounty-economics/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261218-bug-bounty-economics/</guid>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The spread is enormous: a low-risk web bug fetches $500, a typical high-severity web flaw $20,000, a Chrome bug $250,000, and a complete zero-click... (2026-12-18 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>The spread is enormous</strong>: a low-risk web bug fetches $500, a typical high-severity web flaw $20,000, a Chrome bug $250,000, and a complete zero-click Apple attack chain $2 million (more than $5 million with the stacking bonus).</li><li><strong>The big vendors spend freely</strong>: HackerOne paid $89.1 million in a year, and Microsoft's and Google's annual bounties passed $20 million and $17 million.</li><li><strong>An average is not an income</strong>: roughly $35,600 and $22,900 per researcher at Microsoft and Google; a duplicate submission can cost you the bounty even when your finding is correct.</li><li><strong>AI finds shallow bugs, not business logic</strong>: about 49% of bot reports are valid and 78% of those are basic XSS; 58% of researchers say AI still misses business logic flaws.</li><li><strong>There are mature platforms</strong>: HackerOne, Bugcrowd and Immunefi abroad, vendor SRCs and authorised platforms at home, plus Google's Bug Hunters — all testing stays inside authorised scope.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261218-bug-bounty-economics/">더 읽기<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[AI Job Scams Are Targeting New Grads and Workers: 3 Minutes of Reading to Avoid the Trap]]></title>
             <link>https://www.x-cmd.com/ko/blog/261217-ai-job-scam/</link>
@@ -2999,16 +3009,6 @@
             <pubDate>Sun, 02 Nov 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[이 글에서는 xAI가 출시한 AI 생성 온라인 백과사전 Grokipedia를 소개한다. Wikipedia의 대체품이 목표이지만, 콘텐츠 생성 방식, 잠재적인 편향, Wikipedia와의 유사성으로 인해 널리 논의되고 논쟁이 이어지고 있다 (2025-11-02 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>이 글에서는 xAI가 출시한 AI 생성 온라인 백과사전 Grokipedia를 소개한다. Wikipedia의 대체품이 목표이지만, 콘텐츠 생성 방식, 잠재적인 편향, Wikipedia와의 유사성으로 인해 널리 논의되고 논쟁이 이어지고 있다.</p><p><a href="https://www.x-cmd.com/ko/blog/251102/">더 읽기<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Fedora Linux 43 "Questing Quokka" 등장: Anaconda WebUI에서 RPM 6.0까지, 놓칠 수 없는 기술 도약]]></title>
-            <link>https://www.x-cmd.com/ko/blog/251101/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/251101/</guid>
-            <pubDate>Sat, 01 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Fedora Linux 43 Questing Quokka가 정식으로 출시되어 새로운 Anaconda WebUI 기본 설치 인터페이스, GNOME 49의 Wayland 전용 모드, RPM 6.0 보안 강화, Fedora CoreOS의 OCI 이미지 업데이트 방식을... (2025-11-01 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Fedora Linux 43 &quot;Questing Quokka&quot;가 정식으로 출시되어 새로운 Anaconda WebUI 기본 설치 인터페이스, GNOME 49의 Wayland 전용 모드, RPM 6.0 보안 강화, Fedora CoreOS의 OCI 이미지 업데이트 방식을 도입했다. 새 버전에는 대량의 패키지 업그레이드와 개선 사항이 포함되며, 11월 21일 기준 가상 릴리스 파티 개최도 함께–,irtual announced.</p><p><a href="https://www.x-cmd.com/ko/blog/251101/">더 읽기<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
