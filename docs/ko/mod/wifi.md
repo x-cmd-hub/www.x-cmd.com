@@ -3,7 +3,10 @@ url: /ko/mod/wifi.md
 ---
 # x wifi
 
-여러 모드를 지원하는 WiFi 도구:
+WiFi 도구: 여러 모드(x wifi, x wifi info, x wifi stat, x wifi scan, x wifi connect 등), 크로스 플랫폼, TTY 색상 출력
+
+
+::: tip 여러 모드를 지원하는 WiFi 도구:
 - "x wifi" (기본값 = sum): 인터페이스 하드웨어 정보 + 사용 가능한 모든 네트워크 테이블
 - "x wifi info": WiFi 어댑터 하드웨어 정보 (카드 유형, MAC, 펌웨어, PHY 모드)
 - "x wifi stat": 사용 가능한 모든 네트워크의 간결한 테이블 (현재 + 스캔됨),
@@ -15,6 +18,8 @@ url: /ko/mod/wifi.md
 - "x wifi prefer": 저장된/선호 네트워크 관리
 
 크로스플랫폼(macOS/Linux/Windows)으로 TTY 색상 지원.
+:::
+
 
 ## 예시
 

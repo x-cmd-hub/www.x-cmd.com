@@ -3,7 +3,10 @@ url: /ja/mod/usb.md
 ---
 # x usb
 
-3 つのモードを備えた USB ツール:
+USB ツール：3 つのモード（x usb、x usb info、x usb ls）、クロスプラットフォーム、TTY カラー出力
+
+
+::: tip 3 つのモードを備えた USB ツール:
 - "x usb"（デフォルト = sum）: 詳細なデバイス情報 + コンパクトなデバイス表
 - "x usb info": key:value 形式の詳細な USB デバイス情報
 
@@ -15,6 +18,8 @@ url: /ja/mod/usb.md
 速度は人間が読みやすいラベルで表示: 12M (USB 1.1), 480M (USB 2.0),
 
 5G (USB 3.0), 10G (USB 3.1/3.2)。
+:::
+
 
 ## 使用例
 

@@ -3,7 +3,10 @@ url: /es/mod/wifi.md
 ---
 # x wifi
 
-Herramienta WiFi con varios modos:
+Herramienta WiFi: varios modos (x wifi, x wifi info, x wifi stat, x wifi scan, x wifi connect, ...), multiplataforma, color TTY
+
+
+::: tip Herramienta WiFi con varios modos:
 - "x wifi" (predeterminado = sum): información del hardware de la interfaz + tabla de todas las redes disponibles
 - "x wifi info": información del hardware del adaptador WiFi (tipo de tarjeta, MAC, firmware, modos PHY)
 - "x wifi stat": tabla compacta de todas las redes disponibles (actual + exploradas),
@@ -15,6 +18,8 @@ Herramienta WiFi con varios modos:
 - "x wifi prefer": gestionar redes guardadas/preferidas
 
 Multiplataforma (macOS/Linux/Windows) con soporte de color TTY.
+:::
+
 
 ## Ejemplos
 

@@ -62,58 +62,41 @@ Iniciar sesión/registrar la cuenta; registro automático si no existe
 
 
 
-::: tip Flujo de inicio de sesión para agentes de IA:
-1. Ejecutar `x hub login`
-2. Leer la URL=xxx de la salida
-3. Enviar la URL al usuario y pedirle que la abra en un navegador y complete la autorización (no hace falta que el usuario confirme, el programa consulta automáticamente)
-4. Esperar a que aparezca STATUS=success en la salida, lo que indica que el inicio de sesión se completó
-
-Si la consulta automática expira o se interrumpe (STATUS=timeout), ejecuta
-
-`x hub login verify` después de que el usuario complete la autorización para volver a comprobarlo:
-
-STATUS=success significa que el inicio de sesión se completó, STATUS=pending significa que la
-
-autorización del navegador aún no se ha completado.
+::: tip
+Inicio de sesión no bloqueante: enviar la URL mostrada al usuario para autorizar. El TOKEN y la configuración local ya están listos; tras autorizar (hasta 60s), las API y los subcomandos de x hub funcionan directamente - mientras tanto, reintentar ante 401 token_not_active.
 :::
 
 
 - **Ejemplos**:
 
-Iniciar sesión/registrarse, los agentes de IA pueden ejecutarlo directamente
+Iniciar sesión/registrarse (autenticación unificada), los agentes de IA pueden ejecutarlo directamente
 
 ```sh
 x hub login
 ```
 
-Iniciar sesión con GitHub
+Abrir el navegador para autorizar el inicio de sesión (GitHub/WeChat/correo disponibles en el navegador)
 
 ```sh
-x hub login github
+x hub login website
 ```
 
-Iniciar sesión con correo electrónico
+Inicio de sesión por código QR de WeChat directamente en la terminal (autenticación del propietario, sin página de consentimiento)
+
+```sh
+x hub login wxqr
+```
+
+Inicio de sesión directo por verificación de correo (autenticación del propietario, sin página de consentimiento)
 
 ```sh
 x hub login email <email>
 ```
 
-Iniciar sesión con WeChat, definir la expiración (p. ej., 1d, 7d)
+Inicio de sesión no bloqueante: muestra URL y TOKEN, configuración guardada, vuelve inmediatamente
 
 ```sh
-x hub login --expire <duration> wechat
-```
-
-Inicio de sesión con correo electrónico con expiración y región personalizadas
-
-```sh
-x hub login --expire <duration> --region <region> email <email>
-```
-
-Comprobar manualmente si el inicio de sesión se completó (volver a comprobar tras salir la consulta automática)
-
-```sh
-x hub login verify
+x hub login agent
 ```
 
 - **Subcomandos**:
@@ -121,16 +104,26 @@ x hub login verify
 
 | Nombre | Descripción |
 | ------- | ------- |
-| [x hub account login wxqr](#x-hub-account-login-wxqr) | Inicio de sesión con código QR de WeChat |
-| [x hub account login wechat](#x-hub-account-login-wechat) | Inicio de sesión de WeChat mediante la página web |
-| [x hub account login github](#x-hub-account-login-github) | Inicio de sesión de GitHub mediante la página web |
-| [x hub account login email](#x-hub-account-login-email) | Inicio de sesión con correo electrónico (requiere vincular el correo previamente) |
-| [x hub account login verify](#x-hub-account-login-verify) | Comprobar manualmente si el inicio de sesión se completó (usar después de que salga la consulta automática) |
+| [x hub account login website](#x-hub-account-login-website) | Abrir el navegador para iniciar sesión y autorizar |
+| [x hub account login wxqr](#x-hub-account-login-wxqr) | Código QR de WeChat en la terminal, escanear para iniciar sesión |
+| [x hub account login email](#x-hub-account-login-email) | Inicio de sesión por verificación de correo (requiere un correo vinculado) |
+| [x hub account login agent](#x-hub-account-login-agent) | No bloqueante: muestra URL y TOKEN y luego sale con la configuración guardada; sigue el HINT mostrado |
 
+
+### x hub account login website
+
+Abrir el navegador para iniciar sesión y autorizar
+
+
+- **Uso**:
+
+```sh
+x hub account login website
+```
 
 ### x hub account login wxqr
 
-Inicio de sesión con código QR de WeChat
+Código QR de WeChat en la terminal, escanear para iniciar sesión
 
 
 - **Uso**:
@@ -139,31 +132,9 @@ Inicio de sesión con código QR de WeChat
 x hub account login wxqr
 ```
 
-### x hub account login wechat
-
-Inicio de sesión de WeChat mediante la página web
-
-
-- **Uso**:
-
-```sh
-x hub account login wechat
-```
-
-### x hub account login github
-
-Inicio de sesión de GitHub mediante la página web
-
-
-- **Uso**:
-
-```sh
-x hub account login github
-```
-
 ### x hub account login email
 
-Inicio de sesión con correo electrónico (requiere vincular el correo previamente)
+Inicio de sesión por verificación de correo (requiere un correo vinculado)
 
 
 - **Uso**:
@@ -172,24 +143,16 @@ Inicio de sesión con correo electrónico (requiere vincular el correo previamen
 x hub account login email
 ```
 
-### x hub account login verify
+### x hub account login agent
 
-Comprobar manualmente si el inicio de sesión se completó (usar después de que salga la consulta automática)
+No bloqueante: muestra URL y TOKEN y luego sale con la configuración guardada; sigue el HINT mostrado
 
 
 - **Uso**:
 
 ```sh
-x hub account login verify <#1>
+x hub account login agent
 ```
-
-- **Argumentos**:
-
-
-| Argumento | Descripción |
-| ------- | ------- |
-| `#1` | Ticket de inicio de sesión (opcional, por defecto el ticket de la última consulta) |
-
 
 ### x hub account logout
 

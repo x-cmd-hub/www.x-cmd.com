@@ -3,7 +3,10 @@ url: /pl/mod/usb.md
 ---
 # x usb
 
-Narzędzie USB z trzema trybami:
+Narzędzie USB: trzy tryby (x usb, x usb info, x usb ls), wieloplatformowe, kolory TTY
+
+
+::: tip Narzędzie USB z trzema trybami:
 - "x usb" (domyślnie = sum): szczegółowe informacje o urządzeniu + zwarta tabela urządzeń
 - "x usb info": szczegółowe informacje o urządzeniu USB w formacie key:value
 
@@ -15,6 +18,8 @@ Wieloplatformowe (macOS/Linux) z obsługą kolorów TTY.
 Prędkość pokazuje czytelne etykiety: 12M (USB 1.1), 480M (USB 2.0),
 
 5G (USB 3.0), 10G (USB 3.1/3.2).
+:::
+
 
 ## Przykłady
 

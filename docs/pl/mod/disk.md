@@ -3,9 +3,13 @@ url: /pl/mod/disk.md
 ---
 # x disk
 
-Narzędzie dyskowe z zarządzaniem urządzeniami i operacjami montowania/odmontowywania
+Narzędzie dyskowe: zarządzanie urządzeniami i montowanie/odmontowywanie, jednolity wyjście na różnych platformach, kolory TTY i wyjście --tsv dla maszyn
 
+
+::: tip Narzędzie dyskowe z zarządzaniem urządzeniami i operacjami montowania/odmontowywania
 Wieloplatformowe, z obsługą kolorów TTY i wyjściem --tsv dla stat.
+:::
+
 
 ## Przykłady
 

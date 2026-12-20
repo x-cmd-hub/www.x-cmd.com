@@ -3,7 +3,10 @@ url: /pl/mod/wifi.md
 ---
 # x wifi
 
-Narzędzie WiFi z wieloma trybami:
+Narzędzie WiFi: wiele trybów (x wifi, x wifi info, x wifi stat, x wifi scan, x wifi connect, ...), wieloplatformowe, kolory TTY
+
+
+::: tip Narzędzie WiFi z wieloma trybami:
 - "x wifi" (domyślnie = sum): informacje o sprzęcie interfejsu + tabela wszystkich dostępnych sieci
 - "x wifi info": informacje o sprzęcie karty WiFi (typ karty, MAC, firmware, tryby PHY)
 - "x wifi stat": zwarta tabela wszystkich dostępnych sieci (bieżące + zeskanowane),
@@ -15,6 +18,8 @@ Narzędzie WiFi z wieloma trybami:
 - "x wifi prefer": zarządzaj zapisanymi/preferowanymi sieciami
 
 Wieloplatformowe (macOS/Linux/Windows) z obsługą kolorów TTY.
+:::
+
 
 ## Przykłady
 

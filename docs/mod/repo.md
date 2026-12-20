@@ -15,6 +15,10 @@ Without format flag, interactive terminal opens csv app; pipe or redirect output
 :::
 
 ::: tip
+The bare holds the remote state (refs/remotes/origin/*), the worktrees hold the local state (refs/heads/*); update fetches into the former, fast-forwards every worktree, and pushes each worktree's branch to the remote; a worktree with uncommitted changes is asked about before the push (skipped and reported when there is no terminal to ask).
+:::
+
+::: tip
 Open in tmux: `x repo t <id>` or `x tmux repo <id>`. The session is named `<provider>/<owner>/<name>` (github.com→gh, codeberg.org→cb, gitlab.com→gl, gitee.com→gt, bitbucket.org→bb).
 :::
 
@@ -157,11 +161,12 @@ x repo which x-bash/repo@feat~auth
 | [x repo fresh](/mod/repo/fresh.md) | Resolve then open the local repo in the fresh editor |
 | [x repo code](/mod/repo/code.md) | Resolve then open the local repo in vscode (update-clones if missing) |
 | [x repo tmux](/mod/repo/tmux.md) | Resolve then open a tmux session (naming follows x tmux repo; see tip) |
-| [x repo update](/mod/repo/update.md) | Resolve each id; update if a local clone exists, otherwise clone; accepts multiple ids |
+| [x repo update](/mod/repo/update.md) | Resolve each id; if a local clone exists, update every worktree and push its branch to the remote, otherwise clone; accepts multiple ids |
 | [x repo prepare](/mod/repo/prepare.md) | Prepare a multi-repo local workspace; clone-or-update each id and print resolved paths |
 | [x repo card](/mod/repo/card.md) | Emit a repo scorecard: 1 GraphQL (carrying 24 aliased search counts + all-time totals) + 1 REST /stats/commit_activity, default --auto (TTY table / pipe YAML), API-only, no local clone touched |
 | [x repo starhistory](/mod/repo/starhistory.md) | Emit a star-history TSV (date	count) to TTY and append to ~/.x-repo/.stat/&lt;owner&gt;/&lt;repo&gt;/star.tsv |
 | [x repo pulse](/mod/repo/pulse.md) | Emit a 9-column metric-snapshot TSV (date	release	mergedPR	openPR	closedIssue	openIssue	commit	pullRequest	issue) at 53 historical bucket dates (10 yearly + 12 monthly + 31 daily) to TTY and append to ~/.x-repo/.stat/&lt;owner&gt;/&lt;repo&gt;/pulse.tsv |
-| [x repo init](/mod/repo/init.md) | Push an empty bare from uninitialized to initialized: scaffold a minimal README, commit, push to main, then attach the default worktree |
+| [x repo init](/mod/repo/init.md) | Push a bare from uninitialized to initialized: create the bare on demand when it is missing (clone the remote when reachable, otherwise create a local one), scaffold a minimal README, commit, push to main, then attach the default worktree |
+| [x repo rm](/mod/repo/rm.md) | Remove a repo: drop every worktree with git worktree remove, then the bare (dangerous - the bare holds the only copy of the commits) |
 | [x repo loc](/mod/repo/loc.md) | Count lines of code in the local clone (tokei) |
 | [x repo wt](/mod/repo/wt.md) | Manage worktrees: create-or-attach (default), explicit create, list (ls), remove (rm); a thin worktree-only wrapper, does not fetch or merge |

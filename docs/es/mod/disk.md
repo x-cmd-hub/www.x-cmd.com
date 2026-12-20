@@ -3,9 +3,13 @@ url: /es/mod/disk.md
 ---
 # x disk
 
-Herramienta de discos con gestión de dispositivos y operaciones de montaje/desmontaje
+Herramienta de discos: gestión de dispositivos y montaje/desmontaje, salida unificada multiplataforma, colores TTY y salida --tsv legible por máquina
 
+
+::: tip Herramienta de discos con gestión de dispositivos y operaciones de montaje/desmontaje
 Multiplataforma con soporte de color TTY y salida --tsv para stat.
+:::
+
 
 ## Ejemplos
 

@@ -62,58 +62,41 @@ Konto anmelden/registrieren, automatisch registrieren, falls es nicht existiert
 
 
 
-::: tip Anmeldeablauf für KI-Agenten:
-1. `x hub login` ausführen
-2. Die URL=xxx aus der Ausgabe lesen
-3. Die URL an den Benutzer senden und ihn bitten, sie im Browser zu öffnen und die Autorisierung abzuschließen (eine Bestätigung des Benutzers ist nicht nötig, das Programm fragt automatisch ab)
-4. Warten, bis in der Ausgabe STATUS=success erscheint, was bedeutet, dass die Anmeldung erfolgreich war
-
-Wenn die Abfrage timeoutet oder unterbrochen wird (STATUS=timeout), nach Abschluss der Autorisierung
-
-`x hub login verify` ausführen, um erneut zu prüfen:
-
-STATUS=success bedeutet, dass die Anmeldung erfolgreich war, STATUS=pending bedeutet, dass die
-
-Autorisierung im Browser noch nicht abgeschlossen wurde.
+::: tip
+Nicht blockierende Anmeldung: Die ausgegebene URL dem Benutzer zur Autorisierung geben. TOKEN und lokale Konfiguration sind bereits vorhanden; nach der Autorisierung (bis zu 60s) funktionieren APIs und x hub-Unterbefehle direkt - bis dahin bei 401 token_not_active erneut versuchen.
 :::
 
 
 - **Beispiele**:
 
-Konto anmelden/registrieren, KI-Agenten können dies direkt ausführen
+Konto anmelden/registrieren (einheitliche Authentifizierung), KI-Agenten können dies direkt ausführen
 
 ```sh
 x hub login
 ```
 
-Mit GitHub anmelden
+Browser zur Anmeldeautorisierung öffnen (GitHub/WeChat/E-Mail im Browser verfügbar)
 
 ```sh
-x hub login github
+x hub login website
 ```
 
-Mit E-Mail anmelden
+WeChat-QR-Login direkt im Terminal (Authentifizierung durch den Eigentümer, ohne Zustimmungsseite)
+
+```sh
+x hub login wxqr
+```
+
+Direkte Anmeldung per E-Mail-Bestätigung (Authentifizierung durch den Eigentümer, ohne Zustimmungsseite)
 
 ```sh
 x hub login email <email>
 ```
 
-Mit WeChat anmelden, Ablaufzeit festlegen (z. B. 1d, 7d)
+Nicht blockierende Anmeldung: gibt URL und TOKEN aus, Konfiguration gespeichert, kehrt sofort zurück
 
 ```sh
-x hub login --expire <duration> wechat
-```
-
-E-Mail-Anmeldung mit benutzerdefiniertem Ablauf und Region
-
-```sh
-x hub login --expire <duration> --region <region> email <email>
-```
-
-Manuell prüfen, ob die Anmeldung abgeschlossen ist (erneut prüfen, nachdem die automatische Abfrage beendet wurde)
-
-```sh
-x hub login verify
+x hub login agent
 ```
 
 - **Unterbefehle**:
@@ -121,16 +104,26 @@ x hub login verify
 
 | Name | Beschreibung |
 | ------- | ------- |
-| [x hub account login wxqr](#x-hub-account-login-wxqr) | WeChat-QR-Code-Anmeldung |
-| [x hub account login wechat](#x-hub-account-login-wechat) | WeChat-Anmeldung über die Webseite |
-| [x hub account login github](#x-hub-account-login-github) | GitHub-Anmeldung über die Webseite |
-| [x hub account login email](#x-hub-account-login-email) | E-Mail-Anmeldung (erfordert vorheriges Binden einer E-Mail-Adresse) |
-| [x hub account login verify](#x-hub-account-login-verify) | Manuell prüfen, ob die Anmeldung abgeschlossen ist (nach dem Beenden der automatischen Abfrage verwenden) |
+| [x hub account login website](#x-hub-account-login-website) | Browser öffnen, um sich anzumelden und zu autorisieren |
+| [x hub account login wxqr](#x-hub-account-login-wxqr) | WeChat-QR-Code im Terminal, scannen zum Anmelden |
+| [x hub account login email](#x-hub-account-login-email) | Anmeldung per E-Mail-Bestätigung (gebundene E-Mail erforderlich) |
+| [x hub account login agent](#x-hub-account-login-agent) | Nicht blockierend: gibt URL und TOKEN aus und beendet sich dann mit gespeicherter Konfiguration; folge dem ausgegebenen HINT |
 
+
+### x hub account login website
+
+Browser öffnen, um sich anzumelden und zu autorisieren
+
+
+- **Verwendung**:
+
+```sh
+x hub account login website
+```
 
 ### x hub account login wxqr
 
-WeChat-QR-Code-Anmeldung
+WeChat-QR-Code im Terminal, scannen zum Anmelden
 
 
 - **Verwendung**:
@@ -139,31 +132,9 @@ WeChat-QR-Code-Anmeldung
 x hub account login wxqr
 ```
 
-### x hub account login wechat
-
-WeChat-Anmeldung über die Webseite
-
-
-- **Verwendung**:
-
-```sh
-x hub account login wechat
-```
-
-### x hub account login github
-
-GitHub-Anmeldung über die Webseite
-
-
-- **Verwendung**:
-
-```sh
-x hub account login github
-```
-
 ### x hub account login email
 
-E-Mail-Anmeldung (erfordert vorheriges Binden einer E-Mail-Adresse)
+Anmeldung per E-Mail-Bestätigung (gebundene E-Mail erforderlich)
 
 
 - **Verwendung**:
@@ -172,24 +143,16 @@ E-Mail-Anmeldung (erfordert vorheriges Binden einer E-Mail-Adresse)
 x hub account login email
 ```
 
-### x hub account login verify
+### x hub account login agent
 
-Manuell prüfen, ob die Anmeldung abgeschlossen ist (nach dem Beenden der automatischen Abfrage verwenden)
+Nicht blockierend: gibt URL und TOKEN aus und beendet sich dann mit gespeicherter Konfiguration; folge dem ausgegebenen HINT
 
 
 - **Verwendung**:
 
 ```sh
-x hub account login verify <#1>
+x hub account login agent
 ```
-
-- **Argumente**:
-
-
-| Argument | Beschreibung |
-| ------- | ------- |
-| `#1` | Login-Ticket (optional, standardmäßig das Ticket aus der letzten Abfrage) |
-
 
 ### x hub account logout
 

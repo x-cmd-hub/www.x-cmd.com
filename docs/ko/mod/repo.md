@@ -15,6 +15,10 @@ AI 에이전트를 위해 코드 저장소 클론 경로를 통일합니다 (기
 :::
 
 ::: tip
+bare 는 원격 상태 (refs/remotes/origin/*), worktree 는 로컬 상태 (refs/heads/*) 를 가집니다. update 는 먼저 전자에 fetch 한 뒤 모든 worktree 를 fast-forward 하고 각 브랜치를 원격에 push 합니다. 로컬 변경이 있는 worktree 가 있으면 push 전에 확인하고, 단말이 없으면 push 를 건너뛰고 보고합니다.
+:::
+
+::: tip
 tmux에서 열기: `x repo t <id>` 또는 `x tmux repo <id>`. 세션 이름은 `<provider>/<owner>/<name>` 입니다 (github.com→gh, codeberg.org→cb, gitlab.com→gl, gitee.com→gt, bitbucket.org→bb).
 :::
 
@@ -157,11 +161,12 @@ x repo which x-bash/repo@feat~auth
 | [x repo fresh](/ko/mod/repo/fresh.md) | 해석한 뒤 fresh 편집기로 로컬 저장소를 엽니다 |
 | [x repo code](/ko/mod/repo/code.md) | 해석한 뒤 로컬 저장소를 vscode 로 엽니다 (없으면 clone) |
 | [x repo tmux](/ko/mod/repo/tmux.md) | 해석한 뒤 tmux 세션을 엽니다 (이름 규칙은 x tmux repo 와 동일, tip 참고) |
-| [x repo update](/ko/mod/repo/update.md) | 각 id 를 해석하고 로컬 클론이 있으면 갱신, 없으면 clone 합니다. 여러 id 를 받을 수 있습니다 |
+| [x repo update](/ko/mod/repo/update.md) | 각 id 를 해석하고 로컬 클론이 있으면 모든 worktree 를 갱신해 각 브랜치를 원격에 push, 없으면 clone 합니다. 여러 id 를 받을 수 있습니다 |
 | [x repo prepare](/ko/mod/repo/prepare.md) | 다중 저장소용 로컬 작업 공간을 준비하고 각 id 를 clone 또는 갱신한 뒤 해석된 경로를 출력합니다 |
 | [x repo card](/ko/mod/repo/card.md) | 저장소 스코어카드 생성: GraphQL 1회(별칭 검색 카운트 24개와 전체 기간 합계 포함) + REST /stats/commit_activity 1회, 기본은 --auto (TTY 는 표, 파이프는 YAML), API 전용이라 로컬 클론을 건드리지 않습니다 |
 | [x repo starhistory](/ko/mod/repo/starhistory.md) | 스타 히스토리 TSV (date	count) 를 TTY 로 출력하고 ~/.x-repo/.stat/&lt;owner&gt;/&lt;repo&gt;/star.tsv 에 덧붙입니다 |
 | [x repo pulse](/ko/mod/repo/pulse.md) | 53개의 과거 버킷 날짜(연간 10개 + 월간 12개 + 일간 31개)에 대한 9열 지표 스냅샷 TSV (date	release	mergedPR	openPR	closedIssue	openIssue	commit	pullRequest	issue) 를 TTY 로 출력하고 ~/.x-repo/.stat/&lt;owner&gt;/&lt;repo&gt;/pulse.tsv 에 덧붙입니다 |
-| [x repo init](/ko/mod/repo/init.md) | 빈 bare 저장소를 uninitialized 에서 initialized 상태로 전환합니다. 최소 README 를 생성하고 커밋해 main 으로 push 한 뒤 기본 worktree 를 붙입니다 |
+| [x repo init](/ko/mod/repo/init.md) | bare 저장소를 uninitialized 에서 initialized 상태로 전환합니다. bare 가 없으면 먼저 만듭니다(원격 저장소를 가져올 수 있으면 clone, 아니면 로컬에 생성). 최소 README 를 생성하고 커밋해 main 으로 push 한 뒤 기본 worktree 를 붙입니다 |
+| [x repo rm](/ko/mod/repo/rm.md) | 저장소를 삭제합니다: 먼저 git worktree remove 로 모든 worktree 를 삭제한 뒤 bare 를 삭제합니다(위험 — bare 가 커밋의 유일한 사본을 보관합니다) |
 | [x repo loc](/ko/mod/repo/loc.md) | 로컬 클론의 코드 줄 수를 센다 (tokei) |
 | [x repo wt](/ko/mod/repo/wt.md) | worktree 관리: 만들기 또는 붙이기(기본값), 명시적으로 create, 나열(ls), 제거(rm). worktree 만 다루는 얇은 래퍼로 fetch 도 merge 도 하지 않습니다 |

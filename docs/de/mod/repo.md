@@ -15,6 +15,10 @@ Ohne Format-Flag öffnet ein interaktives Terminal die csv-App; Pipe oder Umleit
 :::
 
 ::: tip
+Das bare-Repo hält den Remote-Stand (refs/remotes/origin/*), die Worktrees den lokalen Stand (refs/heads/*); update fetcht in erstere, fast-forwardt jeden Worktree und pusht dessen Branch zum Remote; bei einem Worktree mit lokalen Änderungen wird vorher gefragt (ohne Terminal wird der Push übersprungen und gemeldet).
+:::
+
+::: tip
 In tmux öffnen: `x repo t <id>` oder `x tmux repo <id>`. Die Session heißt `<provider>/<owner>/<name>` (github.com→gh, codeberg.org→cb, gitlab.com→gl, gitee.com→gt, bitbucket.org→bb).
 :::
 
@@ -157,11 +161,12 @@ x repo which x-bash/repo@feat~auth
 | [x repo fresh](/de/mod/repo/fresh.md) | Auflösen und dann das lokale Repo im fresh-Editor öffnen |
 | [x repo code](/de/mod/repo/code.md) | Auflösen und dann das lokale Repo in vscode öffnen (klont nach, falls es fehlt) |
 | [x repo tmux](/de/mod/repo/tmux.md) | Auflösen und dann eine tmux-Session öffnen (Namensgebung wie bei x tmux repo; siehe Tipp) |
-| [x repo update](/de/mod/repo/update.md) | Jede id auflösen; bei vorhandenem lokalen Klon aktualisieren, sonst klonen; akzeptiert mehrere ids |
+| [x repo update](/de/mod/repo/update.md) | Jede id auflösen; bei vorhandenem lokalen Klon alle Worktrees aktualisieren und deren Branch zum Remote pushen, sonst klonen; akzeptiert mehrere ids |
 | [x repo prepare](/de/mod/repo/prepare.md) | Lokalen Arbeitsbereich für mehrere Repos vorbereiten; jede id klonen bzw. aktualisieren und die aufgelösten Pfade ausgeben |
 | [x repo card](/de/mod/repo/card.md) | Repo-Scorecard erzeugen: 1 GraphQL (mit 24 aliasten Search-Zählern + Gesamtzahlen) + 1 REST /stats/commit_activity, Standard --auto (TTY-Tabelle / Pipe-YAML), nur über API, kein lokaler Klon wird berührt |
 | [x repo starhistory](/de/mod/repo/starhistory.md) | Eine TSV mit der Star-Historie (date	count) im TTY ausgeben und an ~/.x-repo/.stat/&lt;owner&gt;/&lt;repo&gt;/star.tsv anhängen |
 | [x repo pulse](/de/mod/repo/pulse.md) | Eine TSV mit 9 Spalten als Kennzahlen-Schnappschuss (date	release	mergedPR	openPR	closedIssue	openIssue	commit	pullRequest	issue) für 53 historische Bucket-Daten (10 jährliche + 12 monatliche + 31 tägliche) im TTY ausgeben und an ~/.x-repo/.stat/&lt;owner&gt;/&lt;repo&gt;/pulse.tsv anhängen |
-| [x repo init](/de/mod/repo/init.md) | Ein leeres bare-Repo von uninitialisiert auf initialisiert bringen: eine minimale README erzeugen, committen, nach main pushen und dann den Standard-Worktree anhängen |
+| [x repo init](/de/mod/repo/init.md) | Ein bare-Repo von uninitialisiert auf initialisiert bringen: das bare-Repo bei Bedarf anlegen (fernklonen, wenn erreichbar, sonst lokal anlegen), eine minimale README erzeugen, committen, nach main pushen und dann den Standard-Worktree anhängen |
+| [x repo rm](/de/mod/repo/rm.md) | Ein Repo entfernen: zuerst alle Worktrees mit git worktree remove, dann das bare-Repo (gefährlich - das bare-Repo enthält die einzige Kopie der Commits) |
 | [x repo loc](/de/mod/repo/loc.md) | Codezeilen im lokalen Klon zählen (tokei) |
 | [x repo wt](/de/mod/repo/wt.md) | Worktrees verwalten: anlegen oder anbinden (Standard), explizit anlegen, auflisten (ls), entfernen (rm); eine dünne Hülle auf Worktree-Ebene, führt weder fetch noch merge aus |

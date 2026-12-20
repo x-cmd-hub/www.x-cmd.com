@@ -3,7 +3,10 @@ url: /mod/usb.md
 ---
 # x usb
 
-USB tool with three modes:
+USB tool: three modes (x usb, x usb info, x usb ls), cross-platform, TTY color support
+
+
+::: tip USB tool with three modes:
 - "x usb" (default = sum): detailed device info + compact device table
 - "x usb info": detailed USB device info in key:value format
 
@@ -15,6 +18,8 @@ Cross-platform (macOS/Linux) with TTY color support.
 Speed shows human-readable labels: 12M (USB 1.1), 480M (USB 2.0),
 
 5G (USB 3.0), 10G (USB 3.1/3.2).
+:::
+
 
 ## Examples
 

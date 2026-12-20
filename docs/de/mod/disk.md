@@ -3,9 +3,13 @@ url: /de/mod/disk.md
 ---
 # x disk
 
-Festplattentool mit Geräteverwaltung und Ein-/Aushängeoperationen
+Datenträgerwerkzeug: Geräteverwaltung und Mount/Unmount, plattformübergreifend einheitliche Ausgabe, TTY-Farben und maschinenlesbare --tsv-Ausgabe
 
+
+::: tip Festplattentool mit Geräteverwaltung und Ein-/Aushängeoperationen
 Plattformübergreifend mit TTY-Farbausgabe und --tsv-Ausgabe für stat.
+:::
+
 
 ## Beispiele
 

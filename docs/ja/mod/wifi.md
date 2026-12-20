@@ -3,7 +3,10 @@ url: /ja/mod/wifi.md
 ---
 # x wifi
 
-複数モードを備えた WiFi ツール:
+WiFi ツール：複数のモード（x wifi、x wifi info、x wifi stat、x wifi scan、x wifi connect など）、クロスプラットフォーム、TTY カラー出力
+
+
+::: tip 複数モードを備えた WiFi ツール:
 - "x wifi"（デフォルト = sum）: インターフェースハードウェア情報 + 利用可能なすべてのネットワーク表
 - "x wifi info": WiFi アダプターのハードウェア情報（カードタイプ、MAC、ファームウェア、PHY モード）
 - "x wifi stat": 利用可能なすべてのネットワークのコンパクトな表（現在 + スキャン済み）、
@@ -15,6 +18,8 @@ url: /ja/mod/wifi.md
 - "x wifi prefer": 保存済み/優先ネットワークを管理する
 
 クロスプラットフォーム (macOS/Linux/Windows) で TTY カラーに対応。
+:::
+
 
 ## 使用例
 

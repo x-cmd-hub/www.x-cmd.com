@@ -15,6 +15,10 @@ AI エージェント向けにコードリポジトリのクローン経路を�
 :::
 
 ::: tip
+bare はリモートの状態 (refs/remotes/origin/*)、worktree はローカルの状態 (refs/heads/*) を持ちます。update は前者に fetch してすべての worktree を fast-forward し、各ブランチをリモートへ push します。ローカル変更のある worktree があれば push 前に確認します（端末がない場合は push をスキップして報告します）。
+:::
+
+::: tip
 tmux で開く: `x repo t <id>` または `x tmux repo <id>`。セッション名は `<provider>/<owner>/<name>`（github.com→gh, codeberg.org→cb, gitlab.com→gl, gitee.com→gt, bitbucket.org→bb）。
 :::
 
@@ -157,11 +161,12 @@ x repo which x-bash/repo@feat~auth
 | [x repo fresh](/ja/mod/repo/fresh.md) | 解決してから fresh エディタでローカルリポジトリを開く |
 | [x repo code](/ja/mod/repo/code.md) | 解決してからローカルリポジトリを vscode で開く（なければクローン） |
 | [x repo tmux](/ja/mod/repo/tmux.md) | 解決してから tmux セッションを開く（命名規則は x tmux repo に従う。tip を参照） |
-| [x repo update](/ja/mod/repo/update.md) | 各 id を解決し、ローカルクローンがあれば更新、なければクローンします。複数の id に対応 |
+| [x repo update](/ja/mod/repo/update.md) | 各 id を解決し、ローカルクローンがあればすべての worktree を更新して各ブランチをリモートへ push、なければクローンします。複数の id に対応 |
 | [x repo prepare](/ja/mod/repo/prepare.md) | 複数リポジトリ向けのローカル作業領域を準備し、各 id をクローンまたは更新して解決済みパスを表示します |
 | [x repo card](/ja/mod/repo/card.md) | リポジトリスコアカードを出力: GraphQL 1 回（エイリアス付き検索カウント 24 件と全期間合計を含む）+ REST /stats/commit_activity 1 回、既定は --auto（TTY なら表、パイプなら YAML）、API のみで動作しローカルクローンには触れません |
 | [x repo starhistory](/ja/mod/repo/starhistory.md) | スター履歴の TSV (date	count) を TTY に出力し、~/.x-repo/.stat/&lt;owner&gt;/&lt;repo&gt;/star.tsv に追記します |
 | [x repo pulse](/ja/mod/repo/pulse.md) | 53 個の歴史的なバケット日付（年次 10 + 月次 12 + 日次 31）に対する 9 列の指標スナップショット TSV (date	release	mergedPR	openPR	closedIssue	openIssue	commit	pullRequest	issue) を TTY に出力し、~/.x-repo/.stat/&lt;owner&gt;/&lt;repo&gt;/pulse.tsv に追記します |
-| [x repo init](/ja/mod/repo/init.md) | 空の bare リポジトリを uninitialized から initialized に進めます。最小の README を生成し、コミットして main へ push してから、デフォルトの worktree をアタッチします |
+| [x repo init](/ja/mod/repo/init.md) | bare リポジトリを uninitialized から initialized に進めます。bare が無い場合は先に作成します（リモートが取得できれば clone、できなければローカルに作成）。最小の README を生成し、コミットして main へ push してから、デフォルトの worktree をアタッチします |
+| [x repo rm](/ja/mod/repo/rm.md) | リポジトリを削除します：まず git worktree remove ですべての worktree を削除し、次に bare を削除します（危険 — bare がコミットの唯一のコピーを保持しています） |
 | [x repo loc](/ja/mod/repo/loc.md) | ローカルクローンのコード行数を数える（tokei） |
 | [x repo wt](/ja/mod/repo/wt.md) | worktree を管理: 作成またはアタッチ（デフォルト）、明示的に create、一覧（ls）、削除（rm）。worktree のみを扱う薄いラッパーで、fetch も merge も行いません |

@@ -3,7 +3,7 @@ url: /pl/mod/repo/update.md
 ---
 # x repo update
 
-Rozwiąż każde id; zaktualizuj, jeśli istnieje lokalny klon, w przeciwnym razie sklonuj; przyjmuje wiele id
+Rozwiąż każde id; jeśli istnieje lokalny klon, zaktualizuj wszystkie worktree i wypchnij ich gałęzie do zdalnego, w przeciwnym razie sklonuj; przyjmuje wiele id
 
 ## Użycie
 

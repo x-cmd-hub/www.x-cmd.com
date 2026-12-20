@@ -3,7 +3,7 @@ url: /es/mod/repo/update.md
 ---
 # x repo update
 
-Resolver cada id; actualizar si existe un clon local, en caso contrario clonar; acepta varios id
+Resolver cada id; si existe un clon local, actualizar todos los worktrees y subir su rama al remoto, en caso contrario clonar; acepta varios id
 
 ## Uso
 

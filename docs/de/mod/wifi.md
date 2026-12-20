@@ -3,7 +3,10 @@ url: /de/mod/wifi.md
 ---
 # x wifi
 
-WiFi-Tool mit mehreren Modi:
+WLAN-Tool: mehrere Modi (x wifi, x wifi info, x wifi stat, x wifi scan, x wifi connect, ...), plattformübergreifend, TTY-Farbausgabe
+
+
+::: tip WiFi-Tool mit mehreren Modi:
 - "x wifi" (Standard = sum): Informationen zur Schnittstellenhardware + Tabelle aller verfügbaren Netzwerke
 - "x wifi info": Hardwareinformationen zum WiFi-Adapter (Kartentyp, MAC, Firmware, PHY-Modi)
 - "x wifi stat": kompakte Tabelle aller verfügbaren Netzwerke (aktuelles + gescanntes),
@@ -15,6 +18,8 @@ WiFi-Tool mit mehreren Modi:
 - "x wifi prefer": gespeicherte/bevorzugte Netzwerke verwalten
 
 Plattformübergreifend (macOS/Linux/Windows) mit TTY-Farbausgabe.
+:::
+
 
 ## Beispiele
 

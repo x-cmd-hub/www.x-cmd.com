@@ -5387,9 +5387,13 @@ url: /mod/disk.md
 ---
 # x disk
 
-Disk tool with device management and mount/unmount operations
+Disk tool: device management and mount/unmount, cross-platform unified output, TTY colors and --tsv machine-readable output
 
+
+::: tip Disk tool with device management and mount/unmount operations
 Cross-platform with TTY color support and --tsv output for stat.
+:::
+
 
 ## Examples
 
@@ -15005,6 +15009,10 @@ Without format flag, interactive terminal opens csv app; pipe or redirect output
 :::
 
 ::: tip
+The bare holds the remote state (refs/remotes/origin/*), the worktrees hold the local state (refs/heads/*); update fetches into the former, fast-forwards every worktree, and pushes each worktree's branch to the remote; a worktree with uncommitted changes is asked about before the push (skipped and reported when there is no terminal to ask).
+:::
+
+::: tip
 Open in tmux: `x repo t <id>` or `x tmux repo <id>`. The session is named `<provider>/<owner>/<name>` (github.com→gh, codeberg.org→cb, gitlab.com→gl, gitee.com→gt, bitbucket.org→bb).
 :::
 
@@ -15147,12 +15155,13 @@ x repo which x-bash/repo@feat~auth
 | [x repo fresh](/mod/repo/fresh.md) | Resolve then open the local repo in the fresh editor |
 | [x repo code](/mod/repo/code.md) | Resolve then open the local repo in vscode (update-clones if missing) |
 | [x repo tmux](/mod/repo/tmux.md) | Resolve then open a tmux session (naming follows x tmux repo; see tip) |
-| [x repo update](/mod/repo/update.md) | Resolve each id; update if a local clone exists, otherwise clone; accepts multiple ids |
+| [x repo update](/mod/repo/update.md) | Resolve each id; if a local clone exists, update every worktree and push its branch to the remote, otherwise clone; accepts multiple ids |
 | [x repo prepare](/mod/repo/prepare.md) | Prepare a multi-repo local workspace; clone-or-update each id and print resolved paths |
 | [x repo card](/mod/repo/card.md) | Emit a repo scorecard: 1 GraphQL (carrying 24 aliased search counts + all-time totals) + 1 REST /stats/commit_activity, default --auto (TTY table / pipe YAML), API-only, no local clone touched |
 | [x repo starhistory](/mod/repo/starhistory.md) | Emit a star-history TSV (date	count) to TTY and append to ~/.x-repo/.stat/&lt;owner&gt;/&lt;repo&gt;/star.tsv |
 | [x repo pulse](/mod/repo/pulse.md) | Emit a 9-column metric-snapshot TSV (date	release	mergedPR	openPR	closedIssue	openIssue	commit	pullRequest	issue) at 53 historical bucket dates (10 yearly + 12 monthly + 31 daily) to TTY and append to ~/.x-repo/.stat/&lt;owner&gt;/&lt;repo&gt;/pulse.tsv |
-| [x repo init](/mod/repo/init.md) | Push an empty bare from uninitialized to initialized: scaffold a minimal README, commit, push to main, then attach the default worktree |
+| [x repo init](/mod/repo/init.md) | Push a bare from uninitialized to initialized: create the bare on demand when it is missing (clone the remote when reachable, otherwise create a local one), scaffold a minimal README, commit, push to main, then attach the default worktree |
+| [x repo rm](/mod/repo/rm.md) | Remove a repo: drop every worktree with git worktree remove, then the bare (dangerous - the bare holds the only copy of the commits) |
 | [x repo loc](/mod/repo/loc.md) | Count lines of code in the local clone (tokei) |
 | [x repo wt](/mod/repo/wt.md) | Manage worktrees: create-or-attach (default), explicit create, list (ls), remove (rm); a thin worktree-only wrapper, does not fetch or merge |
 
@@ -18663,7 +18672,10 @@ url: /mod/usb.md
 ---
 # x usb
 
-USB tool with three modes:
+USB tool: three modes (x usb, x usb info, x usb ls), cross-platform, TTY color support
+
+
+::: tip USB tool with three modes:
 - "x usb" (default = sum): detailed device info + compact device table
 - "x usb info": detailed USB device info in key:value format
 
@@ -18675,6 +18687,8 @@ Cross-platform (macOS/Linux) with TTY color support.
 Speed shows human-readable labels: 12M (USB 1.1), 480M (USB 2.0),
 
 5G (USB 3.0), 10G (USB 3.1/3.2).
+:::
+
 
 ## Examples
 
@@ -19322,7 +19336,10 @@ url: /mod/wifi.md
 ---
 # x wifi
 
-WiFi tool with multiple modes:
+WiFi tool: multiple modes (x wifi, x wifi info, x wifi stat, x wifi scan, x wifi connect, ...), cross-platform, TTY color support
+
+
+::: tip WiFi tool with multiple modes:
 - "x wifi" (default = sum): interface hardware info + all available networks table
 - "x wifi info": WiFi adapter hardware info (card type, MAC, firmware, PHY modes)
 - "x wifi stat": compact table of all available networks (current + scanned),
@@ -19334,6 +19351,8 @@ WiFi tool with multiple modes:
 - "x wifi prefer": manage saved/preferred networks
 
 Cross-platform (macOS/Linux/Windows) with TTY color support.
+:::
+
 
 ## Examples
 
@@ -80561,58 +80580,41 @@ Login/register account, auto-register if not exists
 
 
 
-::: tip AI Agent login flow:
-1. Execute `x hub login`
-2. Read the URL=xxx from the output
-3. Send the URL to the user, ask them to open it in a browser and complete authorization (no need for the user to confirm, the program polls automatically)
-4. Wait for STATUS=success in the output, which means login succeeded
-
-If polling times out or is interrupted (STATUS=timeout), run
-
-`x hub login verify` after the user completes authorization to re-check:
-
-STATUS=success means login succeeded, STATUS=pending means the browser
-
-authorization has not been completed yet.
+::: tip
+Non-blocking login: send the printed URL to the user to authorize. The TOKEN and local config are already in place; once authorized (up to 60s), APIs and x hub subcommands just work - retry on 401 token_not_active meanwhile.
 :::
 
 
 - **Examples**:
 
-Login/register account, AI agents can run this directly
+Login/register account (unified auth), AI agents can run this directly
 
 ```sh
 x hub login
 ```
 
-Login with GitHub
+Open browser to authorize login (GitHub/WeChat/email available in browser)
 
 ```sh
-x hub login github
+x hub login website
 ```
 
-Login with email
+WeChat QR login directly in terminal (owner-authenticated, no consent page)
+
+```sh
+x hub login wxqr
+```
+
+Email verification login (owner-authenticated, no consent page)
 
 ```sh
 x hub login email <email>
 ```
 
-Login with WeChat, set expiration (e.g., 1d, 7d)
+Non-blocking login: prints URL and TOKEN, config saved, returns immediately
 
 ```sh
-x hub login --expire <duration> wechat
-```
-
-Email login with custom expiration and region
-
-```sh
-x hub login --expire <duration> --region <region> email <email>
-```
-
-Manually check if login completed (re-check after auto-poll exits)
-
-```sh
-x hub login verify
+x hub login agent
 ```
 
 - **Sub Commands**:
@@ -80620,16 +80622,26 @@ x hub login verify
 
 | Name | Description |
 | ------- | ------- |
-| [x hub account login wxqr](#x-hub-account-login-wxqr) | WeChat QR code login |
-| [x hub account login wechat](#x-hub-account-login-wechat) | WeChat login via web page |
-| [x hub account login github](#x-hub-account-login-github) | GitHub login via web page |
-| [x hub account login email](#x-hub-account-login-email) | Email login (requires binding email first) |
-| [x hub account login verify](#x-hub-account-login-verify) | Manually check if login completed (use after auto-poll exits) |
+| [x hub account login website](#x-hub-account-login-website) | Open browser to log in and authorize |
+| [x hub account login wxqr](#x-hub-account-login-wxqr) | WeChat QR in terminal, scan to log in |
+| [x hub account login email](#x-hub-account-login-email) | Email verification login (requires a bound email) |
+| [x hub account login agent](#x-hub-account-login-agent) | Non-blocking: prints URL and TOKEN then exits with config saved; follow the printed HINT |
 
+
+### x hub account login website
+
+Open browser to log in and authorize
+
+
+- **Usage**:
+
+```sh
+x hub account login website
+```
 
 ### x hub account login wxqr
 
-WeChat QR code login
+WeChat QR in terminal, scan to log in
 
 
 - **Usage**:
@@ -80638,31 +80650,9 @@ WeChat QR code login
 x hub account login wxqr
 ```
 
-### x hub account login wechat
-
-WeChat login via web page
-
-
-- **Usage**:
-
-```sh
-x hub account login wechat
-```
-
-### x hub account login github
-
-GitHub login via web page
-
-
-- **Usage**:
-
-```sh
-x hub account login github
-```
-
 ### x hub account login email
 
-Email login (requires binding email first)
+Email verification login (requires a bound email)
 
 
 - **Usage**:
@@ -80671,24 +80661,16 @@ Email login (requires binding email first)
 x hub account login email
 ```
 
-### x hub account login verify
+### x hub account login agent
 
-Manually check if login completed (use after auto-poll exits)
+Non-blocking: prints URL and TOKEN then exits with config saved; follow the printed HINT
 
 
 - **Usage**:
 
 ```sh
-x hub account login verify <#1>
+x hub account login agent
 ```
-
-- **Arguments**:
-
-
-| Argument | Description |
-| ------- | ------- |
-| `#1` | Login ticket (optional, defaults to the ticket from the last poll) |
-
 
 ### x hub account logout
 
@@ -81505,74 +81487,67 @@ url: /mod/hub/login.md
 Login/register account
 
 
-::: tip AI Agent login flow:
-1. Execute `x hub login`
-2. Read the URL=xxx from the output
-3. Send the URL to the user, ask them to open it in a browser and complete authorization (no need for the user to confirm, the program polls automatically)
-4. Wait for STATUS=success in the output, which means login succeeded
-
-If polling times out or is interrupted (STATUS=timeout), run
-
-`x hub login verify` after the user completes authorization to re-check:
-
-STATUS=success means login succeeded, STATUS=pending means the browser
-
-authorization has not been completed yet.
+::: tip
+Non-blocking login: send the printed URL to the user to authorize. The TOKEN and local config are already in place; once authorized (up to 60s), APIs and x hub subcommands just work - retry on 401 token_not_active meanwhile.
 :::
 
 
 ## Examples
 
-Login/register account, AI agents can run this directly
+Login/register account (unified auth), AI agents can run this directly
 
 ```sh
 x hub login
 ```
 
-Login with GitHub
+Open browser to authorize login (GitHub/WeChat/email available in browser)
 
 ```sh
-x hub login github
+x hub login website
 ```
 
-Login with email
+WeChat QR login directly in terminal (owner-authenticated, no consent page)
+
+```sh
+x hub login wxqr
+```
+
+Email verification login (owner-authenticated, no consent page)
 
 ```sh
 x hub login email <email>
 ```
 
-Login with WeChat, set expiration (e.g., 1d, 7d)
+Non-blocking login: prints URL and TOKEN, config saved, returns immediately
 
 ```sh
-x hub login --expire <duration> wechat
-```
-
-Email login with custom expiration and region
-
-```sh
-x hub login --expire <duration> --region <region> email <email>
-```
-
-Manually check if login completed (re-check after auto-poll exits)
-
-```sh
-x hub login verify
+x hub login agent
 ```
 
 ## Sub Commands
 
 | Name | Description |
 | ------- | ------- |
-| [x hub login wxqr](#x-hub-login-wxqr) | WeChat QR code login |
-| [x hub login wechat](#x-hub-login-wechat) | WeChat login via web page |
-| [x hub login github](#x-hub-login-github) | GitHub login via web page |
-| [x hub login email](#x-hub-login-email) | Email login (requires binding email first) |
-| [x hub login verify](#x-hub-login-verify) | Manually check if login completed (use after auto-poll exits) |
+| [x hub login website](#x-hub-login-website) | Open browser to log in and authorize |
+| [x hub login wxqr](#x-hub-login-wxqr) | WeChat QR in terminal, scan to log in |
+| [x hub login email](#x-hub-login-email) | Email verification login (requires a bound email) |
+| [x hub login agent](#x-hub-login-agent) | Non-blocking: prints URL and TOKEN then exits with config saved; follow the printed HINT |
 
+
+### x hub login website
+
+Open browser to log in and authorize
+
+
+- **Usage**:
+
+```sh
+x hub login website
+```
 
 ### x hub login wxqr
 
-WeChat QR code login
+WeChat QR in terminal, scan to log in
 
 
 - **Usage**:
@@ -81581,31 +81556,9 @@ WeChat QR code login
 x hub login wxqr
 ```
 
-### x hub login wechat
-
-WeChat login via web page
-
-
-- **Usage**:
-
-```sh
-x hub login wechat
-```
-
-### x hub login github
-
-GitHub login via web page
-
-
-- **Usage**:
-
-```sh
-x hub login github
-```
-
 ### x hub login email
 
-Email login (requires binding email first)
+Email verification login (requires a bound email)
 
 
 - **Usage**:
@@ -81614,24 +81567,16 @@ Email login (requires binding email first)
 x hub login email
 ```
 
-### x hub login verify
+### x hub login agent
 
-Manually check if login completed (use after auto-poll exits)
+Non-blocking: prints URL and TOKEN then exits with config saved; follow the printed HINT
 
 
 - **Usage**:
 
 ```sh
-x hub login verify <#1>
+x hub login agent
 ```
-
-- **Arguments**:
-
-
-| Argument | Description |
-| ------- | ------- |
-| `#1` | Login ticket (optional, defaults to the ticket from the last poll) |
-
 ---
 url: /mod/hub/logout.md
 ---
@@ -100507,7 +100452,7 @@ url: /mod/repo/init.md
 ---
 # x repo init
 
-Push an empty bare from uninitialized to initialized: scaffold a minimal README, commit, push to main, then attach the default worktree
+Push a bare from uninitialized to initialized: create the bare on demand when it is missing (clone the remote when reachable, otherwise create a local one), scaffold a minimal README, commit, push to main, then attach the default worktree
 
 ## Usage
 
@@ -100526,12 +100471,12 @@ x repo init [FLAGS] [SUB_COMMAND]
 
 | Name | Description |
 | ------- | ------- |
-| [x repo init id](#x-repo-init-id) | Repo id (e.g. x-bash/repo); clones the bare first if it doesn't exist |
+| [x repo init id](#x-repo-init-id) | Repo id (e.g. x-bash/repo); the bare is created on demand when it is missing |
 
 
 ### x repo init id
 
-Repo id (e.g. x-bash/repo); clones the bare first if it doesn't exist
+Repo id (e.g. x-bash/repo); the bare is created on demand when it is missing
 
 
 - **Usage**:
@@ -100730,6 +100675,43 @@ Repo id (e.g. x-cmd/install); accepts owner/repo, gh/owner/repo, github.com/owne
 x repo pulse id
 ```
 ---
+url: /mod/repo/rm.md
+---
+# x repo rm
+
+Remove a repo: drop every worktree with git worktree remove, then the bare (dangerous - the bare holds the only copy of the commits)
+
+## Usage
+
+```sh
+x repo rm [FLAGS] [SUB_COMMAND]
+```
+
+## Flags
+
+| Name, Shorthand | Description |
+| ------- | ------- |
+| `-h` | Show rm help |
+
+
+## Sub Commands
+
+| Name | Description |
+| ------- | ------- |
+| [x repo rm id](#x-repo-rm-id) | Repo id (e.g. x-bash/repo) |
+
+
+### x repo rm id
+
+Repo id (e.g. x-bash/repo)
+
+
+- **Usage**:
+
+```sh
+x repo rm id
+```
+---
 url: /mod/repo/starhistory.md
 ---
 # x repo starhistory
@@ -100821,7 +100803,7 @@ url: /mod/repo/update.md
 ---
 # x repo update
 
-Resolve each id; update if a local clone exists, otherwise clone; accepts multiple ids
+Resolve each id; if a local clone exists, update every worktree and push its branch to the remote, otherwise clone; accepts multiple ids
 
 ## Usage
 

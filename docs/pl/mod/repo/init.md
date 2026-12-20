@@ -3,7 +3,7 @@ url: /pl/mod/repo/init.md
 ---
 # x repo init
 
-Przenosi puste repozytorium bare ze stanu niezainicjowanego do zainicjowanego: tworzy minimalny README, wykonuje commit, wypycha do main, a następnie dołącza domyślny worktree
+Przenosi puste repozytorium bare ze stanu niezainicjowanego do zainicjowanego: gdy brakuje bare, tworzy go (klonuje zdalne, jeśli jest dostępne, w przeciwnym razie tworzy lokalne), tworzy minimalny README, wykonuje commit, wypycha do main, a następnie dołącza domyślny worktree
 
 ## Użycie
 
@@ -22,12 +22,12 @@ x repo init [FLAGS] [SUB_COMMAND]
 
 | Nazwa | Opis |
 | ------- | ------- |
-| [x repo init id](#x-repo-init-id) | Id repozytorium (np. x-bash/repo); najpierw klonuje bare, jeśli go nie ma |
+| [x repo init id](#x-repo-init-id) | Id repozytorium (np. x-bash/repo); bare jest tworzony na żądanie, gdy go nie ma |
 
 
 ### x repo init id
 
-Id repozytorium (np. x-bash/repo); najpierw klonuje bare, jeśli go nie ma
+Id repozytorium (np. x-bash/repo); bare jest tworzony na żądanie, gdy go nie ma
 
 
 - **Użycie**:

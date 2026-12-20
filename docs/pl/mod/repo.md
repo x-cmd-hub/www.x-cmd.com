@@ -15,6 +15,10 @@ Bez flagi formatu terminal interaktywny otwiera aplikację csv; potok lub przeki
 :::
 
 ::: tip
+Bare przechowuje stan zdalnego repozytorium (refs/remotes/origin/*), worktree stan lokalny (refs/heads/*); update pobiera do pierwszego, wykonuje fast-forward każdego worktree i wypycha jego gałąź do zdalnego; przy worktree ze zmianami lokalnymi pyta przed push (bez terminala push jest pomijany i zgłaszany).
+:::
+
+::: tip
 Otwórz w tmux: `x repo t <id>` lub `x tmux repo <id>`. Sesja ma nazwę `<provider>/<owner>/<name>` (github.com→gh, codeberg.org→cb, gitlab.com→gl, gitee.com→gt, bitbucket.org→bb).
 :::
 
@@ -157,11 +161,12 @@ x repo which x-bash/repo@feat~auth
 | [x repo fresh](/pl/mod/repo/fresh.md) | Rozwiąż i otwórz lokalne repozytorium w edytorze fresh |
 | [x repo code](/pl/mod/repo/code.md) | Rozwiąż i otwórz lokalne repozytorium w vscode (jeśli brak, zostanie sklonowany) |
 | [x repo tmux](/pl/mod/repo/tmux.md) | Rozwiąż i otwórz sesję tmux (nazewnictwo jak w x tmux repo; zob. wskazówkę) |
-| [x repo update](/pl/mod/repo/update.md) | Rozwiąż każde id; zaktualizuj, jeśli istnieje lokalny klon, w przeciwnym razie sklonuj; przyjmuje wiele id |
+| [x repo update](/pl/mod/repo/update.md) | Rozwiąż każde id; jeśli istnieje lokalny klon, zaktualizuj wszystkie worktree i wypchnij ich gałęzie do zdalnego, w przeciwnym razie sklonuj; przyjmuje wiele id |
 | [x repo prepare](/pl/mod/repo/prepare.md) | Przygotuj lokalną przestrzeń roboczą dla wielu repozytoriów; sklonuj lub zaktualizuj każde id i wypisz rozwiązane ścieżki |
 | [x repo card](/pl/mod/repo/card.md) | Wygeneruj kartę wyników repozytorium: 1 GraphQL (z 24 aliasowanymi licznikami wyszukiwania i sumami za całą historię) + 1 REST /stats/commit_activity, domyślnie --auto (tabela w TTY / YAML w potoku), wyłącznie przez API, nie dotyka lokalnego klona |
 | [x repo starhistory](/pl/mod/repo/starhistory.md) | Wyświetla TSV historii gwiazdek (date	count) w TTY i dopisuje go do ~/.x-repo/.stat/&lt;owner&gt;/&lt;repo&gt;/star.tsv |
 | [x repo pulse](/pl/mod/repo/pulse.md) | Wyświetla TSV z migawką metryk w 9 kolumnach (date	release	mergedPR	openPR	closedIssue	openIssue	commit	pullRequest	issue) dla 53 historycznych dat kubełków (10 rocznych + 12 miesięcznych + 31 dziennych) w TTY i dopisuje go do ~/.x-repo/.stat/&lt;owner&gt;/&lt;repo&gt;/pulse.tsv |
-| [x repo init](/pl/mod/repo/init.md) | Przenosi puste repozytorium bare ze stanu niezainicjowanego do zainicjowanego: tworzy minimalny README, wykonuje commit, wypycha do main, a następnie dołącza domyślny worktree |
+| [x repo init](/pl/mod/repo/init.md) | Przenosi puste repozytorium bare ze stanu niezainicjowanego do zainicjowanego: gdy brakuje bare, tworzy go (klonuje zdalne, jeśli jest dostępne, w przeciwnym razie tworzy lokalne), tworzy minimalny README, wykonuje commit, wypycha do main, a następnie dołącza domyślny worktree |
+| [x repo rm](/pl/mod/repo/rm.md) | Usuwa repozytorium: najpierw wszystkie worktree przez git worktree remove, potem bare (niebezpieczne — bare zawiera jedyną kopię commitów) |
 | [x repo loc](/pl/mod/repo/loc.md) | Policz linie kodu w lokalnym klonie (tokei) |
 | [x repo wt](/pl/mod/repo/wt.md) | Zarządzanie worktree: utwórz lub dołącz (domyślnie), utwórz jawnie, wypisz (ls), usuń (rm); cienka nakładka dotycząca tylko worktree, nie wykonuje fetch ani merge |

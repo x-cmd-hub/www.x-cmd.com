@@ -3,7 +3,10 @@ url: /es/mod/usb.md
 ---
 # x usb
 
-Herramienta USB con tres modos:
+Herramienta USB: tres modos (x usb, x usb info, x usb ls), multiplataforma, color TTY
+
+
+::: tip Herramienta USB con tres modos:
 - "x usb" (predeterminado = sum): información detallada del dispositivo + tabla compacta de dispositivos
 - "x usb info": información detallada del dispositivo USB en formato key:value
 
@@ -15,6 +18,8 @@ Multiplataforma (macOS/Linux) con soporte de color TTY.
 La velocidad muestra etiquetas legibles: 12M (USB 1.1), 480M (USB 2.0),
 
 5G (USB 3.0), 10G (USB 3.1/3.2).
+:::
+
 
 ## Ejemplos
 

@@ -62,58 +62,41 @@ Zaloguj się / zarejestruj konto, automatyczna rejestracja, jeśli nie istnieje
 
 
 
-::: tip Przebieg logowania dla agentów AI:
-1. Uruchom `x hub login`
-2. Odczytaj URL=xxx z wyjścia
-3. Wyślij URL użytkownikowi i poproś go o otwarcie go w przeglądarce oraz o ukończenie autoryzacji (użytkownik nie musi potwierdzać, program odpytuje automatycznie)
-4. Poczekaj, aż w wyjściu pojawi się STATUS=success, co oznacza udane logowanie
-
-Jeśli odpytywanie upłynie czasowo lub zostanie przerwane (STATUS=timeout), po tym jak użytkownik
-
-zakończy autoryzację, uruchom `x hub login verify`, aby sprawdzić ponownie:
-
-STATUS=success oznacza udane logowanie, STATUS=pending oznacza, że autoryzacja
-
-w przeglądarce nie została jeszcze zakończona.
+::: tip
+Logowanie bez blokowania: wyświetlony URL wyślij użytkownikowi do autoryzacji. TOKEN i lokalna konfiguracja są już gotowe; po autoryzacji (do 60 s) API i podkomendy x hub działają od razu - do tego czasu ponawiaj przy 401 token_not_active.
 :::
 
 
 - **Przykłady**:
 
-Logowanie/rejestracja konta, agenci AI mogą uruchomić to bezpośrednio
+Logowanie/rejestracja konta (ujednolicona autoryzacja), agenci AI mogą uruchomić to bezpośrednio
 
 ```sh
 x hub login
 ```
 
-Zaloguj się przez GitHub
+Otwórz przeglądarkę, aby autoryzować logowanie (GitHub/WeChat/e-mail dostępne w przeglądarce)
 
 ```sh
-x hub login github
+x hub login website
 ```
 
-Zaloguj się e-mailem
+Logowanie kodem QR WeChat bezpośrednio w terminalu (uwierzytelnienie właściciela, bez strony zgody)
+
+```sh
+x hub login wxqr
+```
+
+Bezpośrednie logowanie przez weryfikację e-mail (uwierzytelnienie właściciela, bez strony zgody)
 
 ```sh
 x hub login email <email>
 ```
 
-Zaloguj się przez WeChat, ustaw wygaśnięcie (np. 1d, 7d)
+Logowanie bez blokowania: wypisuje URL i TOKEN, zapisuje konfigurację i natychmiast wraca
 
 ```sh
-x hub login --expire <duration> wechat
-```
-
-Logowanie e-mailem z własnym czasem ważności i regionem
-
-```sh
-x hub login --expire <duration> --region <region> email <email>
-```
-
-Ręcznie sprawdzić, czy logowanie się zakończyło (ponowna kontrola po zakończeniu automatycznego odpytywania)
-
-```sh
-x hub login verify
+x hub login agent
 ```
 
 - **Podpolecenia**:
@@ -121,16 +104,26 @@ x hub login verify
 
 | Nazwa | Opis |
 | ------- | ------- |
-| [x hub account login wxqr](#x-hub-account-login-wxqr) | Logowanie kodem QR WeChat |
-| [x hub account login wechat](#x-hub-account-login-wechat) | Logowanie do WeChat przez stronę internetową |
-| [x hub account login github](#x-hub-account-login-github) | Logowanie do GitHub przez stronę internetową |
-| [x hub account login email](#x-hub-account-login-email) | Logowanie e-mailem (wymaga wcześniejszego powiązania adresu e-mail) |
-| [x hub account login verify](#x-hub-account-login-verify) | Ręcznie sprawdzić, czy logowanie się zakończyło (użyj po zakończeniu automatycznego odpytywania) |
+| [x hub account login website](#x-hub-account-login-website) | Otwórz przeglądarkę, aby się zalogować i autoryzować |
+| [x hub account login wxqr](#x-hub-account-login-wxqr) | Kod QR WeChat w terminalu, zeskanuj, aby się zalogować |
+| [x hub account login email](#x-hub-account-login-email) | Logowanie przez weryfikację e-mail (wymaga powiązanego e-maila) |
+| [x hub account login agent](#x-hub-account-login-agent) | Bez blokowania: wypisuje URL i TOKEN, a następnie kończy z zapisaną konfiguracją; postępuj zgodnie z wypisanym HINT |
 
+
+### x hub account login website
+
+Otwórz przeglądarkę, aby się zalogować i autoryzować
+
+
+- **Użycie**:
+
+```sh
+x hub account login website
+```
 
 ### x hub account login wxqr
 
-Logowanie kodem QR WeChat
+Kod QR WeChat w terminalu, zeskanuj, aby się zalogować
 
 
 - **Użycie**:
@@ -139,31 +132,9 @@ Logowanie kodem QR WeChat
 x hub account login wxqr
 ```
 
-### x hub account login wechat
-
-Logowanie do WeChat przez stronę internetową
-
-
-- **Użycie**:
-
-```sh
-x hub account login wechat
-```
-
-### x hub account login github
-
-Logowanie do GitHub przez stronę internetową
-
-
-- **Użycie**:
-
-```sh
-x hub account login github
-```
-
 ### x hub account login email
 
-Logowanie e-mailem (wymaga wcześniejszego powiązania adresu e-mail)
+Logowanie przez weryfikację e-mail (wymaga powiązanego e-maila)
 
 
 - **Użycie**:
@@ -172,24 +143,16 @@ Logowanie e-mailem (wymaga wcześniejszego powiązania adresu e-mail)
 x hub account login email
 ```
 
-### x hub account login verify
+### x hub account login agent
 
-Ręcznie sprawdzić, czy logowanie się zakończyło (użyj po zakończeniu automatycznego odpytywania)
+Bez blokowania: wypisuje URL i TOKEN, a następnie kończy z zapisaną konfiguracją; postępuj zgodnie z wypisanym HINT
 
 
 - **Użycie**:
 
 ```sh
-x hub account login verify <#1>
+x hub account login agent
 ```
-
-- **Argumenty**:
-
-
-| Argument | Opis |
-| ------- | ------- |
-| `#1` | Token logowania (opcjonalnie, domyślnie token z ostatniego odpytywania) |
-
 
 ### x hub account logout
 

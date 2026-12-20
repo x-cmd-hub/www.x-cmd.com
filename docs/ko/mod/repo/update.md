@@ -3,7 +3,7 @@ url: /ko/mod/repo/update.md
 ---
 # x repo update
 
-각 id 를 해석하고 로컬 클론이 있으면 갱신, 없으면 clone 합니다. 여러 id 를 받을 수 있습니다
+각 id 를 해석하고 로컬 클론이 있으면 모든 worktree 를 갱신해 각 브랜치를 원격에 push, 없으면 clone 합니다. 여러 id 를 받을 수 있습니다
 
 ## 사용법
 

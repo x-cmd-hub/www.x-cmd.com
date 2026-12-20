@@ -3,7 +3,7 @@ url: /de/mod/repo/init.md
 ---
 # x repo init
 
-Ein leeres bare-Repo von uninitialisiert auf initialisiert bringen: eine minimale README erzeugen, committen, nach main pushen und dann den Standard-Worktree anhängen
+Ein bare-Repo von uninitialisiert auf initialisiert bringen: das bare-Repo bei Bedarf anlegen (fernklonen, wenn erreichbar, sonst lokal anlegen), eine minimale README erzeugen, committen, nach main pushen und dann den Standard-Worktree anhängen
 
 ## Verwendung
 
@@ -22,12 +22,12 @@ x repo init [FLAGS] [SUB_COMMAND]
 
 | Name | Beschreibung |
 | ------- | ------- |
-| [x repo init id](#x-repo-init-id) | Repo-id (z. B. x-bash/repo); klont das bare-Repo zuvor, falls es nicht existiert |
+| [x repo init id](#x-repo-init-id) | Repo-id (z. B. x-bash/repo); das bare-Repo wird bei Bedarf angelegt, wenn es fehlt |
 
 
 ### x repo init id
 
-Repo-id (z. B. x-bash/repo); klont das bare-Repo zuvor, falls es nicht existiert
+Repo-id (z. B. x-bash/repo); das bare-Repo wird bei Bedarf angelegt, wenn es fehlt
 
 
 - **Verwendung**:

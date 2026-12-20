@@ -3,9 +3,13 @@ url: /mod/disk.md
 ---
 # x disk
 
-Disk tool with device management and mount/unmount operations
+Disk tool: device management and mount/unmount, cross-platform unified output, TTY colors and --tsv machine-readable output
 
+
+::: tip Disk tool with device management and mount/unmount operations
 Cross-platform with TTY color support and --tsv output for stat.
+:::
+
 
 ## Examples
 

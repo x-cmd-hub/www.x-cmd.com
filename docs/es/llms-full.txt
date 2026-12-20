@@ -5402,9 +5402,13 @@ url: /es/mod/disk.md
 ---
 # x disk
 
-Herramienta de discos con gestión de dispositivos y operaciones de montaje/desmontaje
+Herramienta de discos: gestión de dispositivos y montaje/desmontaje, salida unificada multiplataforma, colores TTY y salida --tsv legible por máquina
 
+
+::: tip Herramienta de discos con gestión de dispositivos y operaciones de montaje/desmontaje
 Multiplataforma con soporte de color TTY y salida --tsv para stat.
+:::
+
 
 ## Ejemplos
 
@@ -15042,6 +15046,10 @@ Sin indicador de formato, la terminal interactiva abre la aplicación csv; una t
 :::
 
 ::: tip
+El bare guarda el estado remoto (refs/remotes/origin/*), los worktrees el estado local (refs/heads/*); update hace fetch al primero, adelanta cada worktree y sube su rama al remoto; si un worktree tiene cambios locales se pregunta antes de subir (sin terminal se omite y se informa).
+:::
+
+::: tip
 Abrir en tmux: `x repo t <id>` o `x tmux repo <id>`. La sesión se llama `<provider>/<owner>/<name>` (github.com→gh, codeberg.org→cb, gitlab.com→gl, gitee.com→gt, bitbucket.org→bb).
 :::
 
@@ -15184,12 +15192,13 @@ x repo which x-bash/repo@feat~auth
 | [x repo fresh](/es/mod/repo/fresh.md) | Resolver y luego abrir el repositorio local en el editor fresh |
 | [x repo code](/es/mod/repo/code.md) | Resolver y luego abrir el repositorio local en vscode (se clona si falta) |
 | [x repo tmux](/es/mod/repo/tmux.md) | Resolver y luego abrir una sesión de tmux (la nomenclatura sigue x tmux repo; ver el consejo) |
-| [x repo update](/es/mod/repo/update.md) | Resolver cada id; actualizar si existe un clon local, en caso contrario clonar; acepta varios id |
+| [x repo update](/es/mod/repo/update.md) | Resolver cada id; si existe un clon local, actualizar todos los worktrees y subir su rama al remoto, en caso contrario clonar; acepta varios id |
 | [x repo prepare](/es/mod/repo/prepare.md) | Preparar un espacio de trabajo local multirrepositorio; clonar o actualizar cada id e imprimir las rutas resueltas |
 | [x repo card](/es/mod/repo/card.md) | Emitir una tarjeta de puntuación del repositorio: 1 GraphQL (con 24 recuentos de búsqueda aliaseados y totales históricos) + 1 REST /stats/commit_activity, --auto por defecto (tabla en TTY / YAML en tubería), solo API, no toca el clon local |
 | [x repo starhistory](/es/mod/repo/starhistory.md) | Emite un TSV con el historial de estrellas (date	count) en TTY y lo añade a ~/.x-repo/.stat/&lt;owner&gt;/&lt;repo&gt;/star.tsv |
 | [x repo pulse](/es/mod/repo/pulse.md) | Emite un TSV de instantánea de métricas de 9 columnas (date	release	mergedPR	openPR	closedIssue	openIssue	commit	pullRequest	issue) en 53 fechas de agrupación históricas (10 anuales + 12 mensuales + 31 diarias) en TTY y lo añade a ~/.x-repo/.stat/&lt;owner&gt;/&lt;repo&gt;/pulse.tsv |
-| [x repo init](/es/mod/repo/init.md) | Lleva un bare vacío de sin inicializar a inicializado: genera un README mínimo, hace commit, lo envía a main y luego adjunta el worktree predeterminado |
+| [x repo init](/es/mod/repo/init.md) | Lleva un bare de sin inicializar a inicializado: crea el bare si falta (clona el remoto si está disponible, si no crea uno local), genera un README mínimo, hace commit, lo envía a main y luego adjunta el worktree predeterminado |
+| [x repo rm](/es/mod/repo/rm.md) | Elimina un repositorio: quita todos los worktrees con git worktree remove y luego el bare (peligroso: el bare guarda la única copia de los commits) |
 | [x repo loc](/es/mod/repo/loc.md) | Contar las líneas de código del clon local (tokei) |
 | [x repo wt](/es/mod/repo/wt.md) | Gestionar worktrees: crear o adjuntar (predeterminado), crear explícitamente, listar (ls), eliminar (rm); una envoltura fina solo de worktree, no hace fetch ni merge |
 
@@ -18706,7 +18715,10 @@ url: /es/mod/usb.md
 ---
 # x usb
 
-Herramienta USB con tres modos:
+Herramienta USB: tres modos (x usb, x usb info, x usb ls), multiplataforma, color TTY
+
+
+::: tip Herramienta USB con tres modos:
 - "x usb" (predeterminado = sum): información detallada del dispositivo + tabla compacta de dispositivos
 - "x usb info": información detallada del dispositivo USB en formato key:value
 
@@ -18718,6 +18730,8 @@ Multiplataforma (macOS/Linux) con soporte de color TTY.
 La velocidad muestra etiquetas legibles: 12M (USB 1.1), 480M (USB 2.0),
 
 5G (USB 3.0), 10G (USB 3.1/3.2).
+:::
+
 
 ## Ejemplos
 
@@ -19365,7 +19379,10 @@ url: /es/mod/wifi.md
 ---
 # x wifi
 
-Herramienta WiFi con varios modos:
+Herramienta WiFi: varios modos (x wifi, x wifi info, x wifi stat, x wifi scan, x wifi connect, ...), multiplataforma, color TTY
+
+
+::: tip Herramienta WiFi con varios modos:
 - "x wifi" (predeterminado = sum): información del hardware de la interfaz + tabla de todas las redes disponibles
 - "x wifi info": información del hardware del adaptador WiFi (tipo de tarjeta, MAC, firmware, modos PHY)
 - "x wifi stat": tabla compacta de todas las redes disponibles (actual + exploradas),
@@ -19377,6 +19394,8 @@ Herramienta WiFi con varios modos:
 - "x wifi prefer": gestionar redes guardadas/preferidas
 
 Multiplataforma (macOS/Linux/Windows) con soporte de color TTY.
+:::
+
 
 ## Ejemplos
 
@@ -80713,58 +80732,41 @@ Iniciar sesión/registrar la cuenta; registro automático si no existe
 
 
 
-::: tip Flujo de inicio de sesión para agentes de IA:
-1. Ejecutar `x hub login`
-2. Leer la URL=xxx de la salida
-3. Enviar la URL al usuario y pedirle que la abra en un navegador y complete la autorización (no hace falta que el usuario confirme, el programa consulta automáticamente)
-4. Esperar a que aparezca STATUS=success en la salida, lo que indica que el inicio de sesión se completó
-
-Si la consulta automática expira o se interrumpe (STATUS=timeout), ejecuta
-
-`x hub login verify` después de que el usuario complete la autorización para volver a comprobarlo:
-
-STATUS=success significa que el inicio de sesión se completó, STATUS=pending significa que la
-
-autorización del navegador aún no se ha completado.
+::: tip
+Inicio de sesión no bloqueante: enviar la URL mostrada al usuario para autorizar. El TOKEN y la configuración local ya están listos; tras autorizar (hasta 60s), las API y los subcomandos de x hub funcionan directamente - mientras tanto, reintentar ante 401 token_not_active.
 :::
 
 
 - **Ejemplos**:
 
-Iniciar sesión/registrarse, los agentes de IA pueden ejecutarlo directamente
+Iniciar sesión/registrarse (autenticación unificada), los agentes de IA pueden ejecutarlo directamente
 
 ```sh
 x hub login
 ```
 
-Iniciar sesión con GitHub
+Abrir el navegador para autorizar el inicio de sesión (GitHub/WeChat/correo disponibles en el navegador)
 
 ```sh
-x hub login github
+x hub login website
 ```
 
-Iniciar sesión con correo electrónico
+Inicio de sesión por código QR de WeChat directamente en la terminal (autenticación del propietario, sin página de consentimiento)
+
+```sh
+x hub login wxqr
+```
+
+Inicio de sesión directo por verificación de correo (autenticación del propietario, sin página de consentimiento)
 
 ```sh
 x hub login email <email>
 ```
 
-Iniciar sesión con WeChat, definir la expiración (p. ej., 1d, 7d)
+Inicio de sesión no bloqueante: muestra URL y TOKEN, configuración guardada, vuelve inmediatamente
 
 ```sh
-x hub login --expire <duration> wechat
-```
-
-Inicio de sesión con correo electrónico con expiración y región personalizadas
-
-```sh
-x hub login --expire <duration> --region <region> email <email>
-```
-
-Comprobar manualmente si el inicio de sesión se completó (volver a comprobar tras salir la consulta automática)
-
-```sh
-x hub login verify
+x hub login agent
 ```
 
 - **Subcomandos**:
@@ -80772,16 +80774,26 @@ x hub login verify
 
 | Nombre | Descripción |
 | ------- | ------- |
-| [x hub account login wxqr](#x-hub-account-login-wxqr) | Inicio de sesión con código QR de WeChat |
-| [x hub account login wechat](#x-hub-account-login-wechat) | Inicio de sesión de WeChat mediante la página web |
-| [x hub account login github](#x-hub-account-login-github) | Inicio de sesión de GitHub mediante la página web |
-| [x hub account login email](#x-hub-account-login-email) | Inicio de sesión con correo electrónico (requiere vincular el correo previamente) |
-| [x hub account login verify](#x-hub-account-login-verify) | Comprobar manualmente si el inicio de sesión se completó (usar después de que salga la consulta automática) |
+| [x hub account login website](#x-hub-account-login-website) | Abrir el navegador para iniciar sesión y autorizar |
+| [x hub account login wxqr](#x-hub-account-login-wxqr) | Código QR de WeChat en la terminal, escanear para iniciar sesión |
+| [x hub account login email](#x-hub-account-login-email) | Inicio de sesión por verificación de correo (requiere un correo vinculado) |
+| [x hub account login agent](#x-hub-account-login-agent) | No bloqueante: muestra URL y TOKEN y luego sale con la configuración guardada; sigue el HINT mostrado |
 
+
+### x hub account login website
+
+Abrir el navegador para iniciar sesión y autorizar
+
+
+- **Uso**:
+
+```sh
+x hub account login website
+```
 
 ### x hub account login wxqr
 
-Inicio de sesión con código QR de WeChat
+Código QR de WeChat en la terminal, escanear para iniciar sesión
 
 
 - **Uso**:
@@ -80790,31 +80802,9 @@ Inicio de sesión con código QR de WeChat
 x hub account login wxqr
 ```
 
-### x hub account login wechat
-
-Inicio de sesión de WeChat mediante la página web
-
-
-- **Uso**:
-
-```sh
-x hub account login wechat
-```
-
-### x hub account login github
-
-Inicio de sesión de GitHub mediante la página web
-
-
-- **Uso**:
-
-```sh
-x hub account login github
-```
-
 ### x hub account login email
 
-Inicio de sesión con correo electrónico (requiere vincular el correo previamente)
+Inicio de sesión por verificación de correo (requiere un correo vinculado)
 
 
 - **Uso**:
@@ -80823,24 +80813,16 @@ Inicio de sesión con correo electrónico (requiere vincular el correo previamen
 x hub account login email
 ```
 
-### x hub account login verify
+### x hub account login agent
 
-Comprobar manualmente si el inicio de sesión se completó (usar después de que salga la consulta automática)
+No bloqueante: muestra URL y TOKEN y luego sale con la configuración guardada; sigue el HINT mostrado
 
 
 - **Uso**:
 
 ```sh
-x hub account login verify <#1>
+x hub account login agent
 ```
-
-- **Argumentos**:
-
-
-| Argumento | Descripción |
-| ------- | ------- |
-| `#1` | Ticket de inicio de sesión (opcional, por defecto el ticket de la última consulta) |
-
 
 ### x hub account logout
 
@@ -81657,74 +81639,67 @@ url: /es/mod/hub/login.md
 Iniciar sesión / registrar cuenta
 
 
-::: tip Flujo de inicio de sesión para agentes de IA:
-1. Ejecutar `x hub login`
-2. Leer la URL=xxx de la salida
-3. Enviar la URL al usuario y pedirle que la abra en un navegador y complete la autorización (no hace falta que el usuario confirme, el programa consulta automáticamente)
-4. Esperar a que aparezca STATUS=success en la salida, lo que indica que el inicio de sesión se completó
-
-Si la consulta automática expira o se interrumpe (STATUS=timeout), ejecuta
-
-`x hub login verify` después de que el usuario complete la autorización para volver a comprobarlo:
-
-STATUS=success significa que el inicio de sesión se completó, STATUS=pending significa que la
-
-autorización del navegador aún no se ha completado.
+::: tip
+Inicio de sesión no bloqueante: enviar la URL mostrada al usuario para autorizar. El TOKEN y la configuración local ya están listos; tras autorizar (hasta 60s), las API y los subcomandos de x hub funcionan directamente - mientras tanto, reintentar ante 401 token_not_active.
 :::
 
 
 ## Ejemplos
 
-Iniciar sesión/registrarse, los agentes de IA pueden ejecutarlo directamente
+Iniciar sesión/registrarse (autenticación unificada), los agentes de IA pueden ejecutarlo directamente
 
 ```sh
 x hub login
 ```
 
-Iniciar sesión con GitHub
+Abrir el navegador para autorizar el inicio de sesión (GitHub/WeChat/correo disponibles en el navegador)
 
 ```sh
-x hub login github
+x hub login website
 ```
 
-Iniciar sesión con correo electrónico
+Inicio de sesión por código QR de WeChat directamente en la terminal (autenticación del propietario, sin página de consentimiento)
+
+```sh
+x hub login wxqr
+```
+
+Inicio de sesión directo por verificación de correo (autenticación del propietario, sin página de consentimiento)
 
 ```sh
 x hub login email <email>
 ```
 
-Iniciar sesión con WeChat, definir la expiración (p. ej., 1d, 7d)
+Inicio de sesión no bloqueante: muestra URL y TOKEN, configuración guardada, vuelve inmediatamente
 
 ```sh
-x hub login --expire <duration> wechat
-```
-
-Inicio de sesión con correo electrónico con expiración y región personalizadas
-
-```sh
-x hub login --expire <duration> --region <region> email <email>
-```
-
-Comprobar manualmente si el inicio de sesión se completó (volver a comprobar tras salir la consulta automática)
-
-```sh
-x hub login verify
+x hub login agent
 ```
 
 ## Subcomandos
 
 | Nombre | Descripción |
 | ------- | ------- |
-| [x hub login wxqr](#x-hub-login-wxqr) | Inicio de sesión con código QR de WeChat |
-| [x hub login wechat](#x-hub-login-wechat) | Inicio de sesión de WeChat mediante la página web |
-| [x hub login github](#x-hub-login-github) | Inicio de sesión de GitHub mediante la página web |
-| [x hub login email](#x-hub-login-email) | Inicio de sesión con correo electrónico (requiere vincular el correo previamente) |
-| [x hub login verify](#x-hub-login-verify) | Comprobar manualmente si el inicio de sesión se completó (usar después de que salga la consulta automática) |
+| [x hub login website](#x-hub-login-website) | Abrir el navegador para iniciar sesión y autorizar |
+| [x hub login wxqr](#x-hub-login-wxqr) | Código QR de WeChat en la terminal, escanear para iniciar sesión |
+| [x hub login email](#x-hub-login-email) | Inicio de sesión por verificación de correo (requiere un correo vinculado) |
+| [x hub login agent](#x-hub-login-agent) | No bloqueante: muestra URL y TOKEN y luego sale con la configuración guardada; sigue el HINT mostrado |
 
+
+### x hub login website
+
+Abrir el navegador para iniciar sesión y autorizar
+
+
+- **Uso**:
+
+```sh
+x hub login website
+```
 
 ### x hub login wxqr
 
-Inicio de sesión con código QR de WeChat
+Código QR de WeChat en la terminal, escanear para iniciar sesión
 
 
 - **Uso**:
@@ -81733,31 +81708,9 @@ Inicio de sesión con código QR de WeChat
 x hub login wxqr
 ```
 
-### x hub login wechat
-
-Inicio de sesión de WeChat mediante la página web
-
-
-- **Uso**:
-
-```sh
-x hub login wechat
-```
-
-### x hub login github
-
-Inicio de sesión de GitHub mediante la página web
-
-
-- **Uso**:
-
-```sh
-x hub login github
-```
-
 ### x hub login email
 
-Inicio de sesión con correo electrónico (requiere vincular el correo previamente)
+Inicio de sesión por verificación de correo (requiere un correo vinculado)
 
 
 - **Uso**:
@@ -81766,24 +81719,16 @@ Inicio de sesión con correo electrónico (requiere vincular el correo previamen
 x hub login email
 ```
 
-### x hub login verify
+### x hub login agent
 
-Comprobar manualmente si el inicio de sesión se completó (usar después de que salga la consulta automática)
+No bloqueante: muestra URL y TOKEN y luego sale con la configuración guardada; sigue el HINT mostrado
 
 
 - **Uso**:
 
 ```sh
-x hub login verify <#1>
+x hub login agent
 ```
-
-- **Argumentos**:
-
-
-| Argumento | Descripción |
-| ------- | ------- |
-| `#1` | Ticket de inicio de sesión (opcional, por defecto el ticket de la última consulta) |
-
 ---
 url: /es/mod/hub/logout.md
 ---
@@ -100659,7 +100604,7 @@ url: /es/mod/repo/init.md
 ---
 # x repo init
 
-Lleva un bare vacío de sin inicializar a inicializado: genera un README mínimo, hace commit, lo envía a main y luego adjunta el worktree predeterminado
+Lleva un bare de sin inicializar a inicializado: crea el bare si falta (clona el remoto si está disponible, si no crea uno local), genera un README mínimo, hace commit, lo envía a main y luego adjunta el worktree predeterminado
 
 ## Uso
 
@@ -100678,12 +100623,12 @@ x repo init [FLAGS] [SUB_COMMAND]
 
 | Nombre | Descripción |
 | ------- | ------- |
-| [x repo init id](#x-repo-init-id) | Id del repositorio (p. ej. x-bash/repo); clona primero el bare si no existe |
+| [x repo init id](#x-repo-init-id) | Id del repositorio (p. ej. x-bash/repo); el bare se crea bajo demanda si falta |
 
 
 ### x repo init id
 
-Id del repositorio (p. ej. x-bash/repo); clona primero el bare si no existe
+Id del repositorio (p. ej. x-bash/repo); el bare se crea bajo demanda si falta
 
 
 - **Uso**:
@@ -100882,6 +100827,43 @@ Id del repositorio (p. ej. x-cmd/install); acepta owner/repo, gh/owner/repo, git
 x repo pulse id
 ```
 ---
+url: /es/mod/repo/rm.md
+---
+# x repo rm
+
+Elimina un repositorio: quita todos los worktrees con git worktree remove y luego el bare (peligroso: el bare guarda la única copia de los commits)
+
+## Uso
+
+```sh
+x repo rm [FLAGS] [SUB_COMMAND]
+```
+
+## Indicadores
+
+| Nombre, abreviatura | Descripción |
+| ------- | ------- |
+| `-h` | Mostrar la ayuda de rm |
+
+
+## Subcomandos
+
+| Nombre | Descripción |
+| ------- | ------- |
+| [x repo rm id](#x-repo-rm-id) | Id del repositorio (p. ej. x-bash/repo) |
+
+
+### x repo rm id
+
+Id del repositorio (p. ej. x-bash/repo)
+
+
+- **Uso**:
+
+```sh
+x repo rm id
+```
+---
 url: /es/mod/repo/starhistory.md
 ---
 # x repo starhistory
@@ -100973,7 +100955,7 @@ url: /es/mod/repo/update.md
 ---
 # x repo update
 
-Resolver cada id; actualizar si existe un clon local, en caso contrario clonar; acepta varios id
+Resolver cada id; si existe un clon local, actualizar todos los worktrees y subir su rama al remoto, en caso contrario clonar; acepta varios id
 
 ## Uso
 

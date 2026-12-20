@@ -3,7 +3,10 @@ url: /de/mod/usb.md
 ---
 # x usb
 
-USB-Tool mit drei Modi:
+USB-Tool: drei Modi (x usb, x usb info, x usb ls), plattformübergreifend, TTY-Farbausgabe
+
+
+::: tip USB-Tool mit drei Modi:
 - "x usb" (Standard = sum): detaillierte Geräteinformationen + kompakte Gerätetabelle
 - "x usb info": detaillierte USB-Geräteinformationen im key:value-Format
 
@@ -15,6 +18,8 @@ Plattformübergreifend (macOS/Linux) mit TTY-Farbausgabe.
 Die Geschwindigkeit zeigt lesbare Labels: 12M (USB 1.1), 480M (USB 2.0),
 
 5G (USB 3.0), 10G (USB 3.1/3.2).
+:::
+
 
 ## Beispiele
 

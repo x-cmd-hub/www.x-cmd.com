@@ -5402,9 +5402,13 @@ url: /de/mod/disk.md
 ---
 # x disk
 
-Festplattentool mit Geräteverwaltung und Ein-/Aushängeoperationen
+Datenträgerwerkzeug: Geräteverwaltung und Mount/Unmount, plattformübergreifend einheitliche Ausgabe, TTY-Farben und maschinenlesbare --tsv-Ausgabe
 
+
+::: tip Festplattentool mit Geräteverwaltung und Ein-/Aushängeoperationen
 Plattformübergreifend mit TTY-Farbausgabe und --tsv-Ausgabe für stat.
+:::
+
 
 ## Beispiele
 
@@ -15042,6 +15046,10 @@ Ohne Format-Flag öffnet ein interaktives Terminal die csv-App; Pipe oder Umleit
 :::
 
 ::: tip
+Das bare-Repo hält den Remote-Stand (refs/remotes/origin/*), die Worktrees den lokalen Stand (refs/heads/*); update fetcht in erstere, fast-forwardt jeden Worktree und pusht dessen Branch zum Remote; bei einem Worktree mit lokalen Änderungen wird vorher gefragt (ohne Terminal wird der Push übersprungen und gemeldet).
+:::
+
+::: tip
 In tmux öffnen: `x repo t <id>` oder `x tmux repo <id>`. Die Session heißt `<provider>/<owner>/<name>` (github.com→gh, codeberg.org→cb, gitlab.com→gl, gitee.com→gt, bitbucket.org→bb).
 :::
 
@@ -15184,12 +15192,13 @@ x repo which x-bash/repo@feat~auth
 | [x repo fresh](/de/mod/repo/fresh.md) | Auflösen und dann das lokale Repo im fresh-Editor öffnen |
 | [x repo code](/de/mod/repo/code.md) | Auflösen und dann das lokale Repo in vscode öffnen (klont nach, falls es fehlt) |
 | [x repo tmux](/de/mod/repo/tmux.md) | Auflösen und dann eine tmux-Session öffnen (Namensgebung wie bei x tmux repo; siehe Tipp) |
-| [x repo update](/de/mod/repo/update.md) | Jede id auflösen; bei vorhandenem lokalen Klon aktualisieren, sonst klonen; akzeptiert mehrere ids |
+| [x repo update](/de/mod/repo/update.md) | Jede id auflösen; bei vorhandenem lokalen Klon alle Worktrees aktualisieren und deren Branch zum Remote pushen, sonst klonen; akzeptiert mehrere ids |
 | [x repo prepare](/de/mod/repo/prepare.md) | Lokalen Arbeitsbereich für mehrere Repos vorbereiten; jede id klonen bzw. aktualisieren und die aufgelösten Pfade ausgeben |
 | [x repo card](/de/mod/repo/card.md) | Repo-Scorecard erzeugen: 1 GraphQL (mit 24 aliasten Search-Zählern + Gesamtzahlen) + 1 REST /stats/commit_activity, Standard --auto (TTY-Tabelle / Pipe-YAML), nur über API, kein lokaler Klon wird berührt |
 | [x repo starhistory](/de/mod/repo/starhistory.md) | Eine TSV mit der Star-Historie (date	count) im TTY ausgeben und an ~/.x-repo/.stat/&lt;owner&gt;/&lt;repo&gt;/star.tsv anhängen |
 | [x repo pulse](/de/mod/repo/pulse.md) | Eine TSV mit 9 Spalten als Kennzahlen-Schnappschuss (date	release	mergedPR	openPR	closedIssue	openIssue	commit	pullRequest	issue) für 53 historische Bucket-Daten (10 jährliche + 12 monatliche + 31 tägliche) im TTY ausgeben und an ~/.x-repo/.stat/&lt;owner&gt;/&lt;repo&gt;/pulse.tsv anhängen |
-| [x repo init](/de/mod/repo/init.md) | Ein leeres bare-Repo von uninitialisiert auf initialisiert bringen: eine minimale README erzeugen, committen, nach main pushen und dann den Standard-Worktree anhängen |
+| [x repo init](/de/mod/repo/init.md) | Ein bare-Repo von uninitialisiert auf initialisiert bringen: das bare-Repo bei Bedarf anlegen (fernklonen, wenn erreichbar, sonst lokal anlegen), eine minimale README erzeugen, committen, nach main pushen und dann den Standard-Worktree anhängen |
+| [x repo rm](/de/mod/repo/rm.md) | Ein Repo entfernen: zuerst alle Worktrees mit git worktree remove, dann das bare-Repo (gefährlich - das bare-Repo enthält die einzige Kopie der Commits) |
 | [x repo loc](/de/mod/repo/loc.md) | Codezeilen im lokalen Klon zählen (tokei) |
 | [x repo wt](/de/mod/repo/wt.md) | Worktrees verwalten: anlegen oder anbinden (Standard), explizit anlegen, auflisten (ls), entfernen (rm); eine dünne Hülle auf Worktree-Ebene, führt weder fetch noch merge aus |
 
@@ -18708,7 +18717,10 @@ url: /de/mod/usb.md
 ---
 # x usb
 
-USB-Tool mit drei Modi:
+USB-Tool: drei Modi (x usb, x usb info, x usb ls), plattformübergreifend, TTY-Farbausgabe
+
+
+::: tip USB-Tool mit drei Modi:
 - "x usb" (Standard = sum): detaillierte Geräteinformationen + kompakte Gerätetabelle
 - "x usb info": detaillierte USB-Geräteinformationen im key:value-Format
 
@@ -18720,6 +18732,8 @@ Plattformübergreifend (macOS/Linux) mit TTY-Farbausgabe.
 Die Geschwindigkeit zeigt lesbare Labels: 12M (USB 1.1), 480M (USB 2.0),
 
 5G (USB 3.0), 10G (USB 3.1/3.2).
+:::
+
 
 ## Beispiele
 
@@ -19367,7 +19381,10 @@ url: /de/mod/wifi.md
 ---
 # x wifi
 
-WiFi-Tool mit mehreren Modi:
+WLAN-Tool: mehrere Modi (x wifi, x wifi info, x wifi stat, x wifi scan, x wifi connect, ...), plattformübergreifend, TTY-Farbausgabe
+
+
+::: tip WiFi-Tool mit mehreren Modi:
 - "x wifi" (Standard = sum): Informationen zur Schnittstellenhardware + Tabelle aller verfügbaren Netzwerke
 - "x wifi info": Hardwareinformationen zum WiFi-Adapter (Kartentyp, MAC, Firmware, PHY-Modi)
 - "x wifi stat": kompakte Tabelle aller verfügbaren Netzwerke (aktuelles + gescanntes),
@@ -19379,6 +19396,8 @@ WiFi-Tool mit mehreren Modi:
 - "x wifi prefer": gespeicherte/bevorzugte Netzwerke verwalten
 
 Plattformübergreifend (macOS/Linux/Windows) mit TTY-Farbausgabe.
+:::
+
 
 ## Beispiele
 
@@ -80739,58 +80758,41 @@ Konto anmelden/registrieren, automatisch registrieren, falls es nicht existiert
 
 
 
-::: tip Anmeldeablauf für KI-Agenten:
-1. `x hub login` ausführen
-2. Die URL=xxx aus der Ausgabe lesen
-3. Die URL an den Benutzer senden und ihn bitten, sie im Browser zu öffnen und die Autorisierung abzuschließen (eine Bestätigung des Benutzers ist nicht nötig, das Programm fragt automatisch ab)
-4. Warten, bis in der Ausgabe STATUS=success erscheint, was bedeutet, dass die Anmeldung erfolgreich war
-
-Wenn die Abfrage timeoutet oder unterbrochen wird (STATUS=timeout), nach Abschluss der Autorisierung
-
-`x hub login verify` ausführen, um erneut zu prüfen:
-
-STATUS=success bedeutet, dass die Anmeldung erfolgreich war, STATUS=pending bedeutet, dass die
-
-Autorisierung im Browser noch nicht abgeschlossen wurde.
+::: tip
+Nicht blockierende Anmeldung: Die ausgegebene URL dem Benutzer zur Autorisierung geben. TOKEN und lokale Konfiguration sind bereits vorhanden; nach der Autorisierung (bis zu 60s) funktionieren APIs und x hub-Unterbefehle direkt - bis dahin bei 401 token_not_active erneut versuchen.
 :::
 
 
 - **Beispiele**:
 
-Konto anmelden/registrieren, KI-Agenten können dies direkt ausführen
+Konto anmelden/registrieren (einheitliche Authentifizierung), KI-Agenten können dies direkt ausführen
 
 ```sh
 x hub login
 ```
 
-Mit GitHub anmelden
+Browser zur Anmeldeautorisierung öffnen (GitHub/WeChat/E-Mail im Browser verfügbar)
 
 ```sh
-x hub login github
+x hub login website
 ```
 
-Mit E-Mail anmelden
+WeChat-QR-Login direkt im Terminal (Authentifizierung durch den Eigentümer, ohne Zustimmungsseite)
+
+```sh
+x hub login wxqr
+```
+
+Direkte Anmeldung per E-Mail-Bestätigung (Authentifizierung durch den Eigentümer, ohne Zustimmungsseite)
 
 ```sh
 x hub login email <email>
 ```
 
-Mit WeChat anmelden, Ablaufzeit festlegen (z. B. 1d, 7d)
+Nicht blockierende Anmeldung: gibt URL und TOKEN aus, Konfiguration gespeichert, kehrt sofort zurück
 
 ```sh
-x hub login --expire <duration> wechat
-```
-
-E-Mail-Anmeldung mit benutzerdefiniertem Ablauf und Region
-
-```sh
-x hub login --expire <duration> --region <region> email <email>
-```
-
-Manuell prüfen, ob die Anmeldung abgeschlossen ist (erneut prüfen, nachdem die automatische Abfrage beendet wurde)
-
-```sh
-x hub login verify
+x hub login agent
 ```
 
 - **Unterbefehle**:
@@ -80798,16 +80800,26 @@ x hub login verify
 
 | Name | Beschreibung |
 | ------- | ------- |
-| [x hub account login wxqr](#x-hub-account-login-wxqr) | WeChat-QR-Code-Anmeldung |
-| [x hub account login wechat](#x-hub-account-login-wechat) | WeChat-Anmeldung über die Webseite |
-| [x hub account login github](#x-hub-account-login-github) | GitHub-Anmeldung über die Webseite |
-| [x hub account login email](#x-hub-account-login-email) | E-Mail-Anmeldung (erfordert vorheriges Binden einer E-Mail-Adresse) |
-| [x hub account login verify](#x-hub-account-login-verify) | Manuell prüfen, ob die Anmeldung abgeschlossen ist (nach dem Beenden der automatischen Abfrage verwenden) |
+| [x hub account login website](#x-hub-account-login-website) | Browser öffnen, um sich anzumelden und zu autorisieren |
+| [x hub account login wxqr](#x-hub-account-login-wxqr) | WeChat-QR-Code im Terminal, scannen zum Anmelden |
+| [x hub account login email](#x-hub-account-login-email) | Anmeldung per E-Mail-Bestätigung (gebundene E-Mail erforderlich) |
+| [x hub account login agent](#x-hub-account-login-agent) | Nicht blockierend: gibt URL und TOKEN aus und beendet sich dann mit gespeicherter Konfiguration; folge dem ausgegebenen HINT |
 
+
+### x hub account login website
+
+Browser öffnen, um sich anzumelden und zu autorisieren
+
+
+- **Verwendung**:
+
+```sh
+x hub account login website
+```
 
 ### x hub account login wxqr
 
-WeChat-QR-Code-Anmeldung
+WeChat-QR-Code im Terminal, scannen zum Anmelden
 
 
 - **Verwendung**:
@@ -80816,31 +80828,9 @@ WeChat-QR-Code-Anmeldung
 x hub account login wxqr
 ```
 
-### x hub account login wechat
-
-WeChat-Anmeldung über die Webseite
-
-
-- **Verwendung**:
-
-```sh
-x hub account login wechat
-```
-
-### x hub account login github
-
-GitHub-Anmeldung über die Webseite
-
-
-- **Verwendung**:
-
-```sh
-x hub account login github
-```
-
 ### x hub account login email
 
-E-Mail-Anmeldung (erfordert vorheriges Binden einer E-Mail-Adresse)
+Anmeldung per E-Mail-Bestätigung (gebundene E-Mail erforderlich)
 
 
 - **Verwendung**:
@@ -80849,24 +80839,16 @@ E-Mail-Anmeldung (erfordert vorheriges Binden einer E-Mail-Adresse)
 x hub account login email
 ```
 
-### x hub account login verify
+### x hub account login agent
 
-Manuell prüfen, ob die Anmeldung abgeschlossen ist (nach dem Beenden der automatischen Abfrage verwenden)
+Nicht blockierend: gibt URL und TOKEN aus und beendet sich dann mit gespeicherter Konfiguration; folge dem ausgegebenen HINT
 
 
 - **Verwendung**:
 
 ```sh
-x hub account login verify <#1>
+x hub account login agent
 ```
-
-- **Argumente**:
-
-
-| Argument | Beschreibung |
-| ------- | ------- |
-| `#1` | Login-Ticket (optional, standardmäßig das Ticket aus der letzten Abfrage) |
-
 
 ### x hub account logout
 
@@ -81683,74 +81665,67 @@ url: /de/mod/hub/login.md
 Anmelden/Konto registrieren
 
 
-::: tip Anmeldeablauf für KI-Agenten:
-1. `x hub login` ausführen
-2. Die URL=xxx aus der Ausgabe lesen
-3. Die URL an den Benutzer senden und ihn bitten, sie im Browser zu öffnen und die Autorisierung abzuschließen (eine Bestätigung des Benutzers ist nicht nötig, das Programm fragt automatisch ab)
-4. Warten, bis in der Ausgabe STATUS=success erscheint, was bedeutet, dass die Anmeldung erfolgreich war
-
-Wenn die Abfrage timeoutet oder unterbrochen wird (STATUS=timeout), nach Abschluss der Autorisierung
-
-`x hub login verify` ausführen, um erneut zu prüfen:
-
-STATUS=success bedeutet, dass die Anmeldung erfolgreich war, STATUS=pending bedeutet, dass die
-
-Autorisierung im Browser noch nicht abgeschlossen wurde.
+::: tip
+Nicht blockierende Anmeldung: Die ausgegebene URL dem Benutzer zur Autorisierung geben. TOKEN und lokale Konfiguration sind bereits vorhanden; nach der Autorisierung (bis zu 60s) funktionieren APIs und x hub-Unterbefehle direkt - bis dahin bei 401 token_not_active erneut versuchen.
 :::
 
 
 ## Beispiele
 
-Konto anmelden/registrieren, KI-Agenten können dies direkt ausführen
+Konto anmelden/registrieren (einheitliche Authentifizierung), KI-Agenten können dies direkt ausführen
 
 ```sh
 x hub login
 ```
 
-Mit GitHub anmelden
+Browser zur Anmeldeautorisierung öffnen (GitHub/WeChat/E-Mail im Browser verfügbar)
 
 ```sh
-x hub login github
+x hub login website
 ```
 
-Mit E-Mail anmelden
+WeChat-QR-Login direkt im Terminal (Authentifizierung durch den Eigentümer, ohne Zustimmungsseite)
+
+```sh
+x hub login wxqr
+```
+
+Direkte Anmeldung per E-Mail-Bestätigung (Authentifizierung durch den Eigentümer, ohne Zustimmungsseite)
 
 ```sh
 x hub login email <email>
 ```
 
-Mit WeChat anmelden, Ablaufzeit festlegen (z. B. 1d, 7d)
+Nicht blockierende Anmeldung: gibt URL und TOKEN aus, Konfiguration gespeichert, kehrt sofort zurück
 
 ```sh
-x hub login --expire <duration> wechat
-```
-
-E-Mail-Anmeldung mit benutzerdefiniertem Ablauf und Region
-
-```sh
-x hub login --expire <duration> --region <region> email <email>
-```
-
-Manuell prüfen, ob die Anmeldung abgeschlossen ist (erneut prüfen, nachdem die automatische Abfrage beendet wurde)
-
-```sh
-x hub login verify
+x hub login agent
 ```
 
 ## Unterbefehle
 
 | Name | Beschreibung |
 | ------- | ------- |
-| [x hub login wxqr](#x-hub-login-wxqr) | WeChat-QR-Code-Anmeldung |
-| [x hub login wechat](#x-hub-login-wechat) | WeChat-Anmeldung über die Webseite |
-| [x hub login github](#x-hub-login-github) | GitHub-Anmeldung über die Webseite |
-| [x hub login email](#x-hub-login-email) | E-Mail-Anmeldung (erfordert vorheriges Binden einer E-Mail-Adresse) |
-| [x hub login verify](#x-hub-login-verify) | Manuell prüfen, ob die Anmeldung abgeschlossen ist (nach dem Beenden der automatischen Abfrage verwenden) |
+| [x hub login website](#x-hub-login-website) | Browser öffnen, um sich anzumelden und zu autorisieren |
+| [x hub login wxqr](#x-hub-login-wxqr) | WeChat-QR-Code im Terminal, scannen zum Anmelden |
+| [x hub login email](#x-hub-login-email) | Anmeldung per E-Mail-Bestätigung (gebundene E-Mail erforderlich) |
+| [x hub login agent](#x-hub-login-agent) | Nicht blockierend: gibt URL und TOKEN aus und beendet sich dann mit gespeicherter Konfiguration; folge dem ausgegebenen HINT |
 
+
+### x hub login website
+
+Browser öffnen, um sich anzumelden und zu autorisieren
+
+
+- **Verwendung**:
+
+```sh
+x hub login website
+```
 
 ### x hub login wxqr
 
-WeChat-QR-Code-Anmeldung
+WeChat-QR-Code im Terminal, scannen zum Anmelden
 
 
 - **Verwendung**:
@@ -81759,31 +81734,9 @@ WeChat-QR-Code-Anmeldung
 x hub login wxqr
 ```
 
-### x hub login wechat
-
-WeChat-Anmeldung über die Webseite
-
-
-- **Verwendung**:
-
-```sh
-x hub login wechat
-```
-
-### x hub login github
-
-GitHub-Anmeldung über die Webseite
-
-
-- **Verwendung**:
-
-```sh
-x hub login github
-```
-
 ### x hub login email
 
-E-Mail-Anmeldung (erfordert vorheriges Binden einer E-Mail-Adresse)
+Anmeldung per E-Mail-Bestätigung (gebundene E-Mail erforderlich)
 
 
 - **Verwendung**:
@@ -81792,24 +81745,16 @@ E-Mail-Anmeldung (erfordert vorheriges Binden einer E-Mail-Adresse)
 x hub login email
 ```
 
-### x hub login verify
+### x hub login agent
 
-Manuell prüfen, ob die Anmeldung abgeschlossen ist (nach dem Beenden der automatischen Abfrage verwenden)
+Nicht blockierend: gibt URL und TOKEN aus und beendet sich dann mit gespeicherter Konfiguration; folge dem ausgegebenen HINT
 
 
 - **Verwendung**:
 
 ```sh
-x hub login verify <#1>
+x hub login agent
 ```
-
-- **Argumente**:
-
-
-| Argument | Beschreibung |
-| ------- | ------- |
-| `#1` | Login-Ticket (optional, standardmäßig das Ticket aus der letzten Abfrage) |
-
 ---
 url: /de/mod/hub/logout.md
 ---
@@ -100685,7 +100630,7 @@ url: /de/mod/repo/init.md
 ---
 # x repo init
 
-Ein leeres bare-Repo von uninitialisiert auf initialisiert bringen: eine minimale README erzeugen, committen, nach main pushen und dann den Standard-Worktree anhängen
+Ein bare-Repo von uninitialisiert auf initialisiert bringen: das bare-Repo bei Bedarf anlegen (fernklonen, wenn erreichbar, sonst lokal anlegen), eine minimale README erzeugen, committen, nach main pushen und dann den Standard-Worktree anhängen
 
 ## Verwendung
 
@@ -100704,12 +100649,12 @@ x repo init [FLAGS] [SUB_COMMAND]
 
 | Name | Beschreibung |
 | ------- | ------- |
-| [x repo init id](#x-repo-init-id) | Repo-id (z. B. x-bash/repo); klont das bare-Repo zuvor, falls es nicht existiert |
+| [x repo init id](#x-repo-init-id) | Repo-id (z. B. x-bash/repo); das bare-Repo wird bei Bedarf angelegt, wenn es fehlt |
 
 
 ### x repo init id
 
-Repo-id (z. B. x-bash/repo); klont das bare-Repo zuvor, falls es nicht existiert
+Repo-id (z. B. x-bash/repo); das bare-Repo wird bei Bedarf angelegt, wenn es fehlt
 
 
 - **Verwendung**:
@@ -100908,6 +100853,43 @@ Repo-id (z. B. x-cmd/install); akzeptiert owner/repo, gh/owner/repo, github.com/
 x repo pulse id
 ```
 ---
+url: /de/mod/repo/rm.md
+---
+# x repo rm
+
+Ein Repo entfernen: zuerst alle Worktrees mit git worktree remove, dann das bare-Repo (gefährlich - das bare-Repo enthält die einzige Kopie der Commits)
+
+## Verwendung
+
+```sh
+x repo rm [FLAGS] [SUB_COMMAND]
+```
+
+## Flags
+
+| Name, Kurzform | Beschreibung |
+| ------- | ------- |
+| `-h` | Hilfe zu rm anzeigen |
+
+
+## Unterbefehle
+
+| Name | Beschreibung |
+| ------- | ------- |
+| [x repo rm id](#x-repo-rm-id) | Repo-id (z. B. x-bash/repo) |
+
+
+### x repo rm id
+
+Repo-id (z. B. x-bash/repo)
+
+
+- **Verwendung**:
+
+```sh
+x repo rm id
+```
+---
 url: /de/mod/repo/starhistory.md
 ---
 # x repo starhistory
@@ -100999,7 +100981,7 @@ url: /de/mod/repo/update.md
 ---
 # x repo update
 
-Jede id auflösen; bei vorhandenem lokalen Klon aktualisieren, sonst klonen; akzeptiert mehrere ids
+Jede id auflösen; bei vorhandenem lokalen Klon alle Worktrees aktualisieren und deren Branch zum Remote pushen, sonst klonen; akzeptiert mehrere ids
 
 ## Verwendung
 

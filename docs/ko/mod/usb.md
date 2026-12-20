@@ -3,7 +3,10 @@ url: /ko/mod/usb.md
 ---
 # x usb
 
-세 가지 모드를 지원하는 USB 도구:
+USB 도구: 세 가지 모드(x usb, x usb info, x usb ls), 크로스 플랫폼, TTY 색상 출력
+
+
+::: tip 세 가지 모드를 지원하는 USB 도구:
 - "x usb" (기본값 = sum): 상세 장치 정보 + 간결한 장치 테이블
 - "x usb info": key:value 형식의 상세 USB 장치 정보
 
@@ -15,6 +18,8 @@ url: /ko/mod/usb.md
 속도는 읽기 쉬운 레이블로 표시: 12M (USB 1.1), 480M (USB 2.0),
 
 5G (USB 3.0), 10G (USB 3.1/3.2).
+:::
+
 
 ## 예시
 

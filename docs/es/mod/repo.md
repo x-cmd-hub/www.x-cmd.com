@@ -15,6 +15,10 @@ Sin indicador de formato, la terminal interactiva abre la aplicación csv; una t
 :::
 
 ::: tip
+El bare guarda el estado remoto (refs/remotes/origin/*), los worktrees el estado local (refs/heads/*); update hace fetch al primero, adelanta cada worktree y sube su rama al remoto; si un worktree tiene cambios locales se pregunta antes de subir (sin terminal se omite y se informa).
+:::
+
+::: tip
 Abrir en tmux: `x repo t <id>` o `x tmux repo <id>`. La sesión se llama `<provider>/<owner>/<name>` (github.com→gh, codeberg.org→cb, gitlab.com→gl, gitee.com→gt, bitbucket.org→bb).
 :::
 
@@ -157,11 +161,12 @@ x repo which x-bash/repo@feat~auth
 | [x repo fresh](/es/mod/repo/fresh.md) | Resolver y luego abrir el repositorio local en el editor fresh |
 | [x repo code](/es/mod/repo/code.md) | Resolver y luego abrir el repositorio local en vscode (se clona si falta) |
 | [x repo tmux](/es/mod/repo/tmux.md) | Resolver y luego abrir una sesión de tmux (la nomenclatura sigue x tmux repo; ver el consejo) |
-| [x repo update](/es/mod/repo/update.md) | Resolver cada id; actualizar si existe un clon local, en caso contrario clonar; acepta varios id |
+| [x repo update](/es/mod/repo/update.md) | Resolver cada id; si existe un clon local, actualizar todos los worktrees y subir su rama al remoto, en caso contrario clonar; acepta varios id |
 | [x repo prepare](/es/mod/repo/prepare.md) | Preparar un espacio de trabajo local multirrepositorio; clonar o actualizar cada id e imprimir las rutas resueltas |
 | [x repo card](/es/mod/repo/card.md) | Emitir una tarjeta de puntuación del repositorio: 1 GraphQL (con 24 recuentos de búsqueda aliaseados y totales históricos) + 1 REST /stats/commit_activity, --auto por defecto (tabla en TTY / YAML en tubería), solo API, no toca el clon local |
 | [x repo starhistory](/es/mod/repo/starhistory.md) | Emite un TSV con el historial de estrellas (date	count) en TTY y lo añade a ~/.x-repo/.stat/&lt;owner&gt;/&lt;repo&gt;/star.tsv |
 | [x repo pulse](/es/mod/repo/pulse.md) | Emite un TSV de instantánea de métricas de 9 columnas (date	release	mergedPR	openPR	closedIssue	openIssue	commit	pullRequest	issue) en 53 fechas de agrupación históricas (10 anuales + 12 mensuales + 31 diarias) en TTY y lo añade a ~/.x-repo/.stat/&lt;owner&gt;/&lt;repo&gt;/pulse.tsv |
-| [x repo init](/es/mod/repo/init.md) | Lleva un bare vacío de sin inicializar a inicializado: genera un README mínimo, hace commit, lo envía a main y luego adjunta el worktree predeterminado |
+| [x repo init](/es/mod/repo/init.md) | Lleva un bare de sin inicializar a inicializado: crea el bare si falta (clona el remoto si está disponible, si no crea uno local), genera un README mínimo, hace commit, lo envía a main y luego adjunta el worktree predeterminado |
+| [x repo rm](/es/mod/repo/rm.md) | Elimina un repositorio: quita todos los worktrees con git worktree remove y luego el bare (peligroso: el bare guarda la única copia de los commits) |
 | [x repo loc](/es/mod/repo/loc.md) | Contar las líneas de código del clon local (tokei) |
 | [x repo wt](/es/mod/repo/wt.md) | Gestionar worktrees: crear o adjuntar (predeterminado), crear explícitamente, listar (ls), eliminar (rm); una envoltura fina solo de worktree, no hace fetch ni merge |

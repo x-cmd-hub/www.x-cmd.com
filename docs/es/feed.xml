@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/es/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Sat, 19 Dec 2026 02:59:06 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 02:57:22 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -15,12 +15,12 @@
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/es/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[One Bug for a House: How Exactly Do White-Hat Hackers and Geeks Make Big Money Finding Bugs?]]></title>
+            <title><![CDATA[One Bug for a House: How Exactly Do People Make Big Money Finding Bugs?]]></title>
             <link>https://www.x-cmd.com/es/blog/261218-bug-bounty-economics/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/es/blog/261218-bug-bounty-economics/</guid>
             <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[The spread is enormous: a low-risk web bug fetches $500, a typical high-severity web flaw $20,000, a Chrome bug $250,000, and a complete zero-click... (2026-12-18 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>The spread is enormous</strong>: a low-risk web bug fetches $500, a typical high-severity web flaw $20,000, a Chrome bug $250,000, and a complete zero-click Apple attack chain $2 million (more than $5 million with the stacking bonus).</li><li><strong>The big vendors spend freely</strong>: HackerOne paid $89.1 million in a year, and Microsoft's and Google's annual bounties passed $20 million and $17 million.</li><li><strong>An average is not an income</strong>: roughly $35,600 and $22,900 per researcher at Microsoft and Google; a duplicate submission can cost you the bounty even when your finding is correct.</li><li><strong>AI finds shallow bugs, not business logic</strong>: about 49% of bot reports are valid and 78% of those are basic XSS; 58% of researchers say AI still misses business logic flaws.</li><li><strong>There are mature platforms</strong>: HackerOne, Bugcrowd and Immunefi abroad, vendor SRCs and authorised platforms at home, plus Google's Bug Hunters — all testing stays inside authorised scope.</li></ul><p><a href="https://www.x-cmd.com/es/blog/261218-bug-bounty-economics/">Leer más<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>The spread is enormous</strong>: a low-risk web bug fetches $500, a typical high-severity web flaw $20,000, a Chrome bug $250,000, and a complete zero-click Apple attack chain $2 million (more than $5 million with the stacking bonus).</li><li><strong>The big vendors spend freely</strong>: HackerOne paid $89.1 million in a year, and Microsoft's and Google's annual bounties passed $20 million and $17 million.</li><li><strong>An average is not an income</strong>: roughly $35,600 and $22,900 per researcher at Microsoft and Google; a duplicate submission can cost you the bounty even when your finding is correct.</li><li><strong>AI finds shallow bugs, not business logic</strong>: about 49% of bot reports are valid and 78% of those are basic XSS; 58% of researchers say AI still misses business logic flaws.</li><li><strong>There are mature programmes</strong>: Google Bug Hunters and HackerOne abroad, TSRC and ByteSRC at home — testing stays inside authorised scope.</li></ul><p><a href="https://www.x-cmd.com/es/blog/261218-bug-bounty-economics/">Leer más<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -95,7 +95,7 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Go Cracks Down on AI Code: Full Speed in the Business Layer, Braking in the Foundations]]></title>
+            <title><![CDATA[Go Cracks Down on AI Code! The Open Source World Is Drowning in AI Slop]]></title>
             <link>https://www.x-cmd.com/es/blog/261216-go-ai-code-rules/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/es/blog/261216-go-ai-code-rules/</guid>
             <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>

@@ -3,7 +3,10 @@ url: /mod/wifi.md
 ---
 # x wifi
 
-WiFi tool with multiple modes:
+WiFi tool: multiple modes (x wifi, x wifi info, x wifi stat, x wifi scan, x wifi connect, ...), cross-platform, TTY color support
+
+
+::: tip WiFi tool with multiple modes:
 - "x wifi" (default = sum): interface hardware info + all available networks table
 - "x wifi info": WiFi adapter hardware info (card type, MAC, firmware, PHY modes)
 - "x wifi stat": compact table of all available networks (current + scanned),
@@ -15,6 +18,8 @@ WiFi tool with multiple modes:
 - "x wifi prefer": manage saved/preferred networks
 
 Cross-platform (macOS/Linux/Windows) with TTY color support.
+:::
+
 
 ## Examples
 
