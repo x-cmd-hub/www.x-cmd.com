@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/de/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Mon, 21 Dec 2026 10:08:42 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 04:54:52 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,36 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/de/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[The Biggest Pirate Library Just Got Raided: Anna's Archive's Story and Anthropic's Data Theft]]></title>
+            <link>https://www.x-cmd.com/de/blog/261221-anna-archive/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261221-anna-archive/</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A shadow library just went dark: since December 16, the front page of Anna's Archive has carried nothing but a farewell letter. The operating team... (2026-12-21 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>A shadow library just went dark</strong>: since December 16, the front page of Anna's Archive has carried nothing but a farewell letter. The operating team says it has lost access to its servers, suspects a law enforcement action, and may not keep operating.</li><li><strong>Anna's Archive's end</strong>: on December 20, 2025 it announced a mass scrape of about 86 million music files. What followed was a temporary restraining order, a $322 million default judgment, and a $19.5 million judgment for publishers.</li><li><strong>Anthropic's data theft</strong>: court filings show Anthropic pulled roughly 5 million books from LibGen and at least 2 million from Pirate Library Mirror, then kept them in a long-lived central library of its own. In June 2025 the court ruled that downloading from pirate sites and keeping the books buys no fair use protection, and the case ended in a $1.5 billion settlement.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261221-anna-archive/">Weiterlesen<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Anthropic Open-Sources Rattle, a New Rival to Rust That Uses Math Proofs to Guard AI Code]]></title>
+            <link>https://www.x-cmd.com/de/blog/261221-anthropic-rattle/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261221-anthropic-rattle/</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Math proofs go into the compile step: on December 18 the Anthropic team quietly open-sourced Rattle on GitHub. This Rust-like language makes you... (2026-12-21 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Math proofs go into the compile step</strong>: on December 18 the Anthropic team quietly open-sourced Rattle on GitHub. This Rust-like language makes you write down what the code has to satisfy first, then hands it to a checker to see whether the code really does.</li><li><strong>Not worth learning yet</strong>: x86-64 Linux only, building from source takes 4 to 6 hours and 32 GB of memory, it is still a Research Preview with no security audit behind it, and the repository is marked as no longer maintained and closed to contributions.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261221-anthropic-rattle/">Weiterlesen<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Nobody Got Laid Off, but Everyone's Path Just Got Blocked]]></title>
+            <link>https://www.x-cmd.com/de/blog/261221-junior-dev-path-blocked/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261221-junior-dev-path-blocked/</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[No layoffs, but the door closed: Duan Yongping's line on Xueqiu, Claude has already written 99% of the code, trended; the real change isn't layoffs... (2026-12-21 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>No layoffs, but the door closed</strong>: Duan Yongping's line on Xueqiu, &quot;Claude has already written 99% of the code,&quot; trended; the real change isn't layoffs — MIT and Microsoft Research tracked 5414 multinational companies that adopted AI coding tools, and a full year in they hired 29% fewer tech workers per quarter, all junior roles, with headcount and attrition unchanged.</li><li><strong>Anthropic's own numbers</strong>: Claude writes more than 90% of the company's code, and commits per engineer hit 5.1× the level of six months earlier; the junior share of the tech org fell from 21% to 14%, and among new hires from 27% to 9%.</li><li><strong>Both ends are stuck</strong>: juniors learn by fixing bugs and writing small modules, but Agents take that work now, so newcomers start on tasks they can't handle; seniors need &quot;mentored someone&quot; on a promotion case, and with no juniors on the team there are already real cases of stalled promotions in the UK.</li><li><strong>What you can do</strong>: students and new grads should treat AI as a sparring partner and put a complete AI-assisted project in the portfolio; engineers 1–3 years in should move toward reviewing code, scoping requirements, and owning production; at 6–10 years, set the Agent standards and collect incident postmortems.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261221-junior-dev-path-blocked/">Weiterlesen<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[One Bug for a House: How Exactly Do People Make Big Money Finding Bugs?]]></title>
             <link>https://www.x-cmd.com/de/blog/261218-bug-bounty-economics/</link>
@@ -2979,36 +3009,6 @@
             <pubDate>Wed, 05 Nov 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Ollama hat kürzlich die Versionen v0.12.8 und v0.12.9 veröffentlicht, die sich vor allem auf die Steigerung der Performance und Kompatibilität des... (2025-11-05 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Ollama hat kürzlich die Versionen v0.12.8 und v0.12.9 veröffentlicht, die sich vor allem auf die Steigerung der Performance und Kompatibilität des Modells Qwen3-VL konzentrieren – darunter Flash-Attention-Unterstützung, optimierte Ausgabeformate und die Behebung von Problemen bei der Bildverarbeitung. Zudem wurde eine CPU-Performance-Regression behoben und die Geräteerkennung unter Windows verbessert.</p><p><a href="https://www.x-cmd.com/de/blog/251105/">Weiterlesen<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Apache Storm 2.8.3 offiziell veröffentlicht: Abhängigkeits-Upgrades und wichtige Fehlerbehebungen sorgen für neue Impulse im Stream Processing]]></title>
-            <link>https://www.x-cmd.com/de/blog/251104/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/251104/</guid>
-            <pubDate>Tue, 04 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Die Version Apache Storm 2.8.3 wurde offiziell veröffentlicht. Dieses Update enthält mehrere Upgrades von Abhängigkeitsbibliotheken, insbesondere... (2025-11-04 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Die Version Apache Storm 2.8.3 wurde offiziell veröffentlicht. Dieses Update enthält mehrere Upgrades von Abhängigkeitsbibliotheken, insbesondere wurde der Kafka-Client auf die Version 4.x aktualisiert, und der Fehler bei der BlobStore-Synchronisierung wurde behoben. Nutzern wird empfohlen, das Update einzuspielen, um eine stabilere und sicherere Erfahrung zu erhalten.</p><p><a href="https://www.x-cmd.com/de/blog/251104/">Weiterlesen<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Qt Creator 18.0.0 veröffentlicht: Development Container Support ausprobieren!]]></title>
-            <link>https://www.x-cmd.com/de/blog/251103/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/251103/</guid>
-            <pubDate>Mon, 03 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Qt Creator 18.0.0 wurde offiziell veröffentlicht und brings ein neues Plugin für die Unterstützung von Development Containern mit sich, das die... (2025-11-03 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Qt Creator 18.0.0 wurde offiziell veröffentlicht und brings ein neues Plugin für die Unterstützung von Development Containern mit sich, das die Entwicklung in über <code>devcontainer.json</code> konfigurierten Docker-Containern ermöglicht. Darüber hinaus optimiert dieses Update die Benachrichtigungsmethoden (von allgemeinen Meldungen zu Pop-ups), verbessert Editor-Funktionen (etwa tabbasierte Editoren und das Speichern ohne Formatierung), erweitert die C++- und QML-Unterstützung (einschließlich neuer C++23-Funktionen, Templates und verschachtelter Klassen) und verbessert die Integration von Tools wie CMake und Git.</p><p><a href="https://www.x-cmd.com/de/blog/251103/">Weiterlesen<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Elon Musks KI-Ambitionen: Grokipedia erscheint am Horizont und fordert das Wissensmonopol von Wikipedia heraus?]]></title>
-            <link>https://www.x-cmd.com/de/blog/251102/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/251102/</guid>
-            <pubDate>Sun, 02 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Dieser Artikel stellt die KI-generierte Online-Enzyklopädie Grokipedia vor, die von xAI推出 wurde. Sie soll eine Alternative zu Wikipedia werden, doch... (2025-11-02 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Dieser Artikel stellt die KI-generierte Online-Enzyklopädie Grokipedia vor, die von xAI推出 wurde. Sie soll eine Alternative zu Wikipedia werden, doch ihre Art der Inhaltserzeugung, mögliche Verzerrungen und die Ähnlichkeit zu Wikipedia haben eine breite Debatte und Kontroversen ausgelöst.</p><p><a href="https://www.x-cmd.com/de/blog/251102/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
