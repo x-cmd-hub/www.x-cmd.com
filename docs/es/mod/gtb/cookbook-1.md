@@ -51,7 +51,7 @@ x gtb meta ls --app # Vista en interfaz interactiva
 
 ## Buscar con DuckDuckGo
 
-El comando `x gtb : [keyword]` usa DuckDuckGo para buscar información relacionada en el sitio Hacker News:
+El comando `x gtb : [keyword]` usa DuckDuckGo para buscar información relacionada en el sitio de Project Gutenberg:
 
 ```bash
 x gtb : dumas  # Buscar "dumas" en DuckDuckGo

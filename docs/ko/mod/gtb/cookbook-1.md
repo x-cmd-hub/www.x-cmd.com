@@ -51,7 +51,7 @@ x gtb meta ls --app # 인터랙티브 UI 보기
 
 ## DuckDuckGo로 검색하기
 
-`x gtb : [keyword]` 명령은 DuckDuckGo를 사용해 Hacker News 웹사이트에서 관련 정보를 검색합니다:
+`x gtb : [keyword]` 명령은 DuckDuckGo를 사용해 Project Gutenberg 웹사이트에서 관련 정보를 검색합니다:
 
 ```bash
 x gtb : dumas  # DuckDuckGo에서 "dumas" 검색

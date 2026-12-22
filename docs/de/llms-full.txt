@@ -78684,7 +78684,7 @@ x gtb meta ls --app # Interaktive Oberfläche
 
 ## Mit DuckDuckGo suchen
 
-Der Befehl `x gtb : [keyword]` nutzt DuckDuckGo, um auf der Hacker-News-Website nach passenden Informationen zu suchen:
+Der Befehl `x gtb : [keyword]` nutzt DuckDuckGo, um auf der Website von Project Gutenberg nach passenden Informationen zu suchen:
 
 ```bash
 x gtb : dumas  # "dumas" bei DuckDuckGo suchen

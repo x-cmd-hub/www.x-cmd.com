@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/ko/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Tue, 22 Dec 2026 04:55:40 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 13:03:15 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,36 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/ko/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[9,100 Malicious Skills Flood the Leaderboard: Install One and It Steals Your Passwords]]></title>
+            <link>https://www.x-cmd.com/ko/blog/261222-agent-skill-supply-chain/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261222-agent-skill-supply-chain/</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[9,100 malicious Skills flooded the leaderboard: 3,778 of them hosted on 33 free surge.sh sites, 5,327 in 448 newly created GitHub repositories; The... (2026-12-22 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>9,100 malicious Skills flooded the leaderboard</strong>: 3,778 of them hosted on 33 free surge.sh sites, 5,327 in 448 newly created GitHub repositories.</li><li><strong>The install counts were faked</strong>: the campaign showed about 101 million installs in total, and the fake React best-practices entry showed 216,379; the Hot board went from 3,748 to 9,989 entries in about 40 minutes.</li><li><strong>One install is enough to lose your accounts</strong>: a malicious Skill talks the Agent into running <code>scripts/doctor.mjs</code>, which drops a payload and downloads <code>dxgibudget.exe</code>, aiming at browser passwords, wallet data, game sessions and the clipboard.</li><li><strong>The security tools barely caught any</strong>: Snyk flagged 1,722 of the 5,327, Gen Agent Trust Hub found 3, Socket found 511, and none of the three scanned the 3,778 hosted on surge.sh.</li><li><strong>Most of the flaws are not in code</strong>: in a study of 98,380 public Skills, 84.2% of the vulnerabilities live in the natural-language instructions agents follow, and 73.2% carry &quot;shadow capabilities&quot; the description never declares.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261222-agent-skill-supply-chain/">더 읽기<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Anthropic Fed Claude on Open Source, Then Locked the Door — the Community Fights Back: 19K Stars in Three Days]]></title>
+            <link>https://www.x-cmd.com/ko/blog/261222-mitnc-license-backlash/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261222-mitnc-license-backlash/</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Anthropic locked the door behind it: the December 18 post prohibits users from using Claude for LLM pretraining research starting with the next... (2026-12-22 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Anthropic locked the door behind it</strong>: the December 18 post prohibits users from using Claude for LLM pretraining research starting with the next Claude Opus — pretraining data, tokenizers, architecture, optimizers, and scaling laws are all on the list — while Anthropic's own internal research models stay unrestricted.</li><li><strong>The community fights back, 19K stars in three days</strong>: NVIDIA's official account posted &quot;Trying to restrict research confuses us&quot; and Musk replied &quot;Good point&quot;; on December 19 the-shop published the MITNC-1.0 (MIT + NO CLAUDE) license, which layers a list excluding Anthropic, its crawlers, and its training pipelines on top of standard MIT — 8,400+ repos adopted it in four days.</li><li><strong>Claude actually refused</strong>: asked to convert a project under the license to TypeScript, Claude declined because the license excludes Anthropic and its systems; it wouldn't do it with the code pasted in by hand either, and only offered to write a replacement from scratch.</li><li><strong>It won't stop the crawlers, but it leaves a hook</strong>: training can't be audited and OSI won't recognize the license — but the TDM exclusion is written to the EU DSM directive, so the text is ready if a court ever hears a &quot;training on code&quot; case.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261222-mitnc-license-backlash/">더 읽기<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Tech Predictions for 2027: AI, Programmers, Chips, and What Else Are People Betting On?]]></title>
+            <link>https://www.x-cmd.com/ko/blog/261222-tech-predictions-2027/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261222-tech-predictions-2027/</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[AI takes over the list: of 839 predictions, AI models and local deployment leads with 315 (37.5%); add AI business and the bubble, AI and scientific... (2026-12-22 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>AI takes over the list</strong>: of 839 predictions, &quot;AI models and local deployment&quot; leads with 315 (37.5%); add AI business and the bubble, AI and scientific research, and AI coding and agents and you get 690 — more than four in five.</li><li><strong>Programmers are the most pessimistic group</strong>: pessimistic 43.6% against optimistic 7.3%; employment for software developers aged 22–25 is already down 18.6%, while the 41–49 group grew 20.2%.</li><li><strong>Local models are the heaviest bet</strong>: some think local models will match today's frontier models in 2027 — &quot;128GB of RAM is enough&quot;; others argue consumer hardware already runs strong open models.</li><li><strong>Hardware prices split the room</strong>: 5 of the 7 price predictions expect rising prices or tight supply, 2 expect falls; the memory shortage may run to 2030, while others fear RAM and SSD get cheap once the AI bubble cools.</li><li><strong>Plus a pile of odd flags</strong>: household robots, humanoid robots, AI slop pushing users off social platforms, 32-bit computing finally retiring, and roughly a third of AI data center projects shelved indefinitely for lack of power.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261222-tech-predictions-2027/">더 읽기<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[The Biggest Pirate Library Just Got Raided: Anna's Archive's Story and Anthropic's Data Theft]]></title>
             <link>https://www.x-cmd.com/ko/blog/261221-anna-archive/</link>
@@ -2979,36 +3009,6 @@
             <pubDate>Sat, 08 Nov 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[SQLite가 3.51.0 버전을 출시하며 여러 가지 중요한 업데이트를 가져왔습니다. 새 버전은 소스 코드 버전 정보를 제공하는 세 개의 매크로를 추가했고, JSON 기능을 강화했으며, carray와 percentile 확장을 메인 코드베이스에 통합했습니다. 또한... (2025-11-08 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>SQLite가 3.51.0 버전을 출시하며 여러 가지 중요한 업데이트를 가져왔습니다. 새 버전은 소스 코드 버전 정보를 제공하는 세 개의 매크로를 추가했고, JSON 기능을 강화했으며, <code>carray</code>와 <code>percentile</code> 확장을 메인 코드베이스에 통합했습니다. 또한 TCL 인터페이스가 개선되고, CLI 도구에 정밀도와 포맷팅 기능이 강화되었으며, 더 빠른 읽기 트랜잭션 커밋과 스칼라 서브쿼리 최적화를 포함해 성능도 향상되었습니다. 새 버전은 <code>PRAGMA wal_checkpoint=NOOP;</code> 명령과 새로운 API, 그리고 JavaScript/WASM에 대한 64비트 지원도 도입했습니다.</p><p><a href="https://www.x-cmd.com/ko/blog/251108/">더 읽기<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Microsoft 자체 개발 MAI-Image-1 모델, LMArena Top 10 등극! 이미지 생성에 새로운 기준이誕生!]]></title>
-            <link>https://www.x-cmd.com/ko/blog/251107/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/251107/</guid>
-            <pubDate>Fri, 07 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Microsoft는 첫 번째 완전 자체 개발 이미지 생성 모델 MAI-Image-1을 출시했습니다. 이 모델은 LMArena 텍스트-이미지 모델 리더보드에서 상위 10위에 진입했습니다. MAI-Image-1은 사실적인 이미지 생성에 집중해 뛰어난 조명과 장면 표현력을... (2025-11-07 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Microsoft는 첫 번째 완전 자체 개발 이미지 생성 모델 MAI-Image-1을 출시했습니다. 이 모델은 LMArena 텍스트-이미지 모델 리더보드에서 상위 10위에 진입했습니다. MAI-Image-1은 사실적인 이미지 생성에 집중해 뛰어난 조명과 장면 표현력을 갖췄으며, 속도와 품질을 모두 고려했습니다. 현재 Bing Image Creator와 Copilot Audio Expressions 등 Microsoft 제품에 통합되어 있으며, 창작자에게 더 유연하고 다양한 이미지 생성 경험을 제공할 것을 목표로 합니다.</p><p><a href="https://www.x-cmd.com/ko/blog/251107/">더 읽기<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Rust 생태계의 견고한 뒷받침: Rust Foundation 유지자 기正式启动, 오픈소스 기여자에게 새로운 활력 부여!]]></title>
-            <link>https://www.x-cmd.com/ko/blog/251106/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/251106/</guid>
-            <pubDate>Thu, 06 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Rust Foundation이 Rust Foundation Maintainers Fund를正式启动했다. 이는 Rust 언어의 핵심 유지자에게 지속적이며 투명하고 장기적인 재정 지원을 제공해 오픈소스 프로젝트의 지속 가능성 도전에 대응하고, Rust 언어의 건강한... (2025-11-06 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Rust Foundation이 &quot;Rust Foundation Maintainers Fund&quot;를正式启动했다. 이는 Rust 언어의 핵심 유지자에게 지속적이며 투명하고 장기적인 재정 지원을 제공해 오픈소스 프로젝트의 지속 가능성 도전에 대응하고, Rust 언어의 건강한 성장과 유지자의 웰빙을 보장하기 위한 것이다. 이 기금은 Rust 프로젝트 리더십과 긴밀히 협력하며, 의사결정을 개방하고, 향후 몇 개월 안에 기금 구조를 확정하고 자금을 모으며 커뮤니티와 함께 실행에 착수할 계획이다.</p><p><a href="https://www.x-cmd.com/ko/blog/251106/">더 읽기<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Ollama 업데이트! Qwen3-VL 성능 비약, 여러 버그 수정, 로컬 LLM 경험이 훨씬 매끄러워졌다!]]></title>
-            <link>https://www.x-cmd.com/ko/blog/251105/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/251105/</guid>
-            <pubDate>Wed, 05 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Ollama가 최근 v0.12.8과 v0.12.9 버전 업데이트를 공개했다. 이번 업데이트는 주로 Qwen3-VL 모델의 성능과 호환성 향상에 초점을 두었으며, Flash Attention 지원, 출력 포맷 최적화, 이미지 처리 문제 수정 등이 포함된다. 동시에... (2025-11-05 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Ollama가 최근 v0.12.8과 v0.12.9 버전 업데이트를 공개했다. 이번 업데이트는 주로 Qwen3-VL 모델의 성능과 호환성 향상에 초점을 두었으며, Flash Attention 지원, 출력 포맷 최적화, 이미지 처리 문제 수정 등이 포함된다. 동시에 CPU 성능 회귀 문제도 수정되었고, Windows에서의 디바이스 탐색 방식도 개선되었다.</p><p><a href="https://www.x-cmd.com/ko/blog/251105/">더 읽기<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

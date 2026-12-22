@@ -78662,7 +78662,7 @@ x gtb meta ls --app # widok w interaktywnym interfejsie
 
 ## Wyszukiwanie za pomocą DuckDuckGo
 
-Polecenie `x gtb : [keyword]` używa DuckDuckGo, aby wyszukać powiązane informacje w serwisie Hacker News:
+Polecenie `x gtb : [keyword]` używa DuckDuckGo, aby wyszukać powiązane informacje w witrynie Project Gutenberg:
 
 ```bash
 x gtb : dumas  # Szukaj "dumas" w DuckDuckGo
