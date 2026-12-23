@@ -46,7 +46,7 @@ Wypisz interaktywnie dostępne modele embeddingu
 x jina reranker model ls
 ```
 
-Ustaw model embeddingu na jina-reranker-v1-base-en
+Ustaw model rerankera na jina-reranker-v1-base-en
 
 ```sh
 x jina reranker model set jina-reranker-v1-base-en

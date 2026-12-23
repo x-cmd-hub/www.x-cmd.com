@@ -19,10 +19,10 @@ Create release for the v0.0.1 tag
 x gh repo release create -r x-cmd/x-cmd --tag v0.0.1
 ```
 
-Upload &lt;file_path&gt; file as &lt;releaese_id&gt; release attachments on &lt;owner/repo&gt; repo
+Upload &lt;file_path&gt; file as &lt;release_id&gt; release attachments on &lt;owner/repo&gt; repo
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 ## Sub Commands
@@ -189,16 +189,16 @@ repo release attachment management
 
 - **Examples**:
 
-List all the attachment resources in the release with ID &lt;releaese_id&gt; in the &lt;owner/repo&gt; repository
+List all the attachment resources in the release with ID &lt;release_id&gt; in the &lt;owner/repo&gt; repository
 
 ```sh
-x gh repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x gh repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-Upload &lt;file_path&gt; file as &lt;releaese_id&gt; release attachments on &lt;owner/repo&gt; repo
+Upload &lt;file_path&gt; file as &lt;release_id&gt; release attachments on &lt;owner/repo&gt; repo
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 Download all attachments from the release with ID &lt;release_id&gt; in the &lt;owner/repo&gt; repository
@@ -228,10 +228,10 @@ List repo release attachments
 
 - **Examples**:
 
-List all the attachment resources in the release with ID &lt;releaese_id&gt; in the &lt;owner/repo&gt; repository
+List all the attachment resources in the release with ID &lt;release_id&gt; in the &lt;owner/repo&gt; repository
 
 ```sh
-x gh repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x gh repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **Usage**:
@@ -274,10 +274,10 @@ Upload a repo release attachment
 
 - **Examples**:
 
-Upload &lt;file_path&gt; file as &lt;releaese_id&gt; release attachments on &lt;owner/repo&gt; repo
+Upload &lt;file_path&gt; file as &lt;release_id&gt; release attachments on &lt;owner/repo&gt; repo
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Usage**:

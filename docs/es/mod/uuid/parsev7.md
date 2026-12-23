@@ -15,7 +15,8 @@ Extraer la marca de tiempo Unix en milisegundos codificada de una cadena UUIDv7
 | [x uuid parsev7 es](#x-uuid-parsev7-es) |  |
 | [x uuid parsev7 fr](#x-uuid-parsev7-fr) |  |
 | [x uuid parsev7 it](#x-uuid-parsev7-it) |  |
-| [x uuid parsev7 pt](#x-uuid-parsev7-pt) |  |
+| [x uuid parsev7 pt-br](#x-uuid-parsev7-pt-br) |  |
+| [x uuid parsev7 pt-pt](#x-uuid-parsev7-pt-pt) |  |
 | [x uuid parsev7 ru](#x-uuid-parsev7-ru) |  |
 | [x uuid parsev7 uk](#x-uuid-parsev7-uk) |  |
 | [x uuid parsev7 ja](#x-uuid-parsev7-ja) |  |
@@ -95,7 +96,7 @@ x uuid parsev7 fr
 x uuid parsev7 it
 ```
 
-### x uuid parsev7 pt
+### x uuid parsev7 pt-br
 
 
 
@@ -103,7 +104,18 @@ x uuid parsev7 it
 - **Uso**:
 
 ```sh
-x uuid parsev7 pt
+x uuid parsev7 pt-br
+```
+
+### x uuid parsev7 pt-pt
+
+
+
+
+- **Uso**:
+
+```sh
+x uuid parsev7 pt-pt
 ```
 
 ### x uuid parsev7 ru

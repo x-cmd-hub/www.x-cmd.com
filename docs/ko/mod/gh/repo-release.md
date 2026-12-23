@@ -19,10 +19,10 @@ v0.0.1 태그의 릴리스 생성
 x gh repo release create -r x-cmd/x-cmd --tag v0.0.1
 ```
 
-파일 &lt;file_path&gt; 를 &lt;owner/repo&gt; 저장소의 릴리스 &lt;releaese_id&gt; 첨부 파일로 업로드
+파일 &lt;file_path&gt; 를 &lt;owner/repo&gt; 저장소의 릴리스 &lt;release_id&gt; 첨부 파일로 업로드
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 ## 하위 명령
@@ -189,16 +189,16 @@ x gh repo release rm <#1>
 
 - **예시**:
 
-&lt;owner/repo&gt; 저장소에서 ID가 &lt;releaese_id&gt;인 릴리스의 모든 첨부 리소스 보기
+&lt;owner/repo&gt; 저장소에서 ID가 &lt;release_id&gt;인 릴리스의 모든 첨부 리소스 보기
 
 ```sh
-x gh repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x gh repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-&lt;owner/repo&gt; 저장소에서 &lt;releaese_id&gt; 릴리스의 첨부 파일로 &lt;file_path&gt; 업로드
+&lt;owner/repo&gt; 저장소에서 &lt;release_id&gt; 릴리스의 첨부 파일로 &lt;file_path&gt; 업로드
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 &lt;owner/repo&gt; 저장소에서 ID가 &lt;release_id&gt;인 릴리스의 모든 첨부 파일 다운로드
@@ -228,10 +228,10 @@ x gh repo release attachment downloadall --repo <owner/repo> <release_id>
 
 - **예시**:
 
-&lt;owner/repo&gt; 저장소에서 ID가 &lt;releaese_id&gt;인 릴리스의 모든 첨부 리소스 보기
+&lt;owner/repo&gt; 저장소에서 ID가 &lt;release_id&gt;인 릴리스의 모든 첨부 리소스 보기
 
 ```sh
-x gh repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x gh repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **사용법**:
@@ -274,10 +274,10 @@ x gh repo release attachment|asset info <#1>
 
 - **예시**:
 
-&lt;owner/repo&gt; 저장소에서 &lt;releaese_id&gt; 릴리스의 첨부 파일로 &lt;file_path&gt; 업로드
+&lt;owner/repo&gt; 저장소에서 &lt;release_id&gt; 릴리스의 첨부 파일로 &lt;file_path&gt; 업로드
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **사용법**:

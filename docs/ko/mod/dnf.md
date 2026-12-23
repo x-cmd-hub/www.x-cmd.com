@@ -69,5 +69,5 @@ x dnf [SUB_COMMAND] <#n>
 | ------- | ------- |
 | [x dnf fz](/ko/mod/dnf/fz.md) | fzf를 대화형 UI로 사용하여 설치할 애플리케이션 선택 |
 | [x dnf install](/ko/mod/dnf/install.md) | dnf를 사용하여 애플리케이션 설치 |
-| [x dnf mirror](/ko/mod/dnf/mirror.md) | debian/ubuntu 용 dnf 미러 설정 |
+| [x dnf mirror](/ko/mod/dnf/mirror.md) | dnf 미러 설정 |
 | [x dnf proxy](/ko/mod/dnf/proxy.md) | dnf가 현재 사용하는 프록시를 표시하거나 변경 |

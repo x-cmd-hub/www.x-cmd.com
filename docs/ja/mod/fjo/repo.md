@@ -937,10 +937,10 @@ x-cmd/x-cmd リポジトリで v0.0.1 タグのリリースを作成
 x fjo repo release create --repo x-cmd/x-cmd --tag v0.0.1
 ```
 
-&lt;file_path&gt; ファイルを &lt;owner/repo&gt; リポジトリの &lt;releaese_id&gt; リリースの添付としてアップロード
+&lt;file_path&gt; ファイルを &lt;owner/repo&gt; リポジトリの &lt;release_id&gt; リリースの添付としてアップロード
 
 ```sh
-x fjo repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x fjo repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **サブコマンド**:
@@ -1123,16 +1123,16 @@ x fjo repo release latest
 
 - **使用例**:
 
-&lt;owner/repo&gt; リポジトリ内の ID &lt;releaese_id&gt; のリリースに含まれるすべての添付リソースを一覧表示
+&lt;owner/repo&gt; リポジトリ内の ID &lt;release_id&gt; のリリースに含まれるすべての添付リソースを一覧表示
 
 ```sh
-x fjo repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x fjo repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-ファイル &lt;file_path&gt; を &lt;owner/repo&gt; リポジトリの &lt;releaese_id&gt; リリースの添付ファイルとしてアップロード
+ファイル &lt;file_path&gt; を &lt;owner/repo&gt; リポジトリの &lt;release_id&gt; リリースの添付ファイルとしてアップロード
 
 ```sh
-x fjo repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x fjo repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 &lt;owner/repo&gt; リポジトリ内の ID &lt;release_id&gt; のリリースからすべての添付ファイルをダウンロード
@@ -1162,10 +1162,10 @@ x fjo repo release attachment downloadall --repo <owner/repo> <release_id>
 
 - **使用例**:
 
-&lt;owner/repo&gt; リポジトリ内の ID &lt;releaese_id&gt; のリリースに含まれるすべての添付リソースを一覧表示
+&lt;owner/repo&gt; リポジトリ内の ID &lt;release_id&gt; のリリースに含まれるすべての添付リソースを一覧表示
 
 ```sh
-x fjo repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x fjo repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **使用方法**:
@@ -1184,7 +1184,7 @@ x fjo repo release attachment|asset ls
 &lt;owner/repo&gt; リポジトリ内の ID &lt;attachment_id&gt; の添付リソースの情報を表示
 
 ```sh
-x fjo repo release attachment info --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x fjo repo release attachment info --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **使用方法**:
@@ -1208,10 +1208,10 @@ x fjo repo release attachment|asset info <#1>
 
 - **使用例**:
 
-ファイル &lt;file_path&gt; を &lt;owner/repo&gt; リポジトリの &lt;releaese_id&gt; リリースの添付ファイルとしてアップロード
+ファイル &lt;file_path&gt; を &lt;owner/repo&gt; リポジトリの &lt;release_id&gt; リリースの添付ファイルとしてアップロード
 
 ```sh
-x fjo repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x fjo repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **使用方法**:
@@ -1238,7 +1238,7 @@ x fjo repo release attachment|asset upload <#1>
 &lt;owner/repo&gt; リポジトリ内の添付ファイルの名前を変更
 
 ```sh
-x fjo repo release attachment edit --repo <owner/repo> --release_id <releaese_id> --name <file_name> <attachment_id>
+x fjo repo release attachment edit --repo <owner/repo> --release_id <release_id> --name <file_name> <attachment_id>
 ```
 
 - **使用方法**:
@@ -1265,7 +1265,7 @@ x fjo repo release attachment|asset edit|ed <#1>
 &lt;owner/repo&gt; リポジトリ内の ID &lt;attachment_id&gt; の添付リソースを削除
 
 ```sh
-x fjo repo release attachment rm --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x fjo repo release attachment rm --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **使用方法**:
@@ -1292,7 +1292,7 @@ x fjo repo release attachment|asset rm <#1>
 &lt;owner/repo&gt; リポジトリ内の ID &lt;attachment_id&gt; の添付リソースをダウンロード
 
 ```sh
-x fjo repo release attachment download --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x fjo repo release attachment download --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **使用方法**:

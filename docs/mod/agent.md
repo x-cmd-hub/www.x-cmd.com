@@ -46,7 +46,7 @@ It reverses what `setup` did: removes the x-cmd prompts and skill0 symlinks that
 :::
 
 ::: tip claude-code requires 2.1.41+ for `claude auth` subcommand
-Upgrade: `x env use claude-code` or `npm install -g @anthropics/claude-code`
+Upgrade: `x env use claude-code` or `npm install -g @anthropic-ai/claude-code`
 :::
 
 

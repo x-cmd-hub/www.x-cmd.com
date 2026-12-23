@@ -69,5 +69,5 @@ x dnf [SUB_COMMAND] <#n>
 | ------- | ------- |
 | [x dnf fz](/de/mod/dnf/fz.md) | fzf als interaktive Benutzeroberfläche verwenden, um die zu installierenden Anwendungen auszuwählen |
 | [x dnf install](/de/mod/dnf/install.md) | Anwendungen mit dnf installieren |
-| [x dnf mirror](/de/mod/dnf/mirror.md) | Den dnf-Spiegel für Debian/Ubuntu festlegen |
+| [x dnf mirror](/de/mod/dnf/mirror.md) | Den dnf-Spiegel festlegen |
 | [x dnf proxy](/de/mod/dnf/proxy.md) | Den aktuell von dnf verwendeten Proxy anzeigen oder ändern |

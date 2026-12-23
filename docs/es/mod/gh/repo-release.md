@@ -19,10 +19,10 @@ Crear una versión para la etiqueta v0.0.1
 x gh repo release create -r x-cmd/x-cmd --tag v0.0.1
 ```
 
-Subir el archivo &lt;file_path&gt; como adjunto de la versión &lt;releaese_id&gt; en el repositorio &lt;owner/repo&gt;
+Subir el archivo &lt;file_path&gt; como adjunto de la versión &lt;release_id&gt; en el repositorio &lt;owner/repo&gt;
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 ## Subcomandos
@@ -189,16 +189,16 @@ Gestión de los adjuntos de la versión
 
 - **Ejemplos**:
 
-Listar todos los recursos adjuntos de la versión con ID &lt;releaese_id&gt; en el repositorio &lt;owner/repo&gt;
+Listar todos los recursos adjuntos de la versión con ID &lt;release_id&gt; en el repositorio &lt;owner/repo&gt;
 
 ```sh
-x gh repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x gh repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-Subir el archivo &lt;file_path&gt; como adjunto de la versión &lt;releaese_id&gt; en el repositorio &lt;owner/repo&gt;
+Subir el archivo &lt;file_path&gt; como adjunto de la versión &lt;release_id&gt; en el repositorio &lt;owner/repo&gt;
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 Descargar todos los adjuntos de la versión con ID &lt;release_id&gt; en el repositorio &lt;owner/repo&gt;
@@ -228,10 +228,10 @@ Listar los adjuntos de la versión
 
 - **Ejemplos**:
 
-Listar todos los recursos adjuntos de la versión con ID &lt;releaese_id&gt; en el repositorio &lt;owner/repo&gt;
+Listar todos los recursos adjuntos de la versión con ID &lt;release_id&gt; en el repositorio &lt;owner/repo&gt;
 
 ```sh
-x gh repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x gh repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **Uso**:
@@ -274,10 +274,10 @@ Subir un adjunto de la versión
 
 - **Ejemplos**:
 
-Subir el archivo &lt;file_path&gt; como adjunto de la versión &lt;releaese_id&gt; en el repositorio &lt;owner/repo&gt;
+Subir el archivo &lt;file_path&gt; como adjunto de la versión &lt;release_id&gt; en el repositorio &lt;owner/repo&gt;
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Uso**:

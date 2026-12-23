@@ -7,7 +7,7 @@ Mistral이 제공하는 AI 서비스를 사용하기
 
 
 ::: tip
-- mistral API 키 얻기: mistral: https://console.mistral.ai/api-keys/
+- mistral API 키 얻기: https://console.mistral.ai/api-keys/
 - 대화형 환경에서는 `x mistral init` 로 설정을 초기화할 수 있습니다. 설정은 로컬에 저장됩니다.
 - `x mistral --cfg apikey=<apikey>` 명령을 실행하여 API 키를 추가합니다.
 :::

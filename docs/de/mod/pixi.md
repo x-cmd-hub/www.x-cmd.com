@@ -5,7 +5,7 @@ url: /de/mod/pixi.md
 
 Pixi ist ein plattformübergreifender, mehrsprachiger Paketmanager und Workflow-Tool auf Basis des conda-Ökosystems. Die offizielle Website ist https://prefix.dev/
 
-Dieses Modul verwendet zunächst jede in der aktuellen Umgebung verfügbare PixiJS-Installation. Wird keine gefunden, führt es automatisch `x pixi --install` aus, um Pixi zu installieren und zu aktivieren.
+Dieses Modul verwendet zunächst jede in der aktuellen Umgebung verfügbare Pixi-Installation. Wird keine gefunden, führt es automatisch `x pixi --install` aus, um Pixi zu installieren und zu aktivieren.
 
 Dieses Modul soll vor allem die Benutzererfahrung beim Installieren und Verwenden von Pixi verbessern, etwa durch den Codeberg-Pixi-Spiegelserver, der die Download-Geschwindigkeit für Benutzer in China erhöht.
 

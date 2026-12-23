@@ -62,7 +62,7 @@ x umami event ls <#1>
 
 | Argumento | Descripción |
 | ------- | ------- |
-| `#1` | sitio web &lt;name&gt; o .id=&lt;workflow_id&gt; |
+| `#1` | sitio web &lt;name&gt; o .id=&lt;websiteId&gt; |
 
 
 ### x umami event field
@@ -107,7 +107,7 @@ x umami event field <#1>
 
 | Argumento | Descripción |
 | ------- | ------- |
-| `#1` | sitio web &lt;name&gt; o .id=&lt;workflow_id&gt; |
+| `#1` | sitio web &lt;name&gt; o .id=&lt;websiteId&gt; |
 
 
 ### x umami event stat
@@ -146,4 +146,4 @@ x umami event stat <#1>
 
 | Argumento | Descripción |
 | ------- | ------- |
-| `#1` | sitio web &lt;name&gt; o .id=&lt;workflow_id&gt; |
+| `#1` | sitio web &lt;name&gt; o .id=&lt;websiteId&gt; |

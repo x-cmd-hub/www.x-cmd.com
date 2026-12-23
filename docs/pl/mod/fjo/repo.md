@@ -937,10 +937,10 @@ Utwórz wydanie dla tagu v0.0.1 w repozytorium x-cmd/x-cmd
 x fjo repo release create --repo x-cmd/x-cmd --tag v0.0.1
 ```
 
-Prześlij plik &lt;file_path&gt; jako załącznik wydania &lt;releaese_id&gt; w repozytorium &lt;owner/repo&gt;
+Prześlij plik &lt;file_path&gt; jako załącznik wydania &lt;release_id&gt; w repozytorium &lt;owner/repo&gt;
 
 ```sh
-x fjo repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x fjo repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Podpolecenia**:
@@ -1123,16 +1123,16 @@ Zarządzanie załącznikami wydań repozytorium
 
 - **Przykłady**:
 
-Lista wszystkich zasobów załączników w wydaniu o ID &lt;releaese_id&gt; w repozytorium &lt;owner/repo&gt;
+Lista wszystkich zasobów załączników w wydaniu o ID &lt;release_id&gt; w repozytorium &lt;owner/repo&gt;
 
 ```sh
-x fjo repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x fjo repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-Prześlij plik &lt;file_path&gt; jako załączniki wydania &lt;releaese_id&gt; w repozytorium &lt;owner/repo&gt;
+Prześlij plik &lt;file_path&gt; jako załączniki wydania &lt;release_id&gt; w repozytorium &lt;owner/repo&gt;
 
 ```sh
-x fjo repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x fjo repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 Pobierz wszystkie załączniki z wydania o ID &lt;release_id&gt; w repozytorium &lt;owner/repo&gt;
@@ -1162,10 +1162,10 @@ Lista załączników wydań repozytorium
 
 - **Przykłady**:
 
-Lista wszystkich zasobów załączników w wydaniu o ID &lt;releaese_id&gt; w repozytorium &lt;owner/repo&gt;
+Lista wszystkich zasobów załączników w wydaniu o ID &lt;release_id&gt; w repozytorium &lt;owner/repo&gt;
 
 ```sh
-x fjo repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x fjo repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **Użycie**:
@@ -1184,7 +1184,7 @@ Pobierz informacje o załączniku wydania repozytorium
 Pokaż informacje o zasobie załącznika o ID &lt;attachment_id&gt; w repozytorium &lt;owner/repo&gt;
 
 ```sh
-x fjo repo release attachment info --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x fjo repo release attachment info --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **Użycie**:
@@ -1208,10 +1208,10 @@ Prześlij załącznik wydania repozytorium
 
 - **Przykłady**:
 
-Prześlij plik &lt;file_path&gt; jako załączniki wydania &lt;releaese_id&gt; w repozytorium &lt;owner/repo&gt;
+Prześlij plik &lt;file_path&gt; jako załączniki wydania &lt;release_id&gt; w repozytorium &lt;owner/repo&gt;
 
 ```sh
-x fjo repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x fjo repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Użycie**:
@@ -1238,7 +1238,7 @@ Edytuj informacje o załączniku wydania repozytorium
 Zmień nazwy załączników w repozytorium &lt;owner/repo&gt;
 
 ```sh
-x fjo repo release attachment edit --repo <owner/repo> --release_id <releaese_id> --name <file_name> <attachment_id>
+x fjo repo release attachment edit --repo <owner/repo> --release_id <release_id> --name <file_name> <attachment_id>
 ```
 
 - **Użycie**:
@@ -1265,7 +1265,7 @@ Usuń załącznik wydania repozytorium
 Usuń zasób załącznika o ID &lt;attachment_id&gt; w repozytorium &lt;owner/repo&gt;
 
 ```sh
-x fjo repo release attachment rm --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x fjo repo release attachment rm --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **Użycie**:
@@ -1292,7 +1292,7 @@ Pobierz wskazane zasoby załączników repozytorium
 Pobierz zasób załącznika o ID &lt;attachment_id&gt; w repozytorium &lt;owner/repo&gt;
 
 ```sh
-x fjo repo release attachment download --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x fjo repo release attachment download --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **Użycie**:

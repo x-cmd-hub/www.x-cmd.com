@@ -7,7 +7,7 @@ Die Konfiguration im interaktiven Modus initialisieren
 
 
 ::: tip
-Mistral-API-Key erhalten: mistral: https://console.mistral.ai/api-keys/
+Mistral-API-Key erhalten: https://console.mistral.ai/api-keys/
 :::
 
 

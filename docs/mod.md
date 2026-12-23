@@ -199,7 +199,7 @@ url: /mod.md
 - [x pkg](/mod/pkg.md): Package manager
 - [x eget](/mod/eget.md): Pull first-hand, ready-to-run binaries straight from the project's official repo, any version latest to legacy; plus bare-name one-step install — no sudo, with built-in hosted acceleration for the China region
 - [x cosmo](/mod/cosmo.md): Run the application built by Cosmopolitan
-- [x asdf](/mod/asdf.md): Designed to enhance adsf
+- [x asdf](/mod/asdf.md): Designed to enhance asdf
 - [x pixi](/mod/pixi.md): Enhanced modules for pixi
 - [x pkgx](/mod/pkgx.md): Enhanced modules for pkgx
 - [x apt](/mod/apt.md): apt command enhancements

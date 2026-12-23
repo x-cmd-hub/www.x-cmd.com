@@ -7,7 +7,7 @@ Inicializar la configuración en modo interactivo
 
 
 ::: tip
-Obtener la clave de API de mistral: mistral: https://console.mistral.ai/api-keys/
+Obtener la clave de API de mistral: https://console.mistral.ai/api-keys/
 :::
 
 

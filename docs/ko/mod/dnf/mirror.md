@@ -3,7 +3,7 @@ url: /ko/mod/dnf/mirror.md
 ---
 # x dnf mirror
 
-debian/ubuntu 용 dnf 미러 설정
+dnf 미러 설정
 
 ## 하위 명령
 

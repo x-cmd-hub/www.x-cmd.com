@@ -31,7 +31,7 @@ Muestra los colores aproximados para el rojo
 x colr --red
 ```
 
-Encuentra colores similares a rgb(0128,0)
+Encuentra colores similares a rgb(0,128,0)
 
 ```sh
 x colr 0,128,0

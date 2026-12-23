@@ -1004,16 +1004,16 @@ Verwaltung der Release-Anhänge
 
 - **Beispiele**:
 
-Release-Anhänge von &lt;releaese_id&gt; im Repository &lt;owner/repo&gt; auflisten
+Release-Anhänge von &lt;release_id&gt; im Repository &lt;owner/repo&gt; auflisten
 
 ```sh
-x tea repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x tea repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-Datei &lt;file_path&gt; als Release-Anhang von &lt;releaese_id&gt; ins Repository &lt;owner/repo&gt; hochladen
+Datei &lt;file_path&gt; als Release-Anhang von &lt;release_id&gt; ins Repository &lt;owner/repo&gt; hochladen
 
 ```sh
-x tea repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x tea repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Unterbefehle**:

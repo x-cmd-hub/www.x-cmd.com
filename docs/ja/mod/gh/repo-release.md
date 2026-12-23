@@ -19,10 +19,10 @@ v0.0.1 タグのリリースを作成する
 x gh repo release create -r x-cmd/x-cmd --tag v0.0.1
 ```
 
-ファイル &lt;file_path&gt; を &lt;owner/repo&gt; リポジトリのリリース &lt;releaese_id&gt; の添付ファイルとしてアップロードする
+ファイル &lt;file_path&gt; を &lt;owner/repo&gt; リポジトリのリリース &lt;release_id&gt; の添付ファイルとしてアップロードする
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 ## サブコマンド
@@ -189,16 +189,16 @@ x gh repo release rm <#1>
 
 - **使用例**:
 
-&lt;owner/repo&gt; リポジトリの ID が &lt;releaese_id&gt; のリリースにあるすべての添付リソースを一覧表示する
+&lt;owner/repo&gt; リポジトリの ID が &lt;release_id&gt; のリリースにあるすべての添付リソースを一覧表示する
 
 ```sh
-x gh repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x gh repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-&lt;owner/repo&gt; リポジトリの &lt;releaese_id&gt; リリースの添付ファイルとして &lt;file_path&gt; をアップロードする
+&lt;owner/repo&gt; リポジトリの &lt;release_id&gt; リリースの添付ファイルとして &lt;file_path&gt; をアップロードする
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 &lt;owner/repo&gt; リポジトリの ID が &lt;release_id&gt; のリリースからすべての添付ファイルをダウンロードする
@@ -228,10 +228,10 @@ x gh repo release attachment downloadall --repo <owner/repo> <release_id>
 
 - **使用例**:
 
-&lt;owner/repo&gt; リポジトリの ID が &lt;releaese_id&gt; のリリースにあるすべての添付リソースを一覧表示する
+&lt;owner/repo&gt; リポジトリの ID が &lt;release_id&gt; のリリースにあるすべての添付リソースを一覧表示する
 
 ```sh
-x gh repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x gh repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **使用方法**:
@@ -274,10 +274,10 @@ x gh repo release attachment|asset info <#1>
 
 - **使用例**:
 
-&lt;owner/repo&gt; リポジトリの &lt;releaese_id&gt; リリースの添付ファイルとして &lt;file_path&gt; をアップロードする
+&lt;owner/repo&gt; リポジトリの &lt;release_id&gt; リリースの添付ファイルとして &lt;file_path&gt; をアップロードする
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **使用方法**:

@@ -14,7 +14,7 @@ Sandbox de aplicaciones basada en Alpine
 
 Planes futuros:
 - Adaptación a entornos de ejecución de contenedores como Podman
-- Integrar herramientas como x-cmd, pixi, adsf y pkgx de forma adecuada para ampliar la funcionalidad
+- Integrar herramientas como x-cmd, pixi, asdf y pkgx de forma adecuada para ampliar la funcionalidad
 :::
 
 ::: tip

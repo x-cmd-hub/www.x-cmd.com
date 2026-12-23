@@ -937,10 +937,10 @@ Crear una versión para la etiqueta v0.0.1 en el repositorio x-cmd/x-cmd
 x cb repo release create --repo x-cmd/x-cmd --tag v0.0.1
 ```
 
-Subir el archivo &lt;file_path&gt; como adjunto de la versión &lt;releaese_id&gt; en el repositorio &lt;owner/repo&gt;
+Subir el archivo &lt;file_path&gt; como adjunto de la versión &lt;release_id&gt; en el repositorio &lt;owner/repo&gt;
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Subcomandos**:
@@ -1123,16 +1123,16 @@ Gestión de los archivos adjuntos de las versiones publicadas del repositorio
 
 - **Ejemplos**:
 
-Listar todos los archivos adjuntos de la versión publicada con ID &lt;releaese_id&gt; del repositorio &lt;owner/repo&gt;
+Listar todos los archivos adjuntos de la versión publicada con ID &lt;release_id&gt; del repositorio &lt;owner/repo&gt;
 
 ```sh
-x cb repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x cb repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-Subir el archivo &lt;file_path&gt; como archivos adjuntos de la versión publicada &lt;releaese_id&gt; en el repositorio &lt;owner/repo&gt;
+Subir el archivo &lt;file_path&gt; como archivos adjuntos de la versión publicada &lt;release_id&gt; en el repositorio &lt;owner/repo&gt;
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 Descargar todos los archivos adjuntos de la versión publicada con ID &lt;release_id&gt; del repositorio &lt;owner/repo&gt;
@@ -1162,10 +1162,10 @@ Listar los archivos adjuntos de las versiones publicadas del repositorio
 
 - **Ejemplos**:
 
-Listar todos los archivos adjuntos de la versión publicada con ID &lt;releaese_id&gt; del repositorio &lt;owner/repo&gt;
+Listar todos los archivos adjuntos de la versión publicada con ID &lt;release_id&gt; del repositorio &lt;owner/repo&gt;
 
 ```sh
-x cb repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x cb repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **Uso**:
@@ -1184,7 +1184,7 @@ Obtener la información de un archivo adjunto de una versión publicada del repo
 Mostrar la información del archivo adjunto con ID &lt;attachment_id&gt; del repositorio &lt;owner/repo&gt;
 
 ```sh
-x cb repo release attachment info --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment info --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **Uso**:
@@ -1208,10 +1208,10 @@ Subir un archivo adjunto de una versión publicada del repositorio
 
 - **Ejemplos**:
 
-Subir el archivo &lt;file_path&gt; como archivos adjuntos de la versión publicada &lt;releaese_id&gt; en el repositorio &lt;owner/repo&gt;
+Subir el archivo &lt;file_path&gt; como archivos adjuntos de la versión publicada &lt;release_id&gt; en el repositorio &lt;owner/repo&gt;
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Uso**:
@@ -1238,7 +1238,7 @@ Editar la información del archivo adjunto de una versión publicada del reposit
 Cambiar el nombre de los archivos adjuntos del repositorio &lt;owner/repo&gt;
 
 ```sh
-x cb repo release attachment edit --repo <owner/repo> --release_id <releaese_id> --name <file_name> <attachment_id>
+x cb repo release attachment edit --repo <owner/repo> --release_id <release_id> --name <file_name> <attachment_id>
 ```
 
 - **Uso**:
@@ -1265,7 +1265,7 @@ Eliminar un archivo adjunto de una versión publicada del repositorio
 Eliminar el archivo adjunto con ID &lt;attachment_id&gt; del repositorio &lt;owner/repo&gt;
 
 ```sh
-x cb repo release attachment rm --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment rm --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **Uso**:
@@ -1292,7 +1292,7 @@ Descargar los archivos adjuntos especificados del repositorio
 Descargar el archivo adjunto con ID &lt;attachment_id&gt; del repositorio &lt;owner/repo&gt;
 
 ```sh
-x cb repo release attachment download --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment download --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **Uso**:

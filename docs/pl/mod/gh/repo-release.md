@@ -19,10 +19,10 @@ Utwórz wydanie dla tagu v0.0.1
 x gh repo release create -r x-cmd/x-cmd --tag v0.0.1
 ```
 
-Prześlij plik &lt;file_path&gt; jako załącznik wydania &lt;releaese_id&gt; w repozytorium &lt;owner/repo&gt;
+Prześlij plik &lt;file_path&gt; jako załącznik wydania &lt;release_id&gt; w repozytorium &lt;owner/repo&gt;
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 ## Podpolecenia
@@ -189,16 +189,16 @@ Zarządzanie załącznikami wydania
 
 - **Przykłady**:
 
-Wypisz wszystkie zasoby załączników wydania o ID &lt;releaese_id&gt; w repozytorium &lt;owner/repo&gt;
+Wypisz wszystkie zasoby załączników wydania o ID &lt;release_id&gt; w repozytorium &lt;owner/repo&gt;
 
 ```sh
-x gh repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x gh repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-Prześlij plik &lt;file_path&gt; jako załącznik wydania &lt;releaese_id&gt; w repozytorium &lt;owner/repo&gt;
+Prześlij plik &lt;file_path&gt; jako załącznik wydania &lt;release_id&gt; w repozytorium &lt;owner/repo&gt;
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 Pobierz wszystkie załączniki z wydania o ID &lt;release_id&gt; w repozytorium &lt;owner/repo&gt;
@@ -228,10 +228,10 @@ Lista załączników wydania
 
 - **Przykłady**:
 
-Wypisz wszystkie zasoby załączników wydania o ID &lt;releaese_id&gt; w repozytorium &lt;owner/repo&gt;
+Wypisz wszystkie zasoby załączników wydania o ID &lt;release_id&gt; w repozytorium &lt;owner/repo&gt;
 
 ```sh
-x gh repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x gh repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **Użycie**:
@@ -274,10 +274,10 @@ Prześlij załącznik wydania
 
 - **Przykłady**:
 
-Prześlij plik &lt;file_path&gt; jako załącznik wydania &lt;releaese_id&gt; w repozytorium &lt;owner/repo&gt;
+Prześlij plik &lt;file_path&gt; jako załącznik wydania &lt;release_id&gt; w repozytorium &lt;owner/repo&gt;
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Użycie**:

@@ -3,7 +3,7 @@ url: /mod/dnf/mirror.md
 ---
 # x dnf mirror
 
-Setting the dnf mirror for debian/ubuntu
+Setting the dnf mirror
 
 ## Sub Commands
 

@@ -15,7 +15,8 @@ UUIDv7 문자열에 인코딩된 밀리초 Unix 타임스탬프를 추출
 | [x uuid parsev7 es](#x-uuid-parsev7-es) |  |
 | [x uuid parsev7 fr](#x-uuid-parsev7-fr) |  |
 | [x uuid parsev7 it](#x-uuid-parsev7-it) |  |
-| [x uuid parsev7 pt](#x-uuid-parsev7-pt) |  |
+| [x uuid parsev7 pt-br](#x-uuid-parsev7-pt-br) |  |
+| [x uuid parsev7 pt-pt](#x-uuid-parsev7-pt-pt) |  |
 | [x uuid parsev7 ru](#x-uuid-parsev7-ru) |  |
 | [x uuid parsev7 uk](#x-uuid-parsev7-uk) |  |
 | [x uuid parsev7 ja](#x-uuid-parsev7-ja) |  |
@@ -95,7 +96,7 @@ x uuid parsev7 fr
 x uuid parsev7 it
 ```
 
-### x uuid parsev7 pt
+### x uuid parsev7 pt-br
 
 
 
@@ -103,7 +104,18 @@ x uuid parsev7 it
 - **사용법**:
 
 ```sh
-x uuid parsev7 pt
+x uuid parsev7 pt-br
+```
+
+### x uuid parsev7 pt-pt
+
+
+
+
+- **사용법**:
+
+```sh
+x uuid parsev7 pt-pt
 ```
 
 ### x uuid parsev7 ru

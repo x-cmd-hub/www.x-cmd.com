@@ -19,10 +19,10 @@ Release für den v0.0.1-Tag erstellen
 x gh repo release create -r x-cmd/x-cmd --tag v0.0.1
 ```
 
-Datei &lt;file_path&gt; als Release-Anhang &lt;releaese_id&gt; im Repo &lt;owner/repo&gt; hochladen
+Datei &lt;file_path&gt; als Release-Anhang &lt;release_id&gt; im Repo &lt;owner/repo&gt; hochladen
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 ## Unterbefehle
@@ -189,16 +189,16 @@ Verwaltung der Release-Anhänge
 
 - **Beispiele**:
 
-Alle Anhangsressourcen im Release mit der ID &lt;releaese_id&gt; im Repository &lt;owner/repo&gt; auflisten
+Alle Anhangsressourcen im Release mit der ID &lt;release_id&gt; im Repository &lt;owner/repo&gt; auflisten
 
 ```sh
-x gh repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x gh repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-Die Datei &lt;file_path&gt; als Anhang zum Release &lt;releaese_id&gt; im Repository &lt;owner/repo&gt; hochladen
+Die Datei &lt;file_path&gt; als Anhang zum Release &lt;release_id&gt; im Repository &lt;owner/repo&gt; hochladen
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 Alle Anhänge aus dem Release mit der ID &lt;release_id&gt; im Repository &lt;owner/repo&gt; herunterladen
@@ -228,10 +228,10 @@ Release-Anhänge auflisten
 
 - **Beispiele**:
 
-Alle Anhangsressourcen im Release mit der ID &lt;releaese_id&gt; im Repository &lt;owner/repo&gt; auflisten
+Alle Anhangsressourcen im Release mit der ID &lt;release_id&gt; im Repository &lt;owner/repo&gt; auflisten
 
 ```sh
-x gh repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x gh repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **Verwendung**:
@@ -274,10 +274,10 @@ Release-Anhang hochladen
 
 - **Beispiele**:
 
-Die Datei &lt;file_path&gt; als Anhang zum Release &lt;releaese_id&gt; im Repository &lt;owner/repo&gt; hochladen
+Die Datei &lt;file_path&gt; als Anhang zum Release &lt;release_id&gt; im Repository &lt;owner/repo&gt; hochladen
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Verwendung**:

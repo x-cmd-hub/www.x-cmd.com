@@ -1004,16 +1004,16 @@ repo release attachment management
 
 - **Examples**:
 
-List &lt;releaese_id&gt; release attachments on &lt;owner/repo&gt; repo
+List &lt;release_id&gt; release attachments on &lt;owner/repo&gt; repo
 
 ```sh
-x tea repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x tea repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-Upload &lt;file_path&gt; file as &lt;releaese_id&gt; release attachments on &lt;owner/repo&gt; repo
+Upload &lt;file_path&gt; file as &lt;release_id&gt; release attachments on &lt;owner/repo&gt; repo
 
 ```sh
-x tea repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x tea repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Sub Commands**:

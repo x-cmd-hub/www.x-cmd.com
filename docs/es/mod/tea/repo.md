@@ -1004,16 +1004,16 @@ Gestión de adjuntos de versiones del repositorio
 
 - **Ejemplos**:
 
-Listar los adjuntos de la versión &lt;releaese_id&gt; en el repositorio &lt;owner/repo&gt;
+Listar los adjuntos de la versión &lt;release_id&gt; en el repositorio &lt;owner/repo&gt;
 
 ```sh
-x tea repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x tea repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-Subir el archivo &lt;file_path&gt; como adjunto de la versión &lt;releaese_id&gt; en el repositorio &lt;owner/repo&gt;
+Subir el archivo &lt;file_path&gt; como adjunto de la versión &lt;release_id&gt; en el repositorio &lt;owner/repo&gt;
 
 ```sh
-x tea repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x tea repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Subcomandos**:

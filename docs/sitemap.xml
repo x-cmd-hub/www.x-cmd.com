@@ -8,5 +8,6 @@
   <sitemap><loc>https://www.x-cmd.com/sitemap-cwe.xml</loc></sitemap>
   <sitemap><loc>https://www.x-cmd.com/sitemap-deb.xml</loc></sitemap>
   <sitemap><loc>https://www.x-cmd.com/sitemap-rpm.xml</loc></sitemap>
+  <sitemap><loc>https://www.x-cmd.com/sitemap-apk.xml</loc></sitemap>
   <sitemap><loc>https://x-cmd.com/iconbase/sitemap.xml</loc></sitemap>
 </sitemapindex>

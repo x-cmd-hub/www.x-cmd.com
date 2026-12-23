@@ -14,7 +14,7 @@ Piaskownica aplikacji oparta na Alpine
 
 Plany na przyszłość:
 - Dostosowanie do środowisk uruchomieniowych kontenerów, takich jak Podman
-- Odpowiednia integracja narzędzi takich jak x-cmd, pixi, adsf i pkgx w celu rozszerzenia funkcjonalności
+- Odpowiednia integracja narzędzi takich jak x-cmd, pixi, asdf i pkgx w celu rozszerzenia funkcjonalności
 :::
 
 ::: tip

@@ -7,7 +7,7 @@ url: /ja/mod/mistral/init.md
 
 
 ::: tip
-mistral の API キーの取得: mistral: https://console.mistral.ai/api-keys/
+mistral の API キーの取得: https://console.mistral.ai/api-keys/
 :::
 
 

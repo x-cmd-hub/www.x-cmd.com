@@ -1004,16 +1004,16 @@ x tea repo release latest
 
 - **예시**:
 
-&lt;owner/repo&gt; 저장소의 &lt;releaese_id&gt; 릴리스 첨부 파일 목록 표시
+&lt;owner/repo&gt; 저장소의 &lt;release_id&gt; 릴리스 첨부 파일 목록 표시
 
 ```sh
-x tea repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x tea repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-&lt;owner/repo&gt; 저장소의 &lt;releaese_id&gt; 릴리스 첨부 파일로 &lt;file_path&gt; 파일 업로드
+&lt;owner/repo&gt; 저장소의 &lt;release_id&gt; 릴리스 첨부 파일로 &lt;file_path&gt; 파일 업로드
 
 ```sh
-x tea repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x tea repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **하위 명령**:

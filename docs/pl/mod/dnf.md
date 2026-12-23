@@ -69,5 +69,5 @@ x dnf [SUB_COMMAND] <#n>
 | ------- | ------- |
 | [x dnf fz](/pl/mod/dnf/fz.md) | Użyj fzf jako interaktywnego interfejsu, aby wybrać aplikacje, które chcesz zainstalować |
 | [x dnf install](/pl/mod/dnf/install.md) | Zainstaluj aplikacje za pomocą dnf |
-| [x dnf mirror](/pl/mod/dnf/mirror.md) | Ustawianie lustra dnf dla Debiana/Ubuntu |
+| [x dnf mirror](/pl/mod/dnf/mirror.md) | Ustawianie lustra dnf |
 | [x dnf proxy](/pl/mod/dnf/proxy.md) | Wyświetl lub zmień bieżący proxy używany przez dnf |

@@ -937,10 +937,10 @@ x-cmd/x-cmd 저장소의 v0.0.1 태그에 대한 릴리스 생성
 x cb repo release create --repo x-cmd/x-cmd --tag v0.0.1
 ```
 
-&lt;owner/repo&gt; 저장소에 &lt;file_path&gt; 파일을 &lt;releaese_id&gt; 릴리스 첨부 파일로 업로드
+&lt;owner/repo&gt; 저장소에 &lt;file_path&gt; 파일을 &lt;release_id&gt; 릴리스 첨부 파일로 업로드
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **하위 명령**:
@@ -1123,16 +1123,16 @@ x cb repo release latest
 
 - **예시**:
 
-&lt;owner/repo&gt; 저장소에서 ID가 &lt;releaese_id&gt;인 릴리스의 모든 첨부 리소스 보기
+&lt;owner/repo&gt; 저장소에서 ID가 &lt;release_id&gt;인 릴리스의 모든 첨부 리소스 보기
 
 ```sh
-x cb repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x cb repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-파일 &lt;file_path&gt;를 &lt;owner/repo&gt; 저장소의 &lt;releaese_id&gt; 릴리스 첨부 파일로 업로드
+파일 &lt;file_path&gt;를 &lt;owner/repo&gt; 저장소의 &lt;release_id&gt; 릴리스 첨부 파일로 업로드
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 &lt;owner/repo&gt; 저장소에서 ID가 &lt;release_id&gt;인 릴리스의 모든 첨부 파일 다운로드
@@ -1162,10 +1162,10 @@ x cb repo release attachment downloadall --repo <owner/repo> <release_id>
 
 - **예시**:
 
-&lt;owner/repo&gt; 저장소에서 ID가 &lt;releaese_id&gt;인 릴리스의 모든 첨부 리소스 보기
+&lt;owner/repo&gt; 저장소에서 ID가 &lt;release_id&gt;인 릴리스의 모든 첨부 리소스 보기
 
 ```sh
-x cb repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x cb repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **사용법**:
@@ -1184,7 +1184,7 @@ x cb repo release attachment|asset ls
 &lt;owner/repo&gt; 저장소에서 ID가 &lt;attachment_id&gt;인 첨부 리소스의 정보 보기
 
 ```sh
-x cb repo release attachment info --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment info --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **사용법**:
@@ -1208,10 +1208,10 @@ x cb repo release attachment|asset info <#1>
 
 - **예시**:
 
-파일 &lt;file_path&gt;를 &lt;owner/repo&gt; 저장소의 &lt;releaese_id&gt; 릴리스 첨부 파일로 업로드
+파일 &lt;file_path&gt;를 &lt;owner/repo&gt; 저장소의 &lt;release_id&gt; 릴리스 첨부 파일로 업로드
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **사용법**:
@@ -1238,7 +1238,7 @@ x cb repo release attachment|asset upload <#1>
 &lt;owner/repo&gt; 저장소의 첨부 파일 이름 변경
 
 ```sh
-x cb repo release attachment edit --repo <owner/repo> --release_id <releaese_id> --name <file_name> <attachment_id>
+x cb repo release attachment edit --repo <owner/repo> --release_id <release_id> --name <file_name> <attachment_id>
 ```
 
 - **사용법**:
@@ -1265,7 +1265,7 @@ x cb repo release attachment|asset edit|ed <#1>
 &lt;owner/repo&gt; 저장소에서 ID가 &lt;attachment_id&gt;인 첨부 리소스 삭제
 
 ```sh
-x cb repo release attachment rm --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment rm --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **사용법**:
@@ -1292,7 +1292,7 @@ x cb repo release attachment|asset rm <#1>
 &lt;owner/repo&gt; 저장소에서 ID가 &lt;attachment_id&gt;인 첨부 리소스 다운로드
 
 ```sh
-x cb repo release attachment download --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment download --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **사용법**:

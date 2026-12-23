@@ -7,7 +7,7 @@ Mistral が提供する AI サービスを利用する
 
 
 ::: tip
-- mistral の API キーの取得: mistral: https://console.mistral.ai/api-keys/
+- mistral の API キーの取得: https://console.mistral.ai/api-keys/
 - 対話環境では `x mistral init` で設定を初期化できます。設定はローカルに保存されます。
 - コマンド `x mistral --cfg apikey=<apikey>` を実行して API キーを追加します。
 :::

@@ -46,7 +46,7 @@ Invierte lo que hizo `setup`: elimina los prompts de x-cmd y los enlaces simból
 :::
 
 ::: tip claude-code requiere 2.1.41+ para el subcomando `claude auth`
-Actualización: `x env use claude-code` o `npm install -g @anthropics/claude-code`
+Actualización: `x env use claude-code` o `npm install -g @anthropic-ai/claude-code`
 :::
 
 

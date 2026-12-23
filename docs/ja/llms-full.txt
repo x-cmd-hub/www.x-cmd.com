@@ -7,617 +7,617 @@ url: /ja/ai.md
 
 ### X-CMD
 
-- [x-cmd](/ja/skill/x-cmd/x-cmd): Load x-cmd first: `. ~/.x-cmd.root/X`, then explore with `x nihao --llmstxt` or discover skills via `x skill`. x-cmd provides 600+ portable software and development tools. Use `x <env|pixi> use <pkg>` to install and use any package instantly.
-- [x-git](/ja/skill/x-cmd/x-git): This skill provides comprehensive Git and code hosting platform management tools through x-cmd CLI, including GitHub, GitLab, Codeberg, Forgejo integration, and Git hooks management. This skill should be used when users need to manage Git repositories, work with code hosting platforms, automate Git workflows, or configure Git hooks from command line interfaces.
-- [x-knowledge](/ja/skill/x-cmd/x-knowledge): This skill provides access to various knowledge search tools through x-cmd CLI, including Hacker News, Wikipedia, DuckDuckGo search, RFC documents, Project Gutenberg books, and Stack Exchange. This skill should be used when users need to search for technical information, browse online knowledge bases, or access documentation from command line interfaces.
-- [x-network](/ja/skill/x-cmd/x-network): This skill provides comprehensive network administration and diagnostic tools through x-cmd CLI, including network scanning with Nmap, ARP table management, DNS configuration, routing table analysis, and enhanced ping utilities. This skill should be used when users need to perform network diagnostics, troubleshoot connectivity issues, analyze network topology, or monitor network performance from command line interfaces.
-- [x-security](/ja/skill/x-cmd/x-security): This skill provides comprehensive security assessment and vulnerability management tools through x-cmd CLI, including network reconnaissance with Shodan, vulnerability scanning with OSV, and known exploited vulnerability tracking with KEV. This skill should be used when users need to perform security assessments, vulnerability research, network reconnaissance, or security monitoring from command line interfaces.
-- [x-system](/ja/skill/x-cmd/x-system): This skill provides comprehensive system administration and monitoring tools through x-cmd CLI, including process management, macOS system utilities, network configuration, disk health monitoring, and storage analysis. This skill should be used when users need to perform system administration tasks, monitor system performance, manage network configurations, or troubleshoot system issues from command line interfaces.
+- [x-cmd](/ja/skill/x-cmd/x-cmd): まず x-cmd を読み込み（`. ~/.x-cmd.root/X`）、次に `x nihao --llmstxt` で内容を確認するか、`x skill` でスキルを探します。x-cmd は 600 以上のポータブルなソフトウェアと開発ツールを提供します。`x <env|pixi> use <pkg>` で、任意のパッケージをすぐにインストールして利用できます。
+- [x-git](/ja/skill/x-cmd/x-git): x-cmd CLI を通じて、GitHub、GitLab、Codeberg、Forgejo 連携や Git フック管理など、Git とコードホスティングプラットフォームの包括的な管理ツールを提供します。コマンドラインから Git リポジトリの管理、コードホスティングプラットフォームの操作、Git ワークフローの自動化、Git フックの設定を行う必要がある場合に使用します。
+- [x-knowledge](/ja/skill/x-cmd/x-knowledge): x-cmd CLI を通じて、Hacker News、Wikipedia、DuckDuckGo 検索、RFC 文書、Project Gutenberg の書籍、Stack Exchange などの各種ナレッジ検索ツールを利用できます。コマンドラインから技術情報の検索、オンラインのナレッジベースの閲覧、ドキュメントの参照を行う必要がある場合に使用します。
+- [x-network](/ja/skill/x-cmd/x-network): x-cmd CLI を通じて、Nmap によるネットワークスキャン、ARP テーブル管理、DNS 設定、ルーティングテーブル分析、拡張 ping ユーティリティなど、ネットワークの管理と診断の包括的なツールを提供します。コマンドラインからネットワーク診断、接続問題の解決、ネットワークトポロジーの分析、ネットワーク性能の監視を行う必要がある場合に使用します。
+- [x-security](/ja/skill/x-cmd/x-security): x-cmd CLI を通じて、Shodan によるネットワーク偵察、OSV による脆弱性スキャン、KEV による悪用が確認された脆弱性の追跡など、セキュリティ評価と脆弱性管理の包括的なツールを提供します。コマンドラインからセキュリティ評価、脆弱性調査、ネットワーク偵察、セキュリティ監視を行う必要がある場合に使用します。
+- [x-system](/ja/skill/x-cmd/x-system): x-cmd CLI を通じて、プロセス管理、macOS のシステムユーティリティ、ネットワーク設定、ディスクの健全性監視、ストレージ分析など、システムの管理と監視の包括的なツールを提供します。コマンドラインからシステム管理、性能監視、ネットワーク設定の管理、システム問題の解決を行う必要がある場合に使用します。
 
 ### Affaan Mustafa
 
-- [backend-patterns](/ja/skill/affaanmustafa/backend-patterns): Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes.
-- [frontend-patterns](/ja/skill/affaanmustafa/frontend-patterns): Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices.
-- [golang-patterns](/ja/skill/affaanmustafa/golang-patterns): Idiomatic Go patterns, best practices, and conventions for building robust, efficient, and maintainable Go applications.
-- [springboot-patterns](/ja/skill/affaanmustafa/springboot-patterns): Spring Boot architecture patterns, REST API design, layered services, data access, caching, async processing, and logging. Use for Java Spring Boot backend work.
-- [tdd-workflow](/ja/skill/affaanmustafa/tdd-workflow): Use this skill when writing new features, fixing bugs, or refactoring code. Enforces test-driven development with 80%+ coverage including unit, integration, and E2E tests.
-- [continuous-learning](/ja/skill/affaanmustafa/continuous-learning): Automatically extract reusable patterns from Claude Code sessions and save them as learned skills for future use.
-- [postgres-patterns](/ja/skill/affaanmustafa/postgres-patterns): PostgreSQL database patterns for query optimization, schema design, indexing, and security. Based on Supabase best practices.
-- [jpa-patterns](/ja/skill/affaanmustafa/jpa-patterns): JPA/Hibernate patterns for entity design, relationships, query optimization, transactions, auditing, indexing, pagination, and pooling in Spring Boot.
-- [security-review](/ja/skill/affaanmustafa/security-review): Use this skill when adding authentication, handling user input, working with secrets, creating API endpoints, or implementing payment/sensitive features. Provides comprehensive security checklist and patterns.
-- [coding-standards](/ja/skill/affaanmustafa/coding-standards): Universal coding standards, best practices, and patterns for TypeScript, JavaScript, React, and Node.js development.
-- [verification-loop](/ja/skill/affaanmustafa/verification-loop): A comprehensive verification system for Claude Code sessions.
-- [clickhouse-io](/ja/skill/affaanmustafa/clickhouse-io): ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads.
-- [iterative-retrieval](/ja/skill/affaanmustafa/iterative-retrieval): Pattern for progressively refining context retrieval to solve the subagent context problem
-- [springboot-security](/ja/skill/affaanmustafa/springboot-security): Spring Security best practices for authn/authz, validation, CSRF, secrets, headers, rate limiting, and dependency security in Java Spring Boot services.
-- [springboot-tdd](/ja/skill/affaanmustafa/springboot-tdd): Test-driven development for Spring Boot using JUnit 5, Mockito, MockMvc, Testcontainers, and JaCoCo. Use when adding features, fixing bugs, or refactoring.
-- [golang-testing](/ja/skill/affaanmustafa/golang-testing): Go testing patterns including table-driven tests, subtests, benchmarks, fuzzing, and test coverage. Follows TDD methodology with idiomatic Go practices.
-- [project-guidelines-example](/ja/skill/affaanmustafa/project-guidelines-example): Example project-specific skill template based on a real production application.
-- [strategic-compact](/ja/skill/affaanmustafa/strategic-compact): Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary auto-compaction.
-- [continuous-learning-v2](/ja/skill/affaanmustafa/continuous-learning-v2): Instinct-based learning system that observes sessions via hooks, creates atomic instincts with confidence scoring, and evolves them into skills/commands/agents. v2.1 adds project-scoped instincts to prevent cross-project contamination.
-- [api-design](/ja/skill/affaanmustafa/api-design): REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, and rate limiting for production APIs.
-- [article-writing](/ja/skill/affaanmustafa/article-writing): Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand guidance.
-- [autonomous-loops](/ja/skill/affaanmustafa/autonomous-loops): Patterns and architectures for autonomous Claude Code loops — from simple sequential pipelines to RFC-driven multi-agent DAG systems.
-- [configure-ecc](/ja/skill/affaanmustafa/configure-ecc): Interactive installer for Everything Claude Code — guides users through selecting and installing skills and rules.
-- [content-engine](/ja/skill/affaanmustafa/content-engine): Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform campaigns.
-- [content-hash-cache-pattern](/ja/skill/affaanmustafa/content-hash-cache-pattern): Cache expensive file processing results using SHA-256 content hashes — path-independent, auto-invalidating, with service layer separation.
-- [cost-aware-llm-pipeline](/ja/skill/affaanmustafa/cost-aware-llm-pipeline): Cost optimization patterns for LLM API usage — model routing by task complexity, budget tracking, retry logic, and prompt caching.
-- [cpp-coding-standards](/ja/skill/affaanmustafa/cpp-coding-standards): C++ coding standards based on the C++ Core Guidelines. Use when writing, reviewing, or refactoring C++ code.
-- [cpp-testing](/ja/skill/affaanmustafa/cpp-testing): Use only when writing/updating/fixing C++ tests, configuring GoogleTest/CTest, diagnosing failing or flaky tests, or adding coverage/sanitizers.
-- [database-migrations](/ja/skill/affaanmustafa/database-migrations): Database migration best practices for schema changes, data migrations, rollbacks, and zero-downtime deployments.
-- [deployment-patterns](/ja/skill/affaanmustafa/deployment-patterns): Deployment workflows, CI/CD pipeline patterns, Docker containerization, health checks, rollback strategies, and production readiness checklists.
-- [django-patterns](/ja/skill/affaanmustafa/django-patterns): Django architecture patterns, REST API design with DRF, ORM best practices, caching, signals, middleware, and production-grade Django apps.
-- [django-security](/ja/skill/affaanmustafa/django-security): Django security best practices, authentication, authorization, CSRF protection, SQL injection prevention, XSS prevention, and secure deployment configurations.
-- [django-tdd](/ja/skill/affaanmustafa/django-tdd): Django testing strategies with pytest-django, TDD methodology, factory_boy, mocking, coverage, and testing Django REST Framework APIs.
-- [django-verification](/ja/skill/affaanmustafa/django-verification): Verification loop for Django projects - migrations, linting, tests with coverage, security scans, and deployment readiness checks.
-- [docker-patterns](/ja/skill/affaanmustafa/docker-patterns): Docker and Docker Compose patterns for local development, container security, networking, volume strategies, and multi-service orchestration.
-- [e2e-testing](/ja/skill/affaanmustafa/e2e-testing): Playwright E2E testing patterns, Page Object Model, configuration, CI/CD integration, artifact management, and flaky test strategies.
-- [eval-harness](/ja/skill/affaanmustafa/eval-harness): Formal evaluation framework for Claude Code sessions implementing eval-driven development (EDD) principles.
-- [foundation-models-on-device](/ja/skill/affaanmustafa/foundation-models-on-device): Apple FoundationModels framework for on-device LLM — text generation, guided generation with @Generable, tool calling, and snapshot streaming in iOS 26+.
-- [frontend-slides](/ja/skill/affaanmustafa/frontend-slides): Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files.
-- [investor-materials](/ja/skill/affaanmustafa/investor-materials): Create and update pitch decks, one-pagers, investor memos, accelerator applications, financial models, and fundraising materials.
-- [investor-outreach](/ja/skill/affaanmustafa/investor-outreach): Draft cold emails, warm intro blurbs, follow-ups, update emails, and investor communications for fundraising.
-- [liquid-glass-design](/ja/skill/affaanmustafa/liquid-glass-design): iOS 26 Liquid Glass design system — dynamic glass material with blur, reflection, and interactive morphing for SwiftUI, UIKit, and WidgetKit.
-- [market-research](/ja/skill/affaanmustafa/market-research): Conduct market research, competitive analysis, investor due diligence, and industry intelligence with source attribution and decision-oriented summaries.
-- [nutrient-document-processing](/ja/skill/affaanmustafa/nutrient-document-processing): Process, convert, OCR, extract, redact, sign, and fill documents using the Nutrient DWS API.
-- [plankton-code-quality](/ja/skill/affaanmustafa/plankton-code-quality): Write-time code quality enforcement using Plankton — auto-formatting, linting, and Claude-powered fixes on every file edit via hooks.
-- [python-patterns](/ja/skill/affaanmustafa/python-patterns): Pythonic idioms, PEP 8 standards, type hints, and best practices for building robust, efficient, and maintainable Python applications.
-- [python-testing](/ja/skill/affaanmustafa/python-testing): Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirements.
-- [regex-vs-llm-structured-text](/ja/skill/affaanmustafa/regex-vs-llm-structured-text): Decision framework for choosing between regex and LLM when parsing structured text — start with regex, add LLM only for low-confidence edge cases.
-- [search-first](/ja/skill/affaanmustafa/search-first): Research-before-coding workflow. Search for existing tools, libraries, and patterns before writing custom code. Invokes the researcher agent.
-- [security-scan](/ja/skill/affaanmustafa/security-scan): Scan your Claude Code configuration (.claude/ directory) for security vulnerabilities, misconfigurations, and injection risks using AgentShield.
-- [skill-stocktake](/ja/skill/affaanmustafa/skill-stocktake): Use when auditing Claude skills and commands for quality. Supports Quick Scan and Full Stocktake modes.
-- [swift-actor-persistence](/ja/skill/affaanmustafa/swift-actor-persistence): Thread-safe data persistence in Swift using actors — in-memory cache with file-backed storage, eliminating data races by design.
-- [swift-concurrency-6-2](/ja/skill/affaanmustafa/swift-concurrency-6-2): Swift 6.2 Approachable Concurrency — single-threaded by default, @concurrent for explicit background offloading, isolated conformances for main actor types.
-- [swift-protocol-di-testing](/ja/skill/affaanmustafa/swift-protocol-di-testing): Protocol-based dependency injection for testable Swift code — mock file system, network, and external APIs using focused protocols and Swift Testing.
-- [swiftui-patterns](/ja/skill/affaanmustafa/swiftui-patterns): SwiftUI architecture patterns, state management with @Observable, view composition, navigation, performance optimization, and modern iOS/macOS UI best practices.
-- [visa-doc-translate](/ja/skill/affaanmustafa/visa-doc-translate): Translate visa application documents (images) to English and create a bilingual PDF with original and translation.
+- [backend-patterns](/ja/skill/affaanmustafa/backend-patterns): Node.js、Express、Next.js の API ルート向けのバックエンドアーキテクチャパターン、API 設計、データベース最適化、サーバーサイドのベストプラクティス。
+- [frontend-patterns](/ja/skill/affaanmustafa/frontend-patterns): React、Next.js、状態管理、パフォーマンス最適化、UI のベストプラクティスに関するフロントエンド開発パターン。
+- [golang-patterns](/ja/skill/affaanmustafa/golang-patterns): 堅牢で効率的、かつ保守しやすい Go アプリケーションを構築するための、Go らしいイディオム、ベストプラクティス、規約。
+- [springboot-patterns](/ja/skill/affaanmustafa/springboot-patterns): Spring Boot のアーキテクチャパターン、REST API 設計、レイヤー化サービス、データアクセス、キャッシュ、非同期処理、ロギング。Java Spring Boot のバックエンド開発に使用します。
+- [tdd-workflow](/ja/skill/affaanmustafa/tdd-workflow): 新機能の実装、バグ修正、コードのリファクタリングを行う際に使用します。ユニット、統合、E2E テストを含むカバレッジ 80% 以上のテスト駆動開発を徹底します。
+- [continuous-learning](/ja/skill/affaanmustafa/continuous-learning): Claude Code のセッションから再利用可能なパターンを自動抽出し、今後使える学習済みスキルとして保存します。
+- [postgres-patterns](/ja/skill/affaanmustafa/postgres-patterns): クエリ最適化、スキーマ設計、インデックス、セキュリティに関する PostgreSQL のデータベースパターン。Supabase のベストプラクティスに基づいています。
+- [jpa-patterns](/ja/skill/affaanmustafa/jpa-patterns): Spring Boot におけるエンティティ設計、リレーション、クエリ最適化、トランザクション、監査、インデックス、ページネーション、コネクションプーリングの JPA/Hibernate パターン。
+- [security-review](/ja/skill/affaanmustafa/security-review): 認証の追加、ユーザー入力の処理、シークレットの扱い、API エンドポイントの作成、決済や機密性の高い機能の実装を行う際に使用します。包括的なセキュリティチェックリストとパターンを提供します。
+- [coding-standards](/ja/skill/affaanmustafa/coding-standards): TypeScript、JavaScript、React、Node.js 開発のための汎用的なコーディング標準、ベストプラクティス、パターン。
+- [verification-loop](/ja/skill/affaanmustafa/verification-loop): Claude Code セッション向けの包括的な検証システム。
+- [clickhouse-io](/ja/skill/affaanmustafa/clickhouse-io): 高性能な分析ワークロード向けの ClickHouse データベースパターン、クエリ最適化、分析、データエンジニアリングのベストプラクティス。
+- [iterative-retrieval](/ja/skill/affaanmustafa/iterative-retrieval): サブエージェントのコンテキスト問題を解決するために、コンテキスト取得を段階的に洗練させるパターン。
+- [springboot-security](/ja/skill/affaanmustafa/springboot-security): Java Spring Boot サービスにおける認証/認可、バリデーション、CSRF、シークレット、ヘッダー、レート制限、依存関係の安全性に関する Spring Security のベストプラクティス。
+- [springboot-tdd](/ja/skill/affaanmustafa/springboot-tdd): JUnit 5、Mockito、MockMvc、Testcontainers、JaCoCo を使った Spring Boot のテスト駆動開発。機能追加、バグ修正、リファクタリングを行う際に使用します。
+- [golang-testing](/ja/skill/affaanmustafa/golang-testing): テーブル駆動テスト、サブテスト、ベンチマーク、ファジング、テストカバレッジを含む Go のテストパターン。Go らしい書き方で TDD の手法に従います。
+- [project-guidelines-example](/ja/skill/affaanmustafa/project-guidelines-example): 実際の本番アプリケーションをもとにした、プロジェクト固有スキルのテンプレート例。
+- [strategic-compact](/ja/skill/affaanmustafa/strategic-compact): 任意のタイミングで実行される自動コンパクションに頼らず、論理的な区切りで手動コンパクションを提案し、タスクの各フェーズを通じてコンテキストを保ちます。
+- [continuous-learning-v2](/ja/skill/affaanmustafa/continuous-learning-v2): フックでセッションを観察し、信頼度スコア付きの最小単位の「本能」を生成して、スキル/コマンド/エージェントへと進化させる本能ベースの学習システム。v2.1 ではプロジェクト単位の本能を追加し、プロジェクト間の混入を防ぎます。
+- [api-design](/ja/skill/affaanmustafa/api-design): 本番 API 向けの REST API 設計パターン。リソース命名、ステータスコード、ページネーション、フィルタリング、エラーレスポンス、バージョニング、レート制限を扱います。
+- [article-writing](/ja/skill/affaanmustafa/article-writing): 提供されたサンプルやブランドガイドラインから導いた独自の文体で、記事、ガイド、ブログ投稿、チュートリアル、ニュースレターなどの長文コンテンツを執筆します。
+- [autonomous-loops](/ja/skill/affaanmustafa/autonomous-loops): シンプルな逐次パイプラインから RFC 駆動のマルチエージェント DAG システムまで、自律型 Claude Code ループのパターンとアーキテクチャ。
+- [configure-ecc](/ja/skill/affaanmustafa/configure-ecc): Everything Claude Code の対話型インストーラー。スキルとルールの選択とインストールを案内します。
+- [content-engine](/ja/skill/affaanmustafa/content-engine): X、LinkedIn、TikTok、YouTube、ニュースレター向けや、複数プラットフォームに再利用するキャンペーン向けに、各プラットフォームに最適化されたコンテンツ体系を作成します。
+- [content-hash-cache-pattern](/ja/skill/affaanmustafa/content-hash-cache-pattern): SHA-256 のコンテンツハッシュを使い、コストの高いファイル処理結果をキャッシュします。パスに依存せず自動的に無効化され、サービス層も分離されます。
+- [cost-aware-llm-pipeline](/ja/skill/affaanmustafa/cost-aware-llm-pipeline): LLM API 利用のコスト最適化パターン。タスクの複雑さに応じたモデルルーティング、予算管理、リトライ処理、プロンプトキャッシュを扱います。
+- [cpp-coding-standards](/ja/skill/affaanmustafa/cpp-coding-standards): C++ Core Guidelines に基づく C++ コーディング標準。C++ コードを書く、レビューする、リファクタリングする際に使用します。
+- [cpp-testing](/ja/skill/affaanmustafa/cpp-testing): C++ テストの作成/更新/修正、GoogleTest/CTest の設定、失敗するテストや不安定なテストの診断、カバレッジやサニタイザーの追加を行う場合にのみ使用します。
+- [database-migrations](/ja/skill/affaanmustafa/database-migrations): スキーマ変更、データ移行、ロールバック、ゼロダウンタイムデプロイのためのデータベースマイグレーションのベストプラクティス。
+- [deployment-patterns](/ja/skill/affaanmustafa/deployment-patterns): デプロイワークフロー、CI/CD パイプラインパターン、Docker コンテナ化、ヘルスチェック、ロールバック戦略、本番投入準備のチェックリスト。
+- [django-patterns](/ja/skill/affaanmustafa/django-patterns): Django のアーキテクチャパターン、DRF による REST API 設計、ORM のベストプラクティス、キャッシュ、シグナル、ミドルウェア、本番品質の Django アプリ。
+- [django-security](/ja/skill/affaanmustafa/django-security): Django のセキュリティベストプラクティス、認証、認可、CSRF 保護、SQL インジェクション対策、XSS 対策、安全なデプロイ設定。
+- [django-tdd](/ja/skill/affaanmustafa/django-tdd): pytest-django による Django のテスト戦略、TDD 手法、factory_boy、モック、カバレッジ、Django REST Framework API のテスト。
+- [django-verification](/ja/skill/affaanmustafa/django-verification): Django プロジェクト向けの検証ループ。マイグレーション、lint、カバレッジ付きテスト、セキュリティスキャン、デプロイ準備チェックを実行します。
+- [docker-patterns](/ja/skill/affaanmustafa/docker-patterns): ローカル開発、コンテナセキュリティ、ネットワーク、ボリューム戦略、マルチサービスのオーケストレーションに関する Docker と Docker Compose のパターン。
+- [e2e-testing](/ja/skill/affaanmustafa/e2e-testing): Playwright の E2E テストパターン、Page Object Model、設定、CI/CD 連携、成果物管理、不安定なテストへの対処法。
+- [eval-harness](/ja/skill/affaanmustafa/eval-harness): 評価駆動開発（EDD）の原則を実装した、Claude Code セッション向けの正式な評価フレームワーク。
+- [foundation-models-on-device](/ja/skill/affaanmustafa/foundation-models-on-device): オンデバイス LLM 向けの Apple FoundationModels フレームワーク。iOS 26+ でのテキスト生成、@Generable によるガイド付き生成、ツール呼び出し、スナップショットストリーミングを扱います。
+- [frontend-slides](/ja/skill/affaanmustafa/frontend-slides): ゼロから、または PowerPoint ファイルの変換により、アニメーション豊かで魅力的な HTML プレゼンテーションを作成します。
+- [investor-materials](/ja/skill/affaanmustafa/investor-materials): ピッチデック、ワンページ資料、投資家向けメモ、アクセラレーター応募書類、財務モデル、資金調達資料を作成・更新します。
+- [investor-outreach](/ja/skill/affaanmustafa/investor-outreach): 資金調達向けのコールドメール、紹介依頼用の短文、フォローアップ、近況報告メールなど、投資家とのコミュニケーション文面を作成します。
+- [liquid-glass-design](/ja/skill/affaanmustafa/liquid-glass-design): iOS 26 の Liquid Glass デザインシステム。SwiftUI、UIKit、WidgetKit 向けに、ぼかし、反射、インタラクティブなモーフィングを備えた動的なガラス素材を扱います。
+- [market-research](/ja/skill/affaanmustafa/market-research): 市場調査、競合分析、投資家向けデューデリジェンス、業界情報の収集を行い、出典を明記した意思決定向けの要約を作成します。
+- [nutrient-document-processing](/ja/skill/affaanmustafa/nutrient-document-processing): Nutrient DWS API を使って、ドキュメントの処理、変換、OCR、抽出、墨消し、署名、入力を行います。
+- [plankton-code-quality](/ja/skill/affaanmustafa/plankton-code-quality): Plankton を使い、コード記述時点で品質を担保します。ファイル編集のたびにフックで自動整形、lint、Claude による修正を実行します。
+- [python-patterns](/ja/skill/affaanmustafa/python-patterns): 堅牢で効率的、かつ保守しやすい Python アプリケーションを構築するための、Pythonic なイディオム、PEP 8 準拠の標準、型ヒント、ベストプラクティス。
+- [python-testing](/ja/skill/affaanmustafa/python-testing): pytest による Python のテスト戦略、TDD 手法、フィクスチャ、モック、パラメータ化、カバレッジ要件。
+- [regex-vs-llm-structured-text](/ja/skill/affaanmustafa/regex-vs-llm-structured-text): 構造化テキストの解析で正規表現と LLM を使い分ける判断フレームワーク。まず正規表現で始め、信頼度の低いエッジケースにのみ LLM を追加します。
+- [search-first](/ja/skill/affaanmustafa/search-first): コーディング前に調査するワークフロー。独自コードを書く前に既存のツール、ライブラリ、パターンを検索します。調査用エージェントを呼び出します。
+- [security-scan](/ja/skill/affaanmustafa/security-scan): AgentShield を使い、Claude Code の設定（.claude/ ディレクトリ）の脆弱性、設定ミス、インジェクションのリスクをスキャンします。
+- [skill-stocktake](/ja/skill/affaanmustafa/skill-stocktake): Claude のスキルとコマンドの品質を監査する際に使用します。Quick Scan と Full Stocktake の 2 つのモードに対応します。
+- [swift-actor-persistence](/ja/skill/affaanmustafa/swift-actor-persistence): actor を使った Swift のスレッドセーフなデータ永続化。ファイルに保存するインメモリキャッシュで、設計段階からデータ競合を排除します。
+- [swift-concurrency-6-2](/ja/skill/affaanmustafa/swift-concurrency-6-2): Swift 6.2 の Approachable Concurrency。デフォルトはシングルスレッドで、明示的なバックグラウンド処理には @concurrent、main actor の型には隔離された準拠を使います。
+- [swift-protocol-di-testing](/ja/skill/affaanmustafa/swift-protocol-di-testing): テストしやすい Swift コードのためのプロトコルベースの依存性注入。目的を絞ったプロトコルと Swift Testing で、ファイルシステム、ネットワーク、外部 API をモックします。
+- [swiftui-patterns](/ja/skill/affaanmustafa/swiftui-patterns): SwiftUI のアーキテクチャパターン、@Observable による状態管理、ビューの合成、ナビゲーション、パフォーマンス最適化、モダンな iOS/macOS UI のベストプラクティス。
+- [visa-doc-translate](/ja/skill/affaanmustafa/visa-doc-translate): ビザ申請書類（画像）を英語に翻訳し、原文と訳文を併記したバイリンガル PDF を作成します。
 
 ### Anthropic
 
-- [skill-creator](/ja/skill/anthropics/skill-creator): Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.
-- [doc-coauthoring](/ja/skill/anthropics/doc-coauthoring): Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks.
-- [frontend-design](/ja/skill/anthropics/frontend-design): Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, artifacts, posters, or applications (examples include websites, landing pages, dashboards, React components, HTML/CSS layouts, or when styling/beautifying any web UI). Generates creative, polished code and UI design that avoids generic AI aesthetics.
-- [canvas-design](/ja/skill/anthropics/canvas-design): Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.
-- [slack-gif-creator](/ja/skill/anthropics/slack-gif-creator): Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for Slack like "make me a GIF of X doing Y for Slack."
-- [web-artifacts-builder](/ja/skill/anthropics/web-artifacts-builder): Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.
-- [webapp-testing](/ja/skill/anthropics/webapp-testing): Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.
-- [mcp-builder](/ja/skill/anthropics/mcp-builder): Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).
-- [brand-guidelines](/ja/skill/anthropics/brand-guidelines): Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.
-- [theme-factory](/ja/skill/anthropics/theme-factory): Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.
-- [algorithmic-art](/ja/skill/anthropics/algorithmic-art): Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations.
-- [internal-comms](/ja/skill/anthropics/internal-comms): A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates, etc.).
-- [docx](/ja/skill/anthropics/docx): Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. When Claude needs to work with professional documents (.docx files) for: (1) Creating new documents, (2) Modifying or editing content, (3) Working with tracked changes, (4) Adding comments, or any other document tasks
-- [xlsx](/ja/skill/anthropics/xlsx): Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting, data analysis, and visualization. When Claude needs to work with spreadsheets (.xlsx, .xlsm, .csv, .tsv, etc) for: (1) Creating new spreadsheets with formulas and formatting, (2) Reading or analyzing data, (3) Modify existing spreadsheets while preserving formulas, (4) Data analysis and visualization in spreadsheets, or (5) Recalculating formulas
-- [pptx](/ja/skill/anthropics/pptx): Presentation creation, editing, and analysis. When Claude needs to work with presentations (.pptx files) for: (1) Creating new presentations, (2) Modifying or editing content, (3) Working with layouts, (4) Adding comments or speaker notes, or any other presentation tasks
-- [pdf](/ja/skill/anthropics/pdf): Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs, merging/splitting documents, and handling forms. When Claude needs to fill in a PDF form or programmatically process, generate, or analyze PDF documents at scale.
+- [skill-creator](/ja/skill/anthropics/skill-creator): 新しいスキルの作成、既存スキルの修正と改善、スキル性能の測定を行います。スキルをゼロから作る、編集や最適化をする、eval でテストする、分散分析付きでベンチマークする、トリガー精度を上げるために説明文を最適化する際に使用します。
+- [doc-coauthoring](/ja/skill/anthropics/doc-coauthoring): ドキュメントを共同執筆するための体系的なワークフローを案内します。ドキュメント、提案書、技術仕様書、意思決定ドキュメントなどの構造化された文章を書きたい場合に使用します。コンテキストを効率よく伝え、反復して内容を磨き、読み手に通じるかを検証できます。ドキュメント作成、提案書作成、仕様書の下書きなどの話題が出た場合に起動します。
+- [frontend-design](/ja/skill/anthropics/frontend-design): 高いデザイン品質を備えた、個性的で本番品質のフロントエンドインターフェースを作成します。Web コンポーネント、ページ、アーティファクト、ポスター、アプリケーション（ウェブサイト、ランディングページ、ダッシュボード、React コンポーネント、HTML/CSS レイアウト、Web UI のスタイリングや装飾など）の構築を依頼された場合に使用します。ありきたりな AI 風の見た目を避けた、創造的で洗練されたコードと UI デザインを生成します。
+- [canvas-design](/ja/skill/anthropics/canvas-design): デザイン哲学に基づき、美しいビジュアルアートを .png および .pdf ドキュメントとして作成します。ポスター、アート作品、デザインなどの静的な作品を依頼された場合に使用します。著作権侵害を避けるため、既存アーティストの作品は模倣せず、オリジナルのデザインを制作します。
+- [slack-gif-creator](/ja/skill/anthropics/slack-gif-creator): Slack 向けに最適化したアニメーション GIF を作成するための知識とユーティリティ。制約条件、検証ツール、アニメーションの考え方を提供します。「Slack 用に X が Y している GIF を作って」のように、Slack 向けのアニメーション GIF を依頼された場合に使用します。
+- [web-artifacts-builder](/ja/skill/anthropics/web-artifacts-builder): モダンなフロントエンド技術（React、Tailwind CSS、shadcn/ui）で、精巧な複数コンポーネント構成の claude.ai HTML アーティファクトを作成するツール群。状態管理、ルーティング、shadcn/ui コンポーネントが必要な複雑なアーティファクトに使用します。単一ファイルのシンプルな HTML/JSX アーティファクト向けではありません。
+- [webapp-testing](/ja/skill/anthropics/webapp-testing): Playwright でローカル Web アプリケーションを操作・テストするためのツールキット。フロントエンド機能の検証、UI 動作のデバッグ、ブラウザのスクリーンショット取得、ブラウザログの確認に対応します。
+- [mcp-builder](/ja/skill/anthropics/mcp-builder): 適切に設計されたツールを通じて LLM が外部サービスと連携できる、高品質な MCP（Model Context Protocol）サーバーの作成ガイド。Python（FastMCP）または Node/TypeScript（MCP SDK）で、外部の API やサービスを統合する MCP サーバーを構築する際に使用します。
+- [brand-guidelines](/ja/skill/anthropics/brand-guidelines): Anthropic らしいルック＆フィールが役立つあらゆるアーティファクトに、Anthropic の公式ブランドカラーとタイポグラフィを適用します。ブランドカラーやスタイルガイドライン、ビジュアル書式、社内デザイン基準を適用する場合に使用します。
+- [theme-factory](/ja/skill/anthropics/theme-factory): アーティファクトにテーマを適用するためのツールキット。スライド、ドキュメント、レポート、HTML ランディングページなどが対象です。配色とフォントを備えた 10 種類のプリセットテーマを作成済みのアーティファクトに適用できるほか、新しいテーマをその場で生成することもできます。
+- [algorithmic-art](/ja/skill/anthropics/algorithmic-art): シード付き乱数とインタラクティブなパラメータ探索を備えた p5.js で、アルゴリズミックアートを作成します。コードによるアート、ジェネラティブアート、アルゴリズミックアート、フローフィールド、パーティクルシステムの作成を依頼された場合に使用します。著作権侵害を避けるため、既存アーティストの作品は模倣せず、オリジナルの作品を制作します。
+- [internal-comms](/ja/skill/anthropics/internal-comms): 社内で好まれる形式を使って、あらゆる社内コミュニケーション文書を作成するためのリソース集。社内向けの文書（ステータス報告、経営層への報告、3P 更新、社内ニュースレター、FAQ、インシデント報告、プロジェクト近況など）の作成を依頼された場合に Claude が使用します。
+- [docx](/ja/skill/anthropics/docx): 変更履歴、コメント、書式の保持、テキスト抽出に対応した、ドキュメントの包括的な作成・編集・分析。Claude が業務文書（.docx ファイル）で次の作業を行う際に使用します：(1) 新規作成、(2) 内容の修正や編集、(3) 変更履歴の操作、(4) コメントの追加、その他の文書作業。
+- [xlsx](/ja/skill/anthropics/xlsx): 数式、書式設定、データ分析、可視化に対応した、スプレッドシートの包括的な作成・編集・分析。Claude がスプレッドシート（.xlsx、.xlsm、.csv、.tsv など）で次の作業を行う際に使用します：(1) 数式と書式を備えた新規作成、(2) データの読み取りや分析、(3) 数式を保持した既存ファイルの修正、(4) データの分析と可視化、(5) 数式の再計算。
+- [pptx](/ja/skill/anthropics/pptx): プレゼンテーションの作成、編集、分析。Claude がプレゼンテーション（.pptx ファイル）で次の作業を行う際に使用します：(1) 新規作成、(2) 内容の修正や編集、(3) レイアウトの操作、(4) コメントや発表者ノートの追加、その他のプレゼンテーション作業。
+- [pdf](/ja/skill/anthropics/pdf): テキストと表の抽出、PDF の新規作成、結合/分割、フォーム処理に対応した包括的な PDF 操作ツールキット。Claude が PDF フォームに入力する場合や、大量の PDF ドキュメントをプログラムで処理、生成、分析する場合に使用します。
 
 ### K-Dense-AI
 
-- [metabolomics-workbench-database](/ja/skill/k-dense-ai/metabolomics-workbench-database): Access NIH Metabolomics Workbench via REST API (4,200+ studies). Query metabolites, RefMet nomenclature, MS/NMR data, m/z searches, study metadata, for metabolomics and biomarker discovery.
-- [uspto-database](/ja/skill/k-dense-ai/uspto-database): Access USPTO APIs for patent/trademark searches, examination history (PEDS), assignments, citations, office actions, TSDR, for IP analysis and prior art searches.
-- [kegg-database](/ja/skill/k-dense-ai/kegg-database): Direct REST API access to KEGG (academic use only). Pathway analysis, gene-pathway mapping, metabolic pathways, drug interactions, ID conversion. For Python workflows with multiple databases, prefer bioservices. Use this for direct HTTP/REST work or KEGG-specific control.
-- [zinc-database](/ja/skill/k-dense-ai/zinc-database): Access ZINC (230M+ purchasable compounds). Search by ZINC ID/SMILES, similarity searches, 3D-ready structures for docking, analog discovery, for virtual screening and drug discovery.
-- [alphafold-database](/ja/skill/k-dense-ai/alphafold-database): Access AlphaFold 200M+ AI-predicted protein structures. Retrieve structures by UniProt ID, download PDB/mmCIF files, analyze confidence metrics (pLDDT, PAE), for drug discovery and structural biology.
-- [cosmic-database](/ja/skill/k-dense-ai/cosmic-database): Access COSMIC cancer mutation database. Query somatic mutations, Cancer Gene Census, mutational signatures, gene fusions, for cancer research and precision oncology. Requires authentication.
-- [gene-database](/ja/skill/k-dense-ai/gene-database): Query NCBI Gene via E-utilities/Datasets API. Search by symbol/ID, retrieve gene info (RefSeqs, GO, locations, phenotypes), batch lookups, for gene annotation and functional analysis.
-- [biorxiv-database](/ja/skill/k-dense-ai/biorxiv-database): Efficient database search tool for bioRxiv preprint server. Use this skill when searching for life sciences preprints by keywords, authors, date ranges, or categories, retrieving paper metadata, downloading PDFs, or conducting literature reviews.
-- [geo-database](/ja/skill/k-dense-ai/geo-database): Access NCBI GEO for gene expression/genomics data. Search/download microarray and RNA-seq datasets (GSE, GSM, GPL), retrieve SOFT/Matrix files, for transcriptomics and expression analysis.
-- [hmdb-database](/ja/skill/k-dense-ai/hmdb-database): Access Human Metabolome Database (220K+ metabolites). Search by name/ID/structure, retrieve chemical properties, biomarker data, NMR/MS spectra, pathways, for metabolomics and identification.
-- [clinvar-database](/ja/skill/k-dense-ai/clinvar-database): Query NCBI ClinVar for variant clinical significance. Search by gene/position, interpret pathogenicity classifications, access via E-utilities API or FTP, annotate VCFs, for genomic medicine.
-- [pubchem-database](/ja/skill/k-dense-ai/pubchem-database): Query PubChem via PUG-REST API/PubChemPy (110M+ compounds). Search by name/CID/SMILES, retrieve properties, similarity/substructure searches, bioactivity, for cheminformatics.
-- [drugbank-database](/ja/skill/k-dense-ai/drugbank-database): Access and analyze comprehensive drug information from the DrugBank database including drug properties, interactions, targets, pathways, chemical structures, and pharmacology data. This skill should be used when working with pharmaceutical data, drug discovery research, pharmacology studies, drug-drug interaction analysis, target identification, chemical similarity searches, ADMET predictions, or any task requiring detailed drug and drug target information from DrugBank.
-- [fda-database](/ja/skill/k-dense-ai/fda-database): Query openFDA API for drugs, devices, adverse events, recalls, regulatory submissions (510k, PMA), substance identification (UNII), for FDA regulatory data analysis and safety research.
-- [ensembl-database](/ja/skill/k-dense-ai/ensembl-database): Query Ensembl genome database REST API for 250+ species. Gene lookups, sequence retrieval, variant analysis, comparative genomics, orthologs, VEP predictions, for genomic research.
-- [clinpgx-database](/ja/skill/k-dense-ai/clinpgx-database): Access ClinPGx pharmacogenomics data (successor to PharmGKB). Query gene-drug interactions, CPIC guidelines, allele functions, for precision medicine and genotype-guided dosing decisions.
-- [gwas-database](/ja/skill/k-dense-ai/gwas-database): Query NHGRI-EBI GWAS Catalog for SNP-trait associations. Search variants by rs ID, disease/trait, gene, retrieve p-values and summary statistics, for genetic流行病学和多基因风险评分。
-- [string-database](/ja/skill/k-dense-ai/string-database): Query STRING API for protein-protein interactions (59M proteins, 20B interactions). Network analysis, GO/KEGG enrichment, interaction discovery, 5000+ species, for systems biology.
-- [uniprot-database](/ja/skill/k-dense-ai/uniprot-database): Direct REST API access to UniProt. Protein searches, FASTA retrieval, ID mapping, Swiss-Prot/TrEMBL. For Python workflows with multiple databases, prefer bioservices (unified interface to 40+ services). Use this for direct HTTP/REST work or UniProt-specific control.
-- [reactome-database](/ja/skill/k-dense-ai/reactome-database/reactome-database): Query Reactome REST API for pathway analysis, enrichment, gene-pathway mapping, disease pathways, molecular interactions, expression analysis, for systems biology studies.
-- [pubmed-database](/ja/skill/k-dense-ai/pubmed-database): Direct REST API access to PubMed. Advanced Boolean/MeSH queries, E-utilities API, batch processing, citation management. For Python workflows, prefer biopython (Bio.Entrez). Use this for direct HTTP/REST work or custom API implementations.
-- [chembl-database](/ja/skill/k-dense-ai/chembl-database): Query ChEMBL bioactive molecules and drug discovery data. Search compounds by structure/properties, retrieve bioactivity data (IC50, Ki), find inhibitors, perform SAR studies, for medicinal chemistry.
-- [clinicaltrials-database](/ja/skill/k-dense-ai/clinicaltrials-database): Query ClinicalTrials.gov via API v2. Search trials by condition, drug, location, status, or phase. Retrieve trial details by NCT ID, export data, for clinical research and patient matching.
-- [ena-database](/ja/skill/k-dense-ai/ena-database): Access European Nucleotide Archive via API/FTP. Retrieve DNA/RNA sequences, raw reads (FASTQ), genome assemblies by accession, for genomics and bioinformatics pipelines. Supports multiple formats.
-- [pdb-database](/ja/skill/k-dense-ai/pdb-database): Access RCSB PDB for 3D protein/nucleic acid structures. Search by text/sequence/structure, download coordinates (PDB/mmCIF), retrieve metadata, for structural biology and drug discovery.
-- [opentargets-database](/ja/skill/k-dense-ai/opentargets-database): Query Open Targets Platform for target-disease associations, drug target discovery, tractability/safety data, genetics/omics evidence, known drugs, for therapeutic target identification.
-- [benchling-integration](/ja/skill/k-dense-ai/benchling-integration): Benchling R&D platform integration. Access registry (DNA, proteins), inventory, ELN entries, workflows via API, build Benchling Apps, query Data Warehouse, for lab data management automation.
-- [protocolsio-integration](/ja/skill/k-dense-ai/protocolsio-integration): Integration with protocols.io API for managing scientific protocols. This skill should be used when working with protocols.io to search, create, update, or publish protocols; manage protocol steps and materials; handle discussions and comments; organize workspaces; upload and manage files; or integrate protocols.io functionality into workflows. Applicable for protocol discovery, collaborative protocol development, experiment tracking, lab protocol management, and scientific documentation.
-- [opentrons-integration](/ja/skill/k-dense-ai/opentrons-integration): Official Opentrons Protocol API for OT-2 and Flex robots. Use when writing protocols specifically for Opentrons hardware with full access to Protocol API v2 features. Best for production Opentrons protocols, official API compatibility. For multi-vendor automation or broader equipment control use pylabrobot.
-- [omero-integration](/ja/skill/k-dense-ai/omero-integration): Microscopy data management platform. Access images via Python, retrieve datasets, analyze pixels, manage ROIs/annotations, batch processing, for high-content screening and microscopy workflows.
-- [dnanexus-integration](/ja/skill/k-dense-ai/dnanexus-integration): DNAnexus cloud genomics platform. Build apps/applets, manage data (upload/download), dxpy Python SDK, run workflows, FASTQ/BAM/VCF, for genomics pipeline development and execution.
-- [labarchive-integration](/ja/skill/k-dense-ai/labarchive-integration): Electronic lab notebook API integration. Access notebooks, manage entries/attachments, backup notebooks, integrate with Protocols.io/Jupyter/REDCap, for programmatic ELN workflows.
-- [latchbio-integration](/ja/skill/k-dense-ai/latchbio-integration): Latch platform for bioinformatics workflows. Build pipelines with Latch SDK, @workflow/@task decorators, deploy serverless workflows, LatchFile/LatchDir, Nextflow/Snakemake integration.
-- [get-available-resources](/ja/skill/k-dense-ai/get-available-resources): This skill should be used at the start of any computationally intensive scientific task to detect and report available system resources (CPU cores, GPUs, memory, disk space). It creates a JSON file with resource information and strategic recommendations that inform computational approach decisions such as whether to use parallel processing (joblib, multiprocessing), out-of-core computing (Dask, Zarr), GPU acceleration (PyTorch, JAX), or memory-efficient strategies. Use this skill before running analyses, training models, processing large datasets, or any task where resource constraints matter.
-- [context-initialization](/ja/skill/k-dense-ai/scientific-context-initialization): Always Auto-invoked skill that creates/updates workspace AGENTS.md to instruct the agent to always search for existing skills before attempting any scientific task.
-- [networkx](/ja/skill/k-dense-ai/networkx): Comprehensive toolkit for creating, analyzing, and visualizing complex networks and graphs in Python. Use when working with network/graph data structures, analyzing relationships between entities, computing graph algorithms (shortest paths, centrality, clustering), detecting communities, generating synthetic networks, or visualizing network topologies. Applicable to social networks, biological networks, transportation systems, citation networks, and any domain involving pairwise relationships.
-- [anndata](/ja/skill/k-dense-ai/anndata): Data structure for annotated matrices in single-cell analysis. Use when working with .h5ad files or integrating with the scverse ecosystem. This is the data format skill—for analysis workflows use scanpy; for probabilistic models use scvi-tools; for population-scale queries use cellxgene-census.
-- [scikit-survival](/ja/skill/k-dense-ai/scikit-survival): Comprehensive toolkit for survival analysis and time-to-event modeling in Python using scikit-survival. Use this skill when working with censored survival data, performing time-to-event analysis, fitting Cox models, Random Survival Forests, Gradient Boosting models, or Survival SVMs, evaluating survival predictions with concordance index or Brier score, handling competing risks, or implementing any survival analysis workflow with the scikit-survival library.
-- [pymc-bayesian-modeling](/ja/skill/k-dense-ai/pymc): Bayesian modeling with PyMC. Build hierarchical models, MCMC (NUTS), variational inference, LOO/WAIC comparison, posterior checks, for probabilistic programming and inference.
-- [paper-2-web](/ja/skill/k-dense-ai/paper-2-web): This skill should be used when converting academic papers into promotional and presentation formats including interactive websites (Paper2Web), presentation videos (Paper2Video), and conference posters (Paper2Poster). Use this skill for tasks involving paper dissemination, conference preparation, creating explorable academic homepages, generating video abstracts, or producing print-ready posters from LaTeX or PDF sources.
-- [shap](/ja/skill/k-dense-ai/shap): Model interpretability and explainability using SHAP (SHapley Additive exPlanations). Use this skill when explaining machine learning model predictions, computing feature importance, generating SHAP plots (waterfall, beeswarm, bar, scatter, force, heatmap), debugging models, analyzing model bias or fairness, comparing models, or implementing explainable AI. Works with tree-based models (XGBoost, LightGBM, Random Forest), deep learning (TensorFlow, PyTorch), linear models, and any black-box model.
-- [tooluniverse](/ja/skill/k-dense-ai/tooluniverse): Use this skill when working with scientific research tools and workflows across bioinformatics, cheminformatics, genomics, structural biology, proteomics, and drug discovery. This skill provides access to 600+ scientific tools including machine learning models, datasets, APIs, and analysis packages. Use when searching for scientific tools, executing computational biology workflows, composing multi-step research pipelines, accessing databases like OpenTargets/PubChem/UniProt/PDB/ChEMBL, performing tool discovery for research tasks, or integrating scientific computational resources into LLM workflows.
-- [umap-learn](/ja/skill/k-dense-ai/umap-learn): UMAP dimensionality reduction. Fast nonlinear manifold learning for 2D/3D visualization, clustering preprocessing (HDBSCAN), supervised/parametric UMAP, for high-dimensional data.
-- [sympy](/ja/skill/k-dense-ai/sympy): Use this skill when working with symbolic mathematics in Python. This skill should be used for symbolic computation tasks including solving equations algebraically, performing calculus operations (derivatives, integrals, limits), manipulating algebraic expressions, working with matrices symbolically, physics calculations, number theory problems, geometry computations, and generating executable code from mathematical expressions. Apply this skill when the user needs exact symbolic results rather than numerical approximations, or when working with mathematical formulas that contain variables and parameters.
-- [vaex](/ja/skill/k-dense-ai/vaex): Use this skill for processing and analyzing large tabular datasets (billions of rows) that exceed available RAM. Vaex excels at out-of-core DataFrame operations, lazy evaluation, fast aggregations, efficient visualization of big data, and machine learning on large datasets. Apply when users need to work with large CSV/HDF5/Arrow/Parquet files, perform fast statistics on massive datasets, create visualizations of big data, or build ML pipelines that do not fit in memory.
-- [dask](/ja/skill/k-dense-ai/dask): Distributed computing for larger-than-RAM pandas/NumPy workflows. Use when you need to scale existing pandas/NumPy code beyond memory or across clusters. Best for parallel file processing, distributed ML, integration with existing pandas code. For out-of-core analytics on single machine use vaex; for in-memory speed use polars.
-- [esm](/ja/skill/k-dense-ai/esm): Comprehensive toolkit for protein language models including ESM3 (generative multimodal protein design across sequence, structure, and function) and ESM C (efficient protein embeddings and representations). Use this skill when working with protein sequences, structures, or function prediction; designing novel proteins; generating protein embeddings; performing inverse folding; or conducting protein engineering tasks. Supports both local model usage and cloud-based Forge API for scalable inference.
-- [arboreto](/ja/skill/k-dense-ai/arboreto): Infer gene regulatory networks (GRNs) from gene expression data using scalable algorithms (GRNBoost2, GENIE3). Use when analyzing transcriptomics data (bulk RNA-seq, single-cell RNA-seq) to identify transcription factor-target gene relationships and regulatory interactions. Supports distributed computation for large-scale datasets.
-- [seaborn](/ja/skill/k-dense-ai/seaborn): Statistical visualization with pandas integration. Use for quick exploration of distributions, relationships, and categorical comparisons with attractive defaults. Best for box plots, violin plots, pair plots, heatmaps. Built on matplotlib. For interactive plots use plotly; for publication styling use scientific-visualization.
-- [deeptools](/ja/skill/k-dense-ai/deeptools): NGS analysis toolkit. BAM to bigWig conversion, QC (correlation, PCA, fingerprints), heatmaps/profiles (TSS, peaks), for ChIP-seq, RNA-seq, ATAC-seq visualization.
-- [medchem](/ja/skill/k-dense-ai/medchem): Medicinal chemistry filters. Apply drug-likeness rules (Lipinski, Veber), PAINS filters, structural alerts, complexity metrics, for compound prioritization and library filtering.
-- [pymatgen](/ja/skill/k-dense-ai/pymatgen): Materials science toolkit. Crystal structures (CIF, POSCAR), phase diagrams, band structure, DOS, Materials Project integration, format conversion, for computational materials science.
-- [molfeat](/ja/skill/k-dense-ai/molfeat): Molecular featurization for ML (100+ featurizers). ECFP, MACCS, descriptors, pretrained models (ChemBERTa), convert SMILES to features, for QSAR and molecular ML.
-- [pydicom](/ja/skill/k-dense-ai/pydicom): Python library for working with DICOM (Digital Imaging and Communications in Medicine) files. Use this skill when reading, writing, or modifying medical imaging data in DICOM format, extracting pixel data from medical images (CT, MRI, X-ray, ultrasound), anonymizing DICOM files, working with DICOM metadata and tags, converting DICOM images to other formats, handling compressed DICOM data, or processing medical imaging datasets. Applies to tasks involving medical image analysis, PACS systems, radiology workflows, and healthcare imaging applications.
-- [markitdown](/ja/skill/k-dense-ai/markitdown): Convert files and office documents to Markdown. Supports PDF, DOCX, PPTX, XLSX, images (with OCR), audio (with transcription), HTML, CSV, JSON, XML, ZIP, YouTube URLs, EPubs and more.
-- [pytdc](/ja/skill/k-dense-ai/pytdc): Therapeutics Data Commons. AI-ready drug discovery datasets (ADME, toxicity, DTI), benchmarks, scaffold splits, molecular oracles, for therapeutic ML and pharmacological prediction.
-- [histolab](/ja/skill/k-dense-ai/histolab): Lightweight WSI tile extraction and preprocessing. Use for basic slide processing tissue detection, tile extraction, stain normalization for H&E images. Best for simple pipelines, dataset preparation, quick tile-based analysis. For advanced spatial proteomics, multiplexed imaging, or deep learning pipelines use pathml.
-- [cobrapy](/ja/skill/k-dense-ai/cobrapy): Constraint-based metabolic modeling (COBRA). FBA, FVA, gene knockouts, flux sampling, SBML models, for systems biology and metabolic engineering analysis.
-- [biopython](/ja/skill/k-dense-ai/biopython): Comprehensive molecular biology toolkit. Use for sequence manipulation, file parsing (FASTA/GenBank/PDB), phylogenetics, and programmatic NCBI/PubMed access (Bio.Entrez). Best for batch processing, custom bioinformatics pipelines, BLAST automation. For quick lookups use gget; for multi-service integration use bioservices.
-- [scvi-tools](/ja/skill/k-dense-ai/scvi-tools): Deep generative models for single-cell omics. Use when you need probabilistic batch correction (scVI), transfer learning, differential expression with uncertainty, or multi-modal integration (TOTALVI, MultiVI). Best for advanced modeling, batch effects, multimodal data. For standard analysis pipelines use scanpy.
-- [lamindb](/ja/skill/k-dense-ai/lamindb): This skill should be used when working with LaminDB, an open-source data framework for biology that makes data queryable, traceable, reproducible, and FAIR. Use when managing biological datasets (scRNA-seq, spatial, flow cytometry, etc.), tracking computational workflows, curating and validating data with biological ontologies, building data lakehouses, or ensuring data lineage and reproducibility in biological research. Covers data management, annotation, ontologies (genes, cell types, diseases, tissues), schema validation, integrations with workflow managers (Nextflow, Snakemake) and MLOps platforms (W&B, MLflow), and deployment strategies.
-- [datamol](/ja/skill/k-dense-ai/datamol): Pythonic wrapper around RDKit with simplified interface and sensible defaults. Preferred for standard drug discovery including SMILES parsing, standardization, descriptors, fingerprints, clustering, 3D conformers, parallel processing. Returns native rdkit.Chem.Mol objects. For advanced control or custom parameters, use rdkit directly.
-- [matchms](/ja/skill/k-dense-ai/matchms): Spectral similarity and compound identification for metabolomics. Use for comparing mass spectra, computing similarity scores (cosine, modified cosine), and identifying unknown compounds from spectral libraries. Best for metabolite identification, spectral matching, library searching. For full LC-MS/MS proteomics pipelines use pyopenms.
-- [diffdock](/ja/skill/k-dense-ai/diffdock): Diffusion-based molecular docking. Predict protein-ligand binding poses from PDB/SMILES, confidence scores, virtual screening, for structure-based drug design. Not for affinity prediction.
-- [neurokit2](/ja/skill/k-dense-ai/neurokit2): Comprehensive biosignal processing toolkit for analyzing physiological data including ECG, EEG, EDA, RSP, PPG, EMG, and EOG signals. Use this skill when processing cardiovascular signals, brain activity, electrodermal responses, respiratory patterns, muscle activity, or eye movements. Applicable for heart rate variability analysis, event-related potentials, complexity measures, autonomic nervous system assessment, psychophysiology research, and multi-modal physiological signal integration.
-- [pydeseq2](/ja/skill/k-dense-ai/pydeseq2): Differential gene expression analysis (Python DESeq2). Identify DE genes from bulk RNA-seq counts, Wald tests, FDR correction, volcano/MA plots, for RNA-seq analysis.
-- [bioservices](/ja/skill/k-dense-ai/bioservices): Unified Python interface to 40+ bioinformatics services. Use when querying multiple databases (UniProt, KEGG, ChEMBL, Reactome) in a single workflow with consistent API. Best for cross-database analysis, ID mapping across services. For quick single-database lookups use gget; for sequence/file manipulation use biopython.
-- [scikit-bio](/ja/skill/k-dense-ai/scikit-bio): Biological data toolkit. Sequence analysis, alignments, phylogenetic trees, diversity metrics (alpha/beta, UniFrac), ordination (PCoA), PERMANOVA, FASTA/Newick I/O, for microbiome analysis.
-- [gget](/ja/skill/k-dense-ai/gget): Fast CLI/Python queries to 20+ bioinformatics databases. Use for quick lookups: gene info, BLAST searches, AlphaFold structures, enrichment analysis. Best for interactive exploration, simple queries. For batch processing or advanced BLAST use biopython; for multi-database Python workflows use bioservices.
-- [pyhealth](/ja/skill/k-dense-ai/pyhealth): Comprehensive healthcare AI toolkit for developing, testing, and deploying machine learning models with clinical data. This skill should be used when working with electronic health records (EHR), clinical prediction tasks (mortality, readmission, drug recommendation), medical coding systems (ICD, NDC, ATC), physiological signals (EEG, ECG), healthcare datasets (MIMIC-III/IV, eICU, OMOP), or implementing deep learning models for healthcare applications (RETAIN, SafeDrug, Transformer, GNN).
-- [transformers](/ja/skill/k-dense-ai/transformers): This skill should be used when working with pre-trained transformer models for natural language processing, computer vision, audio, or multimodal tasks. Use for text generation, classification, question answering, translation, summarization, image classification, object detection, speech recognition, and fine-tuning models on custom datasets.
-- [torch-geometric](/ja/skill/k-dense-ai/torch_geometric): Graph Neural Networks (PyG). Node/graph classification, link prediction, GCN, GAT, GraphSAGE, heterogeneous graphs, molecular property prediction, for geometric deep learning.
-- [deepchem](/ja/skill/k-dense-ai/deepchem): Molecular ML with diverse featurizers and pre-built datasets. Use for property prediction (ADMET, toxicity) with traditional ML or GNNs when you want extensive featurization options and MoleculeNet benchmarks. Best for quick experiments with pre-trained models, diverse molecular representations. For graph-first PyTorch workflows use torchdrug; for benchmark datasets use pytdc.
-- [pathml](/ja/skill/k-dense-ai/pathml): Full-featured computational pathology toolkit. Use for advanced WSI analysis including multiplexed immunofluorescence (CODEX, Vectra), nucleus segmentation, tissue graph construction, and ML model training on pathology data. Supports 160+ slide formats. For simple tile extraction from H&E slides, histolab may be simpler.
-- [zarr-python](/ja/skill/k-dense-ai/zarr-python): Chunked N-D arrays for cloud storage. Compressed arrays, parallel I/O, S3/GCS integration, NumPy/Dask/Xarray compatible, for large-scale scientific computing pipelines.
-- [simpy](/ja/skill/k-dense-ai/simpy): Process-based discrete-event simulation framework in Python. Use this skill when building simulations of systems with processes, queues, resources, and time-based events such as manufacturing systems, service operations, network traffic, logistics, or any system where entities interact with shared resources over time.
-- [biomni](/ja/skill/k-dense-ai/biomni): Autonomous biomedical AI agent framework for executing complex research tasks across genomics, drug discovery, molecular biology, and clinical analysis. Use this skill when conducting multi-step biomedical research including CRISPR screening design, single-cell RNA-seq analysis, ADMET prediction, GWAS interpretation, rare disease diagnosis, or lab protocol optimization. Leverages LLM reasoning with code execution and integrated biomedical databases.
-- [pyopenms](/ja/skill/k-dense-ai/pyopenms): Complete mass spectrometry analysis platform. Use for proteomics workflows feature detection, peptide identification, protein quantification, and complex LC-MS/MS pipelines. Supports extensive file formats and algorithms. Best for proteomics, comprehensive MS data processing. For simple spectral comparison and metabolite ID use matchms.
-- [pysam](/ja/skill/k-dense-ai/pysam): Genomic file toolkit. Read/write SAM/BAM/CRAM alignments, VCF/BCF variants, FASTA/FASTQ sequences, extract regions, calculate coverage, for NGS data processing pipelines.
-- [matplotlib](/ja/skill/k-dense-ai/matplotlib): Low-level plotting library for full customization. Use when you need fine-grained control over every plot element, creating novel plot types, or integrating with specific scientific workflows. Export to PNG/PDF/SVG for publication. For quick statistical plots use seaborn; for interactive plots use plotly; for publication-ready multi-panel figures with journal styling, use scientific-visualization.
-- [pytorch-lightning](/ja/skill/k-dense-ai/pytorch-lightning): Deep learning framework (PyTorch Lightning). Organize PyTorch code into LightningModules, configure Trainers for multi-GPU/TPU, implement data pipelines, callbacks, logging (W&B, TensorBoard), distributed training (DDP, FSDP, DeepSpeed), for scalable neural network training.
-- [hypogenic](/ja/skill/k-dense-ai/hypogenic): Automated LLM-driven hypothesis generation and testing on tabular datasets. Use when you want to systematically explore hypotheses about patterns in empirical data (e.g., deception detection, content analysis). Combines literature insights with data-driven hypothesis testing. For manual hypothesis formulation use hypothesis-generation; for creative ideation use scientific-brainstorming.
-- [torchdrug](/ja/skill/k-dense-ai/torchdrug): PyTorch-native graph neural networks for molecules and proteins. Use when building custom GNN architectures for drug discovery, protein modeling, or knowledge graph reasoning. Best for custom model development, protein property prediction, retrosynthesis. For pre-trained models and diverse featurizers use deepchem; for benchmark datasets use pytdc.
-- [flowio](/ja/skill/k-dense-ai/flowio): Parse FCS (Flow Cytometry Standard) files v2.0-3.1. Extract events as NumPy arrays, read metadata/channels, convert to CSV/DataFrame, for flow cytometry data preprocessing.
-- [datacommons-client](/ja/skill/k-dense-ai/datacommons-client): Work with Data Commons, a platform providing programmatic access to public statistical data from global sources. Use this skill when working with demographic data, economic indicators, health statistics, environmental data, or any public datasets available through Data Commons. Applicable for querying population statistics, GDP figures, unemployment rates, disease prevalence, geographic entity resolution, and exploring relationships between statistical entities.
-- [rdkit](/ja/skill/k-dense-ai/rdkit): Cheminformatics toolkit for fine-grained molecular control. SMILES/SDF parsing, descriptors (MW, LogP, TPSA), fingerprints, substructure search, 2D/3D generation, similarity, reactions. For standard workflows with simpler interface, use datamol (wrapper around RDKit). Use rdkit for advanced control, custom sanitization, specialized algorithms.
-- [stable-baselines3](/ja/skill/k-dense-ai/stable-baselines3): Production-ready reinforcement learning algorithms (PPO, SAC, DQN, TD3, DDPG, A2C) with scikit-learn-like API. Use for standard RL experiments, quick prototyping, and well-documented algorithm implementations. Best for single-agent RL with Gymnasium environments. For high-performance parallel training, multi-agent systems, or custom vectorized environments, use pufferlib instead.
-- [pylabrobot](/ja/skill/k-dense-ai/pylabrobot): Vendor-agnostic lab automation framework. Use when controlling multiple equipment types (Hamilton, Tecan, Opentrons, plate readers, pumps) or needing unified programming across different vendors. Best for complex workflows, multi-vendor setups, simulation. For Opentrons-only protocols with official API, opentrons-integration may be simpler.
-- [aeon](/ja/skill/k-dense-ai/aeon): This skill should be used for time series machine learning tasks including classification, regression, clustering, forecasting, anomaly detection, segmentation, and similarity search. Use when working with temporal data, sequential patterns, or time-indexed observations requiring specialized algorithms beyond standard ML approaches. Particularly suited for univariate and multivariate time series analysis with scikit-learn compatible APIs.
-- [polars](/ja/skill/k-dense-ai/polars): Fast in-memory DataFrame library for datasets that fit in RAM. Use when pandas is too slow but data still fits in memory. Lazy evaluation, parallel execution, Apache Arrow backend. Best for 1-100GB datasets, ETL pipelines, faster pandas replacement. For larger-than-RAM data use dask or vaex.
-- [statsmodels](/ja/skill/k-dense-ai/statsmodels): Statistical models library for Python. Use when you need specific model classes (OLS, GLM, mixed models, ARIMA) with detailed diagnostics, residuals, and inference. Best for econometrics, time series, rigorous inference with coefficient tables. For guided statistical test selection with APA reporting use statistical-analysis.
-- [scanpy](/ja/skill/k-dense-ai/scanpy): Standard single-cell RNA-seq analysis pipeline. Use for QC, normalization, dimensionality reduction (PCA/UMAP/t-SNE), clustering, differential expression, and visualization. Best for exploratory scRNA-seq analysis with established workflows. For deep learning models use scvi-tools; for data format questions use anndata.
-- [astropy](/ja/skill/k-dense-ai/astropy): Comprehensive Python library for astronomy and astrophysics. This skill should be used when working with astronomical data including celestial coordinates, physical units, FITS files, cosmological calculations, time systems, tables, world coordinate systems (WCS), and astronomical data analysis. Use when tasks involve coordinate transformations, unit conversions, FITS file manipulation, cosmological distance calculations, time scale conversions, or astronomical data processing.
-- [reportlab](/ja/skill/k-dense-ai/reportlab): PDF generation toolkit. Create invoices, reports, certificates, forms, charts, tables, barcodes, QR codes, Canvas/Platypus APIs, for professional document automation.
-- [pufferlib](/ja/skill/k-dense-ai/pufferlib): High-performance reinforcement learning framework optimized for speed and scale. Use when you need fast parallel training, vectorized environments, multi-agent systems, or integration with game environments (Atari, Procgen, NetHack). Achieves 2-10x speedups over standard implementations. For quick prototyping or standard algorithm implementations with extensive documentation, use stable-baselines3 instead.
-- [pymoo](/ja/skill/k-dense-ai/pymoo): Multi-objective optimization framework. NSGA-II, NSGA-III, MOEA/D, Pareto fronts, constraint handling, benchmarks (ZDT, DTLZ), for engineering design and optimization problems.
-- [scikit-learn](/ja/skill/k-dense-ai/scikit-learn): Machine learning in Python with scikit-learn. Use when working with supervised learning (classification, regression), unsupervised learning (clustering, dimensionality reduction), model evaluation, hyperparameter tuning, preprocessing, or building ML pipelines. Provides comprehensive reference documentation for algorithms, preprocessing techniques, pipelines, and best practices.
-- [etetoolkit](/ja/skill/k-dense-ai/etetoolkit): Phylogenetic tree toolkit (ETE). Tree manipulation (Newick/NHX), evolutionary event detection, orthology/paralogy, NCBI taxonomy, visualization (PDF/SVG), for phylogenomics.
-- [cellxgene-census](/ja/skill/k-dense-ai/cellxgene-census): Query the CELLxGENE Census (61M+ cells) programmatically. Use when you need expression data across tissues, diseases, or cell types from the largest curated single-cell atlas. Best for population-scale queries, reference atlas comparisons. For analyzing your own data use scanpy or scvi-tools.
-- [scientific-brainstorming](/ja/skill/k-dense-ai/scientific-brainstorming): Creative research ideation and exploration. Use for open-ended brainstorming sessions, exploring interdisciplinary connections, challenging assumptions, or identifying research gaps. Best for early-stage research planning when you do not have specific observations yet. For formulating testable hypotheses from data use hypothesis-generation.
-- [exploratory-data-analysis](/ja/skill/k-dense-ai/exploratory-data-analysis): Perform comprehensive exploratory data analysis on scientific data files across 200+ file formats. This skill should be used when analyzing any scientific data file to understand its structure, content, quality, and characteristics. Automatically detects file type and generates detailed markdown reports with format-specific analysis, quality metrics, and downstream analysis recommendations. Covers chemistry, bioinformatics, microscopy, spectroscopy, proteomics, metabolomics, and general scientific data formats.
-- [scientific-critical-thinking](/ja/skill/k-dense-ai/scientific-critical-thinking): Evaluate scientific claims and evidence quality. Use for assessing experimental design validity, identifying biases and confounders, applying evidence grading frameworks (GRADE, Cochrane Risk of Bias), or teaching critical analysis. Best for understanding evidence quality, identifying flaws. For formal peer review writing use peer-review.
-- [statistical-analysis](/ja/skill/k-dense-ai/statistical-analysis): Guided statistical analysis with test selection and reporting. Use when you need help choosing appropriate tests for your data, assumption checking, power analysis, and APA-formatted results. Best for academic research reporting, test selection guidance. For implementing specific models programmatically use statsmodels.
-- [scientific-writing](/ja/skill/k-dense-ai/scientific-writing): Core skill for the deep research and writing tool. Write scientific manuscripts in full paragraphs (never bullet points). Use two-stage process with (1) section outlines with key points using research-lookup then (2) convert to flowing prose. IMRAD structure, citations (APA/AMA/Vancouver), figures/tables, reporting guidelines (CONSORT/STROBE/PRISMA), for research papers and journal submissions.
-- [literature-review](/ja/skill/k-dense-ai/literature-review): Conduct comprehensive, systematic literature reviews using multiple academic databases (PubMed, arXiv, bioRxiv, Semantic Scholar, etc.). This skill should be used when conducting systematic literature reviews, meta-analyses, research synthesis, or comprehensive literature searches across biomedical, scientific, and technical domains. Creates professionally formatted markdown documents and PDFs with verified citations in multiple citation styles (APA, Nature, Vancouver, etc.).
-- [scholar-evaluation](/ja/skill/k-dense-ai/scholar-evaluation): Systematically evaluate scholarly work using the ScholarEval framework, providing structured assessment across research quality dimensions including problem formulation, methodology, analysis, and writing with quantitative scoring and actionable feedback.
-- [scientific-visualization](/ja/skill/k-dense-ai/scientific-visualization): Meta-skill for publication-ready figures. Use when creating journal submission figures requiring multi-panel layouts, significance annotations, error bars, colorblind-safe palettes, and specific journal formatting (Nature, Science, Cell). Orchestrates matplotlib/seaborn/plotly with publication styles. For quick exploration use seaborn or plotly directly.
-- [hypothesis-generation](/ja/skill/k-dense-ai/hypothesis-generation): Structured hypothesis formulation from observations. Use when you have experimental observations or data and need to formulate testable hypotheses with predictions, propose mechanisms, and design experiments to test them. Follows scientific method framework. For open-ended ideation use scientific-brainstorming; for automated LLM-driven hypothesis testing on datasets use hypogenic.
-- [peer-review](/ja/skill/k-dense-ai/peer-review): Structured manuscript/grant review with checklist-based evaluation. Use when writing formal peer reviews with specific criteria methodology assessment, statistical validity, reporting standards compliance (CONSORT/STROBE), and constructive feedback. Best for actual review writing, manuscript revision. For evaluating claims/evidence quality use scientific-critical-thinking; for quantitative scoring frameworks use scholar-evaluation.
-- [perplexity-search](/ja/skill/k-dense-ai/perplexity-search): Perform AI-powered web searches with real-time information using Perplexity models via LiteLLM and OpenRouter. This skill should be used when conducting web searches for current information, finding recent scientific literature, getting grounded answers with source citations, or accessing information beyond the model knowledge cutoff. Provides access to multiple Perplexity models including Sonar Pro, Sonar Pro Search (advanced agentic search), and Sonar Reasoning Pro through a single OpenRouter API key.
-- [geniml](/ja/skill/k-dense-ai/geniml): This skill should be used when working with genomic interval data (BED files) for machine learning tasks. Use for training region embeddings (Region2Vec, BEDspace), single-cell ATAC-seq analysis (scEmbed), building consensus peaks (universes), or any ML-based analysis of genomic regions. Applies to BED file collections, scATAC-seq data, chromatin accessibility datasets, and region-based genomic feature learning.
-- [fluidsim](/ja/skill/k-dense-ai/fluidsim): Framework for computational fluid dynamics simulations using Python. Use when running fluid dynamics simulations including Navier-Stokes equations (2D/3D), shallow water equations, stratified flows, or when analyzing turbulence, vortex dynamics, or geophysical flows. Provides pseudospectral methods with FFT, HPC support, and comprehensive output analysis.
-- [gtars](/ja/skill/k-dense-ai/gtars): High-performance toolkit for genomic interval analysis in Rust with Python bindings. Use when working with genomic regions, BED files, coverage tracks, overlap detection, tokenization for ML models, or fragment analysis in computational genomics and machine learning applications.
-- [denario](/ja/skill/k-dense-ai/denario): Multiagent AI system for scientific research assistance that automates research workflows from data analysis to publication. This skill should be used when generating research ideas from datasets, developing research methodologies, executing computational experiments, performing literature searches, or generating publication-ready papers in LaTeX format. Supports end-to-end research pipelines with customizable agent orchestration.
-- [adaptyv](/ja/skill/k-dense-ai/adaptyv): Cloud laboratory platform for automated protein testing and validation. Use when designing proteins and needing experimental validation including binding assays, expression testing, thermostability measurements, enzyme activity assays, or protein sequence optimization. Also use for submitting experiments via API, tracking experiment status, downloading results, optimizing protein sequences for better expression using computational tools (NetSolP, SoluProt, SolubleMPNN, ESM), or managing protein design workflows with wet-lab validation.
-- [openalex-database](/ja/skill/k-dense-ai/openalex-database): Query and analyze scholarly literature using the OpenAlex database. This skill should be used when searching for academic papers, analyzing research trends, finding works by authors or institutions, tracking citations, discovering open access publications, or conducting bibliometric analysis across 240M+ scholarly works. Use for literature searches, research output analysis, citation analysis, and academic database queries.
-- [modal](/ja/skill/k-dense-ai/modal): Run Python code in the cloud with serverless containers, GPUs, and autoscaling. Use when deploying ML models, running batch processing jobs, scheduling compute-intensive tasks, or serving APIs that require GPU acceleration or dynamic scaling.
+- [metabolomics-workbench-database](/ja/skill/k-dense-ai/metabolomics-workbench-database): REST API 経由で NIH Metabolomics Workbench（4,200 件以上の研究）にアクセス。代謝物、RefMet 命名法、MS/NMR データ、m/z 検索、研究メタデータを照会し、メタボロミクスやバイオマーカー探索に活用します。
+- [uspto-database](/ja/skill/k-dense-ai/uspto-database): USPTO の API にアクセスし、特許/商標の検索、審査履歴（PEDS）、譲渡、引用、拒絶理由通知などのオフィスアクション、TSDR を取得。知的財産分析や先行技術調査に活用します。
+- [kegg-database](/ja/skill/k-dense-ai/kegg-database): KEGG への直接の REST API アクセス（学術利用限定）。パスウェイ解析、遺伝子とパスウェイの対応付け、代謝経路、薬物相互作用、ID 変換に対応します。複数データベースを使う Python ワークフローには bioservices を推奨します。HTTP/REST の直接操作や KEGG 固有の制御に使用します。
+- [zinc-database](/ja/skill/k-dense-ai/zinc-database): ZINC（2.3 億以上の購入可能な化合物）にアクセス。ZINC ID/SMILES 検索、類似性検索、ドッキング用の 3D 構造、類縁体探索に対応し、バーチャルスクリーニングや創薬に活用します。
+- [alphafold-database](/ja/skill/k-dense-ai/alphafold-database): AlphaFold の 2 億件以上の AI 予測タンパク質構造にアクセス。UniProt ID で構造を取得し、PDB/mmCIF ファイルのダウンロードや信頼度指標（pLDDT、PAE）の解析を行い、創薬や構造生物学に活用します。
+- [cosmic-database](/ja/skill/k-dense-ai/cosmic-database): COSMIC がん変異データベースにアクセス。体細胞変異、Cancer Gene Census、変異シグネチャー、遺伝子融合を照会し、がん研究やプレシジョンオンコロジーに活用します。認証が必要です。
+- [gene-database](/ja/skill/k-dense-ai/gene-database): E-utilities/Datasets API で NCBI Gene を照会。シンボル/ID 検索、遺伝子情報（RefSeqs、GO、位置、表現型）の取得、一括検索に対応し、遺伝子アノテーションや機能解析に活用します。
+- [biorxiv-database](/ja/skill/k-dense-ai/biorxiv-database): bioRxiv プレプリントサーバー向けの効率的なデータベース検索ツール。キーワード、著者、期間、カテゴリでの生命科学プレプリント検索、論文メタデータの取得、PDF のダウンロード、文献レビューを行う際に使用します。
+- [geo-database](/ja/skill/k-dense-ai/geo-database): 遺伝子発現/ゲノミクスデータ向けに NCBI GEO にアクセス。マイクロアレイや RNA-seq のデータセット（GSE、GSM、GPL）の検索とダウンロード、SOFT/Matrix ファイルの取得に対応し、トランスクリプトミクスや発現解析に活用します。
+- [hmdb-database](/ja/skill/k-dense-ai/hmdb-database): Human Metabolome Database（22 万件以上の代謝物）にアクセス。名称/ID/構造で検索し、化学的性質、バイオマーカーデータ、NMR/MS スペクトル、パスウェイを取得して、メタボロミクスや同定に活用します。
+- [clinvar-database](/ja/skill/k-dense-ai/clinvar-database): NCBI ClinVar でバリアントの臨床的意義を照会。遺伝子/位置での検索、病原性分類の解釈、E-utilities API や FTP でのアクセス、VCF へのアノテーションに対応し、ゲノム医療に活用します。
+- [pubchem-database](/ja/skill/k-dense-ai/pubchem-database): PUG-REST API/PubChemPy で PubChem（1.1 億以上の化合物）を照会。名称/CID/SMILES 検索、物性の取得、類似性/部分構造検索、生物活性データに対応し、ケモインフォマティクスに活用します。
+- [drugbank-database](/ja/skill/k-dense-ai/drugbank-database): DrugBank データベースから、薬物の性質、相互作用、標的、パスウェイ、化学構造、薬理データなどの包括的な医薬品情報にアクセスして分析します。医薬品データ、創薬研究、薬理学研究、薬物間相互作用の解析、標的同定、化学的類似性検索、ADMET 予測など、DrugBank の詳細な薬物・標的情報が必要な作業で使用します。
+- [fda-database](/ja/skill/k-dense-ai/fda-database): openFDA API で医薬品、医療機器、有害事象、リコール、薬事申請（510k、PMA）、物質識別（UNII）を照会し、FDA の規制データ分析や安全性研究に活用します。
+- [ensembl-database](/ja/skill/k-dense-ai/ensembl-database): 250 種以上に対応した Ensembl ゲノムデータベースの REST API を照会。遺伝子検索、配列取得、バリアント解析、比較ゲノミクス、オーソログ、VEP 予測に対応し、ゲノム研究に活用します。
+- [clinpgx-database](/ja/skill/k-dense-ai/clinpgx-database): ClinPGx の薬理ゲノミクスデータ（PharmGKB の後継）にアクセス。遺伝子と薬物の相互作用、CPIC ガイドライン、アレル機能を照会し、プレシジョン医療や遺伝子型に基づく投与量の判断に活用します。
+- [gwas-database](/ja/skill/k-dense-ai/gwas-database): NHGRI-EBI GWAS Catalog で SNP と形質の関連を照会。rs ID、疾患/形質、遺伝子でバリアントを検索し、p 値と要約統計量を取得して、遺伝疫学やポリジェニックリスクスコアに活用します。
+- [string-database](/ja/skill/k-dense-ai/string-database): STRING API でタンパク質間相互作用（5,900 万タンパク質、200 億相互作用）を照会。ネットワーク解析、GO/KEGG エンリッチメント、相互作用の探索、5,000 種以上に対応し、システム生物学に活用します。
+- [uniprot-database](/ja/skill/k-dense-ai/uniprot-database): UniProt への直接の REST API アクセス。タンパク質検索、FASTA 取得、ID マッピング、Swiss-Prot/TrEMBL に対応します。複数データベースを使う Python ワークフローには bioservices（40 以上のサービスへの統一インターフェース）を推奨します。HTTP/REST の直接操作や UniProt 固有の制御に使用します。
+- [reactome-database](/ja/skill/k-dense-ai/reactome-database/reactome-database): Reactome REST API を照会し、パスウェイ解析、エンリッチメント、遺伝子とパスウェイの対応付け、疾患パスウェイ、分子間相互作用、発現解析を行って、システム生物学研究に活用します。
+- [pubmed-database](/ja/skill/k-dense-ai/pubmed-database): PubMed への直接の REST API アクセス。高度なブール/MeSH クエリ、E-utilities API、一括処理、引用管理に対応します。Python ワークフローには biopython（Bio.Entrez）を推奨します。HTTP/REST の直接操作や独自の API 実装に使用します。
+- [chembl-database](/ja/skill/k-dense-ai/chembl-database): ChEMBL の生理活性分子と創薬データを照会。構造/物性による化合物検索、生物活性データ（IC50、Ki）の取得、阻害剤の探索、SAR 研究に対応し、創薬化学に活用します。
+- [clinicaltrials-database](/ja/skill/k-dense-ai/clinicaltrials-database): API v2 で ClinicalTrials.gov を照会。疾患、薬剤、実施地、状況、フェーズで試験を検索します。NCT ID で試験の詳細を取得してデータをエクスポートし、臨床研究や患者マッチングに活用します。
+- [ena-database](/ja/skill/k-dense-ai/ena-database): API/FTP で European Nucleotide Archive にアクセス。アクセッション番号で DNA/RNA 配列、生リード（FASTQ）、ゲノムアセンブリを取得し、ゲノミクスやバイオインフォマティクスのパイプラインに活用します。複数の形式に対応します。
+- [pdb-database](/ja/skill/k-dense-ai/pdb-database): RCSB PDB からタンパク質/核酸の 3D 構造にアクセス。テキスト/配列/構造で検索し、座標（PDB/mmCIF）のダウンロードやメタデータの取得を行い、構造生物学や創薬に活用します。
+- [opentargets-database](/ja/skill/k-dense-ai/opentargets-database): Open Targets Platform を照会し、標的と疾患の関連、創薬標的の探索、tractability/安全性データ、遺伝学/オミクスのエビデンス、既知の医薬品を調べて、治療標的の同定に活用します。
+- [benchling-integration](/ja/skill/k-dense-ai/benchling-integration): Benchling R&D プラットフォーム連携。API でレジストリ（DNA、タンパク質）、在庫、ELN エントリ、ワークフローにアクセスし、Benchling Apps の構築や Data Warehouse の照会を行って、ラボのデータ管理を自動化します。
+- [protocolsio-integration](/ja/skill/k-dense-ai/protocolsio-integration): 科学プロトコルを管理する protocols.io API との連携。protocols.io でのプロトコルの検索・作成・更新・公開、手順と材料の管理、ディスカッションとコメント、ワークスペースの整理、ファイルのアップロードと管理、ワークフローへの protocols.io 機能の組み込みを行う際に使用します。プロトコルの探索、共同開発、実験追跡、ラボのプロトコル管理、科学文書化に活用できます。
+- [opentrons-integration](/ja/skill/k-dense-ai/opentrons-integration): OT-2 および Flex ロボット向けの公式 Opentrons Protocol API。Protocol API v2 の全機能を利用して Opentrons ハードウェア専用のプロトコルを書く際に使用します。本番の Opentrons プロトコルや公式 API との互換性に最適です。マルチベンダーの自動化やより幅広い機器制御には pylabrobot を使用してください。
+- [omero-integration](/ja/skill/k-dense-ai/omero-integration): 顕微鏡データ管理プラットフォーム。Python から画像にアクセスし、データセットの取得、ピクセル解析、ROI/アノテーション管理、一括処理を行って、ハイコンテントスクリーニングや顕微鏡ワークフローに活用します。
+- [dnanexus-integration](/ja/skill/k-dense-ai/dnanexus-integration): DNAnexus クラウドゲノミクスプラットフォーム。アプリ/アプレットの構築、データ管理（アップロード/ダウンロード）、dxpy Python SDK、ワークフロー実行、FASTQ/BAM/VCF に対応し、ゲノミクスパイプラインの開発と実行に活用します。
+- [labarchive-integration](/ja/skill/k-dense-ai/labarchive-integration): 電子実験ノートの API 連携。ノートへのアクセス、エントリ/添付ファイルの管理、ノートのバックアップ、Protocols.io/Jupyter/REDCap との統合に対応し、ELN ワークフローをプログラムで扱えます。
+- [latchbio-integration](/ja/skill/k-dense-ai/latchbio-integration): バイオインフォマティクスワークフロー向けの Latch プラットフォーム。Latch SDK と @workflow/@task デコレーターでパイプラインを構築し、サーバーレスワークフローのデプロイ、LatchFile/LatchDir、Nextflow/Snakemake 連携に対応します。
+- [get-available-resources](/ja/skill/k-dense-ai/get-available-resources): 計算負荷の高い科学タスクの開始時に、利用可能なシステムリソース（CPU コア、GPU、メモリ、ディスク容量）を検出して報告するためのスキルです。リソース情報と推奨方針を記した JSON ファイルを作成し、並列処理（joblib、multiprocessing）、アウトオブコア計算（Dask、Zarr）、GPU アクセラレーション（PyTorch、JAX）、省メモリ戦略などの選択に役立てます。解析の実行、モデルの学習、大規模データセットの処理など、リソース制約が重要な作業の前に使用します。
+- [context-initialization](/ja/skill/k-dense-ai/scientific-context-initialization): 常に自動起動されるスキルで、ワークスペースの AGENTS.md を作成/更新し、科学タスクに取りかかる前に必ず既存スキルを検索するようエージェントに指示します。
+- [networkx](/ja/skill/k-dense-ai/networkx): Python で複雑なネットワークやグラフを作成、分析、可視化するための包括的なツールキット。ネットワーク/グラフ構造の操作、エンティティ間の関係分析、グラフアルゴリズム（最短経路、中心性、クラスタリング）の計算、コミュニティ検出、合成ネットワークの生成、ネットワークトポロジーの可視化を行う際に使用します。ソーシャルネットワーク、生物学的ネットワーク、交通システム、引用ネットワークなど、二項関係を扱うあらゆる分野に適用できます。
+- [anndata](/ja/skill/k-dense-ai/anndata): シングルセル解析向けの注釈付き行列のデータ構造。.h5ad ファイルを扱う場合や scverse エコシステムと連携する場合に使用します。これはデータ形式のスキルです。解析ワークフローには scanpy、確率モデルには scvi-tools、集団規模のクエリには cellxgene-census を使用してください。
+- [scikit-survival](/ja/skill/k-dense-ai/scikit-survival): scikit-survival を使った Python の生存時間解析と time-to-event モデリングの包括的なツールキット。打ち切りのある生存データの処理、time-to-event 解析、Cox モデル、Random Survival Forests、Gradient Boosting モデル、Survival SVM の適合、concordance index や Brier score による予測評価、競合リスクの扱いなど、scikit-survival ライブラリで生存解析を行う際に使用します。
+- [pymc-bayesian-modeling](/ja/skill/k-dense-ai/pymc): PyMC によるベイズモデリング。階層モデルの構築、MCMC（NUTS）、変分推論、LOO/WAIC 比較、事後チェックに対応し、確率的プログラミングと推論に活用します。
+- [paper-2-web](/ja/skill/k-dense-ai/paper-2-web): 学術論文を、インタラクティブなウェブサイト（Paper2Web）、発表動画（Paper2Video）、学会ポスター（Paper2Poster）などの宣伝・発表向け形式に変換する際に使用します。論文の発信、学会準備、探索可能な学術ホームページの作成、ビデオアブストラクトの生成、LaTeX や PDF からの印刷用ポスター制作に使用します。
+- [shap](/ja/skill/k-dense-ai/shap): SHAP（SHapley Additive exPlanations）によるモデルの解釈性と説明可能性。機械学習モデルの予測の説明、特徴量重要度の計算、SHAP プロット（waterfall、beeswarm、bar、scatter、force、heatmap）の生成、モデルのデバッグ、バイアスや公平性の分析、モデル比較、説明可能な AI の実装を行う際に使用します。ツリーベースモデル（XGBoost、LightGBM、Random Forest）、深層学習（TensorFlow、PyTorch）、線形モデル、あらゆるブラックボックスモデルに対応します。
+- [tooluniverse](/ja/skill/k-dense-ai/tooluniverse): バイオインフォマティクス、ケモインフォマティクス、ゲノミクス、構造生物学、プロテオミクス、創薬にわたる科学研究のツールやワークフローを扱う際に使用します。機械学習モデル、データセット、API、解析パッケージなど 600 以上の科学ツールを利用できます。科学ツールの検索、計算生物学ワークフローの実行、複数ステップの研究パイプラインの構成、OpenTargets/PubChem/UniProt/PDB/ChEMBL などのデータベースへのアクセス、研究タスク向けのツール探索、LLM ワークフローへの科学計算リソースの統合に使用します。
+- [umap-learn](/ja/skill/k-dense-ai/umap-learn): UMAP による次元削減。高次元データに対し、2D/3D 可視化、クラスタリングの前処理（HDBSCAN）、教師あり/パラメトリック UMAP に対応する高速な非線形多様体学習を行います。
+- [sympy](/ja/skill/k-dense-ai/sympy): Python で記号数学を扱う際に使用します。方程式の代数的な求解、微積分（微分、積分、極限）、代数式の操作、行列の記号計算、物理計算、整数論、幾何計算、数式からの実行可能コード生成などの記号計算が対象です。数値近似ではなく厳密な記号的結果が必要な場合や、変数やパラメータを含む数式を扱う場合に適用してください。
+- [vaex](/ja/skill/k-dense-ai/vaex): 利用可能な RAM を超える大規模な表形式データセット（数十億行）の処理と分析に使用します。Vaex はアウトオブコアの DataFrame 操作、遅延評価、高速な集計、ビッグデータの効率的な可視化、大規模データでの機械学習を得意とします。大きな CSV/HDF5/Arrow/Parquet ファイルの操作、巨大データセットの高速な統計処理、ビッグデータの可視化、メモリに収まらない ML パイプラインの構築が必要な場合に適用します。
+- [dask](/ja/skill/k-dense-ai/dask): RAM に収まらない pandas/NumPy ワークフロー向けの分散コンピューティング。既存の pandas/NumPy コードをメモリの限界を超えて、またはクラスター全体にスケールする必要がある場合に使用します。並列ファイル処理、分散 ML、既存の pandas コードとの統合に最適です。単一マシンでのアウトオブコア分析には vaex、インメモリの速度重視には polars を使用してください。
+- [esm](/ja/skill/k-dense-ai/esm): ESM3（配列・構造・機能にわたるマルチモーダル生成型タンパク質設計）と ESM C（効率的なタンパク質の埋め込みと表現）を含む、タンパク質言語モデルの包括的なツールキット。タンパク質の配列・構造・機能予測、新規タンパク質の設計、埋め込みの生成、逆フォールディング、タンパク質工学を行う際に使用します。ローカルモデルと、スケーラブルな推論向けのクラウド版 Forge API の両方に対応します。
+- [arboreto](/ja/skill/k-dense-ai/arboreto): スケーラブルなアルゴリズム（GRNBoost2、GENIE3）で遺伝子発現データから遺伝子制御ネットワーク（GRN）を推定します。トランスクリプトミクスデータ（bulk RNA-seq、single-cell RNA-seq）を解析して、転写因子と標的遺伝子の関係や制御相互作用を特定する際に使用します。大規模データセット向けの分散計算に対応します。
+- [seaborn](/ja/skill/k-dense-ai/seaborn): pandas と統合された統計可視化。見栄えのよいデフォルト設定で、分布、関係性、カテゴリ比較を素早く探索する際に使用します。箱ひげ図、バイオリンプロット、ペアプロット、ヒートマップに最適です。matplotlib ベースです。インタラクティブなプロットには plotly、出版向けのスタイリングには scientific-visualization を使用してください。
+- [deeptools](/ja/skill/k-dense-ai/deeptools): NGS 解析ツールキット。BAM から bigWig への変換、QC（相関、PCA、フィンガープリント）、ヒートマップ/プロファイル（TSS、ピーク）に対応し、ChIP-seq、RNA-seq、ATAC-seq の可視化に活用します。
+- [medchem](/ja/skill/k-dense-ai/medchem): 創薬化学フィルター。薬らしさのルール（Lipinski、Veber）、PAINS フィルター、構造アラート、複雑度指標を適用し、化合物の優先順位付けやライブラリのフィルタリングに活用します。
+- [pymatgen](/ja/skill/k-dense-ai/pymatgen): 材料科学ツールキット。結晶構造（CIF、POSCAR）、状態図、バンド構造、DOS、Materials Project 連携、形式変換に対応し、計算材料科学に活用します。
+- [molfeat](/ja/skill/k-dense-ai/molfeat): ML 向けの分子特徴量化（100 以上の特徴量化器）。ECFP、MACCS、記述子、事前学習済みモデル（ChemBERTa）を使って SMILES を特徴量に変換し、QSAR や分子 ML に活用します。
+- [pydicom](/ja/skill/k-dense-ai/pydicom): DICOM（Digital Imaging and Communications in Medicine）ファイルを扱う Python ライブラリ。DICOM 形式の医用画像データの読み書きや修正、医用画像（CT、MRI、X 線、超音波）からのピクセルデータ抽出、DICOM ファイルの匿名化、メタデータとタグの操作、他形式への変換、圧縮 DICOM データや医用画像データセットの処理を行う際に使用します。医用画像解析、PACS システム、放射線科ワークフロー、医療画像アプリケーションに適用できます。
+- [markitdown](/ja/skill/k-dense-ai/markitdown): ファイルやオフィス文書を Markdown に変換します。PDF、DOCX、PPTX、XLSX、画像（OCR）、音声（文字起こし）、HTML、CSV、JSON、XML、ZIP、YouTube URL、EPub などに対応します。
+- [pytdc](/ja/skill/k-dense-ai/pytdc): Therapeutics Data Commons。AI 向けに整備された創薬データセット（ADME、毒性、DTI）、ベンチマーク、スキャフォールド分割、分子オラクルを提供し、治療薬 ML や薬理学的予測に活用します。
+- [histolab](/ja/skill/k-dense-ai/histolab): 軽量な WSI タイル抽出と前処理。H&E 画像の組織検出、タイル抽出、染色正規化などの基本的なスライド処理に使用します。シンプルなパイプライン、データセット準備、タイル単位の簡易解析に最適です。高度な空間プロテオミクス、多重イメージング、深層学習パイプラインには pathml を使用してください。
+- [cobrapy](/ja/skill/k-dense-ai/cobrapy): 制約ベースの代謝モデリング（COBRA）。FBA、FVA、遺伝子ノックアウト、フラックスサンプリング、SBML モデルに対応し、システム生物学や代謝工学の解析に活用します。
+- [biopython](/ja/skill/k-dense-ai/biopython): 包括的な分子生物学ツールキット。配列操作、ファイル解析（FASTA/GenBank/PDB）、系統解析、NCBI/PubMed へのプログラムアクセス（Bio.Entrez）に使用します。一括処理、独自のバイオインフォマティクスパイプライン、BLAST の自動化に最適です。簡単な検索には gget、複数サービスの統合には bioservices を使用してください。
+- [scvi-tools](/ja/skill/k-dense-ai/scvi-tools): シングルセルオミクス向けの深層生成モデル。確率的なバッチ補正（scVI）、転移学習、不確実性を考慮した発現差解析、マルチモーダル統合（TOTALVI、MultiVI）が必要な場合に使用します。高度なモデリング、バッチ効果、マルチモーダルデータに最適です。標準的な解析パイプラインには scanpy を使用してください。
+- [lamindb](/ja/skill/k-dense-ai/lamindb): データをクエリ可能、追跡可能、再現可能、FAIR にする生物学向けオープンソースデータフレームワーク LaminDB を扱う際に使用します。生物学データセット（scRNA-seq、空間、フローサイトメトリーなど）の管理、計算ワークフローの追跡、生物学オントロジーによるデータのキュレーションと検証、データレイクハウスの構築、研究でのデータ系譜と再現性の確保に使用します。データ管理、アノテーション、オントロジー（遺伝子、細胞型、疾患、組織）、スキーマ検証、ワークフローマネージャー（Nextflow、Snakemake）や MLOps プラットフォーム（W&B、MLflow）との連携、デプロイ戦略を扱います。
+- [datamol](/ja/skill/k-dense-ai/datamol): インターフェースを簡素化し、実用的なデフォルトを備えた RDKit の Pythonic なラッパー。SMILES 解析、標準化、記述子、フィンガープリント、クラスタリング、3D コンフォーマー、並列処理を含む一般的な創薬作業に推奨します。ネイティブの rdkit.Chem.Mol オブジェクトを返します。高度な制御や独自パラメータが必要な場合は rdkit を直接使用してください。
+- [matchms](/ja/skill/k-dense-ai/matchms): メタボロミクス向けのスペクトル類似性と化合物同定。質量スペクトルの比較、類似度スコア（cosine、modified cosine）の計算、スペクトルライブラリによる未知化合物の同定に使用します。代謝物の同定、スペクトルマッチング、ライブラリ検索に最適です。LC-MS/MS プロテオミクスの完全なパイプラインには pyopenms を使用してください。
+- [diffdock](/ja/skill/k-dense-ai/diffdock): 拡散モデルに基づく分子ドッキング。PDB/SMILES からのタンパク質-リガンド結合ポーズ予測、信頼度スコア、バーチャルスクリーニングに対応し、構造ベース創薬に活用します。親和性予測には使えません。
+- [neurokit2](/ja/skill/k-dense-ai/neurokit2): ECG、EEG、EDA、RSP、PPG、EMG、EOG などの生理データを解析する包括的な生体信号処理ツールキット。心血管信号、脳活動、皮膚電気反応、呼吸パターン、筋活動、眼球運動を処理する際に使用します。心拍変動解析、事象関連電位、複雑性指標、自律神経系の評価、精神生理学研究、マルチモーダル生理信号の統合に適用できます。
+- [pydeseq2](/ja/skill/k-dense-ai/pydeseq2): 遺伝子発現差解析（Python DESeq2）。bulk RNA-seq のカウントから発現変動遺伝子を特定し、Wald 検定、FDR 補正、volcano/MA プロットを行って、RNA-seq 解析に活用します。
+- [bioservices](/ja/skill/k-dense-ai/bioservices): 40 以上のバイオインフォマティクスサービスへの統一 Python インターフェース。1 つのワークフローで複数データベース（UniProt、KEGG、ChEMBL、Reactome）を一貫した API で照会する際に使用します。データベース横断解析やサービス間の ID マッピングに最適です。単一データベースの簡単な検索には gget、配列/ファイル操作には biopython を使用してください。
+- [scikit-bio](/ja/skill/k-dense-ai/scikit-bio): 生物学データのツールキット。配列解析、アラインメント、系統樹、多様性指標（alpha/beta、UniFrac）、序列化（PCoA）、PERMANOVA、FASTA/Newick の入出力に対応し、マイクロバイオーム解析に活用します。
+- [gget](/ja/skill/k-dense-ai/gget): 20 以上のバイオインフォマティクスデータベースを CLI/Python から高速に照会。遺伝子情報、BLAST 検索、AlphaFold 構造、エンリッチメント解析などの簡単な検索に使用します。対話的な探索やシンプルなクエリに最適です。一括処理や高度な BLAST には biopython、複数データベースの Python ワークフローには bioservices を使用してください。
+- [pyhealth](/ja/skill/k-dense-ai/pyhealth): 臨床データを使った機械学習モデルの開発、テスト、デプロイのための包括的な医療 AI ツールキット。電子健康記録（EHR）、臨床予測タスク（死亡率、再入院、薬剤推薦）、医療コード体系（ICD、NDC、ATC）、生理信号（EEG、ECG）、医療データセット（MIMIC-III/IV、eICU、OMOP）を扱う場合や、医療向け深層学習モデル（RETAIN、SafeDrug、Transformer、GNN）を実装する際に使用します。
+- [transformers](/ja/skill/k-dense-ai/transformers): 自然言語処理、コンピュータビジョン、音声、マルチモーダルのタスクで事前学習済み transformer モデルを扱う際に使用します。テキスト生成、分類、質問応答、翻訳、要約、画像分類、物体検出、音声認識、独自データセットでのファインチューニングに使用します。
+- [torch-geometric](/ja/skill/k-dense-ai/torch_geometric): グラフニューラルネットワーク（PyG）。ノード/グラフ分類、リンク予測、GCN、GAT、GraphSAGE、異種グラフ、分子物性予測に対応し、幾何学的深層学習に活用します。
+- [deepchem](/ja/skill/k-dense-ai/deepchem): 多様な特徴量化器と構築済みデータセットを備えた分子 ML。豊富な特徴量化の選択肢と MoleculeNet ベンチマークが必要な場合に、従来の ML や GNN で物性予測（ADMET、毒性）を行う際に使用します。事前学習済みモデルを使った素早い実験や多様な分子表現に最適です。グラフ中心の PyTorch ワークフローには torchdrug、ベンチマークデータセットには pytdc を使用してください。
+- [pathml](/ja/skill/k-dense-ai/pathml): フル機能の計算病理学ツールキット。多重免疫蛍光（CODEX、Vectra）、核セグメンテーション、組織グラフ構築、病理データでの ML モデル学習を含む高度な WSI 解析に使用します。160 以上のスライド形式に対応します。H&E スライドからの単純なタイル抽出には histolab のほうが手軽な場合があります。
+- [zarr-python](/ja/skill/k-dense-ai/zarr-python): クラウドストレージ向けのチャンク化された N 次元配列。圧縮配列、並列 I/O、S3/GCS 連携、NumPy/Dask/Xarray 互換で、大規模な科学計算パイプラインに活用します。
+- [simpy](/ja/skill/k-dense-ai/simpy): Python のプロセスベース離散事象シミュレーションフレームワーク。製造システム、サービス運用、ネットワークトラフィック、物流など、プロセス、待ち行列、リソース、時間ベースのイベントを持ち、エンティティが共有リソースと時間経過の中で相互作用するシステムのシミュレーションを構築する際に使用します。
+- [biomni](/ja/skill/k-dense-ai/biomni): ゲノミクス、創薬、分子生物学、臨床解析にわたる複雑な研究タスクを実行する自律型バイオメディカル AI エージェントフレームワーク。CRISPR スクリーニング設計、single-cell RNA-seq 解析、ADMET 予測、GWAS の解釈、希少疾患の診断、ラボプロトコルの最適化など、複数ステップの生物医学研究を行う際に使用します。LLM の推論とコード実行、統合された生物医学データベースを活用します。
+- [pyopenms](/ja/skill/k-dense-ai/pyopenms): 完全な質量分析解析プラットフォーム。特徴検出、ペプチド同定、タンパク質定量、複雑な LC-MS/MS パイプラインなどのプロテオミクスワークフローに使用します。幅広いファイル形式とアルゴリズムに対応します。プロテオミクスや包括的な MS データ処理に最適です。単純なスペクトル比較と代謝物同定には matchms を使用してください。
+- [pysam](/ja/skill/k-dense-ai/pysam): ゲノムファイルツールキット。SAM/BAM/CRAM アラインメント、VCF/BCF バリアント、FASTA/FASTQ 配列の読み書き、領域抽出、カバレッジ計算に対応し、NGS データ処理パイプラインに活用します。
+- [matplotlib](/ja/skill/k-dense-ai/matplotlib): 完全なカスタマイズが可能な低レベル描画ライブラリ。プロットの全要素を細かく制御したい場合、新しい種類のプロットを作る場合、特定の科学ワークフローに組み込む場合に使用します。出版用に PNG/PDF/SVG へエクスポートできます。手早い統計プロットには seaborn、インタラクティブなプロットには plotly、ジャーナル形式の出版品質マルチパネル図には scientific-visualization を使用してください。
+- [pytorch-lightning](/ja/skill/k-dense-ai/pytorch-lightning): 深層学習フレームワーク（PyTorch Lightning）。PyTorch コードを LightningModule に整理し、マルチ GPU/TPU 向けの Trainer 設定、データパイプライン、コールバック、ロギング（W&B、TensorBoard）、分散学習（DDP、FSDP、DeepSpeed）を実装して、スケーラブルなニューラルネットワーク学習を行います。
+- [hypogenic](/ja/skill/k-dense-ai/hypogenic): 表形式データセットに対する LLM 駆動の仮説生成と検証の自動化。実証データのパターンに関する仮説を体系的に探索したい場合（欺瞞検出、内容分析など）に使用します。文献の知見とデータ駆動の仮説検定を組み合わせます。手動での仮説立案には hypothesis-generation、創造的な発想には scientific-brainstorming を使用してください。
+- [torchdrug](/ja/skill/k-dense-ai/torchdrug): 分子とタンパク質向けの PyTorch ネイティブなグラフニューラルネットワーク。創薬、タンパク質モデリング、知識グラフ推論向けの独自 GNN アーキテクチャを構築する際に使用します。独自モデル開発、タンパク質の性質予測、逆合成に最適です。事前学習済みモデルと多様な特徴量化器には deepchem、ベンチマークデータセットには pytdc を使用してください。
+- [flowio](/ja/skill/k-dense-ai/flowio): FCS（Flow Cytometry Standard）ファイル v2.0-3.1 を解析。イベントを NumPy 配列として抽出し、メタデータ/チャンネルの読み取りや CSV/DataFrame への変換を行って、フローサイトメトリーデータの前処理に活用します。
+- [datacommons-client](/ja/skill/k-dense-ai/datacommons-client): 世界各地の公的統計データにプログラムからアクセスできるプラットフォーム Data Commons を活用します。人口統計、経済指標、保健統計、環境データなど、Data Commons で公開されているデータセットを扱う際に使用します。人口統計、GDP、失業率、疾病有病率の照会、地理的エンティティの解決、統計エンティティ間の関係の探索に適用できます。
+- [rdkit](/ja/skill/k-dense-ai/rdkit): 分子を細かく制御できるケモインフォマティクスツールキット。SMILES/SDF 解析、記述子（MW、LogP、TPSA）、フィンガープリント、部分構造検索、2D/3D 生成、類似性、反応に対応します。より簡潔なインターフェースで標準的なワークフローを行うには datamol（RDKit のラッパー）を使用してください。高度な制御、独自のサニタイズ、特殊なアルゴリズムには rdkit を使用します。
+- [stable-baselines3](/ja/skill/k-dense-ai/stable-baselines3): scikit-learn 風の API を備えた、本番利用可能な強化学習アルゴリズム（PPO、SAC、DQN、TD3、DDPG、A2C）。標準的な RL 実験、迅速なプロトタイピング、ドキュメントの充実したアルゴリズム実装に使用します。Gymnasium 環境でのシングルエージェント RL に最適です。高性能な並列学習、マルチエージェントシステム、独自のベクトル化環境には pufferlib を使用してください。
+- [pylabrobot](/ja/skill/k-dense-ai/pylabrobot): ベンダー非依存のラボ自動化フレームワーク。複数種類の機器（Hamilton、Tecan、Opentrons、プレートリーダー、ポンプ）を制御する場合や、異なるベンダー間で統一的なプログラミングが必要な場合に使用します。複雑なワークフロー、マルチベンダー構成、シミュレーションに最適です。公式 API による Opentrons 専用のプロトコルには opentrons-integration のほうが手軽な場合があります。
+- [aeon](/ja/skill/k-dense-ai/aeon): 分類、回帰、クラスタリング、予測、異常検知、セグメンテーション、類似性検索などの時系列機械学習タスクに使用します。時間データ、系列パターン、時刻でインデックス化された観測値を扱い、標準的な ML 手法を超える専用アルゴリズムが必要な場合に使用します。scikit-learn 互換 API による単変量・多変量時系列分析に特に適しています。
+- [polars](/ja/skill/k-dense-ai/polars): RAM に収まるデータセット向けの高速なインメモリ DataFrame ライブラリ。pandas では遅すぎるものの、データがメモリに収まる場合に使用します。遅延評価、並列実行、Apache Arrow バックエンドを備えます。1～100GB のデータセット、ETL パイプライン、pandas の高速な代替に最適です。RAM を超えるデータには dask または vaex を使用してください。
+- [statsmodels](/ja/skill/k-dense-ai/statsmodels): Python の統計モデルライブラリ。詳細な診断、残差、推論を伴う特定のモデルクラス（OLS、GLM、混合モデル、ARIMA）が必要な場合に使用します。計量経済学、時系列、係数表を用いた厳密な推論に最適です。APA 形式の報告を伴う統計検定の選択支援には statistical-analysis を使用してください。
+- [scanpy](/ja/skill/k-dense-ai/scanpy): 標準的な single-cell RNA-seq 解析パイプライン。QC、正規化、次元削減（PCA/UMAP/t-SNE）、クラスタリング、発現差解析、可視化に使用します。確立されたワークフローによる探索的 scRNA-seq 解析に最適です。深層学習モデルには scvi-tools、データ形式の疑問には anndata を使用してください。
+- [astropy](/ja/skill/k-dense-ai/astropy): 天文学と天体物理学のための包括的な Python ライブラリ。天球座標、物理単位、FITS ファイル、宇宙論計算、時刻系、テーブル、世界座標系（WCS）などの天文データを扱う際に使用します。座標変換、単位換算、FITS ファイル操作、宇宙論的距離の計算、時刻系の変換、天文データ処理を伴うタスクで使用します。
+- [reportlab](/ja/skill/k-dense-ai/reportlab): PDF 生成ツールキット。請求書、レポート、証明書、フォーム、グラフ、表、バーコード、QR コードの作成と Canvas/Platypus API に対応し、業務文書の自動化に活用します。
+- [pufferlib](/ja/skill/k-dense-ai/pufferlib): 速度とスケールに最適化された高性能な強化学習フレームワーク。高速な並列学習、ベクトル化環境、マルチエージェントシステム、ゲーム環境（Atari、Procgen、NetHack）との統合が必要な場合に使用します。標準的な実装の 2～10 倍の高速化を実現します。迅速なプロトタイピングや、ドキュメントの充実した標準アルゴリズム実装には stable-baselines3 を使用してください。
+- [pymoo](/ja/skill/k-dense-ai/pymoo): 多目的最適化フレームワーク。NSGA-II、NSGA-III、MOEA/D、パレートフロント、制約処理、ベンチマーク（ZDT、DTLZ）に対応し、工学設計や最適化問題に活用します。
+- [scikit-learn](/ja/skill/k-dense-ai/scikit-learn): scikit-learn による Python の機械学習。教師あり学習（分類、回帰）、教師なし学習（クラスタリング、次元削減）、モデル評価、ハイパーパラメータ調整、前処理、ML パイプラインの構築を行う際に使用します。アルゴリズム、前処理手法、パイプライン、ベストプラクティスの包括的なリファレンスを提供します。
+- [etetoolkit](/ja/skill/k-dense-ai/etetoolkit): 系統樹ツールキット（ETE）。樹形操作（Newick/NHX）、進化イベントの検出、オーソロジー/パラロジー、NCBI タクソノミー、可視化（PDF/SVG）に対応し、系統ゲノミクスに活用します。
+- [cellxgene-census](/ja/skill/k-dense-ai/cellxgene-census): CELLxGENE Census（6,100 万以上の細胞）をプログラムから照会。最大級のキュレーション済みシングルセルアトラスから、組織、疾患、細胞型をまたぐ発現データが必要な場合に使用します。集団規模のクエリや参照アトラスとの比較に最適です。自分のデータの解析には scanpy または scvi-tools を使用してください。
+- [scientific-brainstorming](/ja/skill/k-dense-ai/scientific-brainstorming): 研究の創造的な発想と探索。自由なブレインストーミング、学際的なつながりの探索、前提の問い直し、研究の空白の特定に使用します。具体的な観察結果がまだない、研究計画の初期段階に最適です。データから検証可能な仮説を立てるには hypothesis-generation を使用してください。
+- [exploratory-data-analysis](/ja/skill/k-dense-ai/exploratory-data-analysis): 200 以上のファイル形式の科学データファイルに対し、包括的な探索的データ分析を行います。科学データファイルを解析して構造、内容、品質、特性を把握する際に使用します。ファイル形式を自動検出し、形式別の解析、品質指標、後続解析の推奨を含む詳細な markdown レポートを生成します。化学、バイオインフォマティクス、顕微鏡、分光、プロテオミクス、メタボロミクス、一般的な科学データ形式に対応します。
+- [scientific-critical-thinking](/ja/skill/k-dense-ai/scientific-critical-thinking): 科学的主張とエビデンスの質を評価します。実験デザインの妥当性の評価、バイアスや交絡因子の特定、エビデンス評価の枠組み（GRADE、Cochrane Risk of Bias）の適用、批判的分析の指導に使用します。エビデンスの質の把握や欠陥の特定に最適です。正式な査読の執筆には peer-review を使用してください。
+- [statistical-analysis](/ja/skill/k-dense-ai/statistical-analysis): 検定の選択と報告を支援するガイド付き統計解析。データに適した検定の選択、前提条件の確認、検出力分析、APA 形式の結果が必要な場合に使用します。学術研究の報告や検定選択の指針に最適です。特定のモデルをプログラムで実装するには statsmodels を使用してください。
+- [scientific-writing](/ja/skill/k-dense-ai/scientific-writing): ディープリサーチ兼執筆ツールの中核スキル。科学論文の原稿を完全な段落で執筆します（箇条書きは使いません）。(1) research-lookup で要点を押さえた節のアウトラインを作り、(2) 流れのある文章に仕上げる 2 段階のプロセスを使います。研究論文や学術誌投稿向けに、IMRAD 構成、引用（APA/AMA/Vancouver）、図表、報告ガイドライン（CONSORT/STROBE/PRISMA）に対応します。
+- [literature-review](/ja/skill/k-dense-ai/literature-review): 複数の学術データベース（PubMed、arXiv、bioRxiv、Semantic Scholar など）を使い、包括的かつ体系的な文献レビューを行います。生物医学、科学、技術分野の系統的レビュー、メタ分析、研究の統合、包括的な文献検索を行う際に使用します。複数の引用スタイル（APA、Nature、Vancouver など）で検証済みの引用を付けた、体裁の整った markdown 文書と PDF を作成します。
+- [scholar-evaluation](/ja/skill/k-dense-ai/scholar-evaluation): ScholarEval フレームワークで学術研究を体系的に評価し、問題設定、方法論、分析、執筆などの研究品質の観点から、定量スコアと実行可能なフィードバックを伴う構造化された評価を提供します。
+- [scientific-visualization](/ja/skill/k-dense-ai/scientific-visualization): 出版品質の図を作るためのメタスキル。マルチパネル構成、有意差の注記、エラーバー、色覚多様性に配慮した配色、特定ジャーナルの書式（Nature、Science、Cell）が必要な投稿用の図を作成する際に使用します。出版向けスタイルで matplotlib/seaborn/plotly を使い分けます。手早い探索には seaborn や plotly を直接使用してください。
+- [hypothesis-generation](/ja/skill/k-dense-ai/hypothesis-generation): 観察結果から仮説を体系的に立案します。実験の観察結果やデータがあり、予測を伴う検証可能な仮説の立案、メカニズムの提案、検証実験の設計が必要な場合に使用します。科学的方法の枠組みに従います。自由な発想には scientific-brainstorming、データセットに対する LLM 駆動の自動仮説検定には hypogenic を使用してください。
+- [peer-review](/ja/skill/k-dense-ai/peer-review): チェックリストに基づく、原稿/助成金申請の体系的な審査。方法論の評価、統計的妥当性、報告基準（CONSORT/STROBE）への準拠、建設的なフィードバックなどの明確な基準で正式な査読を書く際に使用します。実際の査読執筆や原稿の改訂に最適です。主張やエビデンスの質の評価には scientific-critical-thinking、定量的な採点の枠組みには scholar-evaluation を使用してください。
+- [perplexity-search](/ja/skill/k-dense-ai/perplexity-search): LiteLLM と OpenRouter 経由で Perplexity モデルを使い、リアルタイム情報を含む AI 検索を実行します。最新情報の Web 検索、最近の科学文献の調査、出典付きの根拠ある回答の取得、モデルの知識カットオフ以降の情報へのアクセスに使用します。1 つの OpenRouter API キーで、Sonar Pro、Sonar Pro Search（高度なエージェント型検索）、Sonar Reasoning Pro など複数の Perplexity モデルを利用できます。
+- [geniml](/ja/skill/k-dense-ai/geniml): 機械学習タスクでゲノム区間データ（BED ファイル）を扱う際に使用します。領域埋め込みの学習（Region2Vec、BEDspace）、single-cell ATAC-seq 解析（scEmbed）、コンセンサスピーク（universe）の構築、ゲノム領域の ML ベースの解析に使用します。BED ファイル群、scATAC-seq データ、クロマチンアクセシビリティのデータセット、領域ベースのゲノム特徴学習に適用できます。
+- [fluidsim](/ja/skill/k-dense-ai/fluidsim): Python を使った数値流体力学シミュレーションのフレームワーク。Navier-Stokes 方程式（2D/3D）、浅水方程式、成層流などの流体シミュレーションの実行や、乱流、渦の力学、地球物理学的な流れの解析に使用します。FFT による擬スペクトル法、HPC サポート、包括的な出力解析を提供します。
+- [gtars](/ja/skill/k-dense-ai/gtars): Python バインディングを備えた、Rust 製の高性能なゲノム区間解析ツールキット。計算ゲノミクスや機械学習で、ゲノム領域、BED ファイル、カバレッジトラック、重複検出、ML モデル向けのトークン化、フラグメント解析を扱う際に使用します。
+- [denario](/ja/skill/k-dense-ai/denario): データ分析から論文発表までの研究ワークフローを自動化する、科学研究支援のマルチエージェント AI システム。データセットからの研究アイデアの創出、研究手法の構築、計算実験の実行、文献検索、LaTeX 形式の投稿可能な論文の生成に使用します。カスタマイズ可能なエージェントオーケストレーションで、エンドツーエンドの研究パイプラインに対応します。
+- [adaptyv](/ja/skill/k-dense-ai/adaptyv): タンパク質の試験と検証を自動化するクラウドラボプラットフォーム。タンパク質を設計し、結合アッセイ、発現試験、熱安定性測定、酵素活性アッセイ、配列最適化などの実験検証が必要な場合に使用します。API による実験の依頼、状況の追跡、結果のダウンロード、計算ツール（NetSolP、SoluProt、SolubleMPNN、ESM）による発現向上のための配列最適化、ウェットラボ検証を含むタンパク質設計ワークフローの管理にも使用します。
+- [openalex-database](/ja/skill/k-dense-ai/openalex-database): OpenAlex データベースで学術文献を照会・分析します。学術論文の検索、研究動向の分析、著者や機関の業績の調査、引用の追跡、オープンアクセス出版物の発見、2.4 億件以上の学術文献にわたる計量書誌学的分析に使用します。文献検索、研究成果の分析、引用分析、学術データベースのクエリに使用してください。
+- [modal](/ja/skill/k-dense-ai/modal): サーバーレスコンテナ、GPU、オートスケーリングを使い、クラウドで Python コードを実行します。ML モデルのデプロイ、バッチ処理ジョブの実行、計算負荷の高いタスクのスケジューリング、GPU アクセラレーションや動的スケーリングが必要な API の提供を行う際に使用します。
 
 ### MiniMaxAI
 
-- [android-native-dev](/ja/skill/minimax/android-native-dev): Android native application development and UI design guide. Covers Material Design 3, Kotlin/Compose development, project configuration, accessibility, and build troubleshooting.
-- [flutter-dev](/ja/skill/minimax/flutter-dev): Flutter cross-platform development guide covering widget patterns, Riverpod/Bloc state management, GoRouter navigation, performance optimization, and platform-specific implementations. Includes const optimization, responsive layouts, testing strategies, and DevTools profiling.
-- [frontend-dev](/ja/skill/minimax/frontend-dev): Full-stack frontend development combining premium UI design, cinematic animations, AI-generated media assets, persuasive copywriting, and visual art. Builds complete, visually striking web pages with real media, advanced motion, and compelling copy.
-- [fullstack-dev](/ja/skill/minimax/fullstack-dev): Full-stack backend architecture and frontend-backend integration guide. Covers REST API with frontend, scaffolding backend service, building todo/CRUD/real-time/chat apps, Express + React, Next.js API, Node.js/Python/Go backend, service layers, error handling, config/auth, API clients, auth flows, file uploads, real-time features (SSE/WebSocket), production hardening.
-- [gif-sticker-maker](/ja/skill/minimax/gif-sticker-maker): Convert photos (people, pets, objects, logos) into 4 animated GIF stickers with captions. Uses Funko Pop / Pop Mart blind box style.
-- [ios-application-dev](/ja/skill/minimax/ios-application-dev): iOS application development guide covering UIKit, SnapKit, and SwiftUI. Includes touch targets, safe areas, navigation patterns, Dynamic Type, Dark Mode, accessibility, collection views, common UI components, and SwiftUI design guidelines.
-- [minimax-docx](/ja/skill/minimax/minimax-docx): Professional DOCX document creation, editing, and formatting using OpenXML SDK (.NET). Three pipelines: create new documents, fill/edit content in existing documents, apply template formatting with XSD validation.
-- [minimax-multimodal-toolkit](/ja/skill/minimax/minimax-multimodal-toolkit): MiniMax multimodal model skill for speech, music, video, and image generation. Includes TTS (text-to-speech, voice cloning, voice design, multi-segment), music (songs, instrumentals), video (text-to-video, image-to-video, start-end frame, subject reference, templates, long-form multi-scene), image (text-to-image, image-to-image with character reference), and media processing (convert, concat, trim, extract).
-- [minimax-pdf](/ja/skill/minimax/minimax-pdf): PDF generation skill for visual quality and design identity. CREATE (generate from scratch), FILL (complete form fields), REFORMAT (apply design to existing doc). Uses token-based design system: color, typography, and spacing derived from document type. Output is print-ready.
-- [minimax-xlsx](/ja/skill/minimax/minimax-xlsx): Open, create, read, analyze, edit, or validate Excel/spreadsheet files (.xlsx, .xlsm, .csv, .tsv). Covers creating new xlsx from scratch, reading and analyzing existing files, editing existing xlsx with zero format loss, formula recalculation and validation, and applying professional financial formatting standards.
-- [pptx-generator](/ja/skill/minimax/pptx-generator): Generate, edit, and read PowerPoint presentations. Create from scratch with PptxGenJS (cover, TOC, content, section divider, summary Slides), edit existing PPTX via XML workflows, or extract text with markitdown.
-- [react-native-dev](/ja/skill/minimax/react-native-dev): React Native and Expo development guide covering components, styling, animations, navigation, state management, forms, networking, performance optimization, testing, native capabilities, and engineering (project structure, deployment, SDK upgrades, CI/CD).
-- [shader-dev](/ja/skill/minimax/shader-dev): Comprehensive GLSL shader techniques for creating stunning visual effects — ray marching, SDF modeling, fluid simulation, particle systems, procedural generation, lighting, post-processing, and more. 36 techniques total.
+- [android-native-dev](/ja/skill/minimax/android-native-dev): Android ネイティブアプリの開発と UI デザインのガイド。Material Design 3、Kotlin/Compose 開発、プロジェクト設定、アクセシビリティ、ビルドのトラブルシューティングを扱います。
+- [flutter-dev](/ja/skill/minimax/flutter-dev): ウィジェットパターン、Riverpod/Bloc による状態管理、GoRouter ナビゲーション、パフォーマンス最適化、プラットフォーム固有の実装を扱う Flutter クロスプラットフォーム開発ガイド。const の最適化、レスポンシブレイアウト、テスト戦略、DevTools によるプロファイリングも含みます。
+- [frontend-dev](/ja/skill/minimax/frontend-dev): 上質な UI デザイン、映画のようなアニメーション、AI 生成のメディア素材、説得力のあるコピーライティング、ビジュアルアートを組み合わせたフルスタックのフロントエンド開発。実際のメディア、高度なモーション、心をつかむコピーを備えた、視覚的に印象的な完成度の高い Web ページを構築します。
+- [fullstack-dev](/ja/skill/minimax/fullstack-dev): フルスタックのバックエンドアーキテクチャと、フロントエンドとバックエンドの統合ガイド。フロントエンドと連携する REST API、バックエンドサービスの雛形作成、todo/CRUD/リアルタイム/チャットアプリの構築、Express + React、Next.js API、Node.js/Python/Go バックエンド、サービス層、エラー処理、設定/認証、API クライアント、認証フロー、ファイルアップロード、リアルタイム機能（SSE/WebSocket）、本番向けの堅牢化を扱います。
+- [gif-sticker-maker](/ja/skill/minimax/gif-sticker-maker): 写真（人物、ペット、物、ロゴ）を、キャプション付きの 4 つのアニメーション GIF ステッカーに変換します。Funko Pop / Pop Mart のブラインドボックス風のスタイルです。
+- [ios-application-dev](/ja/skill/minimax/ios-application-dev): UIKit、SnapKit、SwiftUI を扱う iOS アプリ開発ガイド。タッチターゲット、セーフエリア、ナビゲーションパターン、Dynamic Type、ダークモード、アクセシビリティ、コレクションビュー、一般的な UI コンポーネント、SwiftUI のデザインガイドラインを含みます。
+- [minimax-docx](/ja/skill/minimax/minimax-docx): OpenXML SDK（.NET）による本格的な DOCX 文書の作成、編集、書式設定。新規文書の作成、既存文書の内容の入力/編集、XSD 検証付きのテンプレート書式適用という 3 つのパイプラインを備えます。
+- [minimax-multimodal-toolkit](/ja/skill/minimax/minimax-multimodal-toolkit): 音声、音楽、動画、画像を生成する MiniMax マルチモーダルモデルのスキル。TTS（テキスト読み上げ、音声クローン、音声デザイン、複数セグメント）、音楽（歌、インストゥルメンタル）、動画（テキストから動画、画像から動画、開始・終了フレーム、被写体参照、テンプレート、複数シーンの長尺）、画像（テキストから画像、キャラクター参照付きの画像から画像）、メディア処理（変換、連結、トリミング、抽出）に対応します。
+- [minimax-pdf](/ja/skill/minimax/minimax-pdf): ビジュアル品質とデザインの個性を重視した PDF 生成スキル。CREATE（ゼロから生成）、FILL（フォーム項目の入力）、REFORMAT（既存文書へのデザイン適用）に対応します。文書の種類に応じて色、タイポグラフィ、余白を決めるトークンベースのデザインシステムを使い、そのまま印刷できる形で出力します。
+- [minimax-xlsx](/ja/skill/minimax/minimax-xlsx): Excel/スプレッドシートファイル（.xlsx、.xlsm、.csv、.tsv）を開く、作成する、読み取る、分析する、編集する、検証します。xlsx のゼロからの新規作成、既存ファイルの読み取りと分析、書式を一切損なわない編集、数式の再計算と検証、本格的な財務書式の適用を扱います。
+- [pptx-generator](/ja/skill/minimax/pptx-generator): PowerPoint プレゼンテーションの生成、編集、読み取り。PptxGenJS でゼロから作成（表紙、目次、本文、セクション区切り、まとめのスライド）、XML ワークフローで既存の PPTX を編集、または markitdown でテキストを抽出します。
+- [react-native-dev](/ja/skill/minimax/react-native-dev): コンポーネント、スタイリング、アニメーション、ナビゲーション、状態管理、フォーム、ネットワーク、パフォーマンス最適化、テスト、ネイティブ機能、エンジニアリング（プロジェクト構成、デプロイ、SDK アップグレード、CI/CD）を扱う React Native と Expo の開発ガイド。
+- [shader-dev](/ja/skill/minimax/shader-dev): 魅力的な視覚効果を作るための包括的な GLSL シェーダー技法。レイマーチング、SDF モデリング、流体シミュレーション、パーティクルシステム、プロシージャル生成、ライティング、ポストプロセスなど、全 36 の技法を収録しています。
 
 ### nextlevelbuilder
 
-- [ui-ux-pro-max-skill](/ja/skill/nextlevelbuilder/ui-ux-pro-max-skill): UI/UX design intelligence. 50 styles, 21 palettes, 50 font pairings, 20 charts, 9 stacks (React, Next.js, Vue, Svelte, SwiftUI, React Native, Flutter, Tailwind, shadcn/ui). Actions: plan, build, create, design, implement, review, fix, improve, optimize, enhance, refactor, check UI/UX code. Projects: website, landing page, dashboard, admin panel, e-commerce, SaaS, portfolio, blog, mobile app, .html, .tsx, .vue, .svelte. Elements: button, modal, navbar, sidebar, card, table, form, chart. Styles: glassmorphism, claymorphism, minimalism, brutalism, neumorphism, bento grid, dark mode, responsive, skeuomorphism, flat design. Topics: color palette, accessibility, animation, layout, typography, font pairing, spacing, hover, shadow, gradient. Integrations: shadcn/ui MCP for component search and examples.
+- [ui-ux-pro-max-skill](/ja/skill/nextlevelbuilder/ui-ux-pro-max-skill): UI/UX デザインインテリジェンス。50 のスタイル、21 の配色パレット、50 のフォントペアリング、20 のチャート、9 つのスタック（React、Next.js、Vue、Svelte、SwiftUI、React Native、Flutter、Tailwind、shadcn/ui）。アクション：UI/UX コードの計画、構築、作成、設計、実装、レビュー、修正、改善、最適化、強化、リファクタリング、チェック。プロジェクト：ウェブサイト、ランディングページ、ダッシュボード、管理画面、EC、SaaS、ポートフォリオ、ブログ、モバイルアプリ、.html、.tsx、.vue、.svelte。要素：ボタン、モーダル、ナビバー、サイドバー、カード、テーブル、フォーム、チャート。スタイル：グラスモーフィズム、クレイモーフィズム、ミニマリズム、ブルータリズム、ニューモーフィズム、Bento グリッド、ダークモード、レスポンシブ、スキューモーフィズム、フラットデザイン。トピック：配色、アクセシビリティ、アニメーション、レイアウト、タイポグラフィ、フォントペアリング、余白、ホバー、影、グラデーション。連携：コンポーネントの検索と使用例には shadcn/ui MCP。
 
 ### Notion
 
-- [spec-to-implementation](/ja/skill/notion/spec-to-implementation): Convert specifications to implementation using Notion
-- [notion](/ja/mcp/notion): Connect your Notion workspace to search, update, and power workflows across tools
+- [spec-to-implementation](/ja/skill/notion/spec-to-implementation): Notion を使って仕様を実装に落とし込みます
+- [notion](/ja/mcp/notion): Notion ワークスペースを接続し、検索、更新、ツール横断のワークフローを実現
 
 ### OpenAI
 
-- [chatgpt-apps](/ja/skill/openai/.curated/chatgpt-apps): Build, scaffold, refactor, and troubleshoot ChatGPT Apps SDK applications
-- [cloudflare-deploy](/ja/skill/openai/.curated/cloudflare-deploy): Deploy applications and infrastructure to Cloudflare using Workers, Pages
-- [develop-web-game](/ja/skill/openai/.curated/develop-web-game): Build or iterate on a web game with Playwright testing
-- [doc](/ja/skill/openai/.curated/doc): Read, create, or edit .docx documents
-- [figma](/ja/skill/openai/.curated/figma): Use Figma MCP server for design context, screenshots, assets
-- [figma-implement-design](/ja/skill/openai/.curated/figma-implement-design): Translate Figma nodes into production-ready code
-- [gh-address-comments](/ja/skill/openai/.curated/gh-address-comments): Address comments in a GitHub PR review
-- [gh-fix-ci](/ja/skill/openai/.curated/gh-fix-ci): Fix failing Github CI actions
-- [imagegen](/ja/skill/openai/.curated/imagegen): Generate or edit images via OpenAI Image API
-- [jupyter-notebook](/ja/skill/openai/.curated/jupyter-notebook): Create, scaffold, or edit Jupyter notebooks
-- [linear](/ja/skill/openai/.curated/linear): Manage issues, projects & team workflows in Linear
-- [netlify-deploy](/ja/skill/openai/.curated/netlify-deploy): Deploy web projects to Netlify
-- [notion-knowledge-capture](/ja/skill/openai/.curated/notion-knowledge-capture): Capture conversations into structured Notion pages
-- [notion-meeting-intelligence](/ja/skill/openai/.curated/notion-meeting-intelligence): Prep meetings with Notion context and tailored agendas
-- [notion-research-documentation](/ja/skill/openai/.curated/notion-research-documentation): Research Notion content and produce briefs/reports
-- [notion-spec-to-implementation](/ja/skill/openai/.curated/notion-spec-to-implementation): Turn Notion specs into implementation plans
-- [openai-docs](/ja/skill/openai/.curated/openai-docs): Access up-to-date OpenAI official documentation
-- [pdf](/ja/skill/openai/.curated/pdf): Read, create, or review PDF files
-- [playwright](/ja/skill/openai/.curated/playwright): Automate a real browser from the terminal
-- [render-deploy](/ja/skill/openai/.curated/render-deploy): Deploy applications to Render
-- [screenshot](/ja/skill/openai/.curated/screenshot): Capture desktop or system screenshots
-- [security-best-practices](/ja/skill/openai/.curated/security-best-practices): Security best-practice reviews
-- [security-ownership-map](/ja/skill/openai/.curated/security-ownership-map): Build security ownership topology from git
-- [security-threat-model](/ja/skill/openai/.curated/security-threat-model): Repository-grounded threat modeling
-- [sentry](/ja/skill/openai/.curated/sentry): Inspect Sentry issues and events
-- [sora](/ja/skill/openai/.curated/sora): Generate, remix, poll, download Sora videos
-- [speech](/ja/skill/openai/.curated/speech): Text-to-speech narration via OpenAI Audio API
-- [spreadsheet](/ja/skill/openai/.curated/spreadsheet): Create, edit, analyze spreadsheets (.xlsx, .csv)
-- [transcribe](/ja/skill/openai/.curated/transcribe): Transcribe audio files to text
-- [vercel-deploy](/ja/skill/openai/.curated/vercel-deploy): Deploy applications and websites to Vercel
-- [yeet](/ja/skill/openai/.curated/yeet): Stage, commit, push, and open a GitHub PR
-- [skill-installer](/ja/skill/openai/.system/skill-installer): Install Codex skills from curated list or GitHub repo
+- [chatgpt-apps](/ja/skill/openai/.curated/chatgpt-apps): ChatGPT Apps SDK アプリケーションの構築、雛形作成、リファクタリング、トラブルシューティング
+- [cloudflare-deploy](/ja/skill/openai/.curated/cloudflare-deploy): Workers や Pages を使ってアプリケーションとインフラを Cloudflare にデプロイします
+- [develop-web-game](/ja/skill/openai/.curated/develop-web-game): Playwright でテストしながら Web ゲームを構築・改良します
+- [doc](/ja/skill/openai/.curated/doc): .docx 文書の読み取り、作成、編集
+- [figma](/ja/skill/openai/.curated/figma): Figma MCP サーバーでデザインコンテキスト、スクリーンショット、アセットを利用します
+- [figma-implement-design](/ja/skill/openai/.curated/figma-implement-design): Figma のノードを本番対応のコードに変換します
+- [gh-address-comments](/ja/skill/openai/.curated/gh-address-comments): GitHub PR レビューのコメントに対応します
+- [gh-fix-ci](/ja/skill/openai/.curated/gh-fix-ci): 失敗している GitHub CI アクションを修正します
+- [imagegen](/ja/skill/openai/.curated/imagegen): OpenAI Image API で画像を生成・編集します
+- [jupyter-notebook](/ja/skill/openai/.curated/jupyter-notebook): Jupyter notebook の作成、雛形生成、編集
+- [linear](/ja/skill/openai/.curated/linear): Linear で issue、プロジェクト、チームのワークフローを管理します
+- [netlify-deploy](/ja/skill/openai/.curated/netlify-deploy): Web プロジェクトを Netlify にデプロイします
+- [notion-knowledge-capture](/ja/skill/openai/.curated/notion-knowledge-capture): 会話を構造化された Notion ページにまとめます
+- [notion-meeting-intelligence](/ja/skill/openai/.curated/notion-meeting-intelligence): Notion のコンテキストと会議に合わせたアジェンダで会議を準備します
+- [notion-research-documentation](/ja/skill/openai/.curated/notion-research-documentation): Notion のコンテンツを調査し、要約やレポートを作成します
+- [notion-spec-to-implementation](/ja/skill/openai/.curated/notion-spec-to-implementation): Notion の仕様を実装計画に落とし込みます
+- [openai-docs](/ja/skill/openai/.curated/openai-docs): 最新の OpenAI 公式ドキュメントを参照します
+- [pdf](/ja/skill/openai/.curated/pdf): PDF ファイルの読み取り、作成、レビュー
+- [playwright](/ja/skill/openai/.curated/playwright): ターミナルから実際のブラウザを自動操作します
+- [render-deploy](/ja/skill/openai/.curated/render-deploy): アプリケーションを Render にデプロイします
+- [screenshot](/ja/skill/openai/.curated/screenshot): デスクトップやシステムのスクリーンショットを撮影します
+- [security-best-practices](/ja/skill/openai/.curated/security-best-practices): セキュリティのベストプラクティスに基づくレビュー
+- [security-ownership-map](/ja/skill/openai/.curated/security-ownership-map): git からセキュリティ担当の所有関係トポロジーを構築します
+- [security-threat-model](/ja/skill/openai/.curated/security-threat-model): リポジトリの内容に基づく脅威モデリング
+- [sentry](/ja/skill/openai/.curated/sentry): Sentry の issue とイベントを調査します
+- [sora](/ja/skill/openai/.curated/sora): Sora の動画を生成、リミックス、ポーリング、ダウンロードします
+- [speech](/ja/skill/openai/.curated/speech): OpenAI Audio API によるテキスト読み上げナレーション
+- [spreadsheet](/ja/skill/openai/.curated/spreadsheet): スプレッドシート（.xlsx、.csv）の作成、編集、分析
+- [transcribe](/ja/skill/openai/.curated/transcribe): 音声ファイルをテキストに文字起こしします
+- [vercel-deploy](/ja/skill/openai/.curated/vercel-deploy): アプリケーションやウェブサイトを Vercel にデプロイします
+- [yeet](/ja/skill/openai/.curated/yeet): ステージ、commit、push を行い、GitHub PR を作成します
+- [skill-installer](/ja/skill/openai/.system/skill-installer): 厳選リストや GitHub リポジトリから Codex スキルをインストールします
 
 ### Vercel
 
-- [agent-browser](/ja/skill/vercel/agent-browser): Browser automation CLI for AI agents. Use when the user needs to interact with websites, fill forms, click buttons, take screenshots, extract data, test web apps, or automate browser tasks.
-- [vercel](/ja/mcp/vercel): Vercel deployments and projects
+- [agent-browser](/ja/skill/vercel/agent-browser): AI エージェント向けのブラウザ自動化 CLI。ウェブサイトの操作、フォーム入力、ボタンのクリック、スクリーンショット撮影、データ抽出、Web アプリのテスト、ブラウザ作業の自動化が必要な場合に使用します。
+- [vercel](/ja/mcp/vercel): Vercel のデプロイとプロジェクト
 
 ### Upstash
 
-- [context7](/ja/mcp/context7): Up-to-date code documentation for LLMs and AI code editors
+- [context7](/ja/mcp/context7): LLM と AI コードエディター向けの最新のコードドキュメント
 
 ### Model Context Protocol
 
-- [github](/ja/mcp/github): GitHub operations - PRs, issues, repos
-- [memory](/ja/mcp/memory): Persistent memory across sessions
-- [sequential-thinking](/ja/mcp/sequential-thinking): Chain-of-thought reasoning
+- [github](/ja/mcp/github): GitHub の操作（PR、issue、リポジトリ）
+- [memory](/ja/mcp/memory): セッションをまたぐ永続メモリ
+- [sequential-thinking](/ja/mcp/sequential-thinking): 思考の連鎖（Chain-of-thought）による推論
 
 ### Firecrawl
 
-- [firecrawl](/ja/mcp/firecrawl): Web scraping and crawling
+- [firecrawl](/ja/mcp/firecrawl): Web のスクレイピングとクロール
 
 ### Supabase
 
-- [supabase](/ja/mcp/supabase): Supabase database operations
+- [supabase](/ja/mcp/supabase): Supabase のデータベース操作
 
 ### Railway
 
-- [railway](/ja/mcp/railway): Railway deployments
+- [railway](/ja/mcp/railway): Railway のデプロイ
 
 ### Cloudflare
 
-- [cloudflare-docs](/ja/mcp/cloudflare-docs): Cloudflare documentation search
-- [cloudflare-workers-builds](/ja/mcp/cloudflare-workers-builds): Cloudflare Workers builds
-- [cloudflare-workers-bindings](/ja/mcp/cloudflare-workers-bindings): Cloudflare Workers bindings
-- [cloudflare-observability](/ja/mcp/cloudflare-observability): Cloudflare observability/logs
-- [cloudflare](/ja/mcp/cloudflare): Build applications with compute, storage, and AI
+- [cloudflare-docs](/ja/mcp/cloudflare-docs): Cloudflare のドキュメント検索
+- [cloudflare-workers-builds](/ja/mcp/cloudflare-workers-builds): Cloudflare Workers のビルド
+- [cloudflare-workers-bindings](/ja/mcp/cloudflare-workers-bindings): Cloudflare Workers のバインディング
+- [cloudflare-observability](/ja/mcp/cloudflare-observability): Cloudflare のオブザーバビリティ/ログ
+- [cloudflare](/ja/mcp/cloudflare): コンピュート、ストレージ、AI を使ってアプリケーションを構築
 
 ### ClickHouse
 
-- [clickhouse](/ja/mcp/clickhouse): ClickHouse analytics queries
+- [clickhouse](/ja/mcp/clickhouse): ClickHouse の分析クエリ
 
 ### magicuidesign
 
-- [magic](/ja/mcp/magic): Magic UI components
+- [magic](/ja/mcp/magic): Magic UI コンポーネント
 
 ### modelcontextprotocol
 
-- [filesystem](/ja/mcp/filesystem): Filesystem operations (set your path)
+- [filesystem](/ja/mcp/filesystem): ファイルシステム操作（パスを設定してください）
 
 ### circleback
 
-- [circleback](/ja/mcp/circleback): Search and access context from meetings
+- [circleback](/ja/mcp/circleback): 会議のコンテキストを検索して参照
 
 ### gama
 
-- [gamma](/ja/mcp/gamma): Create presentations, docs, socials, and sites with AI
+- [gamma](/ja/mcp/gamma): AI でプレゼンテーション、ドキュメント、SNS 投稿、サイトを作成
 
 ### Day AI
 
-- [day-ai](/ja/mcp/day-ai): Analyze & update CRM records
+- [day-ai](/ja/mcp/day-ai): CRM レコードの分析と更新
 
 ### DeepSense
 
-- [biorxiv](/ja/mcp/biorxiv): Access bioRxiv and medRxiv preprint data
-- [chembl](/ja/mcp/chembl): Access the ChEMBL Database
-- [clinical-trials](/ja/mcp/clinical-trials): Access ClinicalTrials.gov data
-- [cms-coverage](/ja/mcp/cms-coverage): Access the CMS Coverage Database
-- [icd-10-codes](/ja/mcp/icd-10-codes): Access ICD-10-CM and ICD-10-PCS code sets
-- [npi-registry](/ja/mcp/npi-registry): Access US National Provider Identifier (NPI) Registry
+- [biorxiv](/ja/mcp/biorxiv): bioRxiv と medRxiv のプレプリントデータにアクセス
+- [chembl](/ja/mcp/chembl): ChEMBL Database にアクセス
+- [clinical-trials](/ja/mcp/clinical-trials): ClinicalTrials.gov のデータにアクセス
+- [cms-coverage](/ja/mcp/cms-coverage): CMS Coverage Database にアクセス
+- [icd-10-codes](/ja/mcp/icd-10-codes): ICD-10-CM と ICD-10-PCS のコードセットにアクセス
+- [npi-registry](/ja/mcp/npi-registry): 米国の National Provider Identifier（NPI）Registry にアクセス
 
 ### DevRev
 
-- [devrev](/ja/mcp/devrev): Search and update your company's knowledge graph
+- [devrev](/ja/mcp/devrev): 会社のナレッジグラフを検索・更新
 
 ### Harmonic
 
-- [harmonic](/ja/mcp/harmonic): Discover, research, and enrich companies and people
+- [harmonic](/ja/mcp/harmonic): 企業と人物の発見、調査、情報の拡充
 
 ### LunarCrush
 
-- [lunarcrush](/ja/mcp/lunarcrush): Add real-time social media data to your searches
+- [lunarcrush](/ja/mcp/lunarcrush): 検索にリアルタイムのソーシャルメディアデータを追加
 
 ### Scholar Gateway
 
-- [scholar-gateway](/ja/mcp/scholar-gateway): Enhance responses with scholarly research and citations
+- [scholar-gateway](/ja/mcp/scholar-gateway): 学術研究と引用で回答を強化
 
 ### Ticket Tailor
 
-- [tickettailor](/ja/mcp/tickettailor): Event platform for managing tickets, orders & more
+- [tickettailor](/ja/mcp/tickettailor): チケットや注文などを管理するイベントプラットフォーム
 
 ### Vibe Prospecting
 
-- [vibe-prospecting](/ja/mcp/vibe-prospecting): Find company & contact data
+- [vibe-prospecting](/ja/mcp/vibe-prospecting): 企業と連絡先のデータを検索
 
 ### Windsor.ai
 
-- [windsor-ai](/ja/mcp/windsor-ai): Connect 325+ marketing, analytics and CRM data sources
+- [windsor-ai](/ja/mcp/windsor-ai): 325 以上のマーケティング、分析、CRM データソースを接続
 
 ### Linear
 
-- [linear](/ja/mcp/linear): Manage issues, projects & team workflows in Linear
+- [linear](/ja/mcp/linear): Linear で issue、プロジェクト、チームのワークフローを管理します
 
 ### Netlify
 
-- [netlify](/ja/mcp/netlify): Create, deploy, manage, and secure websites on Netlify
+- [netlify](/ja/mcp/netlify): Netlify でウェブサイトを作成、デプロイ、管理、保護
 
 ### AWS
 
-- [aws-marketplace](/ja/mcp/aws-marketplace): Discover, evaluate, and buy solutions for the cloud
+- [aws-marketplace](/ja/mcp/aws-marketplace): クラウド向けソリューションの発見、評価、購入
 
 ### Hugging Face
 
-- [hugging-face](/ja/mcp/hugging-face): Access the Hugging Face Hub and thousands of Gradio Apps
+- [hugging-face](/ja/mcp/hugging-face): Hugging Face Hub と数千の Gradio Apps にアクセス
 
 ### Ahrefs
 
-- [ahrefs](/ja/mcp/ahrefs): SEO & AI search analytics
+- [ahrefs](/ja/mcp/ahrefs): SEO と AI 検索の分析
 
 ### AirOps
 
-- [airops](/ja/mcp/airops): Craft content that wins AI search
+- [airops](/ja/mcp/airops): AI 検索で選ばれるコンテンツを作成
 
 ### Amplitude
 
-- [amplitude](/ja/mcp/amplitude): Search, access, and get insights on your Amplitude data
+- [amplitude](/ja/mcp/amplitude): Amplitude のデータを検索、参照してインサイトを取得
 
 ### Asana
 
-- [asana](/ja/mcp/asana): Connect to Asana to coordinate tasks, projects, and goals
+- [asana](/ja/mcp/asana): Asana に接続してタスク、プロジェクト、目標を調整
 
 ### Atlassian
 
-- [atlassian](/ja/mcp/atlassian): Access Jira & Confluence from Claude
+- [atlassian](/ja/mcp/atlassian): Claude から Jira と Confluence にアクセス
 
 ### Aura
 
-- [aura](/ja/mcp/aura): Company intelligence & workforce analytics
+- [aura](/ja/mcp/aura): 企業インテリジェンスと人材分析
 
 ### BioRender
 
-- [biorender](/ja/mcp/biorender): Search for and use scientific templates and icons
+- [biorender](/ja/mcp/biorender): 科学向けのテンプレートとアイコンを検索して利用
 
 ### Bitly
 
-- [bitly](/ja/mcp/bitly): Shorten links, generate QR Codes, and track performance
+- [bitly](/ja/mcp/bitly): リンクの短縮、QR コードの生成、成果の追跡
 
 ### Blockscout
 
-- [blockscout](/ja/mcp/blockscout): Access and analyze blockchain data
+- [blockscout](/ja/mcp/blockscout): ブロックチェーンデータにアクセスして分析
 
 ### Box
 
-- [box](/ja/mcp/box): Search, access and get insights on your Box content
+- [box](/ja/mcp/box): Box のコンテンツを検索、参照してインサイトを取得
 
 ### Canva
 
-- [canva](/ja/mcp/canva): Search, create, autofill, and export Canva designs
+- [canva](/ja/mcp/canva): Canva のデザインを検索、作成、自動入力、エクスポート
 
 ### CData
 
-- [cdata-connect-ai](/ja/mcp/cdata-connect-ai): Managed MCP platform for 350 sources
+- [cdata-connect-ai](/ja/mcp/cdata-connect-ai): 350 のデータソースに対応するマネージド MCP プラットフォーム
 
 ### Claude
 
-- [pubmed](/ja/mcp/pubmed): Search biomedical literature from PubMed
+- [pubmed](/ja/mcp/pubmed): PubMed の生物医学文献を検索
 
 ### Clay
 
-- [clay](/ja/mcp/clay): Find prospects. Research accounts. Personalize outreach
+- [clay](/ja/mcp/clay): 見込み客の発掘、アカウント調査、パーソナライズしたアプローチ
 
 ### ClickUp
 
-- [clickup](/ja/mcp/clickup): Project management & collaboration for teams & agents
+- [clickup](/ja/mcp/clickup): チームとエージェント向けのプロジェクト管理とコラボレーション
 
 ### Cloudinary
 
-- [cloudinary](/ja/mcp/cloudinary): Manage, transform and deliver your images & videos
+- [cloudinary](/ja/mcp/cloudinary): 画像と動画の管理、変換、配信
 
 ### Crossbeam
 
-- [crossbeam](/ja/mcp/crossbeam): Explore partner data and ecosystem insights in Claude
+- [crossbeam](/ja/mcp/crossbeam): Claude でパートナーデータとエコシステムのインサイトを探索
 
 ### Crypto.com
 
-- [crypto-com](/ja/mcp/crypto-com): Real time prices, orders, charts, and more for crypto
+- [crypto-com](/ja/mcp/crypto-com): 暗号資産のリアルタイム価格、注文、チャートなど
 
 ### Egnyte
 
-- [egnyte](/ja/mcp/egnyte): Securely access and analyze Egnyte content
+- [egnyte](/ja/mcp/egnyte): Egnyte のコンテンツに安全にアクセスして分析
 
 ### Figma
 
-- [figma](/ja/mcp/figma): Generate diagrams and better code from Figma context
+- [figma](/ja/mcp/figma): Figma のコンテキストから図とより良いコードを生成
 
 ### Clockwise
 
-- [clockwise](/ja/mcp/clockwise): Advanced scheduling and time management for work
+- [clockwise](/ja/mcp/clockwise): 仕事向けの高度なスケジューリングと時間管理
 
 ### Guru
 
-- [guru](/ja/mcp/guru): Search and interact with your company knowledge
+- [guru](/ja/mcp/guru): 社内ナレッジを検索して対話的に活用
 
 ### GoDaddy
 
-- [godaddy](/ja/mcp/godaddy): Search domains and check availability
+- [godaddy](/ja/mcp/godaddy): ドメインを検索して空き状況を確認
 
 ### Medidata
 
-- [medidata](/ja/mcp/medidata): Clinical trial software and site ranking tools
+- [medidata](/ja/mcp/medidata): 臨床試験ソフトウェアと実施施設ランキングのツール
 
 ### Intercom
 
-- [intercom](/ja/mcp/intercom): Access to Intercom data for better customer insights
+- [intercom](/ja/mcp/intercom): Intercom のデータにアクセスし、顧客理解を深める
 
 ### Jotform
 
-- [jotform](/ja/mcp/jotform): Create forms & analyze submissions inside Claude
+- [jotform](/ja/mcp/jotform): Claude 内でフォームを作成し、回答を分析
 
 ### Kakao
 
-- [playmcp](/ja/mcp/playmcp): Connect and use PlayMCP servers in your toolbox
+- [playmcp](/ja/mcp/playmcp): ツールボックスの PlayMCP サーバーを接続して利用
 
 ### Klaviyo
 
-- [klaviyo](/ja/mcp/klaviyo): Report, strategize & create with real-time Klaviyo data
+- [klaviyo](/ja/mcp/klaviyo): Klaviyo のリアルタイムデータを使ったレポート、戦略立案、制作
 
 ### lastminute.com
 
-- [lastminute-com](/ja/mcp/lastminute-com): Search, compare and book flights across global airlines
+- [lastminute-com](/ja/mcp/lastminute-com): 世界の航空会社のフライトを検索、比較、予約
 
 ### Melon
 
-- [melon](/ja/mcp/melon): Browse music charts & your personalized music picks
+- [melon](/ja/mcp/melon): 音楽チャートと自分向けのおすすめ楽曲を閲覧
 
 ### Mercury
 
-- [mercury](/ja/mcp/mercury): Search, analyze and understand your finances on Mercury
+- [mercury](/ja/mcp/mercury): Mercury の財務状況を検索、分析して把握
 
 ### monday.com
 
-- [monday](/ja/mcp/monday): Manage projects, boards, and workflows in monday.com
+- [monday](/ja/mcp/monday): monday.com でプロジェクト、ボード、ワークフローを管理
 
 ### MotherDuck
 
-- [motherduck](/ja/mcp/motherduck): Analyze your data with natural language
+- [motherduck](/ja/mcp/motherduck): 自然言語でデータを分析
 
 ### Owkin
 
-- [owkin](/ja/mcp/owkin): Interact with AI agents built for biology
+- [owkin](/ja/mcp/owkin): 生物学向けに構築された AI エージェントと対話
 
 ### PayPal
 
-- [paypal](/ja/mcp/paypal): Access PayPal payments platform
+- [paypal](/ja/mcp/paypal): PayPal の決済プラットフォームにアクセス
 
 ### Ramp
 
-- [ramp](/ja/mcp/ramp): Search, access, and analyze your Ramp financial data
+- [ramp](/ja/mcp/ramp): Ramp の財務データを検索、参照、分析
 
 ### Similarweb
 
-- [similarweb](/ja/mcp/similarweb): Real time web, mobile app, and market data
+- [similarweb](/ja/mcp/similarweb): ウェブ、モバイルアプリ、市場のリアルタイムデータ
 
 ### Slack
 
-- [slack](/ja/mcp/slack): Send messages, create canvases, and fetch Slack data
+- [slack](/ja/mcp/slack): Slack でメッセージの送信、canvas の作成、データの取得
 
 ### Square
 
-- [square](/ja/mcp/square): Search and manage transaction, merchant, and payment data
+- [square](/ja/mcp/square): 取引、加盟店、決済のデータを検索して管理
 
 ### Stripe
 
-- [stripe](/ja/mcp/stripe): Payment processing and financial infrastructure tools
+- [stripe](/ja/mcp/stripe): 決済処理と金融インフラのツール
 
 ### Trivago
 
-- [trivago](/ja/mcp/trivago): Find your ideal hotel at the best price
+- [trivago](/ja/mcp/trivago): 理想のホテルを最適な価格で検索
 
 ### Udemy Business
 
-- [udemy-business](/ja/mcp/udemy-business): Search and explore skill-building resources
+- [udemy-business](/ja/mcp/udemy-business): スキル習得のための学習リソースを検索して探索
 
 ### Webflow
 
-- [webflow](/ja/mcp/webflow): Manage Webflow CMS, pages, assets and sites
+- [webflow](/ja/mcp/webflow): Webflow の CMS、ページ、アセット、サイトを管理
 
 ### Wix
 
-- [wix](/ja/mcp/wix): Manage and build sites and apps on Wix
+- [wix](/ja/mcp/wix): Wix のサイトとアプリを管理・構築
 
 ### WordPress.com
 
-- [wordpress-com](/ja/mcp/wordpress-com): Secure AI access to manage your WordPress.com sites
+- [wordpress-com](/ja/mcp/wordpress-com): WordPress.com サイトを管理するための安全な AI アクセス
 
 ### ZoomInfo
 
-- [zoominfo](/ja/mcp/zoominfo): Enrich contacts & accounts with GTM intelligence
+- [zoominfo](/ja/mcp/zoominfo): GTM インテリジェンスで連絡先とアカウントの情報を拡充
 
 ### Jam
 
-- [jam](/ja/mcp/jam): Record screen and collect automatic context for issues
+- [jam](/ja/mcp/jam): 画面を録画し、issue 用のコンテキストを自動収集
 
 ### Sentry
 
-- [sentry](/ja/mcp/sentry): Search, query, and debug errors intelligently
+- [sentry](/ja/mcp/sentry): エラーをインテリジェントに検索、照会、デバッグ
 
 ### Coupler.io
 
-- [coupler](/ja/mcp/coupler): Access business data from hundreds of sources
+- [coupler](/ja/mcp/coupler): 数百のソースから業務データにアクセス
 
 ### Dice
 
-- [dice](/ja/mcp/dice): Find active tech jobs on Dice
+- [dice](/ja/mcp/dice): Dice で募集中の IT 求人を検索
 
 ### Honeycomb
 
-- [honeycomb](/ja/mcp/honeycomb): Query and explore observability data and SLOs
+- [honeycomb](/ja/mcp/honeycomb): オブザーバビリティデータと SLO を照会して探索
 
 ### Port IO
 
-- [port-io](/ja/mcp/port-io): Search your context lake and safely run actions
+- [port-io](/ja/mcp/port-io): コンテキストレイクを検索し、安全にアクションを実行
 
 ### Candid
 
-- [candid](/ja/mcp/candid): Research nonprofits and funders using Candid's data
+- [candid](/ja/mcp/candid): Candid のデータで非営利団体と資金提供者を調査
 
 ### Open Targets
 
-- [open-targets](/ja/mcp/open-targets): Drug target discovery and prioritisation platform
+- [open-targets](/ja/mcp/open-targets): 創薬標的の探索と優先順位付けのプラットフォーム
 
 ### Synapse.org
 
-- [synapse-org](/ja/mcp/synapse-org): Search and metadata tools for Synapse scientific data
+- [synapse-org](/ja/mcp/synapse-org): Synapse の科学データ向けの検索・メタデータツール
 
 ### Chronograph
 
-- [chronograph](/ja/mcp/chronograph): Interact with your Chronograph data directly in Claude
+- [chronograph](/ja/mcp/chronograph): Claude 内で Chronograph のデータを直接操作
 
 ### MiniMax
 
-- [minimax](/ja/mcp/minimax): Image Understanding & Web Search MCP provided by MiniMax — Web search and image understanding for developers
+- [minimax](/ja/mcp/minimax): MiniMax が提供する画像理解と Web 検索の MCP。開発者向けの Web 検索と画像理解
 
 ### z.ai
 
-- [zai-mcp-server](/ja/mcp/zai-mcp-server): Vision Understanding MCP provided by z.ai — Image analysis and video understanding capabilities
-- [web-search-prime](/ja/mcp/web-search-prime): Web Search MCP provided by z.ai — Real-time web search for news, stock prices, weather, and more
-- [web-reader](/ja/mcp/web-reader): Webpage Reading MCP provided by z.ai — Used to extract complete webpage content and structured data
-- [zread](/ja/mcp/zread): Open-source MCP provided by z.ai - Search GitHub repositories for code, docs, and comments
+- [zai-mcp-server](/ja/mcp/zai-mcp-server): z.ai が提供する視覚理解 MCP。画像解析と動画理解の機能
+- [web-search-prime](/ja/mcp/web-search-prime): z.ai が提供する Web 検索 MCP。ニュース、株価、天気などのリアルタイム Web 検索
+- [web-reader](/ja/mcp/web-reader): z.ai が提供する Web ページ読み取り MCP。Web ページの全内容と構造化データの抽出に使用します
+- [zread](/ja/mcp/zread): z.ai が提供するオープンソースの MCP。GitHub リポジトリのコード、ドキュメント、コメントを検索
 
 ---
 url: /ja/mod.md
@@ -820,7 +820,7 @@ url: /ja/mod.md
 - [x pkg](/ja/mod/pkg.md): パッケージマネージャー
 - [x eget](/ja/mod/eget.md): プロジェクトの公式リポジトリから第一級の実行可能なバイナリを直接取得。最新から過去バージョンまで任意のバージョンに対応。加えて素の名前のワンステップインストール — sudo 不要、中国地域向けの組み込みホスト型アクセラレーション付き
 - [x cosmo](/ja/mod/cosmo.md): Cosmopolitan でビルドされたアプリケーションを実行する
-- [x asdf](/ja/mod/asdf.md): adsf を強化するために設計されました
+- [x asdf](/ja/mod/asdf.md): asdf を強化するために設計されました
 - [x pixi](/ja/mod/pixi.md): pixi の拡張モジュール
 - [x pkgx](/ja/mod/pkgx.md): pkgx 用の拡張モジュール
 - [x apt](/ja/mod/apt.md): apt コマンドの拡張
@@ -1345,7 +1345,7 @@ x-cmd を Claude、Codex、Cursor、Kimi などの AI ツールに統合しま�
 :::
 
 ::: tip claude-code は 2.1.41+ でないと `claude auth` サブコマンドをサポートしません
-アップグレード: `x env use claude-code` または `npm install -g @anthropics/claude-code`
+アップグレード: `x env use claude-code` または `npm install -g @anthropic-ai/claude-code`
 :::
 
 
@@ -3871,7 +3871,7 @@ red の近似色を表示します
 x colr --red
 ```
 
-rgb(0128,0) に似た色を探します
+rgb(0,128,0) に似た色を探します
 
 ```sh
 x colr 0,128,0
@@ -5649,7 +5649,7 @@ x dnf [SUB_COMMAND] <#n>
 | ------- | ------- |
 | [x dnf fz](/ja/mod/dnf/fz.md) | fzf を対話型 UI として使ってインストールしたいアプリケーションを選択する |
 | [x dnf install](/ja/mod/dnf/install.md) | dnf を使ってアプリケーションをインストールする |
-| [x dnf mirror](/ja/mod/dnf/mirror.md) | debian/ubuntu 用の dnf ミラー設定 |
+| [x dnf mirror](/ja/mod/dnf/mirror.md) | dnf ミラー設定 |
 | [x dnf proxy](/ja/mod/dnf/proxy.md) | dnf が現在使用しているプロキシを表示または変更する |
 
 ---
@@ -12133,7 +12133,7 @@ Mistral が提供する AI サービスを利用する
 
 
 ::: tip
-- mistral の API キーの取得: mistral: https://console.mistral.ai/api-keys/
+- mistral の API キーの取得: https://console.mistral.ai/api-keys/
 - 対話環境では `x mistral init` で設定を初期化できます。設定はローカルに保存されます。
 - コマンド `x mistral --cfg apikey=<apikey>` を実行して API キーを追加します。
 :::
@@ -14119,7 +14119,7 @@ url: /ja/mod/pixi.md
 
 Pixi は conda エコシステムを基盤としたクロスプラットフォームで多言語対応のパッケージマネージャーおよびワークフローツールです。公式サイトは https://prefix.dev/ です。
 
-このモジュールはまず現在の環境で利用可能な PixiJS があればそれを使用します。見つからない場合は自動的に `x pixi --install` を実行してインストールと有効化を行います。
+このモジュールはまず現在の環境で利用可能な Pixi があればそれを使用します。見つからない場合は自動的に `x pixi --install` を実行してインストールと有効化を行います。
 
 このモジュールの主な目的は、Pixi のインストールと利用におけるユーザー体験を最適化することです。例えば、中国のユーザー向けに Codeberg の Pixi ミラーを使うことでダウンロード速度を向上させます。
 
@@ -30772,7 +30772,7 @@ x bwh --cfg var veid=veid && echo $veid
 | [x bwh --cfg current](#x-bwh-cfg-current) | 現在のプロファイル情報を表示する |
 | [x bwh --cfg rm](#x-bwh-cfg-rm) | 設定ファイルを削除する |
 | [x bwh --cfg cat](#x-bwh-cfg-cat) | 設定ファイルを読み込んで表示する |
-| [x bwh --cfg set](#x-bwh-cfg-set) | 設定ファイルの設定項目 VID と apikey に対応する値を設定する |
+| [x bwh --cfg set](#x-bwh-cfg-set) | 設定ファイルの設定項目 veid と apikey に対応する値を設定する |
 | [x bwh --cfg get](#x-bwh-cfg-get) | 設定ファイルの設定情報を取得する |
 | [x bwh --cfg var](#x-bwh-cfg-var) | 設定ファイル用の変数を設定する |
 
@@ -30932,12 +30932,12 @@ x bwh --cfg cat
 
 ### x bwh --cfg set
 
-設定ファイルの設定項目 VID と apikey に対応する値を設定する
+設定ファイルの設定項目 veid と apikey に対応する値を設定する
 
 
 - **使用例**:
 
-設定ファイルの設定項目 VEDID の値を 1234567 に、apikey の値を private_XXXX に設定する
+設定ファイルの設定項目 veid の値を 1234567 に、apikey の値を private_XXXX に設定する
 
 ```sh
 x bwh --cfg set veid=1234567 apikey=private_XXXX
@@ -34113,10 +34113,10 @@ x-cmd/x-cmd リポジトリのタグ v0.0.1 用にリリースを作成
 x cb repo release create --repo x-cmd/x-cmd --tag v0.0.1
 ```
 
-&lt;owner/repo&gt; リポジトリで &lt;file_path&gt; ファイルを &lt;releaese_id&gt; リリースのアタッチメントとしてアップロード
+&lt;owner/repo&gt; リポジトリで &lt;file_path&gt; ファイルを &lt;release_id&gt; リリースのアタッチメントとしてアップロード
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **サブコマンド**:
@@ -34299,16 +34299,16 @@ x cb repo release latest
 
 - **使用例**:
 
-&lt;owner/repo&gt; リポジトリ内の ID &lt;releaese_id&gt; のリリースに含まれるすべての添付リソースを一覧表示
+&lt;owner/repo&gt; リポジトリ内の ID &lt;release_id&gt; のリリースに含まれるすべての添付リソースを一覧表示
 
 ```sh
-x cb repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x cb repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-ファイル &lt;file_path&gt; を &lt;owner/repo&gt; リポジトリの &lt;releaese_id&gt; リリースの添付ファイルとしてアップロード
+ファイル &lt;file_path&gt; を &lt;owner/repo&gt; リポジトリの &lt;release_id&gt; リリースの添付ファイルとしてアップロード
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 &lt;owner/repo&gt; リポジトリ内の ID &lt;release_id&gt; のリリースからすべての添付ファイルをダウンロード
@@ -34338,10 +34338,10 @@ x cb repo release attachment downloadall --repo <owner/repo> <release_id>
 
 - **使用例**:
 
-&lt;owner/repo&gt; リポジトリ内の ID &lt;releaese_id&gt; のリリースに含まれるすべての添付リソースを一覧表示
+&lt;owner/repo&gt; リポジトリ内の ID &lt;release_id&gt; のリリースに含まれるすべての添付リソースを一覧表示
 
 ```sh
-x cb repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x cb repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **使用方法**:
@@ -34360,7 +34360,7 @@ x cb repo release attachment|asset ls
 &lt;owner/repo&gt; リポジトリ内の ID &lt;attachment_id&gt; の添付リソースの情報を表示
 
 ```sh
-x cb repo release attachment info --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment info --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **使用方法**:
@@ -34384,10 +34384,10 @@ x cb repo release attachment|asset info <#1>
 
 - **使用例**:
 
-ファイル &lt;file_path&gt; を &lt;owner/repo&gt; リポジトリの &lt;releaese_id&gt; リリースの添付ファイルとしてアップロード
+ファイル &lt;file_path&gt; を &lt;owner/repo&gt; リポジトリの &lt;release_id&gt; リリースの添付ファイルとしてアップロード
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **使用方法**:
@@ -34414,7 +34414,7 @@ x cb repo release attachment|asset upload <#1>
 &lt;owner/repo&gt; リポジトリ内の添付ファイルの名前を変更
 
 ```sh
-x cb repo release attachment edit --repo <owner/repo> --release_id <releaese_id> --name <file_name> <attachment_id>
+x cb repo release attachment edit --repo <owner/repo> --release_id <release_id> --name <file_name> <attachment_id>
 ```
 
 - **使用方法**:
@@ -34441,7 +34441,7 @@ x cb repo release attachment|asset edit|ed <#1>
 &lt;owner/repo&gt; リポジトリ内の ID &lt;attachment_id&gt; の添付リソースを削除
 
 ```sh
-x cb repo release attachment rm --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment rm --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **使用方法**:
@@ -34468,7 +34468,7 @@ x cb repo release attachment|asset rm <#1>
 &lt;owner/repo&gt; リポジトリ内の ID &lt;attachment_id&gt; の添付リソースをダウンロード
 
 ```sh
-x cb repo release attachment download --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment download --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **使用方法**:
@@ -49000,7 +49000,7 @@ url: /ja/mod/dnf/mirror.md
 ---
 # x dnf mirror
 
-debian/ubuntu 用の dnf ミラー設定
+dnf ミラー設定
 
 ## サブコマンド
 
@@ -49482,7 +49482,7 @@ Alpine ベースのアプリケーションサンドボックス
 
 今後の計画:
 - Podman などのコンテナランタイムへの対応
-- x-cmd、pixi、adsf、pkgx などのツールを適切な形で統合し、機能を拡張すること
+- x-cmd、pixi、asdf、pkgx などのツールを適切な形で統合し、機能を拡張すること
 :::
 
 ::: tip
@@ -58826,10 +58826,10 @@ x-cmd/x-cmd リポジトリで v0.0.1 タグのリリースを作成
 x fjo repo release create --repo x-cmd/x-cmd --tag v0.0.1
 ```
 
-&lt;file_path&gt; ファイルを &lt;owner/repo&gt; リポジトリの &lt;releaese_id&gt; リリースの添付としてアップロード
+&lt;file_path&gt; ファイルを &lt;owner/repo&gt; リポジトリの &lt;release_id&gt; リリースの添付としてアップロード
 
 ```sh
-x fjo repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x fjo repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **サブコマンド**:
@@ -59012,16 +59012,16 @@ x fjo repo release latest
 
 - **使用例**:
 
-&lt;owner/repo&gt; リポジトリ内の ID &lt;releaese_id&gt; のリリースに含まれるすべての添付リソースを一覧表示
+&lt;owner/repo&gt; リポジトリ内の ID &lt;release_id&gt; のリリースに含まれるすべての添付リソースを一覧表示
 
 ```sh
-x fjo repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x fjo repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-ファイル &lt;file_path&gt; を &lt;owner/repo&gt; リポジトリの &lt;releaese_id&gt; リリースの添付ファイルとしてアップロード
+ファイル &lt;file_path&gt; を &lt;owner/repo&gt; リポジトリの &lt;release_id&gt; リリースの添付ファイルとしてアップロード
 
 ```sh
-x fjo repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x fjo repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 &lt;owner/repo&gt; リポジトリ内の ID &lt;release_id&gt; のリリースからすべての添付ファイルをダウンロード
@@ -59051,10 +59051,10 @@ x fjo repo release attachment downloadall --repo <owner/repo> <release_id>
 
 - **使用例**:
 
-&lt;owner/repo&gt; リポジトリ内の ID &lt;releaese_id&gt; のリリースに含まれるすべての添付リソースを一覧表示
+&lt;owner/repo&gt; リポジトリ内の ID &lt;release_id&gt; のリリースに含まれるすべての添付リソースを一覧表示
 
 ```sh
-x fjo repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x fjo repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **使用方法**:
@@ -59073,7 +59073,7 @@ x fjo repo release attachment|asset ls
 &lt;owner/repo&gt; リポジトリ内の ID &lt;attachment_id&gt; の添付リソースの情報を表示
 
 ```sh
-x fjo repo release attachment info --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x fjo repo release attachment info --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **使用方法**:
@@ -59097,10 +59097,10 @@ x fjo repo release attachment|asset info <#1>
 
 - **使用例**:
 
-ファイル &lt;file_path&gt; を &lt;owner/repo&gt; リポジトリの &lt;releaese_id&gt; リリースの添付ファイルとしてアップロード
+ファイル &lt;file_path&gt; を &lt;owner/repo&gt; リポジトリの &lt;release_id&gt; リリースの添付ファイルとしてアップロード
 
 ```sh
-x fjo repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x fjo repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **使用方法**:
@@ -59127,7 +59127,7 @@ x fjo repo release attachment|asset upload <#1>
 &lt;owner/repo&gt; リポジトリ内の添付ファイルの名前を変更
 
 ```sh
-x fjo repo release attachment edit --repo <owner/repo> --release_id <releaese_id> --name <file_name> <attachment_id>
+x fjo repo release attachment edit --repo <owner/repo> --release_id <release_id> --name <file_name> <attachment_id>
 ```
 
 - **使用方法**:
@@ -59154,7 +59154,7 @@ x fjo repo release attachment|asset edit|ed <#1>
 &lt;owner/repo&gt; リポジトリ内の ID &lt;attachment_id&gt; の添付リソースを削除
 
 ```sh
-x fjo repo release attachment rm --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x fjo repo release attachment rm --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **使用方法**:
@@ -59181,7 +59181,7 @@ x fjo repo release attachment|asset rm <#1>
 &lt;owner/repo&gt; リポジトリ内の ID &lt;attachment_id&gt; の添付リソースをダウンロード
 
 ```sh
-x fjo repo release attachment download --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x fjo repo release attachment download --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **使用方法**:
@@ -65804,10 +65804,10 @@ v0.0.1 タグのリリースを作成する
 x gh repo release create -r x-cmd/x-cmd --tag v0.0.1
 ```
 
-ファイル &lt;file_path&gt; を &lt;owner/repo&gt; リポジトリのリリース &lt;releaese_id&gt; の添付ファイルとしてアップロードする
+ファイル &lt;file_path&gt; を &lt;owner/repo&gt; リポジトリのリリース &lt;release_id&gt; の添付ファイルとしてアップロードする
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 ## サブコマンド
@@ -65974,16 +65974,16 @@ x gh repo release rm <#1>
 
 - **使用例**:
 
-&lt;owner/repo&gt; リポジトリの ID が &lt;releaese_id&gt; のリリースにあるすべての添付リソースを一覧表示する
+&lt;owner/repo&gt; リポジトリの ID が &lt;release_id&gt; のリリースにあるすべての添付リソースを一覧表示する
 
 ```sh
-x gh repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x gh repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-&lt;owner/repo&gt; リポジトリの &lt;releaese_id&gt; リリースの添付ファイルとして &lt;file_path&gt; をアップロードする
+&lt;owner/repo&gt; リポジトリの &lt;release_id&gt; リリースの添付ファイルとして &lt;file_path&gt; をアップロードする
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 &lt;owner/repo&gt; リポジトリの ID が &lt;release_id&gt; のリリースからすべての添付ファイルをダウンロードする
@@ -66013,10 +66013,10 @@ x gh repo release attachment downloadall --repo <owner/repo> <release_id>
 
 - **使用例**:
 
-&lt;owner/repo&gt; リポジトリの ID が &lt;releaese_id&gt; のリリースにあるすべての添付リソースを一覧表示する
+&lt;owner/repo&gt; リポジトリの ID が &lt;release_id&gt; のリリースにあるすべての添付リソースを一覧表示する
 
 ```sh
-x gh repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x gh repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **使用方法**:
@@ -66059,10 +66059,10 @@ x gh repo release attachment|asset info <#1>
 
 - **使用例**:
 
-&lt;owner/repo&gt; リポジトリの &lt;releaese_id&gt; リリースの添付ファイルとして &lt;file_path&gt; をアップロードする
+&lt;owner/repo&gt; リポジトリの &lt;release_id&gt; リリースの添付ファイルとして &lt;file_path&gt; をアップロードする
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **使用方法**:
@@ -84755,7 +84755,7 @@ x jina reranker generate  --yml -f ./a -f ./b how are you
 x jina reranker model ls
 ```
 
-埋め込みモデルを jina-reranker-v1-base-en に設定する
+リランカーモデルを jina-reranker-v1-base-en に設定する
 
 ```sh
 x jina reranker model set jina-reranker-v1-base-en
@@ -92562,7 +92562,7 @@ url: /ja/mod/mistral/init.md
 
 
 ::: tip
-mistral の API キーの取得: mistral: https://console.mistral.ai/api-keys/
+mistral の API キーの取得: https://console.mistral.ai/api-keys/
 :::
 
 
@@ -103060,7 +103060,7 @@ x shodan --|search [FLAGS] [SUB_COMMAND] <#1>
 
 | 引数 | 説明 |
 | ------- | ------- |
-| `#1` | hodan 検索クエリ |
+| `#1` | Shodan 検索クエリ |
 
 
 ## フラグ
@@ -109783,16 +109783,16 @@ x tea repo release latest
 
 - **使用例**:
 
-&lt;owner/repo&gt; リポジトリの &lt;releaese_id&gt; リリースの添付ファイルを一覧表示
+&lt;owner/repo&gt; リポジトリの &lt;release_id&gt; リリースの添付ファイルを一覧表示
 
 ```sh
-x tea repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x tea repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-&lt;file_path&gt; ファイルを &lt;owner/repo&gt; リポジトリの &lt;releaese_id&gt; リリースの添付ファイルとしてアップロード
+&lt;file_path&gt; ファイルを &lt;owner/repo&gt; リポジトリの &lt;release_id&gt; リリースの添付ファイルとしてアップロード
 
 ```sh
-x tea repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x tea repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **サブコマンド**:
@@ -115427,7 +115427,7 @@ x umami event ls <#1>
 
 | 引数 | 説明 |
 | ------- | ------- |
-| `#1` | ウェブサイト &lt;name&gt; または .id=&lt;workflow_id&gt; |
+| `#1` | ウェブサイト &lt;name&gt; または .id=&lt;websiteId&gt; |
 
 
 ### x umami event field
@@ -115472,7 +115472,7 @@ x umami event field <#1>
 
 | 引数 | 説明 |
 | ------- | ------- |
-| `#1` | ウェブサイト &lt;name&gt; または .id=&lt;workflow_id&gt; |
+| `#1` | ウェブサイト &lt;name&gt; または .id=&lt;websiteId&gt; |
 
 
 ### x umami event stat
@@ -115511,7 +115511,7 @@ x umami event stat <#1>
 
 | 引数 | 説明 |
 | ------- | ------- |
-| `#1` | ウェブサイト &lt;name&gt; または .id=&lt;workflow_id&gt; |
+| `#1` | ウェブサイト &lt;name&gt; または .id=&lt;websiteId&gt; |
 
 ---
 url: /ja/mod/umami/init.md
@@ -115949,7 +115949,7 @@ x umami site pv <#1>
 
 | 引数 | 説明 |
 | ------- | ------- |
-| `#1` | ウェブサイト &lt;name&gt; または .id=&lt;workflow_id&gt; |
+| `#1` | ウェブサイト &lt;name&gt; または .id=&lt;websiteId&gt; |
 
 
 ### x umami site stats
@@ -116081,7 +116081,7 @@ x umami site metric <#1>
 
 | 引数 | 説明 |
 | ------- | ------- |
-| `#1` | ウェブサイト &lt;name&gt; または .id=&lt;workflow_id&gt; |
+| `#1` | ウェブサイト &lt;name&gt; または .id=&lt;websiteId&gt; |
 
 
 ### x umami site reset
@@ -116114,7 +116114,7 @@ x umami site reset <#1>
 
 | 引数 | 説明 |
 | ------- | ------- |
-| `#1` | ウェブサイト &lt;name&gt; または .id=&lt;workflow_id&gt; |
+| `#1` | ウェブサイト &lt;name&gt; または .id=&lt;websiteId&gt; |
 
 ---
 url: /ja/mod/uninstall/cookbook-1.md
@@ -116396,7 +116396,8 @@ UUIDv7 文字列に埋め込まれたミリ秒単位の Unix タイムスタン�
 | [x uuid parsev7 es](#x-uuid-parsev7-es) |  |
 | [x uuid parsev7 fr](#x-uuid-parsev7-fr) |  |
 | [x uuid parsev7 it](#x-uuid-parsev7-it) |  |
-| [x uuid parsev7 pt](#x-uuid-parsev7-pt) |  |
+| [x uuid parsev7 pt-br](#x-uuid-parsev7-pt-br) |  |
+| [x uuid parsev7 pt-pt](#x-uuid-parsev7-pt-pt) |  |
 | [x uuid parsev7 ru](#x-uuid-parsev7-ru) |  |
 | [x uuid parsev7 uk](#x-uuid-parsev7-uk) |  |
 | [x uuid parsev7 ja](#x-uuid-parsev7-ja) |  |
@@ -116476,7 +116477,7 @@ x uuid parsev7 fr
 x uuid parsev7 it
 ```
 
-### x uuid parsev7 pt
+### x uuid parsev7 pt-br
 
 
 
@@ -116484,7 +116485,18 @@ x uuid parsev7 it
 - **使用方法**:
 
 ```sh
-x uuid parsev7 pt
+x uuid parsev7 pt-br
+```
+
+### x uuid parsev7 pt-pt
+
+
+
+
+- **使用方法**:
+
+```sh
+x uuid parsev7 pt-pt
 ```
 
 ### x uuid parsev7 ru

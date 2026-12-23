@@ -43,7 +43,7 @@ x bwh --cfg var veid=veid && echo $veid
 | [x bwh --cfg current](#x-bwh-cfg-current) | 現在のプロファイル情報を表示する |
 | [x bwh --cfg rm](#x-bwh-cfg-rm) | 設定ファイルを削除する |
 | [x bwh --cfg cat](#x-bwh-cfg-cat) | 設定ファイルを読み込んで表示する |
-| [x bwh --cfg set](#x-bwh-cfg-set) | 設定ファイルの設定項目 VID と apikey に対応する値を設定する |
+| [x bwh --cfg set](#x-bwh-cfg-set) | 設定ファイルの設定項目 veid と apikey に対応する値を設定する |
 | [x bwh --cfg get](#x-bwh-cfg-get) | 設定ファイルの設定情報を取得する |
 | [x bwh --cfg var](#x-bwh-cfg-var) | 設定ファイル用の変数を設定する |
 
@@ -203,12 +203,12 @@ x bwh --cfg cat
 
 ### x bwh --cfg set
 
-設定ファイルの設定項目 VID と apikey に対応する値を設定する
+設定ファイルの設定項目 veid と apikey に対応する値を設定する
 
 
 - **使用例**:
 
-設定ファイルの設定項目 VEDID の値を 1234567 に、apikey の値を private_XXXX に設定する
+設定ファイルの設定項目 veid の値を 1234567 に、apikey の値を private_XXXX に設定する
 
 ```sh
 x bwh --cfg set veid=1234567 apikey=private_XXXX

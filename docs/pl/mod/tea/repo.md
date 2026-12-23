@@ -1004,16 +1004,16 @@ Zarządzanie załącznikami wydań repozytorium
 
 - **Przykłady**:
 
-Wymień załączniki wydania &lt;releaese_id&gt; w repozytorium &lt;owner/repo&gt;
+Wymień załączniki wydania &lt;release_id&gt; w repozytorium &lt;owner/repo&gt;
 
 ```sh
-x tea repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x tea repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-Prześlij plik &lt;file_path&gt; jako załącznik wydania &lt;releaese_id&gt; w repozytorium &lt;owner/repo&gt;
+Prześlij plik &lt;file_path&gt; jako załącznik wydania &lt;release_id&gt; w repozytorium &lt;owner/repo&gt;
 
 ```sh
-x tea repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x tea repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Podpolecenia**:

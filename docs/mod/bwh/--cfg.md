@@ -43,7 +43,7 @@ x bwh --cfg var veid=veid && echo $veid
 | [x bwh --cfg current](#x-bwh-cfg-current) | View current profile information |
 | [x bwh --cfg rm](#x-bwh-cfg-rm) | Remove configuration file |
 | [x bwh --cfg cat](#x-bwh-cfg-cat) | Read and display configuration files |
-| [x bwh --cfg set](#x-bwh-cfg-set) | Set the values corresponding to the VID and apikey of the configuration items in the configuration file |
+| [x bwh --cfg set](#x-bwh-cfg-set) | Set the values corresponding to the veid and apikey of the configuration items in the configuration file |
 | [x bwh --cfg get](#x-bwh-cfg-get) | Gets the configuration information for the configuration file |
 | [x bwh --cfg var](#x-bwh-cfg-var) | Set variables for configuration files |
 
@@ -203,12 +203,12 @@ x bwh --cfg cat
 
 ### x bwh --cfg set
 
-Set the values corresponding to the VID and apikey of the configuration items in the configuration file
+Set the values corresponding to the veid and apikey of the configuration items in the configuration file
 
 
 - **Examples**:
 
-Set the value of the configuration item VEDID in the configuration file to 1234567 and the value of apikey to private_XXXX
+Set the value of the configuration item veid in the configuration file to 1234567 and the value of apikey to private_XXXX
 
 ```sh
 x bwh --cfg set veid=1234567 apikey=private_XXXX

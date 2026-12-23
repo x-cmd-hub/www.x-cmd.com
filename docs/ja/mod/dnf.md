@@ -69,5 +69,5 @@ x dnf [SUB_COMMAND] <#n>
 | ------- | ------- |
 | [x dnf fz](/ja/mod/dnf/fz.md) | fzf を対話型 UI として使ってインストールしたいアプリケーションを選択する |
 | [x dnf install](/ja/mod/dnf/install.md) | dnf を使ってアプリケーションをインストールする |
-| [x dnf mirror](/ja/mod/dnf/mirror.md) | debian/ubuntu 用の dnf ミラー設定 |
+| [x dnf mirror](/ja/mod/dnf/mirror.md) | dnf ミラー設定 |
 | [x dnf proxy](/ja/mod/dnf/proxy.md) | dnf が現在使用しているプロキシを表示または変更する |

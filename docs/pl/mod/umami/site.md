@@ -258,7 +258,7 @@ x umami site pv <#1>
 
 | Argument | Opis |
 | ------- | ------- |
-| `#1` | witryna &lt;name&gt; lub .id=&lt;workflow_id&gt; |
+| `#1` | witryna &lt;name&gt; lub .id=&lt;websiteId&gt; |
 
 
 ### x umami site stats
@@ -390,7 +390,7 @@ x umami site metric <#1>
 
 | Argument | Opis |
 | ------- | ------- |
-| `#1` | witryna &lt;name&gt; lub .id=&lt;workflow_id&gt; |
+| `#1` | witryna &lt;name&gt; lub .id=&lt;websiteId&gt; |
 
 
 ### x umami site reset
@@ -423,4 +423,4 @@ x umami site reset <#1>
 
 | Argument | Opis |
 | ------- | ------- |
-| `#1` | witryna &lt;name&gt; lub .id=&lt;workflow_id&gt; |
+| `#1` | witryna &lt;name&gt; lub .id=&lt;websiteId&gt; |

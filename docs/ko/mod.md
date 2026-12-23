@@ -199,7 +199,7 @@ url: /ko/mod.md
 - [x pkg](/ko/mod/pkg.md): 패키지 관리자
 - [x eget](/ko/mod/eget.md): 프로젝트 공식 저장소에서 바로 쓸 수 있는 바이너리를 직접 받아오세요. 최신부터 구버전까지 원하는 버전을 모두 지원합니다. 여기에 단순 이름 한 번으로 설치하는 기능까지 — sudo 불필요, 중국 지역용 내장 호스팅 가속 지원
 - [x cosmo](/ko/mod/cosmo.md): Cosmopolitan 으로 빌드된 애플리케이션 실행
-- [x asdf](/ko/mod/asdf.md): adsf를 강화하기 위해 설계되었습니다
+- [x asdf](/ko/mod/asdf.md): asdf를 강화하기 위해 설계되었습니다
 - [x pixi](/ko/mod/pixi.md): pixi를 위한 확장 모듈
 - [x pkgx](/ko/mod/pkgx.md): pkgx를 위한 확장 모듈
 - [x apt](/ko/mod/apt.md): apt 명령 확장

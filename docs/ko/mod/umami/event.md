@@ -62,7 +62,7 @@ x umami event ls <#1>
 
 | 인자 | 설명 |
 | ------- | ------- |
-| `#1` | 웹사이트 &lt;name&gt; 또는 .id=&lt;workflow_id&gt; |
+| `#1` | 웹사이트 &lt;name&gt; 또는 .id=&lt;websiteId&gt; |
 
 
 ### x umami event field
@@ -107,7 +107,7 @@ x umami event field <#1>
 
 | 인자 | 설명 |
 | ------- | ------- |
-| `#1` | 웹사이트 &lt;name&gt; 또는 .id=&lt;workflow_id&gt; |
+| `#1` | 웹사이트 &lt;name&gt; 또는 .id=&lt;websiteId&gt; |
 
 
 ### x umami event stat
@@ -146,4 +146,4 @@ x umami event stat <#1>
 
 | 인자 | 설명 |
 | ------- | ------- |
-| `#1` | 웹사이트 &lt;name&gt; 또는 .id=&lt;workflow_id&gt; |
+| `#1` | 웹사이트 &lt;name&gt; 또는 .id=&lt;websiteId&gt; |

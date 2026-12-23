@@ -7,7 +7,7 @@ url: /ko/mod/mistral/init.md
 
 
 ::: tip
-mistral API 키 얻기: mistral: https://console.mistral.ai/api-keys/
+mistral API 키 얻기: https://console.mistral.ai/api-keys/
 :::
 
 

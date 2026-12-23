@@ -7,7 +7,7 @@ Use the AI services provided by Mistral
 
 
 ::: tip
-- Get mistral api key: mistral: https://console.mistral.ai/api-keys/
+- Get mistral api key: https://console.mistral.ai/api-keys/
 - Interactive env use `x mistral init` to initialize configuration. The configure will be saved locally.
 - Run command `x mistral --cfg apikey=<apikey>` to add access apikey.
 :::

@@ -3,7 +3,7 @@ url: /pl/mod/dnf/mirror.md
 ---
 # x dnf mirror
 
-Ustawianie lustra dnf dla Debiana/Ubuntu
+Ustawianie lustra dnf
 
 ## Podpolecenia
 

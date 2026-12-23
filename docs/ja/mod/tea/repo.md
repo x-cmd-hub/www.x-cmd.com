@@ -1004,16 +1004,16 @@ x tea repo release latest
 
 - **使用例**:
 
-&lt;owner/repo&gt; リポジトリの &lt;releaese_id&gt; リリースの添付ファイルを一覧表示
+&lt;owner/repo&gt; リポジトリの &lt;release_id&gt; リリースの添付ファイルを一覧表示
 
 ```sh
-x tea repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x tea repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-&lt;file_path&gt; ファイルを &lt;owner/repo&gt; リポジトリの &lt;releaese_id&gt; リリースの添付ファイルとしてアップロード
+&lt;file_path&gt; ファイルを &lt;owner/repo&gt; リポジトリの &lt;release_id&gt; リリースの添付ファイルとしてアップロード
 
 ```sh
-x tea repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x tea repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **サブコマンド**:

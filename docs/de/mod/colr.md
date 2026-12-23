@@ -31,7 +31,7 @@ Zeigt die Näherungsfarben für Rot
 x colr --red
 ```
 
-Findet Farben, die rgb(0128,0) ähnlich sind
+Findet Farben, die rgb(0,128,0) ähnlich sind
 
 ```sh
 x colr 0,128,0

@@ -3,7 +3,7 @@ url: /ja/mod/dnf/mirror.md
 ---
 # x dnf mirror
 
-debian/ubuntu 用の dnf ミラー設定
+dnf ミラー設定
 
 ## サブコマンド
 

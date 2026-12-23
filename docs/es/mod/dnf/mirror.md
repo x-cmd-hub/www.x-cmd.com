@@ -3,7 +3,7 @@ url: /es/mod/dnf/mirror.md
 ---
 # x dnf mirror
 
-Establecer el espejo de dnf para Debian/Ubuntu
+Establecer el espejo de dnf
 
 ## Subcomandos
 

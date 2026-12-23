@@ -199,7 +199,7 @@ url: /es/mod.md
 - [x pkg](/es/mod/pkg.md): Gestor de paquetes
 - [x eget](/es/mod/eget.md): Binarios listos para ejecutar de primera mano, directamente del repositorio oficial del proyecto, cualquier versión, de la más reciente a la más antigua; además instalación de un solo paso con nombre simple: sin sudo, con aceleración alojada integrada para la región de China
 - [x cosmo](/es/mod/cosmo.md): Ejecutar la aplicación creada con Cosmopolitan
-- [x asdf](/es/mod/asdf.md): Diseñado para mejorar adsf
+- [x asdf](/es/mod/asdf.md): Diseñado para mejorar asdf
 - [x pixi](/es/mod/pixi.md): Módulos mejorados para pixi
 - [x pkgx](/es/mod/pkgx.md): Módulos mejorados para pkgx
 - [x apt](/es/mod/apt.md): Mejoras del comando apt

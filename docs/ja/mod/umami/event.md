@@ -62,7 +62,7 @@ x umami event ls <#1>
 
 | 引数 | 説明 |
 | ------- | ------- |
-| `#1` | ウェブサイト &lt;name&gt; または .id=&lt;workflow_id&gt; |
+| `#1` | ウェブサイト &lt;name&gt; または .id=&lt;websiteId&gt; |
 
 
 ### x umami event field
@@ -107,7 +107,7 @@ x umami event field <#1>
 
 | 引数 | 説明 |
 | ------- | ------- |
-| `#1` | ウェブサイト &lt;name&gt; または .id=&lt;workflow_id&gt; |
+| `#1` | ウェブサイト &lt;name&gt; または .id=&lt;websiteId&gt; |
 
 
 ### x umami event stat
@@ -146,4 +146,4 @@ x umami event stat <#1>
 
 | 引数 | 説明 |
 | ------- | ------- |
-| `#1` | ウェブサイト &lt;name&gt; または .id=&lt;workflow_id&gt; |
+| `#1` | ウェブサイト &lt;name&gt; または .id=&lt;websiteId&gt; |

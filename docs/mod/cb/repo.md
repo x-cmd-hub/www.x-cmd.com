@@ -937,10 +937,10 @@ Create release for the v0.0.1 tag in the x-cmd/x-cmd repository
 x cb repo release create --repo x-cmd/x-cmd --tag v0.0.1
 ```
 
-Upload &lt;file_path&gt; file as &lt;releaese_id&gt; release attachments on &lt;owner/repo&gt; repo
+Upload &lt;file_path&gt; file as &lt;release_id&gt; release attachments on &lt;owner/repo&gt; repo
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Sub Commands**:
@@ -1123,16 +1123,16 @@ repo release attachment management
 
 - **Examples**:
 
-List all the attachment resources in the release with ID &lt;releaese_id&gt; in the &lt;owner/repo&gt; repository
+List all the attachment resources in the release with ID &lt;release_id&gt; in the &lt;owner/repo&gt; repository
 
 ```sh
-x cb repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x cb repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-Upload &lt;file_path&gt; file as &lt;releaese_id&gt; release attachments on &lt;owner/repo&gt; repo
+Upload &lt;file_path&gt; file as &lt;release_id&gt; release attachments on &lt;owner/repo&gt; repo
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 Download all attachments from the release with ID &lt;release_id&gt; in the &lt;owner/repo&gt; repository
@@ -1162,10 +1162,10 @@ List repo release attachments
 
 - **Examples**:
 
-List all the attachment resources in the release with ID &lt;releaese_id&gt; in the &lt;owner/repo&gt; repository
+List all the attachment resources in the release with ID &lt;release_id&gt; in the &lt;owner/repo&gt; repository
 
 ```sh
-x cb repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x cb repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **Usage**:
@@ -1184,7 +1184,7 @@ Get a repo release attachment information
 Show the information of the attachment resource with ID &lt;attachment_id&gt; in the &lt;owner/repo&gt; repository
 
 ```sh
-x cb repo release attachment info --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment info --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **Usage**:
@@ -1208,10 +1208,10 @@ Upload a repo release attachment
 
 - **Examples**:
 
-Upload &lt;file_path&gt; file as &lt;releaese_id&gt; release attachments on &lt;owner/repo&gt; repo
+Upload &lt;file_path&gt; file as &lt;release_id&gt; release attachments on &lt;owner/repo&gt; repo
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Usage**:
@@ -1238,7 +1238,7 @@ Edit repo release attachment information
 Rename the attachments in the &lt;owner/repo&gt; repository
 
 ```sh
-x cb repo release attachment edit --repo <owner/repo> --release_id <releaese_id> --name <file_name> <attachment_id>
+x cb repo release attachment edit --repo <owner/repo> --release_id <release_id> --name <file_name> <attachment_id>
 ```
 
 - **Usage**:
@@ -1265,7 +1265,7 @@ Delete repo release attachment
 Remove the attachment resource with ID &lt;attachment_id&gt; in the &lt;owner/repo&gt; repository
 
 ```sh
-x cb repo release attachment rm --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment rm --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **Usage**:
@@ -1292,7 +1292,7 @@ Download the specified repository attachment resources
 Download the attachment resource with ID &lt;attachment_id&gt; in the &lt;owner/repo&gt; repository
 
 ```sh
-x cb repo release attachment download --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment download --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **Usage**:

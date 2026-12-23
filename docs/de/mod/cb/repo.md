@@ -937,10 +937,10 @@ Release für den Tag v0.0.1 im x-cmd/x-cmd-Repository erstellen
 x cb repo release create --repo x-cmd/x-cmd --tag v0.0.1
 ```
 
-Datei &lt;file_path&gt; als Release-Anhang &lt;releaese_id&gt; im &lt;owner/repo&gt;-Repository hochladen
+Datei &lt;file_path&gt; als Release-Anhang &lt;release_id&gt; im &lt;owner/repo&gt;-Repository hochladen
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Unterbefehle**:
@@ -1123,16 +1123,16 @@ Verwaltung der Release-Anhänge des Repositorys
 
 - **Beispiele**:
 
-Alle Anhangsressourcen im Release mit der ID &lt;releaese_id&gt; im Repository &lt;owner/repo&gt; auflisten
+Alle Anhangsressourcen im Release mit der ID &lt;release_id&gt; im Repository &lt;owner/repo&gt; auflisten
 
 ```sh
-x cb repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x cb repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-Datei &lt;file_path&gt; als Anhänge zum Release &lt;releaese_id&gt; im Repository &lt;owner/repo&gt; hochladen
+Datei &lt;file_path&gt; als Anhänge zum Release &lt;release_id&gt; im Repository &lt;owner/repo&gt; hochladen
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 Alle Anhänge aus dem Release mit der ID &lt;release_id&gt; im Repository &lt;owner/repo&gt; herunterladen
@@ -1162,10 +1162,10 @@ Anhänge der Repository-Releases auflisten
 
 - **Beispiele**:
 
-Alle Anhangsressourcen im Release mit der ID &lt;releaese_id&gt; im Repository &lt;owner/repo&gt; auflisten
+Alle Anhangsressourcen im Release mit der ID &lt;release_id&gt; im Repository &lt;owner/repo&gt; auflisten
 
 ```sh
-x cb repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x cb repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **Verwendung**:
@@ -1184,7 +1184,7 @@ Informationen zu einem Anhang eines Repository-Releases abrufen
 Informationen über die Anhangsressource mit der ID &lt;attachment_id&gt; im Repository &lt;owner/repo&gt; anzeigen
 
 ```sh
-x cb repo release attachment info --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment info --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **Verwendung**:
@@ -1208,10 +1208,10 @@ Anhang eines Repository-Releases hochladen
 
 - **Beispiele**:
 
-Datei &lt;file_path&gt; als Anhänge zum Release &lt;releaese_id&gt; im Repository &lt;owner/repo&gt; hochladen
+Datei &lt;file_path&gt; als Anhänge zum Release &lt;release_id&gt; im Repository &lt;owner/repo&gt; hochladen
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Verwendung**:
@@ -1238,7 +1238,7 @@ Informationen zum Anhang eines Repository-Releases bearbeiten
 Anhänge im Repository &lt;owner/repo&gt; umbenennen
 
 ```sh
-x cb repo release attachment edit --repo <owner/repo> --release_id <releaese_id> --name <file_name> <attachment_id>
+x cb repo release attachment edit --repo <owner/repo> --release_id <release_id> --name <file_name> <attachment_id>
 ```
 
 - **Verwendung**:
@@ -1265,7 +1265,7 @@ Anhang eines Repository-Releases löschen
 Anhangsressource mit der ID &lt;attachment_id&gt; im Repository &lt;owner/repo&gt; entfernen
 
 ```sh
-x cb repo release attachment rm --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment rm --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **Verwendung**:
@@ -1292,7 +1292,7 @@ Angegebene Anhangsressourcen des Repositorys herunterladen
 Anhangsressource mit der ID &lt;attachment_id&gt; im Repository &lt;owner/repo&gt; herunterladen
 
 ```sh
-x cb repo release attachment download --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment download --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **Verwendung**:

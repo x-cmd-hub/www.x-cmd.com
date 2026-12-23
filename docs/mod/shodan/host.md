@@ -117,7 +117,7 @@ x shodan host search [FLAGS] [SUB_COMMAND] <#1>
 
 | Argument | Description |
 | ------- | ------- |
-| `#1` | hodan search query |
+| `#1` | Shodan search query |
 
 
 - **Flags**:

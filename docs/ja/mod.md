@@ -199,7 +199,7 @@ url: /ja/mod.md
 - [x pkg](/ja/mod/pkg.md): パッケージマネージャー
 - [x eget](/ja/mod/eget.md): プロジェクトの公式リポジトリから第一級の実行可能なバイナリを直接取得。最新から過去バージョンまで任意のバージョンに対応。加えて素の名前のワンステップインストール — sudo 不要、中国地域向けの組み込みホスト型アクセラレーション付き
 - [x cosmo](/ja/mod/cosmo.md): Cosmopolitan でビルドされたアプリケーションを実行する
-- [x asdf](/ja/mod/asdf.md): adsf を強化するために設計されました
+- [x asdf](/ja/mod/asdf.md): asdf を強化するために設計されました
 - [x pixi](/ja/mod/pixi.md): pixi の拡張モジュール
 - [x pkgx](/ja/mod/pkgx.md): pkgx 用の拡張モジュール
 - [x apt](/ja/mod/apt.md): apt コマンドの拡張

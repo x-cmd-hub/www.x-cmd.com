@@ -14,7 +14,7 @@ Anwendungssandbox auf Basis von Alpine
 
 Zukunftspläne:
 - Anpassung an Container-Laufzeiten wie Podman
-- Integration von Werkzeugen wie x-cmd, pixi, adsf und pkgx auf geeignete Weise, um den Funktionsumfang zu erweitern
+- Integration von Werkzeugen wie x-cmd, pixi, asdf und pkgx auf geeignete Weise, um den Funktionsumfang zu erweitern
 :::
 
 ::: tip

@@ -84,7 +84,7 @@ url: /ai.md
 - [webapp-testing](/skill/anthropics/webapp-testing): Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.
 - [mcp-builder](/skill/anthropics/mcp-builder): Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).
 - [brand-guidelines](/skill/anthropics/brand-guidelines): Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.
-- [theme-factory](/skill/anthropics/theme-factory): Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.
+- [theme-factory](/skill/anthropics/theme-factory): Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reports, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been created, or can generate a new theme on-the-fly.
 - [algorithmic-art](/skill/anthropics/algorithmic-art): Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations.
 - [internal-comms](/skill/anthropics/internal-comms): A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates, etc.).
 - [docx](/skill/anthropics/docx): Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. When Claude needs to work with professional documents (.docx files) for: (1) Creating new documents, (2) Modifying or editing content, (3) Working with tracked changes, (4) Adding comments, or any other document tasks
@@ -110,7 +110,7 @@ url: /ai.md
 - [fda-database](/skill/k-dense-ai/fda-database): Query openFDA API for drugs, devices, adverse events, recalls, regulatory submissions (510k, PMA), substance identification (UNII), for FDA regulatory data analysis and safety research.
 - [ensembl-database](/skill/k-dense-ai/ensembl-database): Query Ensembl genome database REST API for 250+ species. Gene lookups, sequence retrieval, variant analysis, comparative genomics, orthologs, VEP predictions, for genomic research.
 - [clinpgx-database](/skill/k-dense-ai/clinpgx-database): Access ClinPGx pharmacogenomics data (successor to PharmGKB). Query gene-drug interactions, CPIC guidelines, allele functions, for precision medicine and genotype-guided dosing decisions.
-- [gwas-database](/skill/k-dense-ai/gwas-database): Query NHGRI-EBI GWAS Catalog for SNP-trait associations. Search variants by rs ID, disease/trait, gene, retrieve p-values and summary statistics, for genetic流行病学和多基因风险评分。
+- [gwas-database](/skill/k-dense-ai/gwas-database): Query NHGRI-EBI GWAS Catalog for SNP-trait associations. Search variants by rs ID, disease/trait, gene, retrieve p-values and summary statistics, for genetic epidemiology and polygenic risk scores.
 - [string-database](/skill/k-dense-ai/string-database): Query STRING API for protein-protein interactions (59M proteins, 20B interactions). Network analysis, GO/KEGG enrichment, interaction discovery, 5000+ species, for systems biology.
 - [uniprot-database](/skill/k-dense-ai/uniprot-database): Direct REST API access to UniProt. Protein searches, FASTA retrieval, ID mapping, Swiss-Prot/TrEMBL. For Python workflows with multiple databases, prefer bioservices (unified interface to 40+ services). Use this for direct HTTP/REST work or UniProt-specific control.
 - [reactome-database](/skill/k-dense-ai/reactome-database/reactome-database): Query Reactome REST API for pathway analysis, enrichment, gene-pathway mapping, disease pathways, molecular interactions, expression analysis, for systems biology studies.
@@ -128,7 +128,7 @@ url: /ai.md
 - [labarchive-integration](/skill/k-dense-ai/labarchive-integration): Electronic lab notebook API integration. Access notebooks, manage entries/attachments, backup notebooks, integrate with Protocols.io/Jupyter/REDCap, for programmatic ELN workflows.
 - [latchbio-integration](/skill/k-dense-ai/latchbio-integration): Latch platform for bioinformatics workflows. Build pipelines with Latch SDK, @workflow/@task decorators, deploy serverless workflows, LatchFile/LatchDir, Nextflow/Snakemake integration.
 - [get-available-resources](/skill/k-dense-ai/get-available-resources): This skill should be used at the start of any computationally intensive scientific task to detect and report available system resources (CPU cores, GPUs, memory, disk space). It creates a JSON file with resource information and strategic recommendations that inform computational approach decisions such as whether to use parallel processing (joblib, multiprocessing), out-of-core computing (Dask, Zarr), GPU acceleration (PyTorch, JAX), or memory-efficient strategies. Use this skill before running analyses, training models, processing large datasets, or any task where resource constraints matter.
-- [context-initialization](/skill/k-dense-ai/scientific-context-initialization): Always Auto-invoked skill that creates/updates workspace AGENTS.md to instruct the agent to always search for existing skills before attempting any scientific task.
+- [context-initialization](/skill/k-dense-ai/scientific-context-initialization): Always auto-invoked skill that creates/updates workspace AGENTS.md to instruct the agent to always search for existing skills before attempting any scientific task.
 - [networkx](/skill/k-dense-ai/networkx): Comprehensive toolkit for creating, analyzing, and visualizing complex networks and graphs in Python. Use when working with network/graph data structures, analyzing relationships between entities, computing graph algorithms (shortest paths, centrality, clustering), detecting communities, generating synthetic networks, or visualizing network topologies. Applicable to social networks, biological networks, transportation systems, citation networks, and any domain involving pairwise relationships.
 - [anndata](/skill/k-dense-ai/anndata): Data structure for annotated matrices in single-cell analysis. Use when working with .h5ad files or integrating with the scverse ecosystem. This is the data format skill—for analysis workflows use scanpy; for probabilistic models use scvi-tools; for population-scale queries use cellxgene-census.
 - [scikit-survival](/skill/k-dense-ai/scikit-survival): Comprehensive toolkit for survival analysis and time-to-event modeling in Python using scikit-survival. Use this skill when working with censored survival data, performing time-to-event analysis, fitting Cox models, Random Survival Forests, Gradient Boosting models, or Survival SVMs, evaluating survival predictions with concordance index or Brier score, handling competing risks, or implementing any survival analysis workflow with the scikit-survival library.
@@ -150,7 +150,7 @@ url: /ai.md
 - [pydicom](/skill/k-dense-ai/pydicom): Python library for working with DICOM (Digital Imaging and Communications in Medicine) files. Use this skill when reading, writing, or modifying medical imaging data in DICOM format, extracting pixel data from medical images (CT, MRI, X-ray, ultrasound), anonymizing DICOM files, working with DICOM metadata and tags, converting DICOM images to other formats, handling compressed DICOM data, or processing medical imaging datasets. Applies to tasks involving medical image analysis, PACS systems, radiology workflows, and healthcare imaging applications.
 - [markitdown](/skill/k-dense-ai/markitdown): Convert files and office documents to Markdown. Supports PDF, DOCX, PPTX, XLSX, images (with OCR), audio (with transcription), HTML, CSV, JSON, XML, ZIP, YouTube URLs, EPubs and more.
 - [pytdc](/skill/k-dense-ai/pytdc): Therapeutics Data Commons. AI-ready drug discovery datasets (ADME, toxicity, DTI), benchmarks, scaffold splits, molecular oracles, for therapeutic ML and pharmacological prediction.
-- [histolab](/skill/k-dense-ai/histolab): Lightweight WSI tile extraction and preprocessing. Use for basic slide processing tissue detection, tile extraction, stain normalization for H&E images. Best for simple pipelines, dataset preparation, quick tile-based analysis. For advanced spatial proteomics, multiplexed imaging, or deep learning pipelines use pathml.
+- [histolab](/skill/k-dense-ai/histolab): Lightweight WSI tile extraction and preprocessing. Use for basic slide processing: tissue detection, tile extraction, stain normalization for H&E images. Best for simple pipelines, dataset preparation, quick tile-based analysis. For advanced spatial proteomics, multiplexed imaging, or deep learning pipelines use pathml.
 - [cobrapy](/skill/k-dense-ai/cobrapy): Constraint-based metabolic modeling (COBRA). FBA, FVA, gene knockouts, flux sampling, SBML models, for systems biology and metabolic engineering analysis.
 - [biopython](/skill/k-dense-ai/biopython): Comprehensive molecular biology toolkit. Use for sequence manipulation, file parsing (FASTA/GenBank/PDB), phylogenetics, and programmatic NCBI/PubMed access (Bio.Entrez). Best for batch processing, custom bioinformatics pipelines, BLAST automation. For quick lookups use gget; for multi-service integration use bioservices.
 - [scvi-tools](/skill/k-dense-ai/scvi-tools): Deep generative models for single-cell omics. Use when you need probabilistic batch correction (scVI), transfer learning, differential expression with uncertainty, or multi-modal integration (TOTALVI, MultiVI). Best for advanced modeling, batch effects, multimodal data. For standard analysis pipelines use scanpy.
@@ -171,7 +171,7 @@ url: /ai.md
 - [zarr-python](/skill/k-dense-ai/zarr-python): Chunked N-D arrays for cloud storage. Compressed arrays, parallel I/O, S3/GCS integration, NumPy/Dask/Xarray compatible, for large-scale scientific computing pipelines.
 - [simpy](/skill/k-dense-ai/simpy): Process-based discrete-event simulation framework in Python. Use this skill when building simulations of systems with processes, queues, resources, and time-based events such as manufacturing systems, service operations, network traffic, logistics, or any system where entities interact with shared resources over time.
 - [biomni](/skill/k-dense-ai/biomni): Autonomous biomedical AI agent framework for executing complex research tasks across genomics, drug discovery, molecular biology, and clinical analysis. Use this skill when conducting multi-step biomedical research including CRISPR screening design, single-cell RNA-seq analysis, ADMET prediction, GWAS interpretation, rare disease diagnosis, or lab protocol optimization. Leverages LLM reasoning with code execution and integrated biomedical databases.
-- [pyopenms](/skill/k-dense-ai/pyopenms): Complete mass spectrometry analysis platform. Use for proteomics workflows feature detection, peptide identification, protein quantification, and complex LC-MS/MS pipelines. Supports extensive file formats and algorithms. Best for proteomics, comprehensive MS data processing. For simple spectral comparison and metabolite ID use matchms.
+- [pyopenms](/skill/k-dense-ai/pyopenms): Complete mass spectrometry analysis platform. Use for proteomics workflows: feature detection, peptide identification, protein quantification, and complex LC-MS/MS pipelines. Supports extensive file formats and algorithms. Best for proteomics, comprehensive MS data processing. For simple spectral comparison and metabolite ID use matchms.
 - [pysam](/skill/k-dense-ai/pysam): Genomic file toolkit. Read/write SAM/BAM/CRAM alignments, VCF/BCF variants, FASTA/FASTQ sequences, extract regions, calculate coverage, for NGS data processing pipelines.
 - [matplotlib](/skill/k-dense-ai/matplotlib): Low-level plotting library for full customization. Use when you need fine-grained control over every plot element, creating novel plot types, or integrating with specific scientific workflows. Export to PNG/PDF/SVG for publication. For quick statistical plots use seaborn; for interactive plots use plotly; for publication-ready multi-panel figures with journal styling, use scientific-visualization.
 - [pytorch-lightning](/skill/k-dense-ai/pytorch-lightning): Deep learning framework (PyTorch Lightning). Organize PyTorch code into LightningModules, configure Trainers for multi-GPU/TPU, implement data pipelines, callbacks, logging (W&B, TensorBoard), distributed training (DDP, FSDP, DeepSpeed), for scalable neural network training.
@@ -202,7 +202,7 @@ url: /ai.md
 - [scholar-evaluation](/skill/k-dense-ai/scholar-evaluation): Systematically evaluate scholarly work using the ScholarEval framework, providing structured assessment across research quality dimensions including problem formulation, methodology, analysis, and writing with quantitative scoring and actionable feedback.
 - [scientific-visualization](/skill/k-dense-ai/scientific-visualization): Meta-skill for publication-ready figures. Use when creating journal submission figures requiring multi-panel layouts, significance annotations, error bars, colorblind-safe palettes, and specific journal formatting (Nature, Science, Cell). Orchestrates matplotlib/seaborn/plotly with publication styles. For quick exploration use seaborn or plotly directly.
 - [hypothesis-generation](/skill/k-dense-ai/hypothesis-generation): Structured hypothesis formulation from observations. Use when you have experimental observations or data and need to formulate testable hypotheses with predictions, propose mechanisms, and design experiments to test them. Follows scientific method framework. For open-ended ideation use scientific-brainstorming; for automated LLM-driven hypothesis testing on datasets use hypogenic.
-- [peer-review](/skill/k-dense-ai/peer-review): Structured manuscript/grant review with checklist-based evaluation. Use when writing formal peer reviews with specific criteria methodology assessment, statistical validity, reporting standards compliance (CONSORT/STROBE), and constructive feedback. Best for actual review writing, manuscript revision. For evaluating claims/evidence quality use scientific-critical-thinking; for quantitative scoring frameworks use scholar-evaluation.
+- [peer-review](/skill/k-dense-ai/peer-review): Structured manuscript/grant review with checklist-based evaluation. Use when writing formal peer reviews with specific criteria: methodology assessment, statistical validity, reporting standards compliance (CONSORT/STROBE), and constructive feedback. Best for actual review writing, manuscript revision. For evaluating claims/evidence quality use scientific-critical-thinking; for quantitative scoring frameworks use scholar-evaluation.
 - [perplexity-search](/skill/k-dense-ai/perplexity-search): Perform AI-powered web searches with real-time information using Perplexity models via LiteLLM and OpenRouter. This skill should be used when conducting web searches for current information, finding recent scientific literature, getting grounded answers with source citations, or accessing information beyond the model knowledge cutoff. Provides access to multiple Perplexity models including Sonar Pro, Sonar Pro Search (advanced agentic search), and Sonar Reasoning Pro through a single OpenRouter API key.
 - [geniml](/skill/k-dense-ai/geniml): This skill should be used when working with genomic interval data (BED files) for machine learning tasks. Use for training region embeddings (Region2Vec, BEDspace), single-cell ATAC-seq analysis (scEmbed), building consensus peaks (universes), or any ML-based analysis of genomic regions. Applies to BED file collections, scATAC-seq data, chromatin accessibility datasets, and region-based genomic feature learning.
 - [fluidsim](/skill/k-dense-ai/fluidsim): Framework for computational fluid dynamics simulations using Python. Use when running fluid dynamics simulations including Navier-Stokes equations (2D/3D), shallow water equations, stratified flows, or when analyzing turbulence, vortex dynamics, or geophysical flows. Provides pseudospectral methods with FFT, HPC support, and comprehensive output analysis.
@@ -246,7 +246,7 @@ url: /ai.md
 - [figma](/skill/openai/.curated/figma): Use Figma MCP server for design context, screenshots, assets
 - [figma-implement-design](/skill/openai/.curated/figma-implement-design): Translate Figma nodes into production-ready code
 - [gh-address-comments](/skill/openai/.curated/gh-address-comments): Address comments in a GitHub PR review
-- [gh-fix-ci](/skill/openai/.curated/gh-fix-ci): Fix failing Github CI actions
+- [gh-fix-ci](/skill/openai/.curated/gh-fix-ci): Fix failing GitHub CI actions
 - [imagegen](/skill/openai/.curated/imagegen): Generate or edit images via OpenAI Image API
 - [jupyter-notebook](/skill/openai/.curated/jupyter-notebook): Create, scaffold, or edit Jupyter notebooks
 - [linear](/skill/openai/.curated/linear): Manage issues, projects & team workflows in Linear
@@ -820,7 +820,7 @@ url: /mod.md
 - [x pkg](/mod/pkg.md): Package manager
 - [x eget](/mod/eget.md): Pull first-hand, ready-to-run binaries straight from the project's official repo, any version latest to legacy; plus bare-name one-step install — no sudo, with built-in hosted acceleration for the China region
 - [x cosmo](/mod/cosmo.md): Run the application built by Cosmopolitan
-- [x asdf](/mod/asdf.md): Designed to enhance adsf
+- [x asdf](/mod/asdf.md): Designed to enhance asdf
 - [x pixi](/mod/pixi.md): Enhanced modules for pixi
 - [x pkgx](/mod/pkgx.md): Enhanced modules for pkgx
 - [x apt](/mod/apt.md): apt command enhancements
@@ -1342,7 +1342,7 @@ It reverses what `setup` did: removes the x-cmd prompts and skill0 symlinks that
 :::
 
 ::: tip claude-code requires 2.1.41+ for `claude auth` subcommand
-Upgrade: `x env use claude-code` or `npm install -g @anthropics/claude-code`
+Upgrade: `x env use claude-code` or `npm install -g @anthropic-ai/claude-code`
 :::
 
 
@@ -3870,7 +3870,7 @@ Display approximate colors for red
 x colr --red
 ```
 
-Find colors that are similar to rgb(0128,0)
+Find colors that are similar to rgb(0,128,0)
 
 ```sh
 x colr 0,128,0
@@ -5648,7 +5648,7 @@ x dnf [SUB_COMMAND] <#n>
 | ------- | ------- |
 | [x dnf fz](/mod/dnf/fz.md) | Using fzf as an interactive UI to select the applications you want to install |
 | [x dnf install](/mod/dnf/install.md) | Install applications using dnf |
-| [x dnf mirror](/mod/dnf/mirror.md) | Setting the dnf mirror for debian/ubuntu |
+| [x dnf mirror](/mod/dnf/mirror.md) | Setting the dnf mirror |
 | [x dnf proxy](/mod/dnf/proxy.md) | Display or change the current proxy used for dnf |
 
 ---
@@ -12121,7 +12121,7 @@ Use the AI services provided by Mistral
 
 
 ::: tip
-- Get mistral api key: mistral: https://console.mistral.ai/api-keys/
+- Get mistral api key: https://console.mistral.ai/api-keys/
 - Interactive env use `x mistral init` to initialize configuration. The configure will be saved locally.
 - Run command `x mistral --cfg apikey=<apikey>` to add access apikey.
 :::
@@ -14103,7 +14103,7 @@ url: /mod/pixi.md
 
 Pixi is a cross-platform, multilingual package manager and workflow tool built on the conda ecosystem. Its official website is https://prefix.dev/
 
-This module first tries to use any available PixiJS installation in the current environment. If none is found, it automatically runs `x pixi --install` to install and activate it.
+This module first tries to use any available Pixi installation in the current environment. If none is found, it automatically runs `x pixi --install` to install and activate it.
 
 This module is primarily designed to optimize the user experience of installing and using Pixi, such as using the Codeberg Pixi mirror to improve the download experience for users in China.
 
@@ -30712,7 +30712,7 @@ x bwh --cfg var veid=veid && echo $veid
 | [x bwh --cfg current](#x-bwh-cfg-current) | View current profile information |
 | [x bwh --cfg rm](#x-bwh-cfg-rm) | Remove configuration file |
 | [x bwh --cfg cat](#x-bwh-cfg-cat) | Read and display configuration files |
-| [x bwh --cfg set](#x-bwh-cfg-set) | Set the values corresponding to the VID and apikey of the configuration items in the configuration file |
+| [x bwh --cfg set](#x-bwh-cfg-set) | Set the values corresponding to the veid and apikey of the configuration items in the configuration file |
 | [x bwh --cfg get](#x-bwh-cfg-get) | Gets the configuration information for the configuration file |
 | [x bwh --cfg var](#x-bwh-cfg-var) | Set variables for configuration files |
 
@@ -30872,12 +30872,12 @@ x bwh --cfg cat
 
 ### x bwh --cfg set
 
-Set the values corresponding to the VID and apikey of the configuration items in the configuration file
+Set the values corresponding to the veid and apikey of the configuration items in the configuration file
 
 
 - **Examples**:
 
-Set the value of the configuration item VEDID in the configuration file to 1234567 and the value of apikey to private_XXXX
+Set the value of the configuration item veid in the configuration file to 1234567 and the value of apikey to private_XXXX
 
 ```sh
 x bwh --cfg set veid=1234567 apikey=private_XXXX
@@ -34045,10 +34045,10 @@ Create release for the v0.0.1 tag in the x-cmd/x-cmd repository
 x cb repo release create --repo x-cmd/x-cmd --tag v0.0.1
 ```
 
-Upload &lt;file_path&gt; file as &lt;releaese_id&gt; release attachments on &lt;owner/repo&gt; repo
+Upload &lt;file_path&gt; file as &lt;release_id&gt; release attachments on &lt;owner/repo&gt; repo
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Sub Commands**:
@@ -34231,16 +34231,16 @@ repo release attachment management
 
 - **Examples**:
 
-List all the attachment resources in the release with ID &lt;releaese_id&gt; in the &lt;owner/repo&gt; repository
+List all the attachment resources in the release with ID &lt;release_id&gt; in the &lt;owner/repo&gt; repository
 
 ```sh
-x cb repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x cb repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-Upload &lt;file_path&gt; file as &lt;releaese_id&gt; release attachments on &lt;owner/repo&gt; repo
+Upload &lt;file_path&gt; file as &lt;release_id&gt; release attachments on &lt;owner/repo&gt; repo
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 Download all attachments from the release with ID &lt;release_id&gt; in the &lt;owner/repo&gt; repository
@@ -34270,10 +34270,10 @@ List repo release attachments
 
 - **Examples**:
 
-List all the attachment resources in the release with ID &lt;releaese_id&gt; in the &lt;owner/repo&gt; repository
+List all the attachment resources in the release with ID &lt;release_id&gt; in the &lt;owner/repo&gt; repository
 
 ```sh
-x cb repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x cb repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **Usage**:
@@ -34292,7 +34292,7 @@ Get a repo release attachment information
 Show the information of the attachment resource with ID &lt;attachment_id&gt; in the &lt;owner/repo&gt; repository
 
 ```sh
-x cb repo release attachment info --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment info --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **Usage**:
@@ -34316,10 +34316,10 @@ Upload a repo release attachment
 
 - **Examples**:
 
-Upload &lt;file_path&gt; file as &lt;releaese_id&gt; release attachments on &lt;owner/repo&gt; repo
+Upload &lt;file_path&gt; file as &lt;release_id&gt; release attachments on &lt;owner/repo&gt; repo
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Usage**:
@@ -34346,7 +34346,7 @@ Edit repo release attachment information
 Rename the attachments in the &lt;owner/repo&gt; repository
 
 ```sh
-x cb repo release attachment edit --repo <owner/repo> --release_id <releaese_id> --name <file_name> <attachment_id>
+x cb repo release attachment edit --repo <owner/repo> --release_id <release_id> --name <file_name> <attachment_id>
 ```
 
 - **Usage**:
@@ -34373,7 +34373,7 @@ Delete repo release attachment
 Remove the attachment resource with ID &lt;attachment_id&gt; in the &lt;owner/repo&gt; repository
 
 ```sh
-x cb repo release attachment rm --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment rm --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **Usage**:
@@ -34400,7 +34400,7 @@ Download the specified repository attachment resources
 Download the attachment resource with ID &lt;attachment_id&gt; in the &lt;owner/repo&gt; repository
 
 ```sh
-x cb repo release attachment download --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment download --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **Usage**:
@@ -48844,7 +48844,7 @@ url: /mod/dnf/mirror.md
 ---
 # x dnf mirror
 
-Setting the dnf mirror for debian/ubuntu
+Setting the dnf mirror
 
 ## Sub Commands
 
@@ -49321,7 +49321,7 @@ Alpine based application sandbox
 
 Future Plans:
 - Adapt to container runtimes such as Podman
-- Integrate tools like x-cmd, pixi, adsf, and pkgx in a suitable manner to expand functionality
+- Integrate tools like x-cmd, pixi, asdf, and pkgx in a suitable manner to expand functionality
 :::
 
 ::: tip
@@ -58667,10 +58667,10 @@ Create release for the v0.0.1 tag in the x-cmd/x-cmd repository
 x fjo repo release create --repo x-cmd/x-cmd --tag v0.0.1
 ```
 
-Upload &lt;file_path&gt; file as &lt;releaese_id&gt; release attachments on &lt;owner/repo&gt; repo
+Upload &lt;file_path&gt; file as &lt;release_id&gt; release attachments on &lt;owner/repo&gt; repo
 
 ```sh
-x fjo repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x fjo repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Sub Commands**:
@@ -58853,16 +58853,16 @@ repo release attachment management
 
 - **Examples**:
 
-List all the attachment resources in the release with ID &lt;releaese_id&gt; in the &lt;owner/repo&gt; repository
+List all the attachment resources in the release with ID &lt;release_id&gt; in the &lt;owner/repo&gt; repository
 
 ```sh
-x fjo repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x fjo repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-Upload &lt;file_path&gt; file as &lt;releaese_id&gt; release attachments on &lt;owner/repo&gt; repo
+Upload &lt;file_path&gt; file as &lt;release_id&gt; release attachments on &lt;owner/repo&gt; repo
 
 ```sh
-x fjo repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x fjo repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 Download all attachments from the release with ID &lt;release_id&gt; in the &lt;owner/repo&gt; repository
@@ -58892,10 +58892,10 @@ List repo release attachments
 
 - **Examples**:
 
-List all the attachment resources in the release with ID &lt;releaese_id&gt; in the &lt;owner/repo&gt; repository
+List all the attachment resources in the release with ID &lt;release_id&gt; in the &lt;owner/repo&gt; repository
 
 ```sh
-x fjo repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x fjo repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **Usage**:
@@ -58914,7 +58914,7 @@ Get a repo release attachment information
 Show the information of the attachment resource with ID &lt;attachment_id&gt; in the &lt;owner/repo&gt; repository
 
 ```sh
-x fjo repo release attachment info --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x fjo repo release attachment info --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **Usage**:
@@ -58938,10 +58938,10 @@ Upload a repo release attachment
 
 - **Examples**:
 
-Upload &lt;file_path&gt; file as &lt;releaese_id&gt; release attachments on &lt;owner/repo&gt; repo
+Upload &lt;file_path&gt; file as &lt;release_id&gt; release attachments on &lt;owner/repo&gt; repo
 
 ```sh
-x fjo repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x fjo repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Usage**:
@@ -58968,7 +58968,7 @@ Edit repo release attachment information
 Rename the attachments in the &lt;owner/repo&gt; repository
 
 ```sh
-x fjo repo release attachment edit --repo <owner/repo> --release_id <releaese_id> --name <file_name> <attachment_id>
+x fjo repo release attachment edit --repo <owner/repo> --release_id <release_id> --name <file_name> <attachment_id>
 ```
 
 - **Usage**:
@@ -58995,7 +58995,7 @@ Delete repo release attachment
 Remove the attachment resource with ID &lt;attachment_id&gt; in the &lt;owner/repo&gt; repository
 
 ```sh
-x fjo repo release attachment rm --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x fjo repo release attachment rm --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **Usage**:
@@ -59022,7 +59022,7 @@ Download the specified repository attachment resources
 Download the attachment resource with ID &lt;attachment_id&gt; in the &lt;owner/repo&gt; repository
 
 ```sh
-x fjo repo release attachment download --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x fjo repo release attachment download --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **Usage**:
@@ -65645,10 +65645,10 @@ Create release for the v0.0.1 tag
 x gh repo release create -r x-cmd/x-cmd --tag v0.0.1
 ```
 
-Upload &lt;file_path&gt; file as &lt;releaese_id&gt; release attachments on &lt;owner/repo&gt; repo
+Upload &lt;file_path&gt; file as &lt;release_id&gt; release attachments on &lt;owner/repo&gt; repo
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 ## Sub Commands
@@ -65815,16 +65815,16 @@ repo release attachment management
 
 - **Examples**:
 
-List all the attachment resources in the release with ID &lt;releaese_id&gt; in the &lt;owner/repo&gt; repository
+List all the attachment resources in the release with ID &lt;release_id&gt; in the &lt;owner/repo&gt; repository
 
 ```sh
-x gh repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x gh repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-Upload &lt;file_path&gt; file as &lt;releaese_id&gt; release attachments on &lt;owner/repo&gt; repo
+Upload &lt;file_path&gt; file as &lt;release_id&gt; release attachments on &lt;owner/repo&gt; repo
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 Download all attachments from the release with ID &lt;release_id&gt; in the &lt;owner/repo&gt; repository
@@ -65854,10 +65854,10 @@ List repo release attachments
 
 - **Examples**:
 
-List all the attachment resources in the release with ID &lt;releaese_id&gt; in the &lt;owner/repo&gt; repository
+List all the attachment resources in the release with ID &lt;release_id&gt; in the &lt;owner/repo&gt; repository
 
 ```sh
-x gh repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x gh repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **Usage**:
@@ -65900,10 +65900,10 @@ Upload a repo release attachment
 
 - **Examples**:
 
-Upload &lt;file_path&gt; file as &lt;releaese_id&gt; release attachments on &lt;owner/repo&gt; repo
+Upload &lt;file_path&gt; file as &lt;release_id&gt; release attachments on &lt;owner/repo&gt; repo
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Usage**:
@@ -84591,7 +84591,7 @@ List the available embedding models in an interactive way
 x jina reranker model ls
 ```
 
-Set the embedding model to jina-reranker-v1-base-en
+Set the reranker model to jina-reranker-v1-base-en
 
 ```sh
 x jina reranker model set jina-reranker-v1-base-en
@@ -92398,7 +92398,7 @@ Initialize the configuration using interactive mode
 
 
 ::: tip
-Get mistral apikey: mistral: https://console.mistral.ai/api-keys/
+Get mistral apikey: https://console.mistral.ai/api-keys/
 :::
 
 
@@ -102896,7 +102896,7 @@ x shodan --|search [FLAGS] [SUB_COMMAND] <#1>
 
 | Argument | Description |
 | ------- | ------- |
-| `#1` | hodan search query |
+| `#1` | Shodan search query |
 
 
 ## Flags
@@ -104461,7 +104461,7 @@ x shodan host search [FLAGS] [SUB_COMMAND] <#1>
 
 | Argument | Description |
 | ------- | ------- |
-| `#1` | hodan search query |
+| `#1` | Shodan search query |
 
 
 - **Flags**:
@@ -109619,16 +109619,16 @@ repo release attachment management
 
 - **Examples**:
 
-List &lt;releaese_id&gt; release attachments on &lt;owner/repo&gt; repo
+List &lt;release_id&gt; release attachments on &lt;owner/repo&gt; repo
 
 ```sh
-x tea repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x tea repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-Upload &lt;file_path&gt; file as &lt;releaese_id&gt; release attachments on &lt;owner/repo&gt; repo
+Upload &lt;file_path&gt; file as &lt;release_id&gt; release attachments on &lt;owner/repo&gt; repo
 
 ```sh
-x tea repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x tea repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Sub Commands**:
@@ -115260,7 +115260,7 @@ x umami event ls <#1>
 
 | Argument | Description |
 | ------- | ------- |
-| `#1` | website &lt;name&gt; or .id=&lt;workflow_id&gt; |
+| `#1` | website &lt;name&gt; or .id=&lt;websiteId&gt; |
 
 
 ### x umami event field
@@ -115305,7 +115305,7 @@ x umami event field <#1>
 
 | Argument | Description |
 | ------- | ------- |
-| `#1` | website &lt;name&gt; or .id=&lt;workflow_id&gt; |
+| `#1` | website &lt;name&gt; or .id=&lt;websiteId&gt; |
 
 
 ### x umami event stat
@@ -115344,7 +115344,7 @@ x umami event stat <#1>
 
 | Argument | Description |
 | ------- | ------- |
-| `#1` | website &lt;name&gt; or .id=&lt;workflow_id&gt; |
+| `#1` | website &lt;name&gt; or .id=&lt;websiteId&gt; |
 
 ---
 url: /mod/umami/init.md
@@ -115782,7 +115782,7 @@ x umami site pv <#1>
 
 | Argument | Description |
 | ------- | ------- |
-| `#1` | website &lt;name&gt; or .id=&lt;workflow_id&gt; |
+| `#1` | website &lt;name&gt; or .id=&lt;websiteId&gt; |
 
 
 ### x umami site stats
@@ -115914,7 +115914,7 @@ x umami site metric <#1>
 
 | Argument | Description |
 | ------- | ------- |
-| `#1` | website &lt;name&gt; or .id=&lt;workflow_id&gt; |
+| `#1` | website &lt;name&gt; or .id=&lt;websiteId&gt; |
 
 
 ### x umami site reset
@@ -115947,7 +115947,7 @@ x umami site reset <#1>
 
 | Argument | Description |
 | ------- | ------- |
-| `#1` | website &lt;name&gt; or .id=&lt;workflow_id&gt; |
+| `#1` | website &lt;name&gt; or .id=&lt;websiteId&gt; |
 
 ---
 url: /mod/uninstall/cookbook-1.md
@@ -116230,7 +116230,8 @@ Extract the encoded millisecond Unix timestamp from a UUIDv7 string
 | [x uuid parsev7 es](#x-uuid-parsev7-es) |  |
 | [x uuid parsev7 fr](#x-uuid-parsev7-fr) |  |
 | [x uuid parsev7 it](#x-uuid-parsev7-it) |  |
-| [x uuid parsev7 pt](#x-uuid-parsev7-pt) |  |
+| [x uuid parsev7 pt-br](#x-uuid-parsev7-pt-br) |  |
+| [x uuid parsev7 pt-pt](#x-uuid-parsev7-pt-pt) |  |
 | [x uuid parsev7 ru](#x-uuid-parsev7-ru) |  |
 | [x uuid parsev7 uk](#x-uuid-parsev7-uk) |  |
 | [x uuid parsev7 ja](#x-uuid-parsev7-ja) |  |
@@ -116310,7 +116311,7 @@ x uuid parsev7 fr
 x uuid parsev7 it
 ```
 
-### x uuid parsev7 pt
+### x uuid parsev7 pt-br
 
 
 
@@ -116318,7 +116319,18 @@ x uuid parsev7 it
 - **Usage**:
 
 ```sh
-x uuid parsev7 pt
+x uuid parsev7 pt-br
+```
+
+### x uuid parsev7 pt-pt
+
+
+
+
+- **Usage**:
+
+```sh
+x uuid parsev7 pt-pt
 ```
 
 ### x uuid parsev7 ru

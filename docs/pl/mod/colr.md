@@ -31,7 +31,7 @@ Wyświetla przybliżone kolory dla czerwonego
 x colr --red
 ```
 
-Znajduje kolory podobne do rgb(0128,0)
+Znajduje kolory podobne do rgb(0,128,0)
 
 ```sh
 x colr 0,128,0

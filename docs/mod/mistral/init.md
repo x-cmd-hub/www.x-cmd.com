@@ -7,7 +7,7 @@ Initialize the configuration using interactive mode
 
 
 ::: tip
-Get mistral apikey: mistral: https://console.mistral.ai/api-keys/
+Get mistral apikey: https://console.mistral.ai/api-keys/
 :::
 
 

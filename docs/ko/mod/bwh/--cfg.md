@@ -43,7 +43,7 @@ x bwh --cfg var veid=veid && echo $veid
 | [x bwh --cfg current](#x-bwh-cfg-current) | 현재 프로필 정보를 본다 |
 | [x bwh --cfg rm](#x-bwh-cfg-rm) | 설정 파일 제거 |
 | [x bwh --cfg cat](#x-bwh-cfg-cat) | 설정 파일을 읽고 표시한다 |
-| [x bwh --cfg set](#x-bwh-cfg-set) | 설정 파일의 설정 항목 vid 와 apikey 에 해당하는 값을 설정한다 |
+| [x bwh --cfg set](#x-bwh-cfg-set) | 설정 파일의 설정 항목 veid 와 apikey 에 해당하는 값을 설정한다 |
 | [x bwh --cfg get](#x-bwh-cfg-get) | 설정 파일의 설정 정보를 가져온다 |
 | [x bwh --cfg var](#x-bwh-cfg-var) | 설정 파일의 변수를 설정한다 |
 
@@ -203,12 +203,12 @@ x bwh --cfg cat
 
 ### x bwh --cfg set
 
-설정 파일의 설정 항목 vid 와 apikey 에 해당하는 값을 설정한다
+설정 파일의 설정 항목 veid 와 apikey 에 해당하는 값을 설정한다
 
 
 - **예시**:
 
-설정 파일의 설정 항목 VEDID 값을 1234567 로, apikey 값을 private_XXXX 로 설정
+설정 파일의 설정 항목 veid 값을 1234567 로, apikey 값을 private_XXXX 로 설정
 
 ```sh
 x bwh --cfg set veid=1234567 apikey=private_XXXX

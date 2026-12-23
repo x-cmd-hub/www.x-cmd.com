@@ -46,7 +46,7 @@ x-cmd を Claude、Codex、Cursor、Kimi などの AI ツールに統合しま�
 :::
 
 ::: tip claude-code は 2.1.41+ でないと `claude auth` サブコマンドをサポートしません
-アップグレード: `x env use claude-code` または `npm install -g @anthropics/claude-code`
+アップグレード: `x env use claude-code` または `npm install -g @anthropic-ai/claude-code`
 :::
 
 

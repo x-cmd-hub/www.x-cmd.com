@@ -5,7 +5,7 @@ url: /pl/mod/pixi.md
 
 Pixi to wieloplatformowy, wielojęzyczny menedżer pakietów i narzędzie do obsługi przepływów pracy oparte na ekosystemie conda. Jego oficjalna strona to https://prefix.dev/
 
-Ten moduł najpierw próbuje użyć dowolnej dostępnej instalacji PixiJS w bieżącym środowisku. Jeśli żadna nie zostanie znaleziona, automatycznie uruchamia `x pixi --install`, aby ją zainstalować i aktywować.
+Ten moduł najpierw próbuje użyć dowolnej dostępnej instalacji Pixi w bieżącym środowisku. Jeśli żadna nie zostanie znaleziona, automatycznie uruchamia `x pixi --install`, aby ją zainstalować i aktywować.
 
 Ten moduł jest przede wszystkim zaprojektowany tak, aby optymalizować wrażenia użytkownika podczas instalowania i używania Pixi, na przykład przez korzystanie z lustra Pixi na Codebergu, co poprawia pobieranie dla użytkowników w Chinach.
 

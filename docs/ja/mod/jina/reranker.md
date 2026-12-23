@@ -46,7 +46,7 @@ x jina reranker generate  --yml -f ./a -f ./b how are you
 x jina reranker model ls
 ```
 
-埋め込みモデルを jina-reranker-v1-base-en に設定する
+リランカーモデルを jina-reranker-v1-base-en に設定する
 
 ```sh
 x jina reranker model set jina-reranker-v1-base-en

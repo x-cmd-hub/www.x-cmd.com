@@ -46,7 +46,7 @@ Es macht das Gegenteil von `setup`: entfernt die von `setup` installierten x-cmd
 :::
 
 ::: tip claude-code erfordert 2.1.41+ für den Unterbefehl `claude auth`
-Upgrade: `x env use claude-code` oder `npm install -g @anthropics/claude-code`
+Upgrade: `x env use claude-code` oder `npm install -g @anthropic-ai/claude-code`
 :::
 
 

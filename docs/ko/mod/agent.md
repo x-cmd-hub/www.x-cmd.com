@@ -46,7 +46,7 @@ x-cmd을 Claude, Codex, Cursor, Kimi 등 AI 도구에 통합합니다.
 :::
 
 ::: tip claude-code는 2.1.41+ 버전부터 `claude auth` 하위 명령을 지원합니다
-업그레이드: `x env use claude-code` 또는 `npm install -g @anthropics/claude-code`
+업그레이드: `x env use claude-code` 또는 `npm install -g @anthropic-ai/claude-code`
 :::
 
 

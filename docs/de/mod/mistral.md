@@ -7,7 +7,7 @@ Die von Mistral angebotenen KI-Dienste nutzen
 
 
 ::: tip
-- Mistral-API-Key erhalten: mistral: https://console.mistral.ai/api-keys/
+- Mistral-API-Key erhalten: https://console.mistral.ai/api-keys/
 - In einer interaktiven Umgebung kann `x mistral init` zur Initialisierung der Konfiguration verwendet werden. Die Konfiguration wird lokal gespeichert.
 - Führen Sie den Befehl `x mistral --cfg apikey=<apikey>` aus, um einen API-Key hinzuzufügen.
 :::

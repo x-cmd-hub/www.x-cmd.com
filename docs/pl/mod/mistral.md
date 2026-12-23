@@ -7,7 +7,7 @@ Korzystaj z usług AI oferowanych przez Mistral
 
 
 ::: tip
-- Uzyskaj klucz API mistral: mistral: https://console.mistral.ai/api-keys/
+- Uzyskaj klucz API mistral: https://console.mistral.ai/api-keys/
 - W środowisku interaktywnym użyj `x mistral init`, aby zainicjować konfigurację. Konfiguracja zostanie zapisana lokalnie.
 - Uruchom polecenie `x mistral --cfg apikey=<apikey>`, aby dodać klucz API.
 :::

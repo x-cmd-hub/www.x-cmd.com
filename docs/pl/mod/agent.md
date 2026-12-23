@@ -46,7 +46,7 @@ Cofa to, co zrobił `setup`: usuwa zainstalowane przez `setup` prompty x-cmd i d
 :::
 
 ::: tip claude-code wymaga wersji 2.1.41+ dla podpolecenia `claude auth`
-Aktualizacja: `x env use claude-code` lub `npm install -g @anthropics/claude-code`
+Aktualizacja: `x env use claude-code` lub `npm install -g @anthropic-ai/claude-code`
 :::
 
 

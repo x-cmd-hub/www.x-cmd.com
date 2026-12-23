@@ -14,7 +14,7 @@ Alpine 기반 애플리케이션 샌드박스
 
 향후 계획:
 - Podman과 같은 컨테이너 런타임에 적응
-- x-cmd, pixi, adsf, pkgx 등의 도구를 적절한 방식으로 통합하여 기능 확장
+- x-cmd, pixi, asdf, pkgx 등의 도구를 적절한 방식으로 통합하여 기능 확장
 :::
 
 ::: tip

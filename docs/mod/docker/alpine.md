@@ -14,7 +14,7 @@ Alpine based application sandbox
 
 Future Plans:
 - Adapt to container runtimes such as Podman
-- Integrate tools like x-cmd, pixi, adsf, and pkgx in a suitable manner to expand functionality
+- Integrate tools like x-cmd, pixi, asdf, and pkgx in a suitable manner to expand functionality
 :::
 
 ::: tip
