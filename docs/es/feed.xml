@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/es/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Wed, 23 Dec 2026 08:37:25 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 03:56:55 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,16 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/es/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Linux Abandons Old Kernels With 2,000 Unfixed Flaws While the New One Swells to 41.6 Million Lines: Out of Control?]]></title>
+            <link>https://www.x-cmd.com/es/blog/261223-linux-kernel-bloat/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/es/blog/261223-linux-kernel-bloat/</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Old branches end, new ones keep growing: on December 1, Linux 5.10 and 5.15 lost upstream maintenance with 2,366 and 2,264 unfixed CVEs left behind... (2026-12-23 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Old branches end, new ones keep growing</strong>: on December 1, Linux 5.10 and 5.15 lost upstream maintenance with 2,366 and 2,264 unfixed CVEs left behind; Linux 7.4, released December 20, is close to <strong>41.6 million lines of code</strong>.</li><li><strong>7.4 took in 23,816 commits</strong>: close to 3,500 people took part, and more than 1,000 of them were contributing to the kernel for the first time.</li><li><strong>Review and testing did not keep up</strong>: the share of commits carrying a <code>Reviewed-by</code> tag once fell to 48%, <code>Tested-by</code> sat at just 7.5% in the 7.3 cycle, and commits with no traceable employer reached 20.5%.</li><li><strong>Old devices stay on old kernels</strong>: servers, NAS boxes, industrial control gear and embedded devices tend to be pinned to a version, and distributions keep backporting security fixes — 6.1 and 6.6 run until December 2027, 6.12 and 6.18 until December 2028, and 7.3 until October 2028.</li><li><strong>End of maintenance means new fixes stop arriving</strong>: once upstream stops, 5.10 and 5.15 no longer pick up new patches automatically — whether any arrive depends on distributions and vendors keeping the backports going.</li></ul><p><a href="https://www.x-cmd.com/es/blog/261223-linux-kernel-bloat/">Leer más<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[9,100 Malicious Skills Flood the Leaderboard: Install One and It Steals Your Passwords]]></title>
             <link>https://www.x-cmd.com/es/blog/261222-agent-skill-supply-chain/</link>
@@ -2999,16 +3009,6 @@
             <pubDate>Sun, 09 Nov 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[openSUSE Tumbleweed ya ofrece soporte oficial para Raspberry Pi 5. Gracias al trabajo del equipo de Hardware Enablement de SUSE, junto con las... (2025-11-09 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>openSUSE Tumbleweed ya ofrece soporte oficial para Raspberry Pi 5. Gracias al trabajo del equipo de Hardware Enablement de SUSE, junto con las actualizaciones de U-Boot y del kernel de Linux, los usuarios ya pueden ejecutar openSUSE Tumbleweed en Raspberry Pi 5 con múltiples funciones, entre ellas Ethernet, Wi-Fi, Bluetooth, USB y HDMI. El artículo detalla los cambios en la arquitectura de hardware del RPi 5 (en especial la incorporación del chip RP1) y el trabajo de adaptación de software realizado, además de incluir una guía de instalación y perspectivas de futuro.</p><p><a href="https://www.x-cmd.com/es/blog/251109/">Leer más<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[¡SQLite 3.51.0 ya está disponible, con funciones JSON mejoradas y mejoras de rendimiento y estabilidad!]]></title>
-            <link>https://www.x-cmd.com/es/blog/251108/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/es/blog/251108/</guid>
-            <pubDate>Sat, 08 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[SQLite ha publicado la versión 3.51.0, que trae varias actualizaciones importantes. La nueva versión incorpora tres macros que proporcionan... (2025-11-08 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>SQLite ha publicado la versión 3.51.0, que trae varias actualizaciones importantes. La nueva versión incorpora tres macros que proporcionan información sobre la versión del código fuente, mejora las funciones JSON e integra las extensiones <code>carray</code> y <code>percentile</code> en el repositorio principal. Además, se ha mejorado la interfaz TCL, la herramienta CLI ha増える su precisión y sus capacidades de formato, y se han producido mejoras de rendimiento, como confirmaciones más rápidas de transacciones de lectura y optimizaciones de subconsultas escalares. La nueva versión también introduce el comando <code>PRAGMA wal_checkpoint=NOOP;</code>, nuevas API y soporte de 64 bits para JavaScript/WASM.</p><p><a href="https://www.x-cmd.com/es/blog/251108/">Leer más<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

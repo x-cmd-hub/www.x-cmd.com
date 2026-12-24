@@ -173,6 +173,7 @@ x install <package>
 - [huggingface](/ko/huggingface): Huggingface Hub용 공식 Python 클라이언트
 - [hummingbot](/ko/hummingbot): 중앙화 및 분산형 암호화폐 거래소를 위한 자동 거래 봇을 구축하고 배포합니다.
 - [hyperframes](/ko/hyperframes): CLI와 에이전트 친화적인 프레임워크를 사용해 HTML, CSS, JavaScript 애니메이션으로 결정론적인 MP4 영상을 렌더링합니다.
+- [inferssd](/ko/inferssd): InferSSD는 llama.cpp를 기반으로 SSD에서 전문가를 스트리밍해 RAM이나 VRAM을 넘는 거대 MoE 모델을 실행합니다. 터미널 채팅, 웹 UI, OpenAI 호환 API를 제공합니다
 - [insforge](/ko/insforge): 에이전트 친화적인 백엔드 플랫폼을 제공하여 AI가 데이터베이스, 인증, 스토리지, 서버리스 함수를 직접 구성할 수 있게 합니다.
 - [inspector](/ko/inspector): MCP 서버를 위한 시각적 테스트 도구
 - [jcode](/ko/jcode): 터미널을 위한 가장 메모리 효율적이고 똑똑한 AI 코딩 에이전트로, Claude, OpenAI, Gemini, Copilot, Azure, MCP, TUI를 지원합니다.
@@ -380,6 +381,7 @@ x install <package>
 - [lunacy](/ko/lunacy): AI 도구와 내장 그래픽으로 작업 흐름을 유지하는 무료 디자인 소프트웨어
 - [onedrive-cli](/ko/onedrive-cli): OneDrive(개인용)를 위한 크로스 플랫폼 명령줄 인터페이스
 - [qtcreator](/ko/qtcreator): Qt Creator는 여러 데스크톱, 임베디드 및 모바일 기기 플랫폼용 애플리케이션을 만들기 위한 크로스 플랫폼 통합 개발 환경(IDE)입니다
+- [rscode](/ko/rscode): RSCode는 Visual Studio Code를 Rust와 GPUI로 다시 만든 네이티브 코드 편집기입니다. VS Code의 설정, 단축키, 확장을 그대로 사용할 수 있습니다
 - [seelen-ui](/ko/seelen-ui): Seelen UI는 사용자 지정과 생산성에 초점을 맞춰 Windows 데스크톱 경험을 개선하도록 설계된 도구입니다
 - [sunlogin-cli](/ko/sunlogin-cli): 모바일 기기, Windows, Mac, Linux 등 시스템의 원격 제어를 지원하는 sunlogin 원격 제어 소프트웨어입니다.(GUI 버전)
 - [telegram-cli](/ko/telegram-cli): Telegram용 명령줄 인터페이스
@@ -816,6 +818,7 @@ x install <package>
 - [typst](/ko/typst): Typst의 CLI(Typst는 LaTeX만큼 강력하면서도 배우고 사용하기 쉽게 설계된 새로운 마크업 조판 시스템입니다)
 - [ugrep](/ko/ugrep): ugrep는 TUI, Google식 불리언 쿼리, 퍼지 검색, 헥스 덤프, 아카이브·압축 파일·PDF·문서 내부 검색을 지원하는 더 친절하고 빠르고 강력한 grep 대체 도구입니다.
 - [unidecode](/ko/unidecode): 유니코드 텍스트의 ASCII 음역
+- [weavon](/ko/weavon): Weavon은 Rust로 만든 단일 바이너리 문서 변환기로 Pandoc 3.14의 드롭인 대체처럼 동작합니다. 56가지 입력 형식과 83가지 출력 형식, TeX가 필요 없는 내장 PDF 엔진, Lua 5.4 필터, citeproc, RAG 청킹을 지원합니다
 - [xlsxsql](/ko/xlsxsql): xlsx 파일을 포함한 다양한 파일에 SQL 쿼리를 실행하고 결과를 다양한 파일로 출력하는 CLI 도구
 
 ### 일반 데이터베이스 도구
@@ -875,7 +878,7 @@ x install <package>
 ### MySQL 데이터베이스
 
 - [mycli](/ko/mycli): MyCLI는 자동 완성과 구문 강조 표시를 지원하는 MySQL, MariaDB, Percona용 명령줄 인터페이스입니다.
-- [mysql-workbench](/ko/mysql-workbench): Workbench는 데이터베이스 모델링, 관리 및 대기열 처리를 위한 시각적 도구입니다
+- [mysql-workbench](/ko/mysql-workbench): Workbench는 데이터베이스 모델링, 관리 및 쿼리 실행을 위한 시각적 도구입니다
 - [mysql](/ko/mysql): 오픈 소스 관계형 데이터베이스 관리 시스템
 
 ### PostgreSQL 데이터베이스
@@ -893,7 +896,7 @@ x install <package>
 - [litecli](/ko/litecli): 자동 완성 및 구문 강조 기능을 갖춘 SQLite 데이터베이스용 CLI
 - [litestream](/ko/litestream): Litestream은 SQLite를 위한 독립적인 재해 복구 도구입니다
 - [sqlean](/ko/sqlean): sqlean은 확장된 sqlite 확장 모음입니다
-- [sqlit](/ko/sqlit): SQL 데이터베이스를 위한 사용자 친화적인 TUI입니다. python로 작성되었으며 SQL server, Mysql, PostreSQL, SQLite, Turso 등을 지원합니다.
+- [sqlit](/ko/sqlit): SQL 데이터베이스를 위한 사용자 친화적인 TUI입니다. python로 작성되었으며 SQL server, Mysql, PostgreSQL, SQLite, Turso 등을 지원합니다.
 - [sqlite3](/ko/sqlite3): SQLite는 작고 빠르며 자체 완결적이고 신뢰성이 높고 기능이 풍부한 SQL 데이터베이스 엔진을 구현한 C 언어 라이브러리입니다
 - [sqlpkg](/ko/sqlpkg): sqlpkg은 Python 패키지에 대한 pip나 macOS 프로그램에 대한 brew와 마찬가지로 SQLite 확장 기능을 관리합니다
 - [ws4sqlite](/ko/ws4sqlite): ws4sqlite는 서버 측 애플리케이션으로, 하나 이상의 SQLite 파일에 적용하여 REST(더 정확히는 HTTP 위의 JSON)를 통해 해당 파일에 SQL 쿼리와 문을 실행할 수 있게 합니다
@@ -964,6 +967,7 @@ x install <package>
 - [sops](/ko/sops): 암호화된 파일 편집기
 - [sphinx](/ko/sphinx): Sphinx는 똑똑하고 아름다운 문서를 쉽게 만들 수 있게 해준다.
 - [taws](/ko/taws): AWS용 터미널 UI (taws) - 터미널 기반 AWS 리소스 뷰어 및 관리자
+- [teamtype](/ko/teamtype): Teamtype는 내 텍스트 에디터나 다른 도구로 로컬 파일을 실시간으로 P2P 공동 편집할 수 있게 해줍니다
 - [textual-paint](/ko/textual-paint): :art: 터미널에서 즐기는 MS Paint.
 - [tuios](/ko/tuios): 터미널 UI 운영체제 (터미널 멀티플렉서)
 - [vim](/ko/vim): Vim은 오래된 UNIX 편집기 Vi를 크게 개선한 버전입니다
@@ -1895,7 +1899,7 @@ x install <package>
 - [jenv](/ko/jenv): jEnv는 JAVA_HOME 환경 변수를 설정하는 방법을 잊도록 도와주는 명령줄 도구입니다
 - [jsonnet-bundler](/ko/jsonnet-bundler): jsonnet 패키지 관리자
 - [linglong-pica](/ko/linglong-pica): DEB 패키지를 linglong 패키지로 변환하는 기능을 제공하고, linglong 애플리케이션을 빌드하는 데 필요한 linglong.yaml 파일을 생성하며, 애플리케이션 빌드와 내보내기는 LL-Builder에 의존합니다.
-- [ll-cli](/ko/ll-cli): Linglong은(는) Fanxin Software가 자체 개발한 오픈 소스 소프트웨어 패키지 형식입니다. DEB, RPM 및 기타 패키지 관리 도구를 대체하는 데 사용되며, 애플리케이션 패키지 관리, 배포, 컨테이너, 통합 개발 도구 기능을 제공합니다.
+- [ll-cli](/ko/ll-cli): Linglong은(는) UnionTech Software가 자체 개발한 오픈 소스 소프트웨어 패키지 형식입니다. DEB, RPM 및 기타 패키지 관리 도구를 대체하는 데 사용되며, 애플리케이션 패키지 관리, 배포, 컨테이너, 통합 개발 도구 기능을 제공합니다.
 - [luarocks](/ko/luarocks): LuaRocks는(는) Lua 모듈의 패키지 관리자입니다
 - [macports](/ko/macports): MacPorts는 오픈 소스 소프트웨어를 컴파일, 설치 및 관리하기 위한 사용하기 쉬운 시스템입니다
 - [mise](/ko/mise): Mise (mise-en-place)는 asdf와 유사한 개발 환경 설정 도구로, 개발 도구/런타임(예: Node, Python, Terraform) 설치 및 관리, 환경 변수 관리, 프로젝트 작업 처리에 사용됩니다.
@@ -2155,7 +2159,7 @@ x install <package>
 - [assh](/ko/assh): assh는 SSH를 밀착해 감싸고 강화하도록 설계된 스마트 도구로, 여러 가지 장치가 달린 슈퍼히어로복과 같습니다
 - [lssh](/ko/lssh): SSH, 클라우드 인벤토리, 제공업체 커넥터, 병렬 명령, mux 작업 공간, 파일 전송, 모니터링을 위한 터미널 네이티브 원격 액세스 도구 모음.
 - [mosh](/ko/mosh): Mosh는 대화형 SSH 터미널을 대체합니다. Wi-Fi, 셀룰러 네트워크, 장거리 연결에서 특히 더 안정적이고 반응이 빠릅니다.
-- [openssh-client](/ko/openssh-client): openssh-server는 OpenSSH 연결 도구의 클라이언트입니다
+- [openssh-client](/ko/openssh-client): openssh-client는 OpenSSH 연결 도구의 클라이언트입니다
 - [openssh-server](/ko/openssh-server): openssh-server는 OpenSSH 연결 도구의 서버 측입니다
 - [openssh](/ko/openssh): OpenSSH는 SSH 프로토콜로 원격 로그인하는 대표적인 연결 도구입니다
 - [putty](/ko/putty): PuTTY는 Windows 및 Unix 플랫폼용 무료 SSH·Telnet 구현이며 xterm 터미널 에뮬레이터도 포함합니다
@@ -2275,6 +2279,7 @@ x install <package>
 - [tortuise](/ko/tortuise): 터미널에서 Gaussian splats를 확인하세요.
 - [try-rs](/ko/try-rs): 임시 실험을 위한 blazing fast한 Rust 기반 워크스페이스 관리자.
 - [trzsz-go](/ko/trzsz-go): trzsz-go는 로컬 셸을 지원하는 모든 터미널에서 trzsz ( trz / tsz )를 사용할 수 있게 하며, ( rz / sz )와 유사하고 tmux와 호환됩니다
+- [ttymap](/ko/ttymap): 터미널 속 세계: Braille 점으로 그린 OpenStreetMap를 옮기고, 3D로 기울여, 그 위를 날며, Lua로 모든 것을 스크립팅하세요
 - [ttyplot](/ko/ttyplot): stdin에서 데이터를 입력받는 터미널/콘솔용 실시간 그래프 도구
 - [tuime](/ko/tuime): Rust로 만든 간단한 터미널 시계.
 - [typtea](/ko/typtea): 미니멀한 터미널 타이핑 테스터
@@ -2393,6 +2398,7 @@ x install <package>
 - [lazyworktree](/ko/lazyworktree): 터미널에서 Git 워크트리를 편리하게 관리하는 CLI와 TUI.
 - [lefthook](/ko/lefthook): 모든 유형의 프로젝트에 맞는 빠르고 강력한 Git 훅 관리자
 - [mani](/ko/mani): mani는 여러 저장소를 관리하는 CLI 도구로, 마이크로서비스, 멀티 프로젝트 시스템, 여러 저장소 또는 모든 저장소 모음에서 중앙화된 pull과 저장소 간 명령 실행을 지원합니다.
+- [meta](/ko/meta): Meta는 멀티 저장소 구성을 모노레포처럼 다루게 해줍니다. .meta.yaml에 저장소를 선언하면 한 번에 모두 클론하고, 저장소를 넘나들어 명령을 실행하고, 상태를 조회하며, 의존성 그래프를 볼 수 있습니다
 - [onefetch](/ko/onefetch): 명령줄 Git 정보 도구
 - [pre-commit](/ko/pre-commit): 다국어 pre-commit 훅을 관리하고 유지하는 프레임워크.
 - [prs](/ko/prs): prs를 사용하면 터미널에서 pull request 현황을 계속 확인할 수 있습니다.

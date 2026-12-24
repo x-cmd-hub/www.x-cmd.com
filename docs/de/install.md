@@ -173,6 +173,7 @@ x install <package>
 - [huggingface](/de/huggingface): Der offizielle Python-Client für den Huggingface Hub
 - [hummingbot](/de/hummingbot): Entwickelt und deployt automatisierte Handelsbots für zentralisierte und dezentralisierte Kryptowährungsbörsen.
 - [hyperframes](/de/hyperframes): Rendert deterministische MP4-Videos aus HTML-, CSS- und JavaScript-Animationen mit einer CLI und einem agentenfreundlichen Framework.
+- [inferssd](/de/inferssd): InferSSD baut auf llama.cpp auf und führt große MoE-Modelle aus, die RAM oder VRAM übersteigen, indem Experten per SSD gestreamt werden, mit Terminal-Chat, Weboberfläche und OpenAI-kompatibler API
 - [insforge](/de/insforge): Bietet eine agentenfreundliche Backend-Plattform, mit der KI Datenbanken, Authentifizierung, Speicher und Serverless-Funktionen direkt konfigurieren kann.
 - [inspector](/de/inspector): Visuelles Testwerkzeug für MCP-Server
 - [jcode](/de/jcode): Der RAM-effizienteste und intelligenteste KI-Coding-Agent für das Terminal, der Claude, OpenAI, Gemini, Copilot, Azure, MCP und TUI unterstützt.
@@ -380,6 +381,7 @@ x install <package>
 - [lunacy](/de/lunacy): Kostenlose Designsoftware, die Ihren Flow mit KI-Werkzeugen und integrierter Grafik am Laufen hält
 - [onedrive-cli](/de/onedrive-cli): Plattformübergreifende Kommandozeilenschnittstelle für OneDrive (Persönlich)
 - [qtcreator](/de/qtcreator): Qt Creator ist eine plattformübergreifende integrierte Entwicklungsumgebung (IDE), mit der Anwendungsentwickler Apps für mehrere Desktop-, Embedded- und Mobilgeräteplattformen erstellen
+- [rscode](/de/rscode): RSCode ist ein nativer Code-Editor, der Visual Studio Code in Rust mit GPUI neu implementiert und Ihre VS-Code-Einstellungen, Tastenkürzel und Erweiterungen weiterverwendet
 - [seelen-ui](/de/seelen-ui): Seelen UI ist ein Werkzeug, das Ihre Windows-Desktop-Erfahrung mit Fokus auf Anpassung und Produktivität verbessert
 - [sunlogin-cli](/de/sunlogin-cli): sunlogin Remote-Control-Software, das die Fernsteuerung von Mobilgeräten sowie Windows-, Mac-, Linux- und anderen Systemen unterstützt.(GUI-Version)
 - [telegram-cli](/de/telegram-cli): Kommandozeilenschnittstelle für Telegram
@@ -816,6 +818,7 @@ x install <package>
 - [typst](/de/typst): Die CLI von Typst (Typst ist ein neues Markup-Satzsystem, das so leistungsfähig wie LaTeX, aber leichter zu erlernen und zu bedienen ist)
 - [ugrep](/de/ugrep): ugrep ist ein benutzerfreundlicher, schnellerer und leistungsfähigerer grep-Ersatz mit TUI, Google-ähnlichen Booleschen Abfragen, Fuzzy-Suche, Hexdumps sowie der Suche in Archiven, komprimierten Dateien, PDFs und Dokumenten.
 - [unidecode](/de/unidecode): ASCII-Transliterationen von Unicode-Text
+- [weavon](/de/weavon): Weavon ist ein einzelnes Dokumentkonvertierungsprogramm in Rust, das als Drop-in-Ersatz für Pandoc 3.14 dient: 56 Eingabe- und 83 Ausgabeformate, eine eingebaute PDF-Engine ohne TeX, Lua-5.4-Filter, citeproc und RAG-Chunking
 - [xlsxsql](/de/xlsxsql): Ein CLI-Werkzeug, das SQL-Abfragen auf verschiedenen Dateien einschließlich xlsx-Dateien ausführt und die Ergebnisse in verschiedene Dateien schreibt
 
 ### Allgemeine Datenbankwerkzeuge
@@ -875,7 +878,7 @@ x install <package>
 ### MySQL-Datenbank
 
 - [mycli](/de/mycli): MyCLI ist eine Kommandozeilenschnittstelle für MySQL, MariaDB und Percona mit Autovervollständigung und Syntaxhervorhebung.
-- [mysql-workbench](/de/mysql-workbench): Workbench ist ein visuelles Werkzeug für Datenbankmodellierung, -verwaltung und Warteschlangen
+- [mysql-workbench](/de/mysql-workbench): Workbench ist ein visuelles Werkzeug für Datenbankmodellierung, -verwaltung und -abfragen
 - [mysql](/de/mysql): Open-Source-System zur Verwaltung relationaler Datenbanken
 
 ### PostgreSQL-Datenbank
@@ -893,7 +896,7 @@ x install <package>
 - [litecli](/de/litecli): CLI für SQLite-Datenbanken mit Autovervollständigung und Syntaxhervorhebung
 - [litestream](/de/litestream): Litestream ist ein eigenständiges Disaster-Recovery-Tool für SQLite
 - [sqlean](/de/sqlean): sqlean ist eine erweiterte Sammlung von sqlite
-- [sqlit](/de/sqlit): Ein benutzerfreundliches TUI für SQL-Datenbanken. In Python geschrieben. Unterstützt SQL Server, MySQL, PostreSQL, SQLite, Turso und mehr.
+- [sqlit](/de/sqlit): Ein benutzerfreundliches TUI für SQL-Datenbanken. In Python geschrieben. Unterstützt SQL Server, MySQL, PostgreSQL, SQLite, Turso und mehr.
 - [sqlite3](/de/sqlite3): SQLite ist eine C-Bibliothek, die eine kleine, schnelle, eigenständige, highly zuverlässige und voll ausgestattete SQL-Datenbank-Engine implementiert
 - [sqlpkg](/de/sqlpkg): sqlpkg verwaltet SQLite-Erweiterungen, genau wie pip es mit Python-Paketen oder brew es mit macOS-Programmen tut
 - [ws4sqlite](/de/ws4sqlite): ws4sqlite ist eine serverseitige Anwendung, die auf eine oder mehrere SQLite-Dateien angewendet werden kann und erlaubt, SQL-Abfragen und -Anweisungen über REST (besser: JSON über HTTP) darauf auszuführen
@@ -964,6 +967,7 @@ x install <package>
 - [sops](/de/sops): Editor für verschlüsselte Dateien
 - [sphinx](/de/sphinx): Sphinx erleichtert das Erstellen intelligenter und schöner Dokumentation.
 - [taws](/de/taws): Terminal-UI für AWS (taws) - ein terminalbasierter Betrachter und Verwalter von AWS-Ressourcen
+- [teamtype](/de/teamtype): Teamtype ermöglicht die Echtzeit-Zusammenarbeit bei lokalen Dateien über Peer-to-Peer, mit deinem eigenen Texteditor oder anderen Werkzeugen
 - [textual-paint](/de/textual-paint): :art: MS Paint in deinem Terminal.
 - [tuios](/de/tuios): Terminal-UI-Betriebssystem (Terminal-Multiplexer)
 - [vim](/de/vim): Vim ist eine stark verbesserte Version des guten alten UNIX-Editors Vi
@@ -1895,7 +1899,7 @@ x install <package>
 - [jenv](/de/jenv): jEnv ist ein Kommandozeilenwerkzeug, mit dem Sie vergessen können, wie die Umgebungsvariable JAVA_HOME gesetzt wird
 - [jsonnet-bundler](/de/jsonnet-bundler): Ein jsonnet-Paketmanager
 - [linglong-pica](/de/linglong-pica): Bietet die Fähigkeit, das DEB-Paket in das Linglong-Paket umzuwandeln, erzeugt die zum Bauen der Linglong-Anwendung benötigte Datei linglong.yaml und stützt sich für den Bau und Export der Anwendung auf LL-Builder.
-- [ll-cli](/de/ll-cli): Linglong ist ein selbst entwickeltes Open-Source-Softwarepaketformat von Fanxin Software. Es ersetzt DEB, RPM und andere Paketverwaltungstools und ermöglicht Funktionen wie Anwendungspaketverwaltung, -verteilung, Container und integrierte Entwicklungstools.
+- [ll-cli](/de/ll-cli): Linglong ist ein selbst entwickeltes Open-Source-Softwarepaketformat von UnionTech Software. Es ersetzt DEB, RPM und andere Paketverwaltungstools und ermöglicht Funktionen wie Anwendungspaketverwaltung, -verteilung, Container und integrierte Entwicklungstools.
 - [luarocks](/de/luarocks): LuaRocks ist der Paketmanager für Lua-Module
 - [macports](/de/macports): MacPorts ist ein leicht zu verwendendes System zum Kompilieren, Installieren und Verwalten von Open-Source-Software
 - [mise](/de/mise): Mise (mise-en-place) ist ein Einrichtungstool für Entwicklungsumgebungen, ähnlich wie asdf, das zum Installieren und Verwalten von Entwicklungstools und Laufzeiten (wie Node, Python oder Terraform), zum Verwalten von Umgebungsvariablen und für die Abwicklung von Projektaufgaben verwendet wird.
@@ -2155,7 +2159,7 @@ x install <package>
 - [assh](/de/assh): assh ist ein intelligentes Werkzeug, das eng um Ihr SSH herum gebaut wurde und es verbessert, wie ein Superheldenanzug mit verschiedenen Gadgets
 - [lssh](/de/lssh): Eine terminal-native Fernzugriff-Suite für SSH, Cloud-Inventare, Anbieter-Connectoren, parallele Befehle, mux-Arbeitsbereiche, Dateiübertragung und Überwachung.
 - [mosh](/de/mosh): Mosh ist ein Ersatz für interaktive SSH-Terminals. Es ist robuster und reaktionsschneller, besonders über Wi-Fi, Mobilfunk und Fernverbindungen.
-- [openssh-client](/de/openssh-client): openssh-server ist ein Client für das OpenSSH-Verbindungswerkzeug
+- [openssh-client](/de/openssh-client): openssh-client ist ein Client für das OpenSSH-Verbindungswerkzeug
 - [openssh-server](/de/openssh-server): openssh-server ist die Serverseite des OpenSSH-Verbindungswerkzeugs
 - [openssh](/de/openssh): OpenSSH ist das führende Verbindungswerkzeug für Fernzugriffe über das SSH-Protokoll
 - [putty](/de/putty): PuTTY ist eine kostenlose Implementierung von SSH und Telnet für Windows- und Unix-Plattformen, zusammen mit einem xterm-Terminalemulator
@@ -2275,6 +2279,7 @@ x install <package>
 - [tortuise](/de/tortuise): Gaussian Splats in deinem Terminal.
 - [try-rs](/de/try-rs): Ein blitzschneller, auf Rust basierender Workspace-Manager für deine temporären Experimente.
 - [trzsz-go](/de/trzsz-go): trzsz-go ermöglicht es allen Terminals mit lokaler Shell-Unterstützung, trzsz ( trz / tsz ) zu unterstützen, ähnlich wie ( rz / sz ), und ist mit tmux kompatibel
+- [ttymap](/de/ttymap): Die Welt in Ihrem Terminal: Schieben Sie eine mit Braille-Punkten gezeichnete OpenStreetMap-Karte, kippen Sie sie in 3D, fliegen Sie darüber und steuern Sie alles in Lua
 - [ttyplot](/de/ttyplot): ein Echtzeit-Plotprogramm für Terminal/Konsole mit Daten aus der Standardeingabe
 - [tuime](/de/tuime): Eine einfache Uhr für dein Terminal, geschrieben in Rust.
 - [typtea](/de/typtea): minimaler Tipptest für das Terminal
@@ -2393,6 +2398,7 @@ x install <package>
 - [lazyworktree](/de/lazyworktree): Einfache CLI und TUI zur Verwaltung von Git-Worktrees im Terminal.
 - [lefthook](/de/lefthook): Schneller und leistungsstarker Git-Hooks-Manager für jede Art von Projekten
 - [mani](/de/mani): mani ist ein CLI-Tool zur Verwaltung mehrerer Repositories, das zentralisierte Pulls und die Ausführung von Befehlen über Repositories hinweg in Microservices, Multi-Projekt-Systemen, mehreren Repositories oder jeder Sammlung von Repositories ermöglicht.
+- [meta](/de/meta): Meta lässt Multi-Repo-Architekturen wie Monorepos wirken: Repos in einer .meta.yaml deklarieren, alle auf einmal klonen und Befehle ausführen, den Status abfragen und den Abhängigkeitsgraphen darüber ansehen
 - [onefetch](/de/onefetch): Git-Informationswerkzeug für die Kommandozeile
 - [pre-commit](/de/pre-commit): Ein Framework zur Verwaltung und Pflege von Pre-Commit-Hooks in mehreren Sprachen.
 - [prs](/de/prs): prs hält Sie über Pull Requests direkt in Ihrem Terminal auf dem Laufenden.

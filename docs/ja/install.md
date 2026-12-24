@@ -173,6 +173,7 @@ x install <package>
 - [huggingface](/ja/huggingface): Huggingface Hub 用の公式 Python クライアント
 - [hummingbot](/ja/hummingbot): 中央集権型と分散型の暗号通貨取引所向けの自動取引ボットを構築・デプロイします。
 - [hyperframes](/ja/hyperframes): CLI とエージェント向けフレームワークを使って、HTML、CSS、JavaScript のアニメーションから決定論的な MP4 動画を書き出します。
+- [inferssd](/ja/inferssd): InferSSD は llama.cpp を基盤に、SSD からエキスパートをストリーミングして RAM や VRAM を超える大型 MoE モデルを実行します。ターミナルでのチャット、ウェブ UI、OpenAI 互換 API を備えています
 - [insforge](/ja/insforge): エージェントに優しいバックエンドプラットフォームを提供し、AIがデータベース、認証、ストレージ、サーバーレス関数を直接設定できるようにします。
 - [inspector](/ja/inspector): MCP サーバー向けのビジュアルテストツール
 - [jcode](/ja/jcode): 最も省メモリでインテリジェントなターミナル向けAIコーディングエージェント。Claude、OpenAI、Gemini、Copilot、Azure、MCP、TUI に対応しています。
@@ -380,6 +381,7 @@ x install <package>
 - [lunacy](/ja/lunacy): AIツールと内蔵グラフィックで作業の流れを保つ無料のデザインソフトウェア
 - [onedrive-cli](/ja/onedrive-cli): OneDrive (個人用) のクロスプラットフォームなコマンドラインインターフェース
 - [qtcreator](/ja/qtcreator): Qt Creatorは、複数のデスクトップ、組み込み、モバイルデバイスのプラットフォーム向けアプリを作成するための、クロスプラットフォームの統合開発環境（IDE）です
+- [rscode](/ja/rscode): RSCode は Visual Studio Code を Rust と GPUI で書き直したネイティブコードエディタです。VS Code の設定・ショートカット・拡張をそのまま使えます
 - [seelen-ui](/ja/seelen-ui): Seelen UIは、カスタマイゼーションと生産性に重点を置き、Windowsのデスクトップ体験を向上させるために設計されたツールです
 - [sunlogin-cli](/ja/sunlogin-cli): モバイルデバイス、Windows、Mac、Linuxなどのシステムのリモート操作に対応したsunloginリモート制御ソフトウェアです。(GUI版)
 - [telegram-cli](/ja/telegram-cli): Telegram のコマンドラインインターフェース
@@ -816,6 +818,7 @@ x install <package>
 - [typst](/ja/typst): Typst の CLI（Typst は LaTeX に匹敵する力を持ちながら、学習と使用がより容易な新しいマークアップ組版システムです）
 - [ugrep](/ja/ugrep): ugrep はより便利で高速、より高性能な grep の代替ツールです。TUI、Google 風のブール式クエリ、あいまい検索、hexdump、アーカイブ・圧縮ファイル・PDF・ドキュメント内の検索に対応しています。
 - [unidecode](/ja/unidecode): Unicode テキストの ASCII 翻字
+- [weavon](/ja/weavon): Weavon は Rust 製の単一バイナリの文書変換ツールで、Pandoc 3.14 のドロップイン代替として使えます。56 種の入力形式と 83 種の出力形式、TeX 不要の組み込み PDF エンジン、Lua 5.4 フィルター、citeproc、RAG チャンクングに対応します
 - [xlsxsql](/ja/xlsxsql): xlsx ファイルを含むさまざまなファイルに対して SQL クエリを実行し、結果をさまざまなファイルに出力する CLI ツール
 
 ### データベース汎用ツール
@@ -875,7 +878,7 @@ x install <package>
 ### MySQL データベース
 
 - [mycli](/ja/mycli): MyCLI は MySQL、MariaDB、Percona のコマンドラインインターフェースで、自動補完と構文ハイライトに対応しています。
-- [mysql-workbench](/ja/mysql-workbench): Workbench はデータベースのモデリング、管理、キュー管理のためのビジュアルツールです
+- [mysql-workbench](/ja/mysql-workbench): Workbench はデータベースのモデリング、管理、クエリ実行のためのビジュアルツールです
 - [mysql](/ja/mysql): オープンソースのリレーショナルデータベース管理システム
 
 ### PostgreSQL データベース
@@ -893,7 +896,7 @@ x install <package>
 - [litecli](/ja/litecli): 自動補完とシンタックスハイライトを備えた SQLite データベース用の CLI
 - [litestream](/ja/litestream): Litestream は SQLite 向けの独立した災害復旧ツールです
 - [sqlean](/ja/sqlean): sqlean は sqlite の拡張機能集です
-- [sqlit](/ja/sqlit): SQL データベース向けのユーザーフレンドリーな TUI。python で書かれています。SQL server、Mysql、PostreSQL、SQLite、Turso などに対応しています。
+- [sqlit](/ja/sqlit): SQL データベース向けのユーザーフレンドリーな TUI。python で書かれています。SQL server、Mysql、PostgreSQL、SQLite、Turso などに対応しています。
 - [sqlite3](/ja/sqlite3): SQLite は、小型で高速、自己完結型、高信頼性、多機能な SQL データベースエンジンを実装した C 言語のライブラリです
 - [sqlpkg](/ja/sqlpkg): sqlpkg は Python パッケージに対する pip や macOS プログラムに対する brew と同じように SQLite の拡張機能を管理します
 - [ws4sqlite](/ja/ws4sqlite): ws4sqlite はサーバーサイドアプリケーションで、1つ以上の SQLite ファイルに適用することで、REST（より properly は HTTP 上の JSON）経由でそれらの SQL クエリと文を実行できます
@@ -964,6 +967,7 @@ x install <package>
 - [sops](/ja/sops): 暗号化ファイルのエディタ
 - [sphinx](/ja/sphinx): Sphinx は知的で美しいドキュメントの作成を簡単にしてくれる。
 - [taws](/ja/taws): AWS向けのターミナルUI (taws) - ターミナルで動作するAWSリソースの閲覧・管理ツール
+- [teamtype](/ja/teamtype): Teamtype は、自分のテキストエディタや他のツールを使って、ローカルファイルをリアルタイムでピアツーピア共同編集できます
 - [textual-paint](/ja/textual-paint): :art: ターミナルでMS Paint。
 - [tuios](/ja/tuios): ターミナルUI OS (ターミナルマルチプレクサー)
 - [vim](/ja/vim): Vim は古き良き UNIX エディタ Vi の大きく改良されたバージョンです
@@ -1895,7 +1899,7 @@ x install <package>
 - [jenv](/ja/jenv): jEnv は、 JAVA_HOME 環境変数の設定方法を忘れるのを助于くれるコマンドラインツールです
 - [jsonnet-bundler](/ja/jsonnet-bundler): jsonnet パッケージマネージャー
 - [linglong-pica](/ja/linglong-pica): DEB パッケージを玲瓏パッケージに変換する機能を提供し、玲瓏アプリケーションの構築に必要な linglong.yaml ファイルを生成し、アプリケーションのビルドとエクスポートには LL-Builder を用います。
-- [ll-cli](/ja/ll-cli): Linglong は Fanxin Software が独自に開発したオープンソースのソフトウェアパッケージ形式です。DEB、RPM などのパッケージ管理ツールを置き換えるために使用され、アプリケーションパッケージの管理・配布、コンテナ、統合開発ツールなどの機能を実現します。
+- [ll-cli](/ja/ll-cli): Linglong は UnionTech Software が独自に開発したオープンソースのソフトウェアパッケージ形式です。DEB、RPM などのパッケージ管理ツールを置き換えるために使用され、アプリケーションパッケージの管理・配布、コンテナ、統合開発ツールなどの機能を実現します。
 - [luarocks](/ja/luarocks): LuaRocks は Lua モジュールのパッケージマネージャーです
 - [macports](/ja/macports): MacPorts はオープンソースソフトウェアをコンパイル・インストール・管理するための易于使うシステムです
 - [mise](/ja/mise): Mise (mise-en-place) は asdf に似た開発環境セットアップツールで、開発ツール/ランタイム (Node、Python、Terraform など) のインストールと管理、環境変数の管理、プロジェクトタスクの処理に使われます。
@@ -2155,7 +2159,7 @@ x install <package>
 - [assh](/ja/assh): assh は SSH をしっかり包み込んで強化するように設計されたスマートなツールで、スーパーヒーローのスーツのようにさまざまな小型装置を備えています。
 - [lssh](/ja/lssh): SSH、クラウドの資産棚卸、プロバイダーのコネクタ、並列コマンド、mux ワークスペース、ファイル転送、監視のためのターミナルネイティブのリモートアクセス・スイート。
 - [mosh](/ja/mosh): Mosh は対話型 SSH ターミナルの代替です。Wi-Fi、モバイルネットワーク、長距離接続において、より安定性と応答性を備えています。
-- [openssh-client](/ja/openssh-client): openssh-server は OpenSSH 接続ツールのクライアントです
+- [openssh-client](/ja/openssh-client): openssh-client は OpenSSH 接続ツールのクライアントです
 - [openssh-server](/ja/openssh-server): openssh-server は OpenSSH 接続ツールのサーバー側です
 - [openssh](/ja/openssh): OpenSSH は SSH プロトコルによるリモートログインの主要ツールです
 - [putty](/ja/putty): PuTTY は Windows と Unix プラットフォーム向けの無料で使える SSH および Telnet の実装で、xterm 端末エミュレータも備えています
@@ -2275,6 +2279,7 @@ x install <package>
 - [tortuise](/ja/tortuise): ターミナルで Gaussian Splats を。
 - [try-rs](/ja/try-rs): 一時的な実験のための超高速な Rust ベースのワークスペースマネージャー。
 - [trzsz-go](/ja/trzsz-go): trzsz-go は、ローカルシェルをサポートするすべてのターミナルで trzsz ( trz / tsz ) が使えるようにします ( ( rz / sz ) に似ています)。tmux とも互換性があります
+- [ttymap](/ja/ttymap): ターミナルに世界を持ち込む：Braille 点で描かれた OpenStreetMap をなぞり、3D に傾けて、上空を飛んで、Lua ですべてをスクリプト化できます
 - [ttyplot](/ja/ttyplot): 標準入力からデータを取り込むターミナル/コンソール用のリアルタイムプロットツール
 - [tuime](/ja/tuime): Rust で書かれたシンプルなターミナル用時計。
 - [typtea](/ja/typtea): ミニマルなターミナルタイピングテスター
@@ -2393,6 +2398,7 @@ x install <package>
 - [lazyworktree](/ja/lazyworktree): ターミナルでGitワークツリーを易于管理するCLIとTUI。
 - [lefthook](/ja/lefthook): あらゆる类型的プロジェクトに対応する高速で強力なGitフックマネージャー
 - [mani](/ja/mani): maniは複数のリポジトリを管理するCLIツールで、マイクロサービス、マルチプロジェクトシステム、複数のリポジトリ、あらゆるリポジトリ集合において、一括プルとリポジトリ横断コマンドの実行を実現します。
+- [meta](/ja/meta): Meta はマルチリポジトリ構成をモノレポのように扱えます。.meta.yaml に各リポジトリを宣言すれば、一度にすべてクローンし、リポジトリをまたいでコマンドを実行し、状態を照会し、依存グラフを確認できます
 - [onefetch](/ja/onefetch): コマンドラインのGit情報ツール
 - [pre-commit](/ja/pre-commit): 多言語のpre-commitフックを管理・保守するためのフレームワーク。
 - [prs](/ja/prs): prs lets you stay updated on pull requests from your terminal.
