@@ -67,8 +67,8 @@ x install <package>
 - [architecture-diagram-generator](/ja/architecture-diagram-generator): Cocoon-AI のオープンソース Claude Skill で、平易な文章でのシステム説明を本格的なダークテーマのアーキテクチャ図に変換し、単独完結の HTML ファイルとして出力します。Copy/PNG/PDF の書き出しと、チャットでの反復的なブラッシュアップにも対応しています。
 - [bark](/ja/bark): シンプルな HTTP API 経由で iPhone に任意のプッシュ通知を送る iOS 通知アプリ。通知のグループ化、カスタムアイコン・サウンド、時刻依存のアラート、暗号化、自己ホストサーバーに対応。
 - [beads](/ja/beads): コーディングエージェントのためのメモリ強化
+- [bito](/ja/bito): Bito CLI（Command Line Interface）は Bito AI のチャット機能にコマンドラインからアクセスできるようにします。今後 CLI は、より複雑な自動化と生産性をサポートするため、より多くの関数と新しいコマンドオプションを追加していきます。
 - [brabble](/ja/brabble): Star Trek の「Hey, Computer」。エージェントと話そう。トリガーコマンドの後にフックを実行。ローカルで動くのは、怖いものだから。
-- [browser-use-py](/ja/browser-use-py): Web へのアクセスを AI エージェントに可能に。オンラインでのタスクを手軽に自動化。
 - [byterover-cli](/ja/byterover-cli): ByteRover CLI (brv) - 自律型コーディングエージェントのためのポータブルメモレイヤー（以前の Cipher）
 - [camsnap](/ja/camsnap): RTSP/ONVIF カメラに対してスナップショットと短いクリップを取得し、動き検出を実行する CLI
 - [canvas-cli](/ja/canvas-cli): 純粋な Rust 実装の描画ライブラリ（Canvas のような API）で、生の画像を生成できない AI モデルも画像を作成できます
@@ -83,7 +83,7 @@ x install <package>
 - [ccxt](/ja/ccxt): JavaScript、TypeScript、Python、PHP、C#、Go、Java で 100 以上の取引所に対応した暗号資産トレーディング API。
 - [chatblade](/ja/chatblade): Chatblade は、OpenAI の ChatGPT と対話するための多機能なコマンドラインインターフェース (CLI) ツールです。
 - [chatbox](/ja/chatbox): 高性能な AI クライアント
-- [chatgpt](/ja/chatgpt): ChatGPT のためのコマンドラインインターフェース
+- [chatgpt](/ja/chatgpt): OpenAI 公式の ChatGPT デスクトップアプリ
 - [chroma](/ja/chroma): AI のための検索インフラ
 - [clanker](/ja/clanker): ターミナルから自然言語コマンドで AWS、Kubernetes などのクラウドインフラを照会・作成・管理します。
 - [claude-code-router](/ja/claude-code-router): Claude Code を複数のモデルバックエンドで動作させるためのルーターで、柔軟な切り替え、自動ルーティング、スムーズなマルチモデル連携に対応しています。
@@ -102,7 +102,6 @@ x install <package>
 - [claurst](/ja/claurst): 成果产出型開発者のためのエージェント型コーディング。
 - [cli-anything](/ja/cli-anything): HKU Data Science Lab のオープンソース agent-native ツールキットで、7 段階の自動パイプラインにより任意のソフトウェア (GIMP、Blender、LibreOffice、Draw.io など) 向けの構造化された CLI を生成します。脆い GUI 自動化や限定された API なしでも、AI エージェントが実際の専門ソフトウェアを操作できます。
 - [cli-pulse](/ja/cli-pulse): 50以上の AI CLI ツール (Claude Code、Codex、Gemini、Cursor、Copilot…) の使用量・コスト・割り当てをリアルタイムに監視。さらにスマートフォンから Mac の AI コーディングセッションを遠隔操作できます。macOS メニューバー · iOS アプリ
-- [cli](/ja/cli): Bito CLI（Command Line Interface）は Bito AI のチャット機能にコマンドラインからアクセスできるようにします。今後 CLI は、より複雑な自動化と生産性をサポートするため、より多くの関数と新しいコマンドオプションを追加していきます。
 - [clickclickclick](/ja/clickclickclick): 任意の LLM（ローカルまたはリモート）による Android と コンピュータの自律的な操作
 - [cline](/ja/cline): SDK、IDE 拡張機能、CLI アシスタントとして提供される自律型コーディングエージェント。
 - [clipsketch-ai](/ja/clipsketch-ai): 動画の瞬間を手描きの物語に変身させる
@@ -155,7 +154,7 @@ x install <package>
 - [gptscript](/ja/gptscript): GPTScript は、OpenAI に代表される大規模言語モデル (LLM) との対話を自動化する新しいスクリプト言語です
 - [gptui](/ja/gptui): GPTUI はターミナル内で動作する GPT 会話用 TUI (Textual User Interface) ツールです
 - [graphrag](/ja/graphrag): グラフベースのモジュール型 Retrieval-Augmented Generation (RAG) システム
-- [grok-cli](/ja/grok-cli): Grok API 向けのオープンソースコーディングエージェント
+- [grok-build](/ja/grok-build): xAI 公式のターミナル向けコーディングエージェント
 - [gtt](/ja/gtt): Google Translate TUI (オリジナル版)。現在 Apertium、Bing、ChatGPT、DeepL、DeepLX、Google、LibreTranslate、Reverso に対応しています。
 - [guardian-cli](/ja/guardian-cli): Guardian は AI を活用した侵入テスト自動化のための本番対応 CLI ツールで、Google Gemini と LangChain を用いて知的な段階的侵入テストワークフローを编排します。
 - [handler](/ja/handler): ターミナル用の A2A プロトコルクライアント
@@ -209,6 +208,7 @@ x install <package>
 - [maigret](/ja/maigret): ユーザー名だけで 3000 以上のウェブサイトから個人のオンラインアカウントを探し、詳細な OSINT レポートを生成します。
 - [many-ai-cli](/ja/many-ai-cli): 承認の管理と並列 AI コーディング CLI セッションの監視を行うローカル Web ダッシュボード。
 - [markdansi](/ja/markdansi): Micro-Mark に基づく TypeScript 製 Markdown から ANSI への変換ツール。URL、表、リストなどをサポート。
+- [mattpocock-skills](/ja/mattpocock-skills): ターミナルからモジュール化された AI スクリプトを実行し、プロジェクト計画、TDD、コードリファクタリング、ツール設定などの開発業務を自動化します。
 - [mcp-atlassian](/ja/mcp-atlassian): Atlassian ツール (Confluence、Jira) 向け MCP サーバー
 - [mcp-cli](/ja/mcp-cli): MCP (Model Context Protocol) サーバーと対話するための軽量な Bun ベース CLI。
 - [mcp-client-cli](/ja/mcp-client-cli): LLM プロンプトを実行し MCP クライアントを実装するためのシンプルな CLI。
@@ -248,7 +248,7 @@ x install <package>
 - [open-notebook](/ja/open-notebook): Google NotebookLM のオープンソースでプライバシー重視の代替。18 以上の AI プロバイダーを備えた自分だけの知識ベースを自前の環境でホストし、マルチモーダル調査、コンテキスト対応チャット、専門的なマルチスピーカーのポッドキャスト生成に対応します。
 - [open-webui](/ja/open-webui): 使いやすい AI インターフェース（Ollama、OpenAI API などに対応）
 - [openagent](/ja/openagent): ターミナル向けのオープンソースエージェント型コーディング CLI。複数プロバイダー（OpenAI, Anthropic, Gemini, Mistral, Groq, DeepSeek, xAI, Ollama, OpenRouter）に対応し、トークン効率が良く、ウェブ検索と MCP サーバーサポートを備えています...
-- [openai-cli](/ja/openai-cli): OpenAI API 用のコマンドラインクライアント
+- [openai-cli](/ja/openai-cli): OpenAI API の公式コマンドラインツール
 - [openai_realtime_client](/ja/openai_realtime_client): Python で OpenAI の Realtime API と対話するためのシンプルなクライアントとユーティリティ
 - [openalice](/ja/openalice): あなただけのウォールストリート — 株式、暗号資産、商品、為替、マクロを扱う AI トレーディングエージェント。リサーチからポジションの建玉、継続的な管理、決済までを一気通貫でカバー。UTA はブローカー認証情報を分離し、Trading-as-Git は監査可能な履歴を残し、すべての注文に明示的な人間の承認が必要です。
 - [openapi-tui](/ja/openapi-tui): OpenAPI v3.0 および v3.1 仕様で定義された API を一覧・閲覧・実行するターミナル UI
@@ -295,7 +295,6 @@ x install <package>
 - [shell_gpt](/ja/shell_gpt): GPT-5 などの AI 大言語モデルで動くコマンドライン生産性ツールで、より速く効率的にタスクを完了できます。
 - [short-video-maker](/ja/short-video-maker): テキストプロンプトからショート動画を生成し、自動音声ナレーション、字幕、ストック映像、バックグラウンドミュージックを付加します。
 - [skill-seekers](/ja/skill-seekers): ドキュメントサイト、GitHub リポジトリ、PDF ファイルを本番対応の Claude AI スキルへ変換する自動化ツールです。
-- [skills-31](/ja/skills-31): ターミナルからモジュール化された AI スクリプトを実行し、プロジェクト計画、TDD、コードリファクタリング、ツール設定などの開発業務を自動化します。
 - [skills](/ja/skills): blockchain プロトコルや分散型アプリケーションと相互作用する AI エージェントを構築するためのオープンソースの plug-and-play モジュール群を提供します。
 - [skillspector](/ja/skillspector): NVIDIA のセキュリティスキャナで、AI agent スキルのインストール前に脆弱性、悪意あるコード、セキュリティリスクを検出します。
 - [snow-cli](/ja/snow-cli): ターミナルでエージェント型のコーディング — DeepSeek、OpenAI、Gemini、Claude に同時に対応します。
@@ -319,7 +318,6 @@ x install <package>
 - [twitter-cli](/ja/twitter-cli): コマンドラインからTwitter/Xを操作し、タイムラインの閲覧、ツイートの管理、データのエクスポートがAPIキー不要で行えます。
 - [ui-tars-desktop](/ja/ui-tars-desktop): ByteDanceのオープンソースのデスクトップGUIエージェント。自然言語で視覚言語モデルを駆動し、ローカルおよびリモートのデスクトップとブラウザのインターフェースを自動操作します
 - [understand-anything](/ja/understand-anything): コードベースやWikiを解析し、視覚的な探索・検索・影響分析のためのインタラクティブなナレッジグラフを生成します。
-- [vercel-agent-browser](/ja/vercel-agent-browser): AIエージェント向けのヘッドレスブラウザ自動化CLI。高速なRust製CLIで、Node.jsにフォールバック対応。
 - [vimax](/ja/vimax): HKUデータインテリジェンスラボ（HKUDS）のオープンソースのマルチエージェント動画生成フレームワーク。アイデア、脚本、長編小説，完成済みのマルチショット動画に変換し、台本、キャラクター、絵コンテ、ショット、動画制作をエンドツーエンドで自動化します。
 - [vllm-cli](/ja/vllm-cli): vLLM を使って LLM を配信するコマンドラインツール。
 - [vllm](/ja/vllm): LLM 向けの高スループット・省メモリな推論およびサービングエンジン
@@ -329,8 +327,8 @@ x install <package>
 - [weaviate](/ja/weaviate): Weaviate は、オブジェクトとベクトルの両方を保存するオープンソースのベクトルデータベースで、ベクトル検索と構造化フィルタリングを組み合わせられます。耐障害性と拡張性も備えています ...
 - [websum](/ja/websum): 差し替え可能な LLM バックエンド (Ollama、OpenAI) でウェブページや YouTube 動画を要約します。CLI、ライブラリ、Gradio UI を備えています。
 - [wechat-cli](/ja/wechat-cli): ローカルの WeChat データを問い合わせる CLI ツール — チャット履歴、連絡先、セッション、お気に入りなど。LLM 連携向けに設計されています。
+- [whatsapp-cli](/ja/whatsapp-cli): WhatsApp 用のオープンソースのサードパーティ製コマンドラインクライアント。WhatsApp Web のマルチデバイスプロトコルを利用
 - [whatsapp-mcp](/ja/whatsapp-mcp): WhatsApp 用 MCP サーバー
-- [whatsapp](/ja/whatsapp): WhatsApp Web のマルチデバイスプロトコルに対応した、独立した WhatsApp コマンドラインインターフェース。
 - [whichllm](/ja/whichllm): ベンチマークとシステム仕様に基づいて HuggingFace のモデルをランキングし、ハードウェア上で動作する最適なローカル LLM を見つけます。
 - [whisper.cpp](/ja/whisper.cpp): OpenAI の Whisper モデルを C/C++ に移植したもの
 - [whispercpp](/ja/whispercpp): OpenAI の Whisper モデルを C/C++ に移植したもの
@@ -344,14 +342,13 @@ x install <package>
 - [BaiduNetdisk](/ja/baidunetdisk): Baidu Netdisk は Baidu が推出的クラウドサービスで、写真、ドキュメント、音楽、連絡先をさまざまなデバイスで利用し、友人と共有できます
 - [CPU-X](/ja/cpu-x): CPU-X はシステム解析と監視のアプリケーション（Windows 用 CPU-Z に似ています）で、GNU/Linux と FreeBSD 向けの無料オープンソースソフトウェアです
 - [CapCut](/ja/capcut): CapCut、多機能で使える動画編集ツールです
-- [Chrome](/ja/chrome): Google Chrome は Google Inc が開発したウェブブラウザです
 - [Discord](/ja/discord): Discord はチャットソフトウェアです
 - [Geeknote](/ja/geeknote): Geeknote は Evernote のコマンドラインクライアントで、Linux、FreeBSD、OS X で使用できます
 - [GitHub-Desktop](/ja/github-desktop): GitHub Desktop は Electron をベースとしたオープンソースの GitHub アプリケーションです
 - [Krita](/ja/krita): Krita は無料のオープンソースのデジタル絵画アプリケーションです
 - [Microsoft-Office](/ja/microsoft-office): Microsoft Office は Microsoft の Windows OS 向けのオフィスソフトウェアスイートです
 - [OBS-Studio](/ja/obs-studio): 動画撮影とライブ配信のための無料オープンソースソフトウェア
-- [Obsidian-CLI](/ja/obsidian-cli): Obsidian は、ローカルのプレーンテキストノートのフォルダーを土台に動作する、強力で拡張可能なナレッジベースアプリケーションです
+- [Obsidian-CLI](/ja/obsidian-cli): Obsidian 公式のコマンドラインツール。アプリに同梱され、設定で有効にします
 - [PowerToys](/ja/powertoys): Microsoft PowerToys は、ユーザーの生産性を高めるために Windows の体験をカスタマイズし、簡易化するユーティリティの集まりです
 - [Raspberry-Pi-Imager](/ja/raspberry-pi-imager): Raspberry Pi Imager は、Raspberry Pi OS や他の OS を microSD カードにインストールしてすぐに使えるようにする、簡単かつ迅速な方法です
 - [Slack](/ja/slack): Slack は生産性管理プラットフォームで、誰もがコード不要の自動化と AI 機能を利用でき、検索と知識共有をシームレスにつなぎ、チームをつなげ続けます
@@ -379,12 +376,13 @@ x install <package>
 - [immich](/ja/immich): 高性能なセルフホスト型の写真・動画管理ソリューション
 - [iterm2](/ja/iterm2): iTerm2はMac OS X向けのターミナルエミュレータで、素晴らしい機能を実現します。
 - [lunacy](/ja/lunacy): AIツールと内蔵グラフィックで作業の流れを保つ無料のデザインソフトウェア
-- [onedrive-cli](/ja/onedrive-cli): OneDrive (個人用) のクロスプラットフォームなコマンドラインインターフェース
+- [notesmd-cli](/ja/notesmd-cli): Obsidian を起動せずに Obsidian のノートを管理できるサードパーティ製 CLI（旧 Obsidian CLI）
+- [onedrive-cli](/ja/onedrive-cli): OneDrive Personal 用のオープンソースのサードパーティ製コマンドラインクライアント。クロスプラットフォーム対応
 - [qtcreator](/ja/qtcreator): Qt Creatorは、複数のデスクトップ、組み込み、モバイルデバイスのプラットフォーム向けアプリを作成するための、クロスプラットフォームの統合開発環境（IDE）です
 - [rscode](/ja/rscode): RSCode は Visual Studio Code を Rust と GPUI で書き直したネイティブコードエディタです。VS Code の設定・ショートカット・拡張をそのまま使えます
 - [seelen-ui](/ja/seelen-ui): Seelen UIは、カスタマイゼーションと生産性に重点を置き、Windowsのデスクトップ体験を向上させるために設計されたツールです
 - [sunlogin-cli](/ja/sunlogin-cli): モバイルデバイス、Windows、Mac、Linuxなどのシステムのリモート操作に対応したsunloginリモート制御ソフトウェアです。(GUI版)
-- [telegram-cli](/ja/telegram-cli): Telegram のコマンドラインインターフェース
+- [telegram-cli](/ja/telegram-cli): Telegram 用のオープンソースのサードパーティ製コマンドラインクライアント
 - [tgt](/ja/tgt): Telegram のターミナルユーザーインターフェース
 - [vc-redist](/ja/vc-redist): Visual C++ Redistributable は Microsoft C および C++ (MSVC) のランタイムライブラリをインストールします
 - [zen-browser](/ja/zen-browser): Firefox エンジンをベースとした Arc 風のオープンソースブラウザ
@@ -507,7 +505,7 @@ x install <package>
 - [cf-cli](/ja/cf-cli): Cloud Foundry の公式コマンドラインクライアント
 - [create-cloudflare](/ja/create-cloudflare): Cloudflare Workers 用の CLI
 - [doctl](/ja/doctl): DigitalOcean API の公式コマンドラインインターフェース。
-- [drive](/ja/drive): コマンドライン用の Google Drive クライアント
+- [drive](/ja/drive): Google Drive 用のオープンソースのサードパーティ製コマンドラインクライアント
 - [eas-cli](/ja/eas-cli): Expo Application Services (EAS) は、Expo の背後にいるチームが提供する Expo と React Native アプリのための深く統合されたクラウドサービスです
 - [fastly](/ja/fastly): fastly は Fastly API と対話するためのオープンソースのコマンドラインツールです。サービスの作成、バックエンドとドメインの管理、VCL のアップロード、Compute パッケージのビルドとデプロイに使用します
 - [firebase-tools](/ja/firebase-tools): Firebase Command Line Interface (CLI) ツールは、コマンドラインから Firebase プロジェクトをテスト、管理、デプロイするために使用できます
@@ -2175,36 +2173,27 @@ x install <package>
 
 ### ターミナル/TUI
 
-- [adembc-lazyssh](/ja/adembc-lazyssh): lazydocker と k9s に着想を得た端末向け SSH マネージャー - Go で書かれました
 - [adguardian](/ja/adguardian): AdGuard Home のインスタンスを監視するためのターミナルツール
 - [adsb-tui](/ja/adsb-tui): ADS-B データを使って航空機を追跡するためのモダンで高速、そしてユーザーフレンドリーなターミナルインターフェース。国の旗や航路などを含む美しい表形式でリアルタイムの飛行情報を表示します。
 - [aic](/ja/aic): AI コーディングアシスタントの最新 changelog を取得する CLI — Claude Code、Codex、OpenCode、Gemini CLI、Openclaw 他
 - [alacritty](/ja/alacritty): Alacritty は既定値が妥当な設定を持つ現代的なターミナルエミュレーターで、豊富な設定が可能です
 - [amux](/ja/amux): 複数のコーディングエージェントを手軽に並行実行するための TUI
-- [ankitpokhrel-jira-cli](/ja/ankitpokhrel-jira-cli): 🔥 機能が豊富なインタラクティブな Jira コマンドライン。
 - [aptui](/ja/aptui): APT ベースの Linux ディストリビューション向けの TUI パッケージマネージャー
 - [asciigraph](/ja/asciigraph): 他の依存関係なしでコマンドラインアプリに軽量な ASCII 折れ線グラフ ╭┈╯ を作成できる Go パッケージ
-- [ashish0kumar-stormy](/ja/ashish0kumar-stormy): neofetch風のミニマルな天気CLI
-- [bgreenwell-lstr](/ja/bgreenwell-lstr): Rustで書かれた高速でミニマルなディレクトリツリー閲覧ツール。
 - [bitchat-tui](/ja/bitchat-tui): 🔒 ターミナルで動作する安全で匿名のP2P Bluetoothチャット。Rustで書かれたオフライン対応の暗号化TUIメッセンジャー。
 - [blink](/ja/blink): 最小のx86-64-linuxエミュレータ
 - [cfonts](/ja/cfonts): コンソール用の美しいANSIフォント
 - [chatuino](/ja/chatuino): 機能豊富なTUI Twitch IRCクライアント
 - [cheznav](/ja/cheznav): chezmoiのTUIフロントエンド
 - [clin](/ja/clin): Obsidianから着想を得たTUIノート管理アプリ
-- [coastalwhite-lemurs](/ja/coastalwhite-lemurs): Rustで書かれたカスタマイズ可能なTUI表示/ログインマネージャー🐒
 - [concord](/ja/concord): 機能豊富なDiscord TUIクライアント
 - [cowsay](/ja/cowsay): Neo Cowsay は Go で書かれています。この cowsay はオリジナルの cowsay を拡張しています。より楽しいオプションを追加し、ライブラリとしても使用できます
-- [cretezy-lazyjj](/ja/cretezy-lazyjj): Jujutsu/jjのTUIフロントエンド
 - [cull](/ja/cull): 対話型のTUIディスク使用量アナライザー
 - [darya](/ja/darya): TUIとライブツリーマップを備えたディスク使用量エクスプローラー
 - [daylight](/ja/daylight): 日の出と日の入り時刻を追跡するコマンドラインプログラム
-- [ddworken-hishtory](/ja/ddworken-hishtory): シェル履歴:同期・検索可能・コンテキスト対応
 - [dealve-tui](/ja/dealve-tui): ターミナルからゲームセールを探索 👾
 - [depsguard](/ja/depsguard): パッケージマネージャーの設定をサプライチェーン攻撃から強化します。
-- [dimonomid-nerdlog](/ja/dimonomid-nerdlog): Nerdlog:高速・リモート優先・マルチホスト対応のTUIログビューア。タイムラインヒストグラム搭載、中央サーバ不要
 - [envx](/ja/envx): 開発者向けの強力かつ安全な環境変数マネージャ。直感的なTUIと完全なコマンドラインインターフェースを備えています。
-- [eugeny-tabby](/ja/eugeny-tabby): TabbyはWindows標準のターミナル (conhost)、PowerShell ISE、PuTTY、macOS Terminal.app、iTermの代替となります
 - [filessh](/ja/filessh): リモートサーバー向けの高速で便利なTUIファイルブラウザー
 - [fm](/ja/fm): ターミナルベースのファイルマネージャー
 - [fnug](/ja/fnug): ターミナルでlint、テスト、その他のコマンドを並行実行するために設計されたTUI兼マルチプレクサ
@@ -2224,7 +2213,6 @@ x install <package>
 - [hyper](/ja/hyper): Hyper は Electron ベースのターミナルです
 - [hzfind](/ja/hzfind): Hetzner 専用サーバーのオークションで最良の取引を探す TUI。PassMark CPU ベンチマークを内蔵しています
 - [jira-cli](/ja/jira-cli): 🔥 機能豊富な対話型 Jira コマンドラインツール
-- [jonas-grgt-ktea](/ja/jonas-grgt-ktea): Kafka 用の TUI クライアント
 - [jql](/ja/jql): JSON Query Language の CLI ツール
 - [kanban-python](/ja/kanban-python): Python で書かれた Productivity を高めるターミナル Kanban アプリケーション 🚀
 - [kaskade](/ja/kaskade): Kaskade は Apache Kafka のためのテキストユーザーインターフェース (TUI) です
@@ -2237,9 +2225,7 @@ x install <package>
 - [lsix](/ja/lsix): 「ls」と似ていますが、画像用のツールです。sixel グラフィックスを使ってターミナルにサムネイルを表示します。
 - [lstr](/ja/lstr): Rust で書かれた高速でミニマルなディレクトリツリービューア。
 - [mac-cleanup-go](/ja/mac-cleanup-go): キャッシュとログをスキャンしてサイズとパスを表示し、ゴミ箱に入れる前に削除対象を選択できる macOS 用クリーンアップ TUI。
-- [macmod-godap](/ja/macmod-godap): LDAP向けの完全なターミナルユーザーインターフェース (TUI)。
 - [manly](/ja/manly): ターミナルで man ページを表示するための TUI。
-- [matheus-git-systemd-manager-tui](/ja/matheus-git-systemd-manager-tui): systemd サービスを管理するための TUI アプリケーション。
 - [mcp-probe](/ja/mcp-probe): Rust で書かれた Model Context Protocol (MCP) クライアントライブラリとデバッグツールキット。MCP 統合を構築するための本番対応 SDK と、インタラクティブデバッガーのコアアーキテクチャを兼ね备えています。
 - [models](/ja/models): AI モデル、ベンチマークコーディングエージェント、各 AI プロバイダーの状況を閲覧するための TUI と CLI。
 - [moribito](/ja/moribito): moribito は、ディレクトリツリー、レコード、カスタム LDAP クエリを参照するためのターミナルベースの LDAP エクスプローラです。
@@ -2259,7 +2245,6 @@ x install <package>
 - [rio](/ja/rio): Rio はどこでも動くように作られたターミナルです。Rust によるネイティブデスクトップアプリケーションとして、あるいは WebAssembly でブラウザ上でも動作します。
 - [screen](/ja/screen): Screen はフルスクリーンウィンドウマネージャで、1つの物理ターミナルを複数のプロセス（通常は対話型シェル）間で多重化します
 - [sdrtop](/ja/sdrtop): ソフトウェア無線向けのターミナルモニター兼測定ツール。リアルタイムのスペクトラム、ウォーターフォール、復調、測定、SigMF 記録に対応
-- [sharkdp-numbat](/ja/sharkdp-numbat): 物理次元と単位をファーストクラスでサポートする、科学計算向けの静的型プログラミング言語
 - [snowmachine](/ja/snowmachine): ターミナルで雪を降らせるための小さな、楽しくて簡単な方法
 - [spiel](/ja/spiel): リッチにスタイルされたターミナルプレゼンテーションを作成・発表するための CLI ツールとフレームワーク。
 - [ssh-list](/ja/ssh-list): 🧑‍💻 TUI インターフェースを備えた SSH 接続マネージャー
@@ -2462,12 +2447,12 @@ x install <package>
 - [browser-use](/ja/browser-use): 🌐 Web サイトを AI エージェントから利用できるようにします。オンラインでのタスクを手軽に自動化できます。
 - [browsh](/ja/browsh): Browsh は完全にモダンなテキストベースのブラウザです。
 - [capture-website-cli](/ja/capture-website-cli): コマンドラインからウェブサイトのスクリーンショットを撮影する
+- [chrome](/ja/chrome): Google Chrome は Google が開発した高速で安全なウェブブラウザで、Blink エンジンを搭載しています。
 - [chromium](/ja/chromium): Chromium は Google Chrome のオープンソースアップストリームで、Google の独自サービスを含まず同じコードを提供します。
 - [ddgr](/ja/ddgr): ddgr はターミナルから DuckDuckGo（html 版）を検索するコマンドラインユーティリティです
 - [edge](/ja/edge): Microsoft Edge は Microsoft の Chromium ブラウザで、Windows と深く統合され、Copilot AI を内蔵しています。
 - [elinks](/ja/elinks): ELinks は、高度に成熟した機能豊富なテキストモードのウェブブラウザ（HTTP/FTP/..）です。
 - [firefox](/ja/firefox): Firefox は Mozilla Foundation とその子会社 Mozilla Corporation が開発した無料でオープンソースのウェブブラウザです
-- [google-chrome](/ja/google-chrome): Google Chrome は Google が開発した高速で安全なウェブブラウザで、Blink エンジンを搭載しています。
 - [gotty](/ja/gotty): ターミナルをウェブアプリケーションとして共有する
 - [jekyll](/ja/jekyll): Jekyll は単純でブログに対応した静的サイトジェネレーターで、個人・プロジェクト・組織のサイトに最適です。
 - [librewolf](/ja/librewolf): LibreWolf は Mozilla のトラッキングをすべて除去し、プライバシー設定を強化した、テレメトリーなしの Firefox フォークです。
@@ -2587,7 +2572,7 @@ x install <package>
 - [wego](/ja/wego): 端末用の天気アプリ
 - [xlings](/ja/xlings): プログラミング、学習、チュートリアル作成のための開発者ツールキット
 - [zrok](/ja/zrok): OpenZiti を基盤とした地理的スケール対応の次世代ピアツーピア共有プラットフォーム。
-- [zsh](/ja/zsh): Actually Portable Executables に対応した Zsh git://git.code.sf.net/p/zsh/code (upstream 保留中)
+- [zsh](/ja/zsh): Zsh は高機能な対話型 Unix シェルで、スクリプトのインタープリターとしても使えます
 
 ### temp
 

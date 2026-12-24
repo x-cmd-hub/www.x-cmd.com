@@ -67,8 +67,8 @@ x install <package>
 - [architecture-diagram-generator](/es/architecture-diagram-generator): Claude Skill de código abierto de Cocoon-AI que convierte descripciones de sistemas en lenguaje llano en diagramas de arquitectura profesionales con tema oscuro, en un único archivo HTML autónomo, con exportación Copy/PNG/PDF integrada y refinamiento iterativo por chat.
 - [bark](/es/bark): Aplicación de notificaciones de iOS que envía notificaciones push personalizadas a tu iPhone mediante una sencilla API HTTP, con agrupación de notificaciones, iconos y sonidos personalizados, alertas sensibles al tiempo, cifrado y soporte para servidor autoalojado.
 - [beads](/es/beads): Una mejora de memoria para tu agente de programación
+- [bito](/es/bito): Bito CLI (Command Line Interface) proporciona una interfaz de línea de comandos para la funcionalidad de chat de Bito AI. Con el tiempo, CLI añadirá más funciones y nuevas opciones de comandos para soportar la automatización compleja y la productividad.
 - [brabble](/es/brabble): "Hey, Computer" de Star Trek. Habla con tu agente. Ejecuta hooks después de los comandos de activación. Se ejecuta localmente, porque esas cosas dan miedo.
-- [browser-use-py](/es/browser-use-py): Haz accesibles los sitios web para agentes de IA. Automatiza tareas en línea con facilidad.
 - [byterover-cli](/es/byterover-cli): ByteRover CLI (brv) - La capa de memoria portátil para agentes de codificación autónomos (antes Cipher)
 - [camsnap](/es/camsnap): CLI para capturar instantáneas, clips cortos y ejecutar detección de movimiento en cámaras RTSP/ONVIF
 - [canvas-cli](/es/canvas-cli): Biblioteca de dibujo implementada en Rust puro (API similar a Canvas), que permite a los modelos de IA que no producen imágenes generar imágenes
@@ -83,7 +83,7 @@ x install <package>
 - [ccxt](/es/ccxt): Una API de trading de criptomonedas con más de 100 exchanges en JavaScript, TypeScript, Python, PHP, C#, Go y Java.
 - [chatblade](/es/chatblade): Chatblade es una herramienta de interfaz de línea de comandos (CLI) multipropósito para interactuar con ChatGPT de OpenAI.
 - [chatbox](/es/chatbox): Cliente de IA potente
-- [chatgpt](/es/chatgpt): Interfaz de línea de comandos para ChatGPT
+- [chatgpt](/es/chatgpt): La aplicación de escritorio oficial de ChatGPT de OpenAI
 - [chroma](/es/chroma): Infraestructura de búsqueda para IA
 - [clanker](/es/clanker): Consulta, crea y gestiona infraestructura en la nube en AWS, Kubernetes y más mediante comandos en lenguaje natural desde tu terminal.
 - [claude-code-router](/es/claude-code-router): Un router que permite que Claude Code funcione con varios backends de modelos, compatible con conmutación flexible, enrutamiento automático y colaboración fluida entre varios modelos.
@@ -102,7 +102,6 @@ x install <package>
 - [claurst](/es/claurst): Programación agéntica para desarrolladores que entregan.
 - [cli-anything](/es/cli-anything): Kit de herramientas agent-native de código abierto del HKU Data Science Lab que genera CLIs estructuradas para cualquier software (GIMP, Blender, LibreOffice, Draw.io, etc.) mediante un pipeline automatizado de 7 fases, permitiendo que los agentes de IA controlen software profesional real sin automatización GUI frágil ni APIs limitadas.
 - [cli-pulse](/es/cli-pulse): Seguimiento en tiempo real del uso, coste y cuota en más de 50 herramientas CLI de IA (Claude Code, Codex, Gemini, Cursor, Copilot…) y control remoto de tus sesiones de programación con IA en el Mac desde el móvil. Barra de menús de macOS · app para iOS
-- [cli](/es/cli): Bito CLI (Command Line Interface) proporciona una interfaz de línea de comandos para la funcionalidad de chat de Bito AI. Con el tiempo, CLI añadirá más funciones y nuevas opciones de comandos para soportar la automatización compleja y la productividad.
 - [clickclickclick](/es/clickclickclick): Uso autónomo de Android y del ordenador con cualquier LLM (local o remoto)
 - [cline](/es/cline): Agente de programación autónomo como SDK, extensión de IDE o asistente de CLI.
 - [clipsketch-ai](/es/clipsketch-ai): Convierte momentos de vídeo en historias dibujadas a mano
@@ -155,7 +154,7 @@ x install <package>
 - [gptscript](/es/gptscript): GPTScript es un nuevo lenguaje de scripting para automatizar tu interacción con un Large Language Model (LLM), es decir, OpenAI
 - [gptui](/es/gptui): GPTUI es una herramienta TUI conversacional (Textual User Interface) de GPT que se ejecuta en el terminal
 - [graphrag](/es/graphrag): Un sistema modular de Retrieval-Augmented Generation (RAG) basado en grafos
-- [grok-cli](/es/grok-cli): Un agente de programación de código abierto para la API de Grok
+- [grok-build](/es/grok-build): El agente de programación oficial de xAI para la terminal
 - [gtt](/es/gtt): Google Translate TUI (original). Actualmente admite Apertium, Bing, ChatGPT, DeepL, DeepLX, Google, LibreTranslate y Reverso.
 - [guardian-cli](/es/guardian-cli): Guardian es una herramienta CLI de producción para automatizar pruebas de penetración con IA que aprovecha Google Gemini y LangChain para orquestar flujos de trabajo inteligentes de pruebas de penetración paso a paso...
 - [handler](/es/handler): Cliente del protocolo A2A para tu terminal
@@ -209,6 +208,7 @@ x install <package>
 - [maigret](/es/maigret): Encuentra las cuentas en línea de una persona en más de 3000 sitios web por nombre de usuario y genera informes OSINT detallados.
 - [many-ai-cli](/es/many-ai-cli): Panel web local para gestionar aprobaciones y supervisar sesiones paralelas de CLI de programación con IA.
 - [markdansi](/es/markdansi): Markdown a ANSI en TypeScript basado en Micro-Mark, con soporte para URLs, tablas, listas y más.
+- [mattpocock-skills](/es/mattpocock-skills): Ejecuta scripts modulares con IA desde tu terminal para automatizar tareas de desarrollo de software como planificación de proyectos, TDD, refactorización de código y configuración de herramientas.
 - [mcp-atlassian](/es/mcp-atlassian): Servidor MCP para herramientas de Atlassian (Confluence, Jira)
 - [mcp-cli](/es/mcp-cli): Un CLI ligero basado en Bun para interactuar con servidores MCP (Model Context Protocol).
 - [mcp-client-cli](/es/mcp-client-cli): Un CLI sencillo para ejecutar prompts de LLM e implementar un cliente MCP.
@@ -248,7 +248,7 @@ x install <package>
 - [open-notebook](/es/open-notebook): Alternativa de código abierto y orientada a la privacidad al NotebookLM de Google. Aloja tu propia base de conocimiento privada con más de 18 proveedores de IA, investigación multimodal, chat consciente del contexto y generación profesional de podcasts con varios hablantes.
 - [open-webui](/es/open-webui): Interfaz de IA fácil de usar (admite Ollama, la API de OpenAI, ...)
 - [openagent](/es/openagent): CLI de codificación agéntica de código abierto para tu terminal. Multi-proveedor (OpenAI, Anthropic, Gemini, Mistral, Groq, DeepSeek, xAI, Ollama, OpenRouter), eficiente en tokens, con búsqueda web y soporte para servidores MCP...
-- [openai-cli](/es/openai-cli): Cliente de línea de comandos para las API de OpenAI
+- [openai-cli](/es/openai-cli): La herramienta oficial de línea de comandos para la API de OpenAI
 - [openai_realtime_client](/es/openai_realtime_client): Un cliente sencillo y utilidades para interactuar con la Realtime API de OpenAI en Python
 - [openalice](/es/openalice): Tu Wall Street de una persona: un agente de trading de IA para acciones, cripto, materias primas, forex y macro, de principio a fin, desde la investigación hasta la apertura de posiciones, su gestión continua y el cierre. UTA aísla las credenciales del bróker, Trading-as-Git deja un rastro de auditoría revisable y cada orden requiere la aprobación explícita de una persona.
 - [openapi-tui](/es/openapi-tui): Interfaz de terminal para listar, explorar y ejecutar API definidas con las especificaciones OpenAPI v3.0 y v3.1
@@ -295,7 +295,6 @@ x install <package>
 - [shell_gpt](/es/shell_gpt): Una herramienta de productividad de línea de comandos impulsada por grandes modelos de lenguaje de IA como GPT-5, que te ayuda a completar tus tareas más rápido y con mayor eficiencia.
 - [short-video-maker](/es/short-video-maker): Genera vídeos cortos a partir de indicaciones de texto con narración automática, subtítulos, material de archivo y música de fondo.
 - [skill-seekers](/es/skill-seekers): Una herramienta automatizada que convierte sitios web de documentación, repositorios de GitHub y archivos PDF en habilidades de Claude AI listas para producción.
-- [skills-31](/es/skills-31): Ejecuta scripts modulares con IA desde tu terminal para automatizar tareas de desarrollo de software como planificación de proyectos, TDD, refactorización de código y configuración de herramientas.
 - [skills](/es/skills): Proporciona una colección de módulos de código abierto listos para usar para crear agentes de IA que interactúan con protocolos blockchain y aplicaciones descentralizadas.
 - [skillspector](/es/skillspector): El escáner de seguridad de NVIDIA que detecta vulnerabilidades, código malicioso y riesgos de seguridad en habilidades de agentes de IA antes de la instalación.
 - [snow-cli](/es/snow-cli): Programación agéntica en tu terminal: compatible simultáneamente con DeepSeek, OpenAI, Gemini y Claude.
@@ -319,7 +318,6 @@ x install <package>
 - [twitter-cli](/es/twitter-cli): Interactúa con Twitter/X desde la línea de comandos para leer cronologías, gestionar publicaciones y exportar datos sin clave de API.
 - [ui-tars-desktop](/es/ui-tars-desktop): Agente GUI de escritorio de código abierto de ByteDance que impulsa un modelo de visión y lenguaje con lenguaje natural para automatizar interfaces de escritorio y navegador locales y remotas
 - [understand-anything](/es/understand-anything): Analiza bases de código o wikis para generar un grafo de conocimiento interactivo que permite exploración visual, búsqueda y análisis de impacto.
-- [vercel-agent-browser](/es/vercel-agent-browser): CLI de automatización de navegador sin cabeza para agentes de IA. CLI rápido en Rust con alternativa en Node.js.
 - [vimax](/es/vimax): Marco de código abierto de generación de vídeo multiagente del Laboratorio de Inteligencia de Datos de HKU (HKUDS), que convierte ideas, guiones o novelas completas en vídeos de varios planos finalizados, automatizando de principio a fin el guion, los personajes, el storyboard, los planos y el vídeo.
 - [vllm-cli](/es/vllm-cli): Una herramienta de línea de comandos para servir LLM usando vLLM.
 - [vllm](/es/vllm): Un motor de inferencia y servicio para LLM de alto rendimiento y eficiente en memoria
@@ -329,8 +327,8 @@ x install <package>
 - [weaviate](/es/weaviate): Weaviate es una base de datos vectorial de código abierto que almacena tanto objetos como vectores, lo que permite combinar la búsqueda vectorial con el filtrado estructurado, con tolerancia a fallos y escalabilidad ...
 - [websum](/es/websum): Resume páginas web y vídeos de YouTube con backends LLM intercambiables (Ollama, OpenAI). CLI, biblioteca e interfaz Gradio.
 - [wechat-cli](/es/wechat-cli): Una herramienta de CLI para consultar tus datos locales de WeChat: historial de chat, contactos, sesiones, favoritos y más. Diseñada para la integración con LLM.
+- [whatsapp-cli](/es/whatsapp-cli): Cliente de línea de comandos de código abierto y de terceros para WhatsApp, basado en el protocolo multidispositivo de WhatsApp Web
 - [whatsapp-mcp](/es/whatsapp-mcp): Servidor MCP de WhatsApp
-- [whatsapp](/es/whatsapp): Una interfaz de línea de comandos independiente para WhatsApp basada en el protocolo multidevice de WhatsApp Web.
 - [whichllm](/es/whichllm): Encuentra el mejor LLM local que se ejecuta en tu hardware clasificando los modelos de HuggingFace según benchmarks y especificaciones del sistema.
 - [whisper.cpp](/es/whisper.cpp): Port del modelo Whisper de OpenAI en C/C++
 - [whispercpp](/es/whispercpp): Port del modelo Whisper de OpenAI a C/C++
@@ -344,14 +342,13 @@ x install <package>
 - [BaiduNetdisk](/es/baidunetdisk): Baidu Netdisk es un servicio en la nube de Baidu que permite usar fotos, documentos, música y contactos en distintos dispositivos y compartirlos con amigos
 - [CPU-X](/es/cpu-x): CPU-X es una aplicación de análisis y monitorización del sistema (similar a CPU-Z para Windows), pero CPU-X es software libre y de código abierto diseñado para GNU/Linux y FreeBSD
 - [CapCut](/es/capcut): CapCut, una herramienta de edición de vídeo versátil y fácil de usar
-- [Chrome](/es/chrome): Google Chrome es un navegador web desarrollado por Google Inc
 - [Discord](/es/discord): Discord es un software de chat
 - [Geeknote](/es/geeknote): Geeknote es un cliente de línea de comandos para Evernote que se puede usar en Linux, FreeBSD y OS X
 - [GitHub-Desktop](/es/github-desktop): GitHub Desktop es una aplicación de GitHub de código abierto basada en Electron
 - [Krita](/es/krita): Krita es una aplicación gratuita y de código abierto para pintura digital
 - [Microsoft-Office](/es/microsoft-office): Microsoft Office es un conjunto de aplicaciones de oficina para el sistema operativo Windows de Microsoft
 - [OBS-Studio](/es/obs-studio): Software libre y de código abierto para grabación de vídeo y transmisión en directo
-- [Obsidian-CLI](/es/obsidian-cli): Obsidian es una aplicación de base de conocimiento potente y extensible que trabaja sobre tu carpeta local de notas de texto plano
+- [Obsidian-CLI](/es/obsidian-cli): La línea de comandos oficial de Obsidian, incluida en la aplicación y activable en los ajustes
 - [PowerToys](/es/powertoys): Microsoft PowerToys es un conjunto de utilidades para usuarios avanzados que les permite ajustar y simplificar su experiencia con Windows para ser más productivos
 - [Raspberry-Pi-Imager](/es/raspberry-pi-imager): Raspberry Pi Imager es la forma rápida y sencilla de instalar Raspberry Pi OS y otros sistemas operativos en una tarjeta microSD, lista para usar con tu Raspberry Pi
 - [Slack](/es/slack): Slack es una plataforma de gestión de la productividad que pone la automatización sin código y las funciones de IA al alcance de todos, conecta sin problemas la búsqueda y el intercambio de conocimiento, y mantiene a los equipos conectados y comprometidos
@@ -379,12 +376,13 @@ x install <package>
 - [immich](/es/immich): Solución de gestión de fotos y vídeos autohospedada y de alto rendimiento
 - [iterm2](/es/iterm2): iTerm2 es un emulador de terminal para Mac OS X que hace cosas sorprendentes.
 - [lunacy](/es/lunacy): Software de diseño gratuito que mantiene tu ritmo con herramientas de IA y gráficos integrados
-- [onedrive-cli](/es/onedrive-cli): Interfaz de línea de comandos multiplataforma para OneDrive (Personal)
+- [notesmd-cli](/es/notesmd-cli): CLI de terceros para gestionar notas de Obsidian sin ejecutar Obsidian (antes Obsidian CLI)
+- [onedrive-cli](/es/onedrive-cli): Cliente de línea de comandos de código abierto y de terceros para OneDrive Personal, multiplataforma
 - [qtcreator](/es/qtcreator): Qt Creator es un entorno de desarrollo integrado (IDE) multiplataforma para que los desarrolladores de aplicaciones creen aplicaciones para múltiples plataformas de escritorio, embebidas y móviles
 - [rscode](/es/rscode): RSCode es un editor de código nativo que reimplementa Visual Studio Code en Rust con GPUI, reutilizando tus ajustes, atajos y extensiones de VS Code
 - [seelen-ui](/es/seelen-ui): Seelen UI es una herramienta diseñada para mejorar tu experiencia de escritorio en Windows con un enfoque en la personalización y la productividad
 - [sunlogin-cli](/es/sunlogin-cli): software de control remoto sunlogin que admite el control remoto de dispositivos móviles y sistemas Windows, Mac, Linux y otros.(versión GUI)
-- [telegram-cli](/es/telegram-cli): Interfaz de línea de comandos para Telegram
+- [telegram-cli](/es/telegram-cli): Cliente de línea de comandos de código abierto y de terceros para Telegram
 - [tgt](/es/tgt): Una interfaz de usuario de terminal para Telegram
 - [vc-redist](/es/vc-redist): Visual C++ Redistributable instala las bibliotecas de tiempo de ejecución de Microsoft C y C++ (MSVC)
 - [zen-browser](/es/zen-browser): Un navegador de código abierto similar a Arc basado en el motor de Firefox
@@ -507,7 +505,7 @@ x install <package>
 - [cf-cli](/es/cf-cli): El cliente oficial de línea de comandos para Cloud Foundry
 - [create-cloudflare](/es/create-cloudflare): la CLI para Cloudflare Workers
 - [doctl](/es/doctl): La interfaz de línea de comandos oficial para la API de DigitalOcean.
-- [drive](/es/drive): Cliente de Google Drive para línea de comandos
+- [drive](/es/drive): Cliente de línea de comandos de código abierto y de terceros para Google Drive
 - [eas-cli](/es/eas-cli): Expo Application Services (EAS) son servicios en la nube profundamente integrados para aplicaciones de Expo y React Native, del equipo detrás de Expo
 - [fastly](/es/fastly): fastly es una herramienta de línea de comandos de código abierto para interactuar con la API de Fastly. Úsela para crear servicios, gestionar backends y dominios, subir VCL o compilar y desplegar paquetes de Compute
 - [firebase-tools](/es/firebase-tools): Las herramientas de la interfaz de línea de comandos (CLI) de Firebase se pueden usar para probar, administrar y desplegar tu proyecto de Firebase desde la línea de comandos
@@ -2175,36 +2173,27 @@ x install <package>
 
 ### Terminal/TUI
 
-- [adembc-lazyssh](/es/adembc-lazyssh): Un gestor de SSH para terminal inspirado en lazydocker y k9s, escrito en Go
 - [adguardian](/es/adguardian): Una herramienta de terminal para supervisar instancias de AdGuard Home
 - [adsb-tui](/es/adsb-tui): Una interfaz de terminal moderna, rápida y fácil de usar para rastrear aeronaves mediante datos ADS-B. Muestra información de vuelos en tiempo real en un bonito formato de tabla con banderas de país, rutas y mucho más.
 - [aic](/es/aic): CLI para obtener los últimos registros de cambios de los asistentes de programación con IA — Claude Code, Codex, OpenCode, Gemini CLI, Openclaw y algunos más
 - [alacritty](/es/alacritty): Alacritty es un emulador de terminal moderno con valores predeterminados razonables, pero que permite una configuración extensa
 - [amux](/es/amux): TUI para ejecutar fácilmente agentes de programación en paralelo
-- [ankitpokhrel-jira-cli](/es/ankitpokhrel-jira-cli): 🔥 Línea de comandos de Jira interactiva y rica en funciones.
 - [aptui](/es/aptui): Gestor de paquetes TUI para distribuciones de Linux basadas en APT
 - [asciigraph](/es/asciigraph): Paquete de Go para crear gráficos de líneas ASCII ╭┈╯ ligeros en aplicaciones de línea de comandos sin otras dependencias
-- [ashish0kumar-stormy](/es/ashish0kumar-stormy): CLI minimalista del tiempo al estilo neofetch
-- [bgreenwell-lstr](/es/bgreenwell-lstr): Un visor de árbol de directorios rápido y minimalista, escrito en Rust.
 - [bitchat-tui](/es/bitchat-tui): 🔒 Chat Bluetooth seguro, anónimo y entre pares (P2P) en tu terminal. Un mensajero TUI cifrado y sin conexión creado con Rust.
 - [blink](/es/blink): El emulador x86-64-linux más pequeño
 - [cfonts](/es/cfonts): Una fuente ANSI bonita para la consola
 - [chatuino](/es/chatuino): Un cliente TUI de Twitch IRC rico en funciones
 - [cheznav](/es/cheznav): TUI para chezmoi
 - [clin](/es/clin): Aplicación TUI de gestión de notas inspirada en Obsidian
-- [coastalwhite-lemurs](/es/coastalwhite-lemurs): Un gestor TUI de visualización/inicio de sesión personalizable escrito en Rust 🐒
 - [concord](/es/concord): Un cliente TUI para Discord rico en funciones
 - [cowsay](/es/cowsay): Neo Cowsay está escrito en Go. Este cowsay amplía el cowsay original. Añade más opciones divertidas y también se puede usar como biblioteca
-- [cretezy-lazyjj](/es/cretezy-lazyjj): TUI para Jujutsu/jj
 - [cull](/es/cull): Un analizador interactivo de espacio en disco con TUI
 - [darya](/es/darya): Explorador de uso de disco con TUI y treemap en vivo
 - [daylight](/es/daylight): Un programa de línea de comandos para seguir las horas de amanecer y atardecer
-- [ddworken-hishtory](/es/ddworken-hishtory): Su historial de shell: sincronizado, consultable y en contexto
 - [dealve-tui](/es/dealve-tui): Explora ofertas de juegos desde tu terminal 👾
 - [depsguard](/es/depsguard): Endurezca la configuración de su gestor de paquetes contra ataques a la cadena de suministro.
-- [dimonomid-nerdlog](/es/dimonomid-nerdlog): Nerdlog: visor de registros TUI rápido, orientado a lo remoto y multi-host con histograma de línea temporal y sin servidor central
 - [envx](/es/envx): Un gestor de variables de entorno potente y seguro para desarrolladores, con interfaz de usuario de terminal (TUI) intuitiva e interfaz de línea de comandos completa.
-- [eugeny-tabby](/es/eugeny-tabby): Tabby es una alternativa al terminal estándar de Windows (conhost), PowerShell ISE, PuTTY, macOS Terminal.app e iTerm
 - [filessh](/es/filessh): Un explorador de archivos TUI rápido y práctico para servidores remotos
 - [fm](/es/fm): Un gestor de archivos basado en terminal
 - [fnug](/es/fnug): Una TUI y multiplexor diseñada para ejecutar linters, pruebas y otros comandos de forma concurrente en el terminal.
@@ -2224,7 +2213,6 @@ x install <package>
 - [hyper](/es/hyper): Hyper es un terminal basado en Electron
 - [hzfind](/es/hzfind): Una TUI para encontrar las mejores ofertas de subastas de servidores dedicados de Hetzner, con benchmarks de CPU PassMark integrados
 - [jira-cli](/es/jira-cli): 🔥 Herramienta de línea de comandos interactiva y rica en funciones para Jira
-- [jonas-grgt-ktea](/es/jonas-grgt-ktea): Cliente TUI para Kafka
 - [jql](/es/jql): Una herramienta CLI de JSON Query Language
 - [kanban-python](/es/kanban-python): Una aplicación Kanban de terminal escrita en Python para mejorar tu productividad 🚀
 - [kaskade](/es/kaskade): Kaskade es una interfaz de usuario de texto (TUI) para Apache Kafka
@@ -2237,9 +2225,7 @@ x install <package>
 - [lsix](/es/lsix): Como "ls", pero para imágenes. Muestra miniaturas en la terminal usando gráficos sixel.
 - [lstr](/es/lstr): Un visor de árbol de directorios rápido y minimalista, escrito en Rust.
 - [mac-cleanup-go](/es/mac-cleanup-go): TUI limpiador de macOS que analiza cachés/registros, muestra tamaños/rutas y permite seleccionar qué borrar antes de mover a la Papelera.
-- [macmod-godap](/es/macmod-godap): Una interfaz de usuario de terminal (TUI) completa para LDAP.
 - [manly](/es/manly): Una TUI para ver páginas de manual en la terminal.
-- [matheus-git-systemd-manager-tui](/es/matheus-git-systemd-manager-tui): Una aplicación TUI para gestionar servicios de systemd.
 - [mcp-probe](/es/mcp-probe): Una biblioteca de cliente de Model Context Protocol (MCP) y un conjunto de herramientas de depuración en Rust. Esta base ofrece tanto un SDK listo para producción para crear integraciones de MCP como la arquitectura central de un depurador interactivo.
 - [models](/es/models): TUI y CLI para explorar modelos de IA, benchmarks, agentes de programación y estados de proveedores de IA.
 - [moribito](/es/moribito): moribito es un explorador de LDAP basado en terminal para recorrer árboles de directorios, registros y consultas LDAP personalizadas.
@@ -2259,7 +2245,6 @@ x install <package>
 - [rio](/es/rio): Rio es una terminal pensada para funcionar en todas partes, como aplicaciones de escritorio nativas escritas en Rust o incluso en el navegador con WebAssembly.
 - [screen](/es/screen): Screen es un gestor de ventanas a pantalla completa que multiplexa un terminal físico entre varios procesos, normalmente shells interactivas
 - [sdrtop](/es/sdrtop): Monitor de terminal e instrumento de medición para radios definidas por software, con espectro y cascada en tiempo real, demodulación, mediciones y grabación SigMF
-- [sharkdp-numbat](/es/sharkdp-numbat): Un lenguaje de programación de tipado estático para cálculos científicos con soporte de primera clase para dimensiones físicas y unidades
 - [snowmachine](/es/snowmachine): Una forma pequeña, divertida y fácil de hacer nevar en tu terminal
 - [spiel](/es/spiel): Una herramienta y un framework de CLI para crear y presentar presentaciones de terminal con mucho estilo.
 - [ssh-list](/es/ssh-list): 🧑‍💻 Gestor de conexiones SSH con interfaz TUI
@@ -2462,12 +2447,12 @@ x install <package>
 - [browser-use](/es/browser-use): 🌐 Haz que los sitios web sean accesibles para los agentes de IA. Automatiza tareas en línea con facilidad.
 - [browsh](/es/browsh): Browsh es un navegador basado en texto totalmente moderno.
 - [capture-website-cli](/es/capture-website-cli): Captura capturas de pantalla de sitios web desde la línea de comandos
+- [chrome](/es/chrome): Google Chrome es un navegador web rápido y seguro creado por Google, basado en el motor Blink.
 - [chromium](/es/chromium): Chromium es el proyecto upstream de código abierto de Google Chrome, que ofrece el mismo código sin los servicios propietarios de Google.
 - [ddgr](/es/ddgr): ddgr es una utilidad de línea de comandos para buscar en DuckDuckGo (versión html) desde la terminal
 - [edge](/es/edge): Microsoft Edge es el navegador Chromium de Microsoft, profundamente integrado con Windows y con la IA Copilot integrada.
 - [elinks](/es/elinks): ELinks es un navegador web avanzado, consolidado y con muchas funciones en modo texto (HTTP/FTP/..).
 - [firefox](/es/firefox): Firefox es un navegador web gratuito y de código abierto desarrollado por la Fundación Mozilla y su filial, Mozilla Corporation
-- [google-chrome](/es/google-chrome): Google Chrome es un navegador web rápido y seguro creado por Google, basado en el motor Blink.
 - [gotty](/es/gotty): Comparte tu terminal como una aplicación web
 - [jekyll](/es/jekyll): Jekyll es un generador de sitios estáticos sencillo y orientado a blogs, perfecto para sitios personales, de proyecto o de organización
 - [librewolf](/es/librewolf): LibreWolf es una bifurcación de Firefox sin telemetría, con todo el rastreo de Mozilla eliminado y valores de privacidad reforzados.
@@ -2590,7 +2575,7 @@ x install <package>
 - [wego](/es/wego): Aplicación del tiempo para la terminal
 - [xlings](/es/xlings): Un conjunto de herramientas para desarrolladores para la programación, el aprendizaje y la creación de tutoriales
 - [zrok](/es/zrok): Plataforma de sharing peer-to-peer de nueva generación y escala geográfica construida sobre OpenZiti.
-- [zsh](/es/zsh): Zsh parcheado para admitir Actually Portable Executables git://git.code.sf.net/p/zsh/code (pendiente upstream)
+- [zsh](/es/zsh): Zsh es un potente shell interactivo de Unix y un intérprete de scripts
 
 ### temp
 

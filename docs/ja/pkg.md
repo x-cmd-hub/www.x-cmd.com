@@ -25,7 +25,6 @@ url: /ja/pkg.md
 - [llm](/ja/llm): コマンドラインから大規模言語モデルにアクセス
 - [open-interpreter](/ja/open-interpreter): OpenAI の Code Interpreter のオープン ソースでローカル実行型の実装
 - [whispercpp](/ja/whispercpp): OpenAI の Whisper モデルを C/C++ に移植したもの
-- [chatgpt](/ja/chatgpt): ChatGPT 用のコマンドラインインターフェース
 
 ### ビルド
 

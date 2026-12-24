@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/pl/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Thu, 24 Dec 2026 09:47:57 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 19:52:57 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,16 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/pl/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[One Cheat Made $77 Million: The $8.5 Billion Black Market Inside Games]]></title>
+            <link>https://www.x-cmd.com/pl/blog/261224-game-cheat-economy/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/pl/blog/261224-game-cheat-economy/</guid>
+            <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[An $8.5 billion yearly pie: 2026 industry estimates put the global game-cheating black market at about $8.5 billion a year, covering cheat... (2026-12-24 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>An $8.5 billion yearly pie</strong>: 2026 industry estimates put the global game-cheating black market at about <strong>$8.5 billion a year</strong>, covering cheat subscriptions, boosting, account trading and in-game economy manipulation; one developer made <strong>$77 million</strong> from cheats for a single game.</li><li><strong>Cheats became subscriptions</strong>: in 2025, custom-made cheats accounted for <strong>87.1%</strong> of mobile cheats and generic memory editors for just 1.3%; Tencent says AI has compressed the cycle from reverse engineering to sample going live from several months down to <strong>one or two days</strong>.</li><li><strong>Private servers profit off the real game</strong>: in 2025, Legend-style games took in about 410.6 billion yuan in total, of which <strong>251.5 billion</strong> came from private servers — more than the 159.1 billion from the official versions.</li><li><strong>Gold-farming studios scale the arbitrage</strong>: Tencent's ACE 2025 security white paper counts <strong>158 million</strong> enforcement actions against gold-farming studios, bot farms and illegal boosting.</li><li><strong>Spending more has not stopped it</strong>: Anybrain surveyed 250 US and UK esports game studios — 76% have deployed anti-cheat, yet 45% still see cheats through it and 31% admit they have banned innocent players.</li></ul><p><a href="https://www.x-cmd.com/pl/blog/261224-game-cheat-economy/">Czytaj dalej<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[Linux Abandons Old Kernels With 2,000 Unfixed Flaws While the New One Swells to 41.6 Million Lines: Out of Control?]]></title>
             <link>https://www.x-cmd.com/pl/blog/261223-linux-kernel-bloat/</link>
@@ -2999,16 +3009,6 @@
             <pubDate>Mon, 10 Nov 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Wersja cURL 8.17.0 została już wydana. Ta aktualizacja zawiera 11 głównych zmian oraz poprawia 448 błędów. Szczególnie warte uwagi jest to, że... (2025-11-10 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Wersja cURL 8.17.0 została już wydana. Ta aktualizacja zawiera 11 głównych zmian oraz poprawia 448 błędów. Szczególnie warte uwagi jest to, że wydanie naprawia lukę bezpieczeństwa CVE-2025-10966, która dotyczy braku weryfikacji hosta w backendzie wolfSSH dla SFTP. Ponadto nowa wersja wycofuje wsparcie dla Heimdal, systemu budowania winbuild, Kerberos FTP oraz wolfSSH, a także podnosi minimalne wymagania libssh2 do 1.9.0. Pozostałe zmiany obejmują nowe API libcurl <code>curl_multi_notify_enable</code>, optymalizację wyświetlania paska postępu oraz wsparcie dla natywnego magazynu certyfikatów CA Apple.</p><p><a href="https://www.x-cmd.com/pl/blog/251110/">Czytaj dalej<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Dobra wiadomość dla użytkowników Raspberry Pi 5: openSUSE Tumbleweed z pełnym wsparciem, czyli mocniejsza platforma obliczeniowa ARM]]></title>
-            <link>https://www.x-cmd.com/pl/blog/251109/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/pl/blog/251109/</guid>
-            <pubDate>Sun, 09 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[openSUSE Tumbleweed oficjalnie wspiera Raspberry Pi 5. Dzięki pracom zespołu SUSE Hardware Enablement, w połączeniu z aktualizacjami U-Boota i jądra... (2025-11-09 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>openSUSE Tumbleweed oficjalnie wspiera Raspberry Pi 5. Dzięki pracom zespołu SUSE Hardware Enablement, w połączeniu z aktualizacjami U-Boota i jądra Linuxa, użytkownicy mogą już uruchamiać openSUSE Tumbleweed na Raspberry Pi 5, korzystając z wielu funkcji, w tym Ethernetu, Wi-Fi, Bluetoothu, USB i HDMI. Artykuł szczegółowo opisuje zmiany w architekturze sprzętowej RPi 5 (w szczególności wprowadzenie układu RP1) oraz prace nad dostosowaniem oprogramowania, a także zawiera instrukcję instalacji i spojrzenie w przyszłość.</p><p><a href="https://www.x-cmd.com/pl/blog/251109/">Czytaj dalej<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

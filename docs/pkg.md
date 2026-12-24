@@ -25,7 +25,6 @@ url: /pkg.md
 - [llm](/llm): Access large language models from the command-line
 - [open-interpreter](/open-interpreter): An open-source, locally running implementation of OpenAI's Code Interpreter
 - [whispercpp](/whispercpp): Port of OpenAI's Whisper model in C/C++
-- [chatgpt](/chatgpt): Command line interface for ChatGPT
 
 ### Build
 

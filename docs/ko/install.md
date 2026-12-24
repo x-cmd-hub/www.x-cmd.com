@@ -67,8 +67,8 @@ x install <package>
 - [architecture-diagram-generator](/ko/architecture-diagram-generator): Cocoon-AI의 오픈소스 Claude Skill으로 평문 시스템 설명을 어두운 테마의 전문 아키텍처 다이어그램으로 바꿔 하나의 자체 완결형 HTML 파일로 만듭니다. Copy/PNG/PDF 내보내기와 채팅을 통한 반복 다듬기를 지원합니다.
 - [bark](/ko/bark): 간단한 HTTP API를 통해 iPhone으로 사용자 정의 푸시 알림을 보내는 iOS 알림 앱으로, 알림 그룹화, 사용자 지정 아이콘과 사운드, 시간 민감 알림, 암호화, 자체 호스팅 서버 지원을 제공합니다.
 - [beads](/ko/beads): 코딩 에이전트를 위한 메모리 업그레이드
+- [bito](/ko/bito): Bito CLI(Command Line Interface)는 Bito AI 채팅 기능에 명령줄 인터페이스를 제공합니다. 앞으로 CLI는 복잡한 자동화와 생산성을 지원하기 위해 더 많은 기능과 새로운 명령 옵션을 추가할 예정입니다.
 - [brabble](/ko/brabble): Star Trek의 "Hey, Computer". 에이전트와 대화하세요. 트리거 명령 후에 훅을 실행합니다. 무서운 일이니까 로컬에서 실행됩니다.
-- [browser-use-py](/ko/browser-use-py): 웹사이트를 AI 에이전트가 접근할 수 있게 하세요. 온라인 작업을 손쉽게 자동화하세요.
 - [byterover-cli](/ko/byterover-cli): ByteRover CLI (brv) - 자율 코딩 에이전트를 위한 휴대용 메모리 계층(이전 Cipher)
 - [camsnap](/ko/camsnap): RTSP/ONVIF 카메라에서 스냅숏과 짧은 클립을 촬영하고 동작 감지를 수행하는 CLI
 - [canvas-cli](/ko/canvas-cli): 순수 Rust로 구현된 드로잉 라이브러리(Canvas와 같은 API)로, 원시 이미지를 생성하지 못하는 AI 모델도 이미지를 만들 수 있습니다
@@ -83,7 +83,7 @@ x install <package>
 - [ccxt](/ko/ccxt): JavaScript, TypeScript, Python, PHP, C#, Go, Java에서 100개 이상의 거래소를 지원하는 암호화폐 거래 API.
 - [chatblade](/ko/chatblade): Chatblade는 OpenAI의 ChatGPT와 상호작용하기 위한 다목적 명령줄 인터페이스 (CLI) 도구입니다.
 - [chatbox](/ko/chatbox): 강력한 AI 클라이언트
-- [chatgpt](/ko/chatgpt): ChatGPT를 위한 명령줄 인터페이스
+- [chatgpt](/ko/chatgpt): OpenAI의 공식 ChatGPT 데스크톱 앱
 - [chroma](/ko/chroma): AI를 위한 검색 인프라
 - [clanker](/ko/clanker): 터미널에서 자연어 명령으로 AWS, Kubernetes 등의 클라우드 인프라를 조회, 생성 및 관리합니다.
 - [claude-code-router](/ko/claude-code-router): Claude Code가 여러 모델 백엔드와 함께 작동하도록 하는 라우터로, 유연한 전환, 자동 라우팅, 원활한 멀티 모델 협업을 지원합니다.
@@ -102,7 +102,6 @@ x install <package>
 - [claurst](/ko/claurst): 결과물을 완성하는 개발자를 위한 에이전틱 코딩.
 - [cli-anything](/ko/cli-anything): HKU Data Science Lab의 오픈소스 agent-native 툴킷으로, 7단계 자동화 파이프라인을 통해 모든 소프트웨어(GIMP, Blender, LibreOffice, Draw.io 등)에 대한 구조화된 CLI를 생성합니다. 이를 통해 취약한 GUI 자동화나 제한된 API 없이도 AI 에이전트가 실제 전문 소프트웨어를 조작할 수 있습니다.
 - [cli-pulse](/ko/cli-pulse): 50개 이상의 AI CLI 도구(Claude Code, Codex, Gemini, Cursor, Copilot…)의 사용량, 비용, 할당량을 실시간으로 추적하고, 휴대폰에서 Mac의 AI 코딩 세션을 원격으로 제어할 수 있습니다. macOS 메뉴바 · iOS 앱
-- [cli](/ko/cli): Bito CLI(Command Line Interface)는 Bito AI 채팅 기능에 명령줄 인터페이스를 제공합니다. 앞으로 CLI는 복잡한 자동화와 생산성을 지원하기 위해 더 많은 기능과 새로운 명령 옵션을 추가할 예정입니다.
 - [clickclickclick](/ko/clickclickclick): 어떤 LLM(로컬 또는 원격)을 이용한 자율적인 Android 및 컴퓨터 사용
 - [cline](/ko/cline): SDK, IDE 확장 프로그램 또는 CLI 어시스턴트로 제공되는 자율형 코딩 에이전트.
 - [clipsketch-ai](/ko/clipsketch-ai): 영상의 순간을 손으로 그린 이야기로 바꿔보세요
@@ -155,7 +154,7 @@ x install <package>
 - [gptscript](/ko/gptscript): GPTScript는 OpenAI를 비롯한 대규모 언어 모델 (LLM)과의 대화를 자동화하는 새로운 스크립팅 언어입니다
 - [gptui](/ko/gptui): GPTUI는 터미널에서 실행되는 GPT 대화용 TUI(Textual User Interface) 도구입니다
 - [graphrag](/ko/graphrag): 그래프 기반의 모듈형 Retrieval-Augmented Generation (RAG) 시스템
-- [grok-cli](/ko/grok-cli): Grok API를 위한 오픈소스 코딩 에이전트
+- [grok-build](/ko/grok-build): xAI의 공식 터미널 코딩 에이전트
 - [gtt](/ko/gtt): Google Translate TUI(오리지널). 현재 Apertium, Bing, ChatGPT, DeepL, DeepLX, Google, LibreTranslate, Reverso를 지원합니다.
 - [guardian-cli](/ko/guardian-cli): Guardian는 Google Gemini와 LangChain를 활용하여 지능적인 단계별 침투 테스트 워크플로를 조율하는 AI 기반 침투 테스트 자동화 CLI 도구입니다.
 - [handler](/ko/handler): 터미널을 위한 A2A 프로토콜 클라이언트
@@ -209,6 +208,7 @@ x install <package>
 - [maigret](/ko/maigret): 사용자 이름만으로 3,000개 이상의 웹사이트에서 한 사람의 온라인 계정을 찾아 상세한 OSINT 보고서를 생성합니다.
 - [many-ai-cli](/ko/many-ai-cli): 승인을 관리하고 병렬 AI 코딩 CLI 세션을 모니터링하는 로컬 웹 대시보드.
 - [markdansi](/ko/markdansi): Micro-Mark 기반 TypeScript Markdown-to-ANSI 도구로 URL, 표, 목록 등을 지원합니다.
+- [mattpocock-skills](/ko/mattpocock-skills): 터미널에서 모듈형 AI 스크립트를 실행해 프로젝트 계획, TDD, 코드 리팩터링, 도구 설정 같은 소프트웨어 개발 작업을 자동화합니다.
 - [mcp-atlassian](/ko/mcp-atlassian): Atlassian 도구(Confluence, Jira)를 위한 MCP 서버
 - [mcp-cli](/ko/mcp-cli): MCP (Model Context Protocol) 서버와 상호작용하기 위한 가벼운 Bun 기반 CLI.
 - [mcp-client-cli](/ko/mcp-client-cli): LLM 프롬프트를 실행하고 MCP 클라이언트를 구현하기 위한 간단한 CLI.
@@ -248,7 +248,7 @@ x install <package>
 - [open-notebook](/ko/open-notebook): Google NotebookLM의 오픈소스이며 프라이버시 중심적인 대안. 18개 이상의 AI 제공업체, 멀티모달 리서치, 컨텍스트 인식 채팅, 전문적인 다중 화자 팟캐스트 생성을 갖춘 개인 지식 베이스를 직접 호스팅하세요.
 - [open-webui](/ko/open-webui): 사용하기 쉬운 AI 인터페이스 (Ollama, OpenAI API 등 지원)
 - [openagent](/ko/openagent): 터미널을 위한 오픈소스 에이전트형 코딩 CLI. 멀티 제공자 지원(OpenAI, Anthropic, Gemini, Mistral, Groq, DeepSeek, xAI, Ollama, OpenRouter), 토큰 효율적, 웹 검색과 MCP 서버 지원...
-- [openai-cli](/ko/openai-cli): OpenAI API용 커맨드라인 클라이언트
+- [openai-cli](/ko/openai-cli): OpenAI API 공식 명령줄 도구
 - [openai_realtime_client](/ko/openai_realtime_client): Python에서 OpenAI Realtime API와 상호작용하기 위한 간단한 클라이언트와 유틸리티
 - [openalice](/ko/openalice): 혼자 일하는 월 스트리트 — 주식, 암호화폐, 원자재, 외환, 매크로를 다루는 AI 트레이딩 에이전트. 리서치부터 포지션 진입, 지속적인 관리, 청산까지 엔드투엔드로 지원합니다. UTA는 브로커 자격 증명을 격리하고, Trading-as-Git는 검토 가능한 감사 추적을 남기며, 모든 주문은 사람의 명시적 승인이 필요합니다.
 - [openapi-tui](/ko/openapi-tui): OpenAPI v3.0 및 v3.1 스펙으로 정의된 API를 나열, 탐색, 실행하는 터미널 UI
@@ -295,7 +295,6 @@ x install <package>
 - [shell_gpt](/ko/shell_gpt): GPT-5 같은 AI 대형 언어 모델로 구동되는 명령줄 생산성 도구로, 더 빠르고 효율적으로 작업을 마칠 수 있습니다.
 - [short-video-maker](/ko/short-video-maker): 텍스트 프롬프트로 숏폼 동영상을 만들고 자동 음성 내레이션, 자막, 스톡 영상, 배경 음악을 더합니다.
 - [skill-seekers](/ko/skill-seekers): 문서 사이트, GitHub 저장소, PDF 파일을 프로덕션에 바로 쓸 수 있는 Claude AI 스킬로 변환하는 자동화 도구입니다.
-- [skills-31](/ko/skills-31): 터미널에서 모듈형 AI 스크립트를 실행해 프로젝트 계획, TDD, 코드 리팩터링, 도구 설정 같은 소프트웨어 개발 작업을 자동화합니다.
 - [skills](/ko/skills): 블록체인 프로토콜 및 분산형 애플리케이션과 상호작용하는 AI 에이전트를 만들기 위한 오픈소스 플러그 앤 플레이 모듈 모음을 제공합니다.
 - [skillspector](/ko/skillspector): AI 에이전트 스킬을 설치하기 전에 취약점, 악성 코드, 보안 위험을 탐지하는 NVIDIA 보안 스캐너입니다.
 - [snow-cli](/ko/snow-cli): 터미널에서 에이전트형 코딩을 수행합니다 — DeepSeek, OpenAI, Gemini, Claude을 동시에 지원합니다.
@@ -319,7 +318,6 @@ x install <package>
 - [twitter-cli](/ko/twitter-cli): 명령줄에서 Twitter/X를 사용해 타임라인 읽기, 트윗 관리, 데이터 내보내기를 API 키 없이 할 수 있습니다.
 - [ui-tars-desktop](/ko/ui-tars-desktop): ByteDance의 오픈 소스 데스크톱 GUI 에이전트로, 자연어로 비전-언어 모델을 구동해 로컬 및 원격 데스크톱과 브라우저 인터페이스를 자동화합니다
 - [understand-anything](/ko/understand-anything): 코드베이스나 위키를 분석해 시각적 탐색, 검색, 영향 분석을 위한 대화형 지식 그래프를 생성합니다.
-- [vercel-agent-browser](/ko/vercel-agent-browser): AI 에이전트를 위한 헤드리스 브라우저 자동화 CLI. Node.js 폴백을 갖춘 빠른 Rust CLI.
 - [vimax](/ko/vimax): HKU 데이터 인텔리전스 랩(HKUDS)의 오픈 소스 멀티 에이전트 비디오 생성 프레임워크로, 아이디어, 대본 또는 소설 원고 완성된 멀티샷 비디오로 전환하며 대본, 캐릭터, 스토리보드, 샷, 영상 제작을 종단 간 자동화합니다.
 - [vllm-cli](/ko/vllm-cli): vLLM을 사용하여 LLM을 제공하는 명령줄 도구.
 - [vllm](/ko/vllm): LLM을 위한 고처리량·메모리 효율적인 추론 및 서빙 엔진
@@ -329,8 +327,8 @@ x install <package>
 - [weaviate](/ko/weaviate): Weaviate는 객체와 벡터를 모두 저장하는 오픈 소스 벡터 데이터베이스로, 벡터 검색과 구조화된 필터링을 결합할 수 있으며 내결함성과 확장성을 제공합니다 ...
 - [websum](/ko/websum): 교체 가능한 LLM 백엔드(Ollama, OpenAI)로 웹페이지와 YouTube 동영상을 요약합니다. CLI, 라이브러리, Gradio UI를 제공합니다.
 - [wechat-cli](/ko/wechat-cli): 로컬 WeChat 데이터를 조회하는 CLI 도구로, 채팅 기록, 연락처, 세션, 즐겨찾기 등을 지원합니다. LLM 통합을 위해 설계되었습니다.
+- [whatsapp-cli](/ko/whatsapp-cli): WhatsApp용 오픈소스 서드파티 명령줄 클라이언트, WhatsApp Web 멀티 디바이스 프로토콜 기반
 - [whatsapp-mcp](/ko/whatsapp-mcp): WhatsApp MCP 서버
-- [whatsapp](/ko/whatsapp): WhatsApp Web 멀티디바이스 프로토콜을 기반으로 한 독립형 WhatsApp 명령줄 인터페이스.
 - [whichllm](/ko/whichllm): 벤치마크와 시스템 사양에 따라 HuggingFace 모델을 순위 매겨 하드웨어에서 실행되는 최적의 로컬 LLM을 찾아줍니다.
 - [whisper.cpp](/ko/whisper.cpp): OpenAI의 Whisper 모델을 C/C++로 포팅한 것
 - [whispercpp](/ko/whispercpp): OpenAI의 Whisper 모델을 C/C++로 포팅한 것
@@ -344,14 +342,13 @@ x install <package>
 - [BaiduNetdisk](/ko/baidunetdisk): Baidu Netdisk는 Baidu가 출시한 클라우드 서비스로, 사진, 문서, 음악, 연락처를 다양한 기기에서 사용하고 친구들과 공유할 수 있습니다
 - [CPU-X](/ko/cpu-x): CPU-X는 시스템 분석 및 모니터링 애플리케이션(Windows용 CPU-Z와 유사)이며, GNU/Linux와 FreeBSD를 위한 무료 오픈 소스 소프트웨어입니다
 - [CapCut](/ko/capcut): CapCut, 다재다능하고 사용하기 쉬운 동영상 편집 도구입니다
-- [Chrome](/ko/chrome): Google Chrome는 Google Inc에서 개발한 웹 브라우저입니다
 - [Discord](/ko/discord): Discord는 채팅 소프트웨어입니다
 - [Geeknote](/ko/geeknote): Geeknote는 Evernote의 명령줄 클라이언트로 Linux, FreeBSD, OS X에서 사용할 수 있습니다
 - [GitHub-Desktop](/ko/github-desktop): GitHub Desktop는 Electron을 기반으로 한 오픈 소스 GitHub 앱입니다
 - [Krita](/ko/krita): Krita는 무료 오픈 소스 디지털 페인팅 애플리케이션입니다
 - [Microsoft-Office](/ko/microsoft-office): Microsoft Office는 Microsoft의 Windows 운영 체제용 오피스 소프트웨어 묶음입니다
 - [OBS-Studio](/ko/obs-studio): 동영상 녹화 및 실시간 스트리밍을 위한 무료 오픈 소스 소프트웨어
-- [Obsidian-CLI](/ko/obsidian-cli): Obsidian는 로컬 일반 텍스트 노트 폴더 위에서 동작하는 강력하고 확장 가능한 지식 기반 애플리케이션입니다
+- [Obsidian-CLI](/ko/obsidian-cli): Obsidian 공식 명령줄 도구로, 앱에 포함되어 있으며 설정에서 활성화합니다
 - [PowerToys](/ko/powertoys): Microsoft PowerToys는 고급 사용자가 Windows 경험을 조정하고 간소화하여 생산성을 높일 수 있도록 하는 유틸리티 모음입니다
 - [Raspberry-Pi-Imager](/ko/raspberry-pi-imager): Raspberry Pi Imager는 Raspberry Pi OS 및 다른 운영 체제를 microSD 카드에 설치하여 Raspberry Pi에서 바로 사용할 수 있도록 하는 빠르고 쉬운 방법입니다
 - [Slack](/ko/slack): Slack은 모든 사람이 코딩 없는 자동화와 AI 기능을 활용할 수 있게 하는 생산성 관리 플랫폼으로, 검색과 지식 공유를 매끄럽게 연결하고 팀을 계속 함께 유지합니다
@@ -379,12 +376,13 @@ x install <package>
 - [immich](/ko/immich): 고성능 셀프호스팅 사진 및 동영상 관리 솔루션
 - [iterm2](/ko/iterm2): iTerm2는 Mac OS X용 터미널 에뮬레이터로 놀라운 일을 할 수 있습니다.
 - [lunacy](/ko/lunacy): AI 도구와 내장 그래픽으로 작업 흐름을 유지하는 무료 디자인 소프트웨어
-- [onedrive-cli](/ko/onedrive-cli): OneDrive(개인용)를 위한 크로스 플랫폼 명령줄 인터페이스
+- [notesmd-cli](/ko/notesmd-cli): Obsidian을 실행하지 않고 Obsidian 노트를 관리하는 서드파티 CLI(이전 이름 Obsidian CLI)
+- [onedrive-cli](/ko/onedrive-cli): OneDrive Personal용 오픈소스 서드파티 명령줄 클라이언트, 크로스 플랫폼 지원
 - [qtcreator](/ko/qtcreator): Qt Creator는 여러 데스크톱, 임베디드 및 모바일 기기 플랫폼용 애플리케이션을 만들기 위한 크로스 플랫폼 통합 개발 환경(IDE)입니다
 - [rscode](/ko/rscode): RSCode는 Visual Studio Code를 Rust와 GPUI로 다시 만든 네이티브 코드 편집기입니다. VS Code의 설정, 단축키, 확장을 그대로 사용할 수 있습니다
 - [seelen-ui](/ko/seelen-ui): Seelen UI는 사용자 지정과 생산성에 초점을 맞춰 Windows 데스크톱 경험을 개선하도록 설계된 도구입니다
 - [sunlogin-cli](/ko/sunlogin-cli): 모바일 기기, Windows, Mac, Linux 등 시스템의 원격 제어를 지원하는 sunlogin 원격 제어 소프트웨어입니다.(GUI 버전)
-- [telegram-cli](/ko/telegram-cli): Telegram용 명령줄 인터페이스
+- [telegram-cli](/ko/telegram-cli): Telegram용 오픈소스 서드파티 명령줄 클라이언트
 - [tgt](/ko/tgt): Telegram용 터미널 사용자 인터페이스
 - [vc-redist](/ko/vc-redist): Visual C++ Redistributable은 Microsoft C 및 C++ (MSVC) 런타임 라이브러리를 설치합니다
 - [zen-browser](/ko/zen-browser): Firefox 엔진 기반의 Arc 스타일 오픈 소스 브라우저
@@ -507,7 +505,7 @@ x install <package>
 - [cf-cli](/ko/cf-cli): Cloud Foundry용 공식 명령줄 클라이언트
 - [create-cloudflare](/ko/create-cloudflare): Cloudflare Workers용 CLI
 - [doctl](/ko/doctl): DigitalOcean API용 공식 명령줄 인터페이스.
-- [drive](/ko/drive): 명령줄용 Google Drive 클라이언트
+- [drive](/ko/drive): Google Drive용 오픈소스 서드파티 명령줄 클라이언트
 - [eas-cli](/ko/eas-cli): Expo Application Services (EAS)는 Expo 팀이 제공하는 Expo 및 React Native 앱을 위한 깊이 통합된 클라우드 서비스입니다
 - [fastly](/ko/fastly): fastly는 Fastly API와 상호작용하기 위한 오픈소스 명령줄 도구입니다. 서비스 생성, 백엔드 및 도메인 관리, VCL 업로드, Compute 패키지 빌드 및 배포에 사용합니다
 - [firebase-tools](/ko/firebase-tools): Firebase Command Line Interface (CLI) 도구는 명령줄에서 Firebase 프로젝트를 테스트하고 관리하며 배포하는 데 사용할 수 있습니다
@@ -2175,36 +2173,27 @@ x install <package>
 
 ### 터미널/TUI
 
-- [adembc-lazyssh](/ko/adembc-lazyssh): lazydocker와 k9s에서 영감을 받은 터미널 기반 SSH 관리자 - Go로 작성되었습니다
 - [adguardian](/ko/adguardian): AdGuard Home 인스턴스를 모니터링하는 터미널 도구
 - [adsb-tui](/ko/adsb-tui): ADS-B 데이터를 이용해 항공기를 추적하는 현대적이고 빠르며 사용하기 쉬운 터미널 인터페이스. 나라 깃발, 항로 등을 포함된 보기 좋은 표 형식으로 실시간 항공 정보를 표시합니다.
 - [aic](/ko/aic): AI 코딩 어시스턴트의 최신 변경 로그를 가져오는 CLI — Claude Code, Codex, OpenCode, Gemini CLI, Openclaw 등
 - [alacritty](/ko/alacritty): Alacritty는 합리적인 기본값을 제공하는 현대적인 터미널 에뮬레이터로, 광범위한 구성이 가능합니다
 - [amux](/ko/amux): 여러 코딩 에이전트를 쉽게 병렬로 실행하기 위한 TUI
-- [ankitpokhrel-jira-cli](/ko/ankitpokhrel-jira-cli): 🔥 기능이 풍부한 대화형 Jira 명령줄.
 - [aptui](/ko/aptui): APT 기반 Linux 배포판을 위한 TUI 패키지 관리자
 - [asciigraph](/ko/asciigraph): 다른 의존성 없이 명령줄 앱에 가벼운 ASCII 선 그래프 ╭┈╯를 만드는 Go 패키지
-- [ashish0kumar-stormy](/ko/ashish0kumar-stormy): neofetch 스타일의 미니멀한 날씨 CLI
-- [bgreenwell-lstr](/ko/bgreenwell-lstr): Rust로 작성된 빠르고 미니멀한 디렉터리 트리 뷰어.
 - [bitchat-tui](/ko/bitchat-tui): 🔒 터미널에서 동작하는 보안·익명 P2P Bluetooth 채팅. Rust로 만든 오프라인 암호화 TUI 메신저.
 - [blink](/ko/blink): 가장 작은 x86-64-linux 에뮬레이터
 - [cfonts](/ko/cfonts): 콘솔용으로 보기 좋은 ANSI 글꼴
 - [chatuino](/ko/chatuino): 기능이 풍부한 TUI Twitch IRC 클라이언트
 - [cheznav](/ko/cheznav): chezmoi를 위한 TUI
 - [clin](/ko/clin): Obsidian에서 영감을 받은 TUI 노트 관리 앱
-- [coastalwhite-lemurs](/ko/coastalwhite-lemurs): Rust로 작성된 사용자 정의 가능한 TUI 디스플레이/로그인 관리자 🐒
 - [concord](/ko/concord): 기능이 풍부한 Discord TUI 클라이언트
 - [cowsay](/ko/cowsay): Neo Cowsay는 Go로 작성되었습니다. 이 cowsay는 원래 cowsay를 확장하여 더 재미있는 옵션을 추가했으며, 라이브러리로도 사용할 수 있습니다
-- [cretezy-lazyjj](/ko/cretezy-lazyjj): Jujutsu/jj를 위한 TUI
 - [cull](/ko/cull): 대화형 TUI 디스크 공간 분석기
 - [darya](/ko/darya): TUI와 실시간 트리맵을 갖춘 디스크 사용량 탐색기
 - [daylight](/ko/daylight): 일출과 일몰 시간을 추적하는 명령줄 프로그램
-- [ddworken-hishtory](/ko/ddworken-hishtory): 셸 히스토리: 동기화되고 검색 가능하며 컨텍스트를 제공합니다
 - [dealve-tui](/ko/dealve-tui): 터미널에서 게임 할인 정보를 탐색하세요 👾
 - [depsguard](/ko/depsguard): 패키지 관리자 구성을 공급망 공격에 대비해 강화하세요.
-- [dimonomid-nerdlog](/ko/dimonomid-nerdlog): Nerdlog: 빠른 원격 우선 멀티호스트 TUI 로그 뷰어, 타임라인 히스토그램 제공, 중앙 서버 불필요
 - [envx](/ko/envx): 개발자를 위한 강력하고 안전한 환경 변수 관리자, 직관적인 터미널 사용자 인터페이스(TUI)와 완전한 명령줄 인터페이스를 제공합니다.
-- [eugeny-tabby](/ko/eugeny-tabby): Tabby는 Windows 표준 터미널(conhost), PowerShell ISE, PuTTY, macOS Terminal.app, iTerm의 대체품입니다
 - [filessh](/ko/filessh): 원격 서버를 위한 빠르고 편리한 TUI 파일 브라우저
 - [fm](/ko/fm): 터미널 기반 파일 관리자
 - [fnug](/ko/fnug): 터미널에서 린트, 테스트 및 기타 명령을 동시에 실행하도록 설계된 TUI 및 멀티플렉서
@@ -2224,7 +2213,6 @@ x install <package>
 - [hyper](/ko/hyper): Hyper는 Electron 기반 터미널입니다
 - [hzfind](/ko/hzfind): Hetzner 전용 서버 경매에서 가장 좋은 딜을 찾는 TUI이며, PassMark CPU 벤치마크가 내장되어 있습니다
 - [jira-cli](/ko/jira-cli): 🔥 기능이 풍부한 대화형 Jira 명령줄 도구
-- [jonas-grgt-ktea](/ko/jonas-grgt-ktea): Kafka용 TUI 클라이언트
 - [jql](/ko/jql): JSON Query Language CLI 도구
 - [kanban-python](/ko/kanban-python): 생산성을 높여주는 Python으로 작성된 터미널 칸반 애플리케이션 🚀
 - [kaskade](/ko/kaskade): Kaskade는 Apache Kafka를 위한 텍스트 사용자 인터페이스(TUI)입니다
@@ -2237,9 +2225,7 @@ x install <package>
 - [lsix](/ko/lsix): "ls"와 비슷하지만 이미지를 위한 도구입니다. sixel 그래픽으로 터미널에 썸네일을 표시합니다.
 - [lstr](/ko/lstr): Rust로 작성된 빠르고 미니멀한 디렉터리 트리 뷰어.
 - [mac-cleanup-go](/ko/mac-cleanup-go): 캐시와 로그를 스캔하고 크기와 경로를 표시하며, 휴지통으로 옮기기 전에 삭제할 항목을 선택할 수 있는 macOS용 정리 TUI.
-- [macmod-godap](/ko/macmod-godap): LDAP를 위한 완전한 터미널 사용자 인터페이스(TUI).
 - [manly](/ko/manly): 터미널에서 man 페이지를 보기 위한 TUI.
-- [matheus-git-systemd-manager-tui](/ko/matheus-git-systemd-manager-tui): systemd 서비스를 관리하기 위한 TUI 애플리케이션.
 - [mcp-probe](/ko/mcp-probe): Rust로 작성된 Model Context Protocol(MCP) 클라이언트 라이브러리 및 디버깅 도구 모음. MCP 통합 구축을 위한 프로덕션 준비 SDK와 인터랙티브 디버거의 핵심 아키텍처를 모두 제공합니다.
 - [models](/ko/models): AI 모델, 벤치마크, 코딩 에이전트와 AI 제공업체 상태를 둘러보기 위한 TUI 및 CLI.
 - [moribito](/ko/moribito): moribito는 디렉터리 트리, 레코드, 사용자 지정 LDAP 쿼리를 탐색하는 터미널 기반 LDAP 탐색기입니다.
@@ -2259,7 +2245,6 @@ x install <package>
 - [rio](/ko/rio): Rio는 어디서나 실행되도록 설계된 터미널로, Rust로 작성된 네이티브 데스크톱 애플리케이션이나 WebAssembly 기반 브라우저에서도 동작합니다.
 - [screen](/ko/screen): Screen은 하나의 물리적 터미널을 여러 프로세스(보통 대화형 셸) 사이에서 다중화하는 전체 화면 창 관리자입니다
 - [sdrtop](/ko/sdrtop): 소프트웨어 정의 라디오를 위한 터미널 모니터 및 측정 도구로, 실시간 스펙트럼, 워터폴, 복조, 측정 및 SigMF 녹화를 제공
-- [sharkdp-numbat](/ko/sharkdp-numbat): 물리적 차원과 단위를 일급 지원하는 과학 계산을 위한 정적 타입 프로그래밍 언어
 - [snowmachine](/ko/snowmachine): 터미널에서 눈을 내리게 하는 작고 즐겁고 쉬운 방법
 - [spiel](/ko/spiel): 풍부한 스타일의 터미널 프레젠테이션을 만들고 발표하기 위한 CLI 도구이자 프레임워크입니다.
 - [ssh-list](/ko/ssh-list): 🧑‍💻 TUI 인터페이스를 갖춘 SSH 연결 관리자
@@ -2462,12 +2447,12 @@ x install <package>
 - [browser-use](/ko/browser-use): 🌐 AI 에이전트가 웹사이트를 이용할 수 있게 하세요. 온라인 작업을 손쉽게 자동화할 수 있습니다.
 - [browsh](/ko/browsh): Browsh는 완전히 현대적인 텍스트 기반 브라우저입니다.
 - [capture-website-cli](/ko/capture-website-cli): 명령줄에서 웹사이트의 스크린샷을 캡처합니다
+- [chrome](/ko/chrome): Google Chrome는 Google이 만든 빠르고 안전한 웹 브라우저로, Blink 엔진을 사용합니다.
 - [chromium](/ko/chromium): Chromium은 Google Chrome의 오픈 소스 업스트림 프로젝트로, Google의 독점 서비스 없이 동일한 코드를 제공합니다.
 - [ddgr](/ko/ddgr): ddgr는 터미널에서 DuckDuckGo(html 버전)를 검색하는 명령줄 유틸리티입니다
 - [edge](/ko/edge): Microsoft Edge는 Microsoft의 Chromium 브라우저로, Windows와 깊게 통합되어 Copilot AI가 내장되어 있습니다.
 - [elinks](/ko/elinks): ELinks는 뛰어나고 성숙한 기능풍부 텍스트 모드 웹 브라우저(HTTP/FTP/..)입니다.
 - [firefox](/ko/firefox): Firefox는 Mozilla Foundation과 그 자회사 Mozilla Corporation이 개발한 자유 및 오픈 소스 웹 브라우저입니다
-- [google-chrome](/ko/google-chrome): Google Chrome는 Google이 만든 빠르고 안전한 웹 브라우저로, Blink 엔진을 사용합니다.
 - [gotty](/ko/gotty): 터미널을 웹 애플리케이션으로 공유하기
 - [jekyll](/ko/jekyll): Jekyll는 간단하고 블로그를 인식하는 정적 사이트 생성기로, 개인, 프로젝트 또는 조직 사이트에 이상적입니다.
 - [librewolf](/ko/librewolf): LibreWolf는 Mozilla의 모든 추적을 제거하고 개인정보 보호 기본값을 강화한 텔레메트리 없는 Firefox 포크입니다.
@@ -2587,7 +2572,7 @@ x install <package>
 - [wego](/ko/wego): 터미널용 날씨 앱
 - [xlings](/ko/xlings): 프로그래밍, 학습, 튜토리얼 제작을 위한 개발자 도구 모음
 - [zrok](/ko/zrok): OpenZiti를 기반으로 구축된 지리적 규모 확장형 차세대 P2P 공유 플랫폼.
-- [zsh](/ko/zsh): Actually Portable Executables를 지원하도록 패치된 Zsh git://git.code.sf.net/p/zsh/code (업스트림 대기 중)
+- [zsh](/ko/zsh): Zsh는 강력한 대화형 Unix 셸이자 스크립트 인터프리터입니다
 
 ### temp
 

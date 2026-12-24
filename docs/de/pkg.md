@@ -25,7 +25,6 @@ url: /de/pkg.md
 - [llm](/de/llm): Zugriff auf große Sprachmodelle über die Befehlszeile
 - [open-interpreter](/de/open-interpreter): Eine Open-Source-Implementierung des OpenAI Code Interpreter, die lokal läuft
 - [whispercpp](/de/whispercpp): Port des OpenAI-Whisper-Modells in C/C++
-- [chatgpt](/de/chatgpt): Befehlszeileninterface für ChatGPT
 
 ### Build
 

@@ -25,7 +25,6 @@ url: /pl/pkg.md
 - [llm](/pl/llm): Dostęp do dużych modeli językowych z wiersza poleceń
 - [open-interpreter](/pl/open-interpreter): Otwarta implementacja OpenAI Code Interpreter działająca lokalnie
 - [whispercpp](/pl/whispercpp): Port modelu Whisper OpenAI w C/C++
-- [chatgpt](/pl/chatgpt): Interfejs wiersza poleceń dla ChatGPT
 
 ### Budowanie
 

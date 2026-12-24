@@ -25,7 +25,6 @@ url: /ko/pkg.md
 - [llm](/ko/llm): 명령줄에서 대규모 언어 모델에 액세스
 - [open-interpreter](/ko/open-interpreter): 로컬에서 실행되는 OpenAI Code Interpreter의 오픈 소스 구현체
 - [whispercpp](/ko/whispercpp): C/C++로 구현한 OpenAI Whisper 모델 포트
-- [chatgpt](/ko/chatgpt): ChatGPT용 명령줄 인터페이스
 
 ### 빌드
 
