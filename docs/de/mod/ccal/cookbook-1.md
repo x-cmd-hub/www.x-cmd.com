@@ -29,11 +29,10 @@ Diese Ansicht zeigt klar die gregorianischen Daten des laufenden Monats und dane
 
 ::::ul
 :::li **Seitennavigation**: Mit `Ctrl-p` springst du zum vorherigen Monat, mit `Ctrl-n` zum nächsten Monat.
+:::
 :::li **Unscharfe Suche**: Gib gregorianische Daten (z. B. `2023-10-01`), Festnamen (z. B. `Mid-Autumn Festival`, `Qingming`) oder auch unscharfe Stichwörter ein - `fzf` findet sie schnell und macht die Suche deutlich effizienter.
+:::
 :::li **Ansichtswechsel**: Neben der Standard-Tagesansicht bietet x-cmd auch eine **Monatsansicht** und eine **Jahresansicht**. Mit TAB und ENTER wechselst du zwischen den Ansichten.
-:::
-
-:::
 :::
 ::::
 

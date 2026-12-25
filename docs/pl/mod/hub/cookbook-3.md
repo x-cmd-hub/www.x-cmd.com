@@ -109,7 +109,7 @@ Przed wdrożeniem edytuj `deploy.conf` wewnątrz pakietu (a potem uruchom ponown
 
 ### O domenie (SHARE_DOMAIN)
 
-**Dlaczego konfigurować domenę**: jedyną funkcją, na którą ma wpływ, jest **udostępnianie przez subdomeny** — po skonfigurowaniu każdy użytkownik dostaje własną stronę udostępniania pod `username.twoja-domena` (np. `alice.example.com`). Wymaga to powiązania trasy wieloznacznej `*.domena` z Workerem, co działa tylko z domeną hostowaną w Cloudflare; `workers.dev` tego nie obsługuje. Własna domena daje też czystsze adresy (`api.domena` / `hub.domena`) i zdejmuje zależność od domen publicznych takich jak `workers.dev` / `pages.dev` (które są blokowane w niektórych sieciach).
+**Dlaczego konfigurować domenę**: jedyną funkcją, na którą ma wpływ, jest **udostępnianie przez subdomeny** — po skonfigurowaniu każdy użytkownik dostaje własną stronę udostępniania pod `username.your-domain` (np. `alice.example.com`). Wymaga to powiązania trasy wieloznacznej `*.domain` z Workerem, co działa tylko z domeną hostowaną w Cloudflare; `workers.dev` tego nie obsługuje. Własna domena daje też czystsze adresy (`api.domain` / `hub.domain`) i zdejmuje zależność od domen publicznych takich jak `workers.dev` / `pages.dev` (które są blokowane w niektórych sieciach).
 
 **Bez domeny**: wszystko działa. Backend działa pod `<worker>.workers.dev`, a frontend pod `<project>.pages.dev`; synchronizacja, pliki, udostępnianie ścieżek przez `/s/:id` i wszystkie pozostałe funkcje podstawowe działają bez problemów — niedostępne jest tylko udostępnianie przez subdomeny. Jeśli kupisz domenę później, umieść ją w Cloudflare, ustaw `SHARE_DOMAIN` i uruchom ponownie `bash deploy.sh`, aby ją włączyć.
 

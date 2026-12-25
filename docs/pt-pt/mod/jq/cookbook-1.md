@@ -1,0 +1,149 @@
+---
+url: /pt-pt/mod/jq/cookbook-1.md
+---
+
+# x jq (1): ferramenta interativa de exploração de dados JSON
+
+## 1. Introdução: desafios e soluções para o processamento de dados JSON
+
+No desenvolvimento de software moderno, o JSON (JavaScript Object Notation) virou o padrão de facto para troca de dados. No entanto, processar diretamente grandes volumes de dados JSON pode ser muito trabalhoso, especialmente em ambientes de linha de comandos. O `jq` é uma poderosa ferramenta de linha de comandos para processamento de JSON que permite consultar, transformar e filtrar dados JSON usando uma DSL (Domain-Specific Language) no estilo de programação funcional.
+
+Embora o `jq` seja poderoso, a sua sintaxe imperativa e as expressões complexas podem ter uma curva de aprendizagem para quem está a começar. Para resolver isso, o site [jqplay.org](https://jqplay.org) e a solução de linha de comandos [jqp](https://x-cmd.com/install/jqp) oferecem caminhos interativos para explorar o jq.
+
+::: tip
+O x-cmd oferece uma solução de exploração interativa de JSON mais poderosa
+O `x jq r` deste artigo é uma ferramenta interativa de exploração de dados JSON oferecida pelo x-cmd, construída sobre o `fzf`, com uma experiência de processamento de dados JSON mais intuitiva e eficiente.
+:::
+
+## 2. Principais recursos e vantagens do `x jq r`
+
+O objetivo central do `x jq r` é deixar a exploração de dados JSON mais simples, mais rápida e mais eficiente. Isso é alcançado com os seguintes recursos principais:
+
+:::: ul
+:::li Exploração interativa
+Salta o ciclo de editar e executar: digita ou muda expressões `jq` no `x jq r` e vê a saída na hora — aprendizagem e depuração mais rápidos.
+:::
+:::li Pré-visualização em YAML
+O JSON é universal, mas nem sempre fácil de varrer. O `x jq r` renderiza os resultados como YAML via `yq`; dados aninhados muitas vezes são mais rápidos de ler.
+:::
+:::li Gestão de dependências
+Tu não precisas pré-instalar `jq`, `yq` ou `fzf`. O `x-cmd` os providencia a pedido e mantém o espaço ocupado pequeno.
+:::
+:::li Pesquisa e filtragem difusas
+O `fzf` ajuda-te a saltar para campos ou valores dentro do JSON sem filtragem manual tediosa.
+:::
+::::
+
+## 3. Fluxo de trabalho do `x jq r`: explorar os dados JSON passo a passo
+
+O fluxo de trabalho do `x jq r` é muito simples e intuitivo:
+
+1. **Entrada de dados:** passa os dados JSON para o comando `x jq r` por um pipe.
+
+   ```bash
+   x docker image ls --json | x jq r
+   ```
+
+   Esse comando passa a saída JSON do comando `x docker image ls` como entrada para o `x jq r`.
+
+2. **Entrada da expressão:** o `x jq r` abre a interface do `fzf`. Nela, tu digitas expressões `jq`.
+
+3. **Pré-visualização em tempo real:** conforme tu digitas expressões `jq`, o `x jq r` as executa em tempo real. Expressões válidas aparecem como YAML no `fzf`; as inválidas mostram dicas de erro. Esse feedback ajuda-te a entender as expressões e corrigir os erros rapidamente.
+
+4. **Saída e encerramento:** pressiona `Enter` para sair do `fzf`. A expressão `jq` final é impressa no terminal, para ti reaproveitá-la em outros comandos ou scripts.
+
+## 4. Demonstração: da lista de imagens Docker à extração de atributos específicos
+
+Vamos demonstrar o uso do `x jq r` com um exemplo concreto:
+
+### 4.1. Obter a lista de imagens Docker
+
+Primeiro, usa o comando `x docker image ls --json` para obter a lista JSON das imagens Docker.
+
+```bash
+x docker image ls --json
+```
+
+Esse comando imprime um array JSON com informações sobre todas as imagens Docker.
+
+### 4.2. Explorar os dados com o `x jq r`
+
+Passa os dados JSON para o `x jq r` por um pipe:
+
+```bash
+x docker image ls --json | x jq r
+```
+
+Isso abre a interface do `fzf` e exibe os dados JSON das imagens Docker.
+
+### 4.3. Explorar a estrutura do JSON
+
+:::: ul
+:::li `.` (raiz)
+Digita `.` no `fzf` para ver o documento JSON completo e entender o formato do nível de cima.
+:::
+:::li `.[]` (itens do array)
+Digita `.[]` para percorrer os elementos do array; a UI os percorre um a um.
+:::
+::::
+
+### 4.4. Extrair atributos específicos
+
+:::: ul
+:::li `.[] | .RepoTags` (pipe)
+O `.` lê os campos; o `|` encadeia os passos. Esta expressão lista os `RepoTags` de cada imagem.
+:::
+:::li `.[] | .RepoTags[0]` (índice)
+Pega o índice `0` de `RepoTags` para mostrar a primeira tag de cada imagem.
+:::
+::::
+
+### 4.5. Pré-visualização em tempo real e ajuste
+
+Durante o processo de digitar as expressões `jq`, o `x jq r` exibe os resultados em tempo real, permitindo que tu vejas na hora o efeito das expressões. Se os resultados não atenderem às expectativas, tu podes modificar as expressões a qualquer momento até chegar ao resultado correto.
+
+## 5. Resumo das vantagens: por que escolher o `x jq r`?
+
+:::: ul
+:::li Fácil de começar
+O feedback interativo reduz a curva de aprendizagem do `jq` para quem está a começar.
+:::
+:::li Depuração mais rápida
+Vê os resultados enquanto digita, para que os problemas de JSON apareçam sem precisar repetir comandos.
+:::
+:::li Sem instalações manuais
+O `x-cmd` traz o `jq` / `yq` / `fzf` conforme a necessidade, em vez de ti configurar versões na mão.
+:::
+:::li YAML é mais fácil de varrer
+Estruturas aninhadas costumam ser mais rápidas de ler em YAML do que só no JSON cru.
+:::
+::::
+
+## 6. Leitura complementar: outras ferramentas interativas no ecossistema x-cmd
+
+O `x-cmd` também oferece ferramentas de exploração interativa baseadas em `fzf` para o `yq`, o `find`, o `rg` e outros comandos. Essas ferramentas seguem a mesma filosofia de design: simplificar o trabalho na linha de comandos e melhorar a experiência. Exemplos:
+
+- **`x yq r`**: exploração interativa de YAML, no mesmo espírito do `x jq r`, para dados YAML.
+- **`x find r`**: pesquisa interativa de ficheiros, construída sobre `find` e `fzf`.
+- **`x rg r`**: pesquisa interativa de código, construída sobre `ripgrep` e `fzf`.
+
+## 7. Extensão: o x-cmd instala automaticamente as dependências jq, yq e fzf a pedido
+
+:::: ul
+:::li Prefere binários locais
+Se `jq`, `yq` e `fzf` já estiverem instalados, o `x jq` os usa primeiro.
+:::
+:::li Alternativa: x-cmd pkg
+Quando os binários estão a faltar, o `x-cmd` descarrega as builds do canal pkg que ele gere e depois as executa.
+:::
+:::li Predefinição: sem instalação em todo o sistema
+Fora de ambientes como o Termux, o `x-cmd` evita por defeito colocar ferramentas em caminhos do sistema ou alterar o ambiente global. Fixa uma instalação com `x env use jq`, ou escolhe uma receita com `x i jq`.
+:::
+:::li Desde a v0.6.0: gestores de pacotes do sistema
+Tu podes optar por instalações a pedido via gestor de pacotes do SO (Termux, iSH, Linux em contentor, Homebrew etc.). Esse caminho exige permissão para instalar software.
+:::
+::::
+
+::: warning
+**Observação sobre permissões:** usar o modo de instalação via gestor de pacotes do sistema exige que o utilizador atual tenha permissão direta para instalar software.
+:::

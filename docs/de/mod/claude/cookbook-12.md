@@ -27,7 +27,7 @@ Auf der [API-Schlüssel-Verwaltung von Volcano Ark](https://console.volcengine.c
 Der Coding Plan verwendet einen eigenen Konfigurationsschlüssel namens `codingapikey` (getrennt vom nutzungsbasierten `apikey`):
 
 ```bash
-x doubao --cfg codingapikey=<dein Coding-Plan-API-Schlüssel>
+x doubao --cfg codingapikey=<your Coding Plan API key>
 ```
 
 Der interaktive Assistent erledigt die gesamte Konfiguration in einem Durchgang:
@@ -113,4 +113,4 @@ Zuerst prüfen, ob der Schlüssel korrekt gespeichert ist:
 x doubao --cur codingapikey model
 ```
 
-Meldet die Ausgabe einen fehlenden Schlüssel, `x doubao --cfg codingapikey=<Schlüssel>` erneut ausführen. Schlägt die Authentifizierung trotzdem fehl, sicherstellen, dass das Konto des Schlüssels ein aktives Coding-Plan-Abonnement besitzt und nicht nur Pay-as-you-go-Guthaben.
+Meldet die Ausgabe einen fehlenden Schlüssel, `x doubao --cfg codingapikey=<key>` erneut ausführen. Schlägt die Authentifizierung trotzdem fehl, sicherstellen, dass das Konto des Schlüssels ein aktives Coding-Plan-Abonnement besitzt und nicht nur Pay-as-you-go-Guthaben.

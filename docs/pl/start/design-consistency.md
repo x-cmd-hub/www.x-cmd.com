@@ -33,7 +33,6 @@ Poza modułami env/pkg następujące moduły również korzystają z tych poję�
 | Zarządzanie motywami | [`x theme`](/pl/mod/theme.md), [`x starship`](/pl/mod/starship.md), [`x ohmyposh`](/pl/mod/ohmyposh.md) |
 | Zarządzanie pakietami | [`x pixi`](/pl/mod/pixi.md) ([`x pixi use <pkg>`](/pl/mod/pixi.md)), [`x asdf`](/pl/mod/asdf.md) ([`x asdf use <pkg>`](/pl/mod/asdf.md)), [`x cosmo`](/pl/mod/cosmo.md) ([`x cosmo use <pkg>`](/pl/mod/cosmo.md)) |
 :::
-::::
 
 :::li Dlaczego nie install/setup?
 Celowo unikamy terminów takich jak `install`, `setup` czy nawet `global`. Terminy te są powszechnie używane, ale różne polecenia interpretują je inaczej, co prowadzi do znacznych rozbieżności.

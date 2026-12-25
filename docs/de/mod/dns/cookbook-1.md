@@ -33,11 +33,12 @@ x dns ls
 
 Dieser Befehl zeigt die Ergebnisse standardmäßig als Tabelle. Mit den folgenden Parametern kannst du sie in anderen Formaten ausgeben:
 
-::::ul
-:::: li `--json`: Ergebnisse im JSON-Format ausgeben.
-:::: li `--yml`: Ergebnisse im YAML-Format ausgeben.
-:::: li `--csv`: Ergebnisse im CSV-Format ausgeben.
+:::::ul
+::::li `--json`: Ergebnisse im JSON-Format ausgeben.
 ::::
+::::li `--yml`: Ergebnisse im YAML-Format ausgeben.
+::::
+::::li `--csv`: Ergebnisse im CSV-Format ausgeben.
 
 Beispielsweise, um die Ergebnisse im JSON-Format auszugeben:
 
@@ -48,11 +49,8 @@ x dns ls --json
 ::: tip
 Der Parameter `--json` erleichtert es, die Ergebnisse in Skripten weiterzuverarbeiten.
 :::
-
-
 ::::
-::::
-::::
+:::::
 
 ## DNS-Cache aktualisieren
 

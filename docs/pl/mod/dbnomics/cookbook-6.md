@@ -20,7 +20,7 @@ Codex pobiera historyczne dane o stopach banku centralnego Chin przez alias `bis
 
 ### P: Jak używać aliasów stóp banków centralnych BIS?
 
-Format to `bis.rate.<kod kraju>`:
+Format to `bis.rate.<country code>`:
 
 - `bis.rate.us` — stopa polityczna Fed
 - `bis.rate.cn` — stopa polityczna PBOC
@@ -52,7 +52,7 @@ x dbnomics align bis.rate.us bis.rate.cn bis.rate.eu
 
 ### P: Jakie inne dane udostępnia BIS?
 
-BIS udostępnia również dane o kursach walut w formacie `bis.<kod waluty>`:
+BIS udostępnia również dane o kursach walut w formacie `bis.<currency code>`:
 - `bis.eur` — kurs EUR/USD
 - `bis.cny` — kurs CNY/USD
 - `bis.jpy` — kurs JPY/USD

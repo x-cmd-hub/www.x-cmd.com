@@ -13,19 +13,18 @@ Con x claw puedes convertir Feishu en un **centro de monitorización inteligente
 ::::ul
 :::li Detección automática de anomalías
 Un script en segundo plano se ejecuta en tu servidor; x claw vigila de forma continua la CPU, la memoria, el disco y los tiempos de respuesta de la API, y lanza la alerta en cuanto algo va mal
+:::
 
 :::li Análisis inteligente de logs
 En cuanto detecta una anomalía, x claw recoge los trozos de log relevantes de antes y después, llama a un modelo de lenguaje grande para el análisis de la causa raíz y determina si fue un OOM, un pico de tráfico o un bucle infinito
+:::
 
 :::li Notificaciones con tarjetas de Feishu
 x claw compila el análisis en una tarjeta estructurada: servicio afectado, marca de tiempo, mensaje de error principal, la conclusión de x claw y la acción recomendada, todo de un vistazo
+:::
 
 :::li Control remoto desde el móvil
 Cuando salta la alerta no hace falta abrir un portátil: basta con responder con un comando o pulsar un botón en el grupo de Feishu para lanzar un script en el servidor que reinicie el servicio o haga cualquier otra operación
-:::
-:::
-
-:::
 :::
 ::::
 

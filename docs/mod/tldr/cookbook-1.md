@@ -26,12 +26,14 @@ Even cooler, `x tldr` integrates the powerful fuzzy search tool `fzf`! Using the
 
 ::::ul
 :::li **System Switching**: Press `Ctrl-a` to quickly toggle between showing all system commands or only commands for your current system, meeting different platform query needs.
+:::
 :::li **View Switching**: Through `<TAB>` or `Ctrl-s`, you can cycle through three view modes—compact single-line, key info, and full list—to find the browsing style that suits you best.
+:::
 :::li **Layout Customization**: `Ctrl-r` lets you freely switch the preview window layout (hidden/bottom/right), while `Ctrl-w` controls whether preview content wraps, creating a personalized experience.
+:::
 :::li **Real-time Preview**: The right panel displays real-time tldr content for the selected command, allowing you to preview usage without leaving the current interface, then press Enter for detailed view.
+:::
 ::::
-
-::::ul
 
 - **x tldr**
 
@@ -41,7 +43,6 @@ Even cooler, `x tldr` integrates the powerful fuzzy search tool `fzf`! Using the
 
   Since tldr data sources are hosted on GitHub, access may be restricted in China. The x-cmd team has compressed and packaged the data by language using xz and hosted it on Gitee, greatly improving download speed and experience for domestic users.
 
-::::
 
 ## Hands-On Practice: Easily Master Git Commands
 

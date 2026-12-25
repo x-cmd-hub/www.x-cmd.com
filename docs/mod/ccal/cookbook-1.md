@@ -29,8 +29,11 @@ This interface clearly displays the current month's Gregorian dates, with corres
 
 ::::ul
 :::li **Page Navigation**: Use `Ctrl-p` to jump to the previous month, `Ctrl-n` to jump to the next month.
+:::
 :::li **Fuzzy Search**: Input Gregorian dates (e.g., `2023-10-01`), festival names (e.g., `Mid-Autumn Festival`, `Qingming`), or even fuzzy keywords. `fzf` can quickly locate them, greatly improving search efficiency.
+:::
 :::li **View Switching**: Besides the default day view, x-cmd also provides **month view** and **year view**. You can switch between different views using TAB and ENTER.
+:::
 ::::
 
 ### Monthly Solar Terms and Holiday Overview (Month View)

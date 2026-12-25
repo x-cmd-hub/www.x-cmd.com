@@ -28,7 +28,9 @@ W tym interfejsie:
 
 ::::ul
 :::li **Wyszukiwanie w czasie rzeczywistym**: wpisz znaki, aby filtrować listę pakietów w czasie rzeczywistym.
+:::
 :::li **Podgląd informacji**: po wybraniu pakietu prawe okno wyświetla wynik `dnf info`, dzięki czemu szybko rozumiesz szczegóły pakietu.
+:::
 :::li **Wybór działania**: po naciśnięciu Enter i wybraniu pakietu pojawia się menu, z którego wybierasz następne działanie:
    - **Install**: instaluje wybrany pakiet.
    - **Reinstall**: instaluje ponownie wybrany pakiet.
@@ -37,12 +39,9 @@ W tym interfejsie:
    - **dnf --help**: wyświetla natywną pomoc dnf.
    - **EXIT**: wyjście.
 :::
+::::
 
 Ten interaktywny interfejs bardzo upraszcza znajdowanie i instalowanie nowego oprogramowania, zwłaszcza gdy nie jesteś pewien dokładnej nazwy pakietu.
-
-:::
-:::
-::::
 
 ## Wygodne zarządzanie źródłem mirror
 
@@ -81,21 +80,20 @@ x dnf mirror set ali
 
 ::::ol
 :::li **Kopia zapasowa**: wykonuje kopię bieżących plików `/etc/yum.repos.d/fedora.repo` i `/etc/yum.repos.d/fedora-updates.repo` (na wypadek potrzeby przywrócenia).
+:::
 :::li **Modyfikacja konfiguracji**: modyfikuje pliki konfiguracyjne repozytoriów, zakomentowuje linie `metalink`, włącza i modyfikuje `baseurl`, aby wskazywał na odpowiedni adres mirrora Aliyun.
+:::
 :::li **Obsługa uprawnień**: jeśli bieżący użytkownik nie ma bezpośrednich uprawnień do modyfikacji plików konfiguracyjnych, `x dnf` zapyta i użyje `sudo`, aby wykonać modyfikację.
+:::
 :::li **Odświeżenie pamięci podręcznej**: automatycznie wykonuje `dnf clean all` i `dnf makecache --refresh`, aby wyczyścić starą pamięć podręczną i zastosować nowe źródło mirror.
 :::
+::::
 
 ::: warning
 Przełączenie źródła mirror zmodyfikuje pliki konfiguracji repozytoriów systemu. Upewnij się, że rozumiesz skutek tych zmian, zanim przejdziesz dalej. `x dnf` automatycznie tworzy kopię zapasową oryginalnych plików konfiguracyjnych; w razie potrzeby możesz je przywrócić ręcznie.
 :::
 
 Podobnie możesz zastąpić `ali` przez `tuna`, `huawei` lub inne kody wypisane przez `x dnf mirror ls`, aby przejść na odpowiednie źródło mirror.
-
-:::
-:::
-:::
-::::
 
 ## Podsumowanie
 

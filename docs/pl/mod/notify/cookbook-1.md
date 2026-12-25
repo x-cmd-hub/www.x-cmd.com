@@ -83,7 +83,7 @@ Wpisz polecenia `x notify` bezpośrednio do promptu Agenta lub definicji skill. 
 
 ```bash
 # Wariant łańcuuchowy
-x claude -p "długie zadanie" && x notify --title "Agent" "gotowe"
+x claude -p "długie zadanie" && x notify --title "Agent" "done"
 
 # Wariant w treści promptu
 Po zakończeniu zadania uruchom x notify --title "Zadanie agenta" "Zadanie ukończone"

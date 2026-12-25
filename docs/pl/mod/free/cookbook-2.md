@@ -200,7 +200,7 @@ Kiedy jednak wdrożyliśmy kod na **Macu 128GiB**, problem stał się nie do pod
 1. **Podejrzenie błędu obliczeń**: sprawdziliśmy skrypty AWK i potwierdziliśmy brak przepełnienia ani problemów z zaokrąglaniem
 2. **Podejrzenie pominięcia w vm_stat**: porównaliśmy `vm_stat` z `sysctl hw.memsize` i potwierdziliśmy, że ta ostatnia wartość rzeczywiście wynosi 128GiB
 3. **Kluczowe odkrycie**: `sysctl hw.memsize_usable` zwracał **126,1GiB**
-4. **Prawda wyszła na jaw**: `hw.memsize - hw.memsize_usable = 1,9GiB` — dokładnie brakująca wartość
+4. **Prawda wyszła na jaw**: `hw.memsize - hw.memsize_usable = 1.9GiB` — dokładnie brakująca wartość
 
 **Czym jest pamięć zarezerwowana przez sprzęt?**
 ```

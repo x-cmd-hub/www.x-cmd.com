@@ -20,7 +20,7 @@ Codex nutzt den Alias `imf.us.gdp`, um die US-GDP-Wachstumsdaten aus IMF WEO dir
 
 ### Q: Wie nutze ich dynamische IMF-WEO-Aliase?
 
-Das Format lautet `imf.<Ländercode>.<Indikatorsuffix>`:
+Das Format lautet `imf.<country code>.<indicator suffix>`:
 
 - `imf.us.gdp` - US-BIP (USD)
 - `imf.us.gdp.growth` - US-BIP-Wachstum (% Änderung)

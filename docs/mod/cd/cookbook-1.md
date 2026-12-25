@@ -34,5 +34,7 @@ The `c` command preserves the original usage habits of the `cd` command. Transit
 
 ::::ul
 :::li `c ..` - Jump to parent directory
+:::
 :::li `c -` - Switch to previous directory
+:::
 ::::

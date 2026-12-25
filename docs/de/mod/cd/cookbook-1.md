@@ -34,8 +34,7 @@ Der Befehl `c` übernimmt die gewohnte Nutzung des `cd`-Befehls. Der Umstieg von
 
 ::::ul
 :::li `c ..` - Zum übergeordneten Verzeichnis springen
-:::li `c -` - Zum vorherigen Verzeichnis wechseln
 :::
-
+:::li `c -` - Zum vorherigen Verzeichnis wechseln
 :::
 ::::

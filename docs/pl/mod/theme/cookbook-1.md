@@ -27,7 +27,7 @@ x theme
 
 ## Podgląd aktualnie używanego motywu
 
-Nazwy motywów przyjmują format `<schemat_komponentów/schemat_kolorów>`, na przykład `el/1`, `el/blue-2`.
+Nazwy motywów przyjmują format `<component_scheme/color_scheme>`, na przykład `el/1`, `el/blue-2`.
 
 `el` oznacza schemat kombinacji komponentów, `blue` oznacza odcień niebieski jako dominujący, `1` oznacza jaśniejsze kolory, a `2` — ciemniejsze.
 

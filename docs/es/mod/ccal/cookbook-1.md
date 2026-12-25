@@ -29,11 +29,10 @@ Esta vista muestra claramente las fechas gregorianas del mes actual y, junto a e
 
 ::::ul
 :::li **Navegación por páginas**: usa `Ctrl-p` para saltar al mes anterior y `Ctrl-n` para saltar al mes siguiente.
+:::
 :::li **Búsqueda difusa**: escribe fechas gregorianas (por ejemplo, `2023-10-01`), nombres de festividades (como `Mid-Autumn Festival`, `Qingming`) o incluso palabras clave difusas; `fzf` las localiza enseguida y la búsqueda gana mucha eficiencia.
+:::
 :::li **Cambio de vista**: además de la vista diaria por defecto, x-cmd ofrece una **vista mensual** y una **vista anual**. Cambia entre vistas con TAB y ENTER.
-:::
-
-:::
 :::
 ::::
 

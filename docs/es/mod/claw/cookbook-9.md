@@ -24,19 +24,18 @@ Con la integración de plataformas IM y la capacidad de ejecución de AI Agents 
 ::::ul
 :::li Recolección de datos
 Con tareas programadas, se capturan automáticamente los temas financieros de X, Reddit y Xueqiu antes de la apertura del mercado cada día
+:::
 
 :::li Análisis con IA
 Dejo que la IA filtre las noticias relacionadas con mis posiciones (renovables, semiconductores, consumo) y descarte el ruido irrelevante
+:::
 
 :::li Generación de recomendaciones
 La IA combina el sentimiento con los patrones técnicos y ofrece recomendaciones graduadas: "Vale la pena seguir de cerca / Vigilar / Ignorar por ahora"
+:::
 
 :::li Archivo en Feishu
 Los resultados finales se escriben automáticamente en la tabla multidimensional de Feishu, con el nombre de la acción, la descripción del evento, la puntuación de sentimiento y la acción recomendada
-:::
-:::
-
-:::
 :::
 ::::
 

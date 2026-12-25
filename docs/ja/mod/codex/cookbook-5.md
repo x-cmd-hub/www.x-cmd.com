@@ -9,7 +9,7 @@ url: /ja/mod/codex/cookbook-5.md
 ## クイックスタート
 
 ```bash
-x doubao --cfg codingapikey=<Coding Plan の API キー>
+x doubao --cfg codingapikey=<your Coding Plan API key>
 x codex doubao
 ```
 
@@ -20,7 +20,7 @@ x codex doubao
 キーを設定ファイルに保存したくない場合は、環境変数で渡すこともできます。
 
 ```bash
-export DOUBAO_API_KEY="<Coding Plan の API キー>"
+export DOUBAO_API_KEY="<your Coding Plan API key>"
 x codex doubao
 ```
 
@@ -79,7 +79,7 @@ Volcano Engine のサブスクリプションサービスです。固定の月�
 
 :::details デフォルトモデルは何ですか？切り替え方法は？ {open}
 
-デフォルトは `doubao-seed-evolving` で、タスクに応じて適切な配下モデルへ振り分ける Ark の Auto モデルです。切り替えるには `x doubao --cfg model=<モデル名>` を実行します（例: `x doubao --cfg model=deepseek-v4-pro`）。次回の `x codex doubao` 起動時に反映されます。
+デフォルトは `doubao-seed-evolving` で、タスクに応じて適切な配下モデルへ振り分ける Ark の Auto モデルです。切り替えるには `x doubao --cfg model=<model>` を実行します（例: `x doubao --cfg model=deepseek-v4-pro`）。次回の `x codex doubao` 起動時に反映されます。
 :::
 
 :::details ChatGPT アカウントは必要ですか？中国国内からそのまま使えますか？ {open}

@@ -20,7 +20,7 @@ Codex はエイリアス `imf.us.gdp` を使って IMF WEO の米国 GDP 成長�
 
 ### Q: IMF WEO の動的エイリアスはどう使う？
 
-形式は `imf.<国コード>.<指標サフィックス>` です:
+形式は `imf.<country code>.<indicator suffix>` です:
 
 - `imf.us.gdp` - 米国の GDP (USD)
 - `imf.us.gdp.growth` - 米国 GDP 成長率 (変化率 %)

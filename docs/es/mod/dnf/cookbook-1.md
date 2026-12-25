@@ -28,7 +28,9 @@ En esta interfaz:
 
 ::::ul
 :::li **Búsqueda en tiempo real**: escribe caracteres para filtrar la lista de paquetes al momento.
+:::
 :::li **Vista previa**: cuando seleccionas un paquete, la ventana de la derecha muestra la salida de `dnf info`, para que entiendas enseguida los detalles del paquete.
+:::
 :::li **Elegir acción**: tras pulsar Enter para seleccionar un paquete, aparece un menú con la siguiente acción:
    - **Install**: instala el paquete seleccionado.
    - **Reinstall**: reinstala el paquete seleccionado.
@@ -37,12 +39,9 @@ En esta interfaz:
    - **dnf --help**: muestra la ayuda nativa de dnf.
    - **EXIT**: salir.
 :::
+::::
 
 Esta interfaz interactiva simplifica mucho el proceso de encontrar e instalar software nuevo, especialmente cuando no sabes el nombre exacto del paquete.
-
-:::
-:::
-::::
 
 ## Comoda gestión de espejos
 
@@ -81,21 +80,20 @@ x dnf mirror set ali
 
 ::::ol
 :::li **Copia de seguridad**: hace una copia de los archivos actuales `/etc/yum.repos.d/fedora.repo` y `/etc/yum.repos.d/fedora-updates.repo` (por si necesitas restaurarlos).
+:::
 :::li **Modificar la configuración**: modifica los archivos de configuración de los repositorios, comenta las líneas `metalink`, habilita y modifica `baseurl` para que apunte a la dirección del espejo de Aliyun correspondiente.
+:::
 :::li **Permisos**: si el usuario actual no tiene permiso directo para modificar los archivos de configuración, `x dnf` pregunta y usa `sudo` para ejecutar la modificación.
+:::
 :::li **Actualizar la caché**: ejecuta automáticamente `dnf clean all` y `dnf makecache --refresh` para limpiar la caché antigua y aplicar el nuevo espejo.
 :::
+::::
 
 ::: warning
 Cambiar de espejo modifica los archivos de configuración de los repositorios del sistema. Asegúrate de entender el impacto de estos cambios antes de continuar. `x dnf` hace una copia de seguridad automática de los archivos de configuración originales; puedes restaurarlos a mano si lo necesitas.
 :::
 
 De igual forma, puedes sustituir `ali` por `tuna`, `huawei` o cualquier otro código que liste `x dnf mirror ls` para cambiar al espejo correspondiente.
-
-:::
-:::
-:::
-::::
 
 ## Resumen
 

@@ -20,7 +20,7 @@ Codex używa aliasu `imf.us.gdp`, aby bezpośrednio odnaleźć dane o wzroście 
 
 ### P: Jak używać dynamicznych aliasów IMF WEO?
 
-Format to `imf.<kod kraju>.<przyrostek wskaźnika>`:
+Format to `imf.<country code>.<indicator suffix>`:
 
 - `imf.us.gdp` — PKB USA (USD)
 - `imf.us.gdp.growth` — wzrost PKB USA (% zmiany)

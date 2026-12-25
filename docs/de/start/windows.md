@@ -8,8 +8,8 @@ url: /de/start/windows.md
 
 ## x-cmd installieren
 
-::::ol
-:::li Methode 1: Installation per Shell-Skript (für Nutzer der Kommandozeile)
+:::::ol
+::::li Methode 1: Installation per Shell-Skript (für Nutzer der Kommandozeile)
 Geeignet für WSL, Git-Bash (Git-For-Windows), Cygwin und MinGw. Die Installationsmethode ist dieselbe wie bei der [Installation unter Linux](/de/start/linux.md):
 
 ::: code-group
@@ -28,9 +28,9 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - `x-cmd` läuft auf `WSL1`, die Entwicklung von `WSL1` steht aber still und das PKG-System ist nicht auf `WSL1` abgestimmt. Empfohlen wird `WSL2`
 - `x-cmd` ist für `Git-Bash` leistungsoptimiert, durch seine Mechanik gibt es im Vergleich zu `WSL2` aber weiterhin noch Leistungsunterschiede
 :::
-:::
+::::
 
-:::li Methode 2: Installation per `x-cmd.bat` (für Einsteiger in die Kommandozeile)
+::::li Methode 2: Installation per `x-cmd.bat` (für Einsteiger in die Kommandozeile)
 [`x-cmd.bat`](https://get.x-cmd.com/x-cmd.bat) ist ein Batch-Skript, das eigens für Windows-Nutzer vorbereitet wurde und keine Administratorrechte braucht:
 
 1. [`x-cmd.bat` herunterladen](https://get.x-cmd.com/x-cmd.bat)
@@ -46,9 +46,9 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - Das von der offiziellen x-cmd-Website (HTTPS) geladene `x-cmd.bat` hat seinen Open-Source-Code auf [GitHub](https://github.com/x-cmd/get/blob/main/x-cmd.bat)
 - Wir streben eine Windows-SmartScreen-Zertifizierung an. Bis dahin musst du die Blockierung manuell erlauben
 :::
-:::
+::::
 
-:::li Methode 3: Installation per PowerShell-Skript (für PowerShell-Nutzer)
+::::li Methode 3: Installation per PowerShell-Skript (für PowerShell-Nutzer)
 ```powershell
 [System.Text.Encoding]::GetEncoding("utf-8").GetString($(Invoke-WebRequest -Uri "https://get.x-cmd.com/x-cmd.ps1").RawContentStream.ToArray()) | Invoke-Expression
 ```
@@ -61,8 +61,8 @@ Dieses Skript lädt automatisch `x-cmd.bat` herunter, führt die Installation au
 - Richtlinie so ändern, dass Skripte laufen dürfen: [`Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 - Referenz: [PowerShell Execution Policies](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.4), [Set-ExecutionPolicy Dokumentation](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 :::
-:::
 ::::
+:::::
 
 ## Häufige Installationsprobleme
 

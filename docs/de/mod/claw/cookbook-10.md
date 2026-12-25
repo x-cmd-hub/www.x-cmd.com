@@ -13,19 +13,18 @@ Mit x claw kannst du Feishu in eine **intelligente Monitoring-Zentrale** verwand
 ::::ul
 :::li Automatische Anomalieerkennung
 Ein Hintergrundskript läuft auf deinem Server; x claw überwacht kontinuierlich CPU, Arbeitsspeicher, Festplatte und API-Antwortzeiten — und löst den Alarm aus, sobald etwas schiefgeht
+:::
 
 :::li Intelligente Log-Analyse
 Sobald eine Anomalie erkannt wird, holt x claw die relevanten Log-Ausschnitte davor und danach, ruft ein großes Sprachmodell für die Ursachenanalyse hinzu — und klärt, ob es ein OOM, ein Traffic-Spike oder eine Endlosschleife war
+:::
 
 :::li Feishu-Karten-Benachrichtigungen
 x claw verdichtet die Analyse zu einer strukturierten Karte: betroffener Dienst, Zeitstempel, zentrale Fehlermeldung, x claws Fazit und die empfohlene Maßnahme — alles auf einen Blick
+:::
 
 :::li Fernsteuerung vom Handy
 Wenn der Alarm auslöst, musst du keinen Laptop aufklappen — antworte einfach mit einem Befehl oder tippe in der Feishu-Gruppe auf eine Schaltfläche, um ein Skript auf dem Server für den Neustart oder andere Operationen auszulösen
-:::
-:::
-
-:::
 :::
 ::::
 

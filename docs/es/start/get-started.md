@@ -21,8 +21,8 @@ Gestor de paquetes integrado con **más de 500 herramientas**, sin necesidad de 
 
 ## Tres pasos para empezar
 
-::::ol
-:::li Paso 1 · Instalar X-CMD
+:::::ol
+::::li Paso 1 · Instalar X-CMD
 
 Ejecuta este comando en tu terminal:
 
@@ -41,9 +41,9 @@ Ya puedes usar el comando `x` directamente, por ejemplo:
 :::
 
 👉 Para más métodos de instalación, consulta la [Guía de instalación](/es/start/.md) y [x-install Primeros pasos](/es/install/get-started.md)
-:::
+::::
 
-:::li Paso 2 · Autocompletado
+::::li Paso 2 · Autocompletado
 
 X-CMD viene con autocompletado de serie:
 - Pulsa <kbd>Tab</kbd> para completar comandos y opciones
@@ -55,9 +55,9 @@ Para actualizar a mano los recursos de completado:
 ```sh
 x advise man update
 ```
-:::
+::::
 
-:::li Paso 3 · Domina la línea de comandos
+::::li Paso 3 · Domina la línea de comandos
 
 **🎨 Embellece tu terminal** Prueba más de 130 temas de prompt:
 
@@ -86,8 +86,8 @@ x chat --init
 # Envía una petición al LLM
 @ "¿Cómo configuro MySQL persistente en Docker?"
 ```
-:::
 ::::
+:::::
 
 ## Actualizar y desinstalar
 

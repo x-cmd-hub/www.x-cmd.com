@@ -27,7 +27,7 @@ x theme
 
 ## Ver el tema que estás usando
 
-Los nombres de los temas siguen el formato `<combinación_de_componentes/esquema_de_color>`, como `el/1` o `el/blue-2`.
+Los nombres de los temas siguen el formato `<component_scheme/color_scheme>`, como `el/1` o `el/blue-2`.
 
 `el` representa la combinación de componentes, `blue` indica que el tono principal es el azul, `1` representa colores más claros y `2` colores más oscuros.
 

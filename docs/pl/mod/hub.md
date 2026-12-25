@@ -175,7 +175,7 @@ Dla bieżącego użytkownika x-cmd pozwala użyć `me` zamiast nazwy użytkownik
 
 
 
-Moduł hub jest ściśle zintegrowany z x-cmd. Użytkownicy mogą uruchamiać pliki chmurowe, używając polecenia `x` w formacie `<nazwa_użytkownika|alias>:<ścieżka_pliku>`. Na przykład `x me:example.sh` uruchamia plik chmurowy example.sh.
+Moduł hub jest ściśle zintegrowany z x-cmd. Użytkownicy mogą uruchamiać pliki chmurowe, używając polecenia `x` w formacie `<username|alias>:<file path>`. Na przykład `x me:example.sh` uruchamia plik chmurowy example.sh.
 
 ## Podpolecenia
 

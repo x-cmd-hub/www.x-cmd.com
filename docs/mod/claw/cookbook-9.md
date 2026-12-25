@@ -24,12 +24,15 @@ With x claw's IM platform integration and AI Agent execution capabilities, I bui
 ::::ul
 :::li Data Collection
 Through scheduled tasks, automatically capture financial hotspots from X, Reddit, Xueqiu before market open each day
+:::
 
 :::li AI Analysis
 Let AI filter news related to my positions (new energy, semiconductors, consumer), filtering out irrelevant noise
+:::
 
 :::li Investment Recommendation Generation
 AI combines sentiment and technical patterns, giving tiered recommendations: "Worth a closer look / Watch / Ignore for now"
+:::
 
 :::li Feishu Archive
 Final results automatically written to Feishu multi-dimensional table, including stock name, event description, sentiment score, recommended action

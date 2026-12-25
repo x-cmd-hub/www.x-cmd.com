@@ -33,7 +33,6 @@ env/pkg 모듈을 비롯해 다음 모듈들도 이 개념을 씁니다:
 | 테마 관리 | [`x theme`](/ko/mod/theme.md), [`x starship`](/ko/mod/starship.md), [`x ohmyposh`](/ko/mod/ohmyposh.md) |
 | 패키지 관리 | [`x pixi`](/ko/mod/pixi.md) ([`x pixi use <pkg>`](/ko/mod/pixi.md)), [`x asdf`](/ko/mod/asdf.md) ([`x asdf use <pkg>`](/ko/mod/asdf.md)), [`x cosmo`](/ko/mod/cosmo.md) ([`x cosmo use <pkg>`](/ko/mod/cosmo.md)) |
 :::
-::::
 :::li 왜 install/setup이 아닌가?
 `install`, `setup`, 심지어 `global` 같은 용어를 일부러 피했습니다. 이 용어들은 널리 쓰이지만 명령어마다 해석이 달라 큰 편차가 생깁니다.
 

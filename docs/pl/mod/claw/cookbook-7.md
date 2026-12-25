@@ -13,15 +13,14 @@ Dzięki x claw możesz zamienić Feishu w **asystenta operacyjnego**.
 ::::ul
 :::li Filtrowanie komentarzy i wiadomości
 AI korzysta z Agent Browser, aby automatycznie czytać komentarze i wiadomości prywatne na różnych platformach i klasyfikować je według z góry ustalonych reguł
+:::
 
 :::li Analiza danych wideo
 Regularnie eksportuj dane wideo ze wszystkich platform (wyświetlenia, polubienia, komentarze, udostępnienia), a AI je analizuje: które filmy wypadły dobrze, dlaczego i na czym skupia się opinia użytkowników
+:::
 
 :::li Generowanie automatycznych odpowiedzi
 W przypadku typowych pytań AI generuje szkice odpowiedzi, które po potwierdzeniu można wysłać jednym kliknięciem, utrzymując wysoki wskaźnik odpowiedzi
-:::
-:::
-
 :::
 ::::
 

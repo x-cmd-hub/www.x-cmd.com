@@ -32,7 +32,6 @@ Neben den Modulen env/pkg verwenden auch die folgenden Module diese Konzepte:
 | Theme-Verwaltung | [`x theme`](/de/mod/theme.md), [`x starship`](/de/mod/starship.md), [`x ohmyposh`](/de/mod/ohmyposh.md) |
 | Paketverwaltung | [`x pixi`](/de/mod/pixi.md) ([`x pixi use <pkg>`](/de/mod/pixi.md)), [`x asdf`](/de/mod/asdf.md) ([`x asdf use <pkg>`](/de/mod/asdf.md)), [`x cosmo`](/de/mod/cosmo.md) ([`x cosmo use <pkg>`](/de/mod/cosmo.md)) |
 :::
-::::
 :::li Warum nicht install/setup?
 Bewusst vermeiden wir Begriffe wie `install`, `setup` oder sogar `global`. Diese werden häufig verwendet, aber von verschiedenen Befehlen unterschiedlich ausgelegt, was zu deutlichen Abweichungen führt.
 

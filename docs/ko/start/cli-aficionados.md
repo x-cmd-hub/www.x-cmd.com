@@ -20,7 +20,7 @@ url: /ko/start/cli-aficionados.md
 :::
 
 :::li 가벼운 스크립트 CLI
-자주 쓰는 명령줄 기능을 모아 더 가볍고 효율적인 방식으로 제공합니다. [`x theme`](/ko/mod/theme.md), [`x tldr`](/ko/mod/tldr.md), [`x ws`](/ko/mod/ws.md), [`x openai](/ko/mod/openai.md) 등
+자주 쓰는 명령줄 기능을 모아 더 가볍고 효율적인 방식으로 제공합니다. [`x theme`](/ko/mod/theme.md), [`x tldr`](/ko/mod/tldr.md), [`x ws`](/ko/mod/ws.md), [`x openai`](/ko/mod/openai.md) 등
 :::
 ::::
 

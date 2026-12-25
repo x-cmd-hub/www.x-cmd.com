@@ -21,8 +21,8 @@ Zintegrowane **usługi chmurowe i moduły AI** zapewniające dostęp do dużych 
 
 ## Trzy kroki na start
 
-::::ol
-:::li Krok 1 · Zainstaluj X-CMD
+:::::ol
+::::li Krok 1 · Zainstaluj X-CMD
 
 Wpisz w terminalu następujące polecenie:
 
@@ -41,9 +41,9 @@ Zacznij używać polecenia `x` bezpośrednio, na przykład:
 :::
 
 👉 Więcej metod instalacji znajdziesz w [Przewodniku instalacji](/pl/start/.md) oraz w [x-install — Szybki start](/pl/install/get-started.md)
-:::
+::::
 
-:::li Krok 2 · Automatyczne uzupełnianie
+::::li Krok 2 · Automatyczne uzupełnianie
 
 X-CMD ma automatyczne uzupełnianie w standardzie:
 - Naciśnij <kbd>Tab</kbd>, aby uzupełnić polecenia i opcje
@@ -55,9 +55,9 @@ Zaktualizuj ręcznie zasoby uzupełniania:
 ```sh
 x advise man update
 ```
-:::
+::::
 
-:::li Krok 3 · Opanuj wiersz poleceń
+::::li Krok 3 · Opanuj wiersz poleceń
 
 **🎨 Upiększ swój terminal** Wypróbuj ponad 130 motywów promptu:
 
@@ -86,8 +86,8 @@ x chat --init
 # Wysyłanie zapytań do LLM
 @ "Jak skonfigurować trwały MySQL w Dockerze?"
 ```
-:::
 ::::
+:::::
 
 ## Aktualizacja i odinstalowanie
 

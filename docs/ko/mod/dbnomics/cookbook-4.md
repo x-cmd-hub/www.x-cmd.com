@@ -20,7 +20,7 @@ Codex 는 별칭 `imf.us.gdp` 로 IMF WEO 미국 GDP 성장률 데이터를 바�
 
 ### Q: IMF WEO 동적 별칭은 어떻게 쓰나요?
 
-형식은 `imf.<국가 코드>.<지표 접미사>` 입니다:
+형식은 `imf.<country code>.<indicator suffix>` 입니다:
 
 - `imf.us.gdp` — 미국 GDP(USD)
 - `imf.us.gdp.growth` — 미국 GDP 성장률(% 변화)

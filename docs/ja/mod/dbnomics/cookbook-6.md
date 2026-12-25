@@ -20,7 +20,7 @@ Codex は `bis.rate.cn` エイリアスで中国の銀行の金利履歴を取�
 
 ### Q: BIS の中央銀行金利エイリアスはどう使いますか？
 
-形式は `bis.rate.<国コード>` です:
+形式は `bis.rate.<country code>` です:
 
 - `bis.rate.us` — Fed の政策金利
 - `bis.rate.cn` — PBOC の政策金利
@@ -54,7 +54,7 @@ x dbnomics align bis.rate.us bis.rate.cn bis.rate.eu
 
 ### Q: BIS にはその他にどんなデータがありますか？
 
-BIS は `bis.<通貨コード>` という形式でも為替レートデータを提供しています:
+BIS は `bis.<currency code>` という形式でも為替レートデータを提供しています:
 
 - `bis.eur` — EUR/USD の為替レート
 - `bis.cny` — CNY/USD の為替レート

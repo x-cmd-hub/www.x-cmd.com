@@ -17,19 +17,18 @@ Pierwsze AI zbiera najnowsze trendy z X, Reddit i GitHub, filtrując je według 
 - **Info Crawl Skill**: zbieranie najnowszych trendów z X, Reddit i GitHub
 - **Topic Filter Skill**: generowanie TOP10 tematów wartych obserwowania, z opisem zdarzenia, głównym kątem i proponowanym tytułem
 - **Quality Audit Skill**: stosowanie stałej metodologii do oceny tematów i odsiewania kątów nieoryginalnych lub nieaktualnych
+:::
 
 :::li Bot generujący artykuły
 Drugie AI pełni rolę „redaktora", generując kompletne szkice artykułów na podstawie listy tematów i stylu pisania
+:::
 
 :::li Bot publikujący
 Trzecie AI korzysta z Agent Browser, aby automatycznie zalogować się na platformę publicznego profilu WeChat i opublikować wygenerowane artykuły jako szkice
 :::
-:::
+::::
 
 Ostatecznym wynikiem są **artykuły na publiczny profil WeChat gotowe do publikacji**.
-
-:::
-::::
 
 ## Podstawowa konfiguracja
 

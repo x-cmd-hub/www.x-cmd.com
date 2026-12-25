@@ -8,8 +8,8 @@ url: /es/start/windows.md
 
 ## Instalar x-cmd
 
-::::ol
-:::li Método 1: instalación con script de shell (para usuarios de línea de comandos)
+:::::ol
+::::li Método 1: instalación con script de shell (para usuarios de línea de comandos)
 Sirve para los entornos WSL, Git-Bash (Git-For-Windows), Cygwin y MinGw. El método de instalación es el mismo que la [instalación en Linux](/es/start/linux.md):
 
 ::: code-group
@@ -28,9 +28,9 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - `x-cmd` puede funcionar en `WSL1`, pero el desarrollo de `WSL1` se ha estancado y el sistema PKG no está adaptado a `WSL1`. Se recomienda usar `WSL2`
 - `x-cmd` tiene optimizaciones de rendimiento para `Git-Bash`, pero por su mecanismo interno sigue habiendo cierta diferencia de rendimiento frente a `WSL2`
 :::
-:::
+::::
 
-:::li Método 2: instalación con el script `x-cmd.bat` (para principiantes en la línea de comandos)
+::::li Método 2: instalación con el script `x-cmd.bat` (para principiantes en la línea de comandos)
 [`x-cmd.bat`](https://get.x-cmd.com/x-cmd.bat) es un script por lotes preparado especialmente para los usuarios de Windows y no requiere privilegios de administrador:
 
 1. [Descarga `x-cmd.bat`](https://get.x-cmd.com/x-cmd.bat)
@@ -46,9 +46,9 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - El `x-cmd.bat` descargado del sitio oficial de x-cmd (HTTPS) tiene su código abierto alojado en [GitHub](https://github.com/x-cmd/get/blob/main/x-cmd.bat)
 - Estamos buscando la certificación de Windows SmartScreen. Por ahora hay que permitirlo manualmente para saltarse el bloqueo
 :::
-:::
+::::
 
-:::li Método 3: instalación con script de PowerShell (para usuarios de PowerShell)
+::::li Método 3: instalación con script de PowerShell (para usuarios de PowerShell)
 ```powershell
 [System.Text.Encoding]::GetEncoding("utf-8").GetString($(Invoke-WebRequest -Uri "https://get.x-cmd.com/x-cmd.ps1").RawContentStream.ToArray()) | Invoke-Expression
 ```
@@ -61,8 +61,8 @@ Este script descarga automáticamente `x-cmd.bat`, ejecuta la instalación y con
 - Cambiar la política para permitir la ejecución de scripts: [`Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 - Referencia: [PowerShell Execution Policies](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.4), [documentación de Set-ExecutionPolicy](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 :::
-:::
 ::::
+:::::
 
 ## Problemas habituales de instalación
 

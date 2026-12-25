@@ -26,12 +26,14 @@ Aún mejor, ¡`x tldr` integra la potente herramienta de búsqueda difusa `fzf`!
 
 ::::ul
 :::li **Cambio de sistema**: Pulsa `Ctrl-a` para alternar rápidamente entre mostrar todos los comandos del sistema o solo los del sistema actual, cubriendo las consultas de distintas plataformas.
+:::
 :::li **Cambio de vista**: Con `<TAB>` o `Ctrl-s` recorres tres modos de vista —compacto en una línea, información clave y lista completa— para encontrar el estilo de navegación que mejor te va.
+:::
 :::li **Personalización del diseño**: `Ctrl-r` te deja cambiar libremente la disposición de la ventana de previsualización (oculta/abajo/derecha), y `Ctrl-w` controla si el contenido se ajusta al ancho, para tener una experiencia a tu medida.
+:::
 :::li **Previsualización en tiempo real**: El panel derecho muestra el contenido tldr del comando seleccionado en tiempo real, así que puedes ver el uso sin salir de la interfaz actual y luego pulsar Enter para ver el detalle.
 :::
-
-::::ul
+::::
 
 - **x tldr**
 
@@ -41,12 +43,6 @@ Aún mejor, ¡`x tldr` integra la potente herramienta de búsqueda difusa `fzf`!
 
   Como las fuentes de datos de tldr están alojadas en GitHub, el acceso puede estar restringido en China. El equipo de x-cmd ha comprimido y empaquetado los datos por idioma usando xz y los ha alojado en Gitee, lo que mejora mucho la velocidad de descarga y la experiencia de los usuarios locales.
 
-::::
-
-:::
-:::
-:::
-::::
 
 ## Práctica: domina los comandos de Git sin esfuerzo
 

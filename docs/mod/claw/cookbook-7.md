@@ -13,9 +13,11 @@ With x claw, you can turn Feishu into an **operations assistant**.
 ::::ul
 :::li Comment and Message Filtering
 AI uses Agent Browser to automatically read comments and private messages across platforms, classifying by preset rules
+:::
 
 :::li Video Data Analysis
 Regularly export video data from all platforms (views, likes, comments, shares), let AI analyze: which videos performed well, why, and where user feedback focuses
+:::
 
 :::li Auto-reply Generation
 For common questions, AI generates reply drafts that can be sent with one click after confirmation, maintaining high response rates

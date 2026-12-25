@@ -8,8 +8,8 @@ url: /ko/start/windows.md
 
 ## x-cmd 설치하기
 
-::::ol
-:::li 방법 1: shell 스크립트 설치 방식 (명령줄 사용자용)
+:::::ol
+::::li 방법 1: shell 스크립트 설치 방식 (명령줄 사용자용)
 WSL, Git-Bash(Git-For-Windows), Cygwin, MinGw 환경에 적합합니다. 설치 방식은 [Linux 설치](/ko/start/linux.md)와 같습니다:
 
 ::: code-group
@@ -28,9 +28,9 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - `x-cmd`는 `WSL1`에서도 동작하지만, `WSL1` 개발은 멈춰 있고 PKG 시스템도 `WSL1`에 맞춰져 있지 않습니다. `WSL2`를 권합니다
 - `x-cmd`는 `Git-Bash`용 성능 최적화가 되어 있지만, 메커니즘 특성상 `WSL2`와 비교하면 여전히 성능 차이가 있습니다
 :::
-:::
+::::
 
-:::li 방법 2: `x-cmd.bat` 스크립트 설치 방식 (명령줄 초보자용)
+::::li 방법 2: `x-cmd.bat` 스크립트 설치 방식 (명령줄 초보자용)
 [`x-cmd.bat`](https://get.x-cmd.com/x-cmd.bat)은 Windows 사용자를 위해 특별히 만든 배치 스크립트로, 관리자 권한이 필요 없습니다:
 
 1. [`x-cmd.bat` 다운로드](https://get.x-cmd.com/x-cmd.bat)
@@ -46,9 +46,9 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - x-cmd 공식 웹사이트(HTTPS)에서 받은 `x-cmd.bat`의 오픈소스 코드는 [GitHub](https://github.com/x-cmd/get/blob/main/x-cmd.bat)에 있습니다
 - 우리는 Windows SmartScreen 인증을 받고 있습니다. 현재는 차단 해제를 위해 수동으로 허용해야 합니다
 :::
-:::
+::::
 
-:::li 방법 3: PowerShell 스크립트 설치 방식 (PowerShell 사용자용)
+::::li 방법 3: PowerShell 스크립트 설치 방식 (PowerShell 사용자용)
 ```powershell
 [System.Text.Encoding]::GetEncoding("utf-8").GetString($(Invoke-WebRequest -Uri "https://get.x-cmd.com/x-cmd.ps1").RawContentStream.ToArray()) | Invoke-Expression
 ```
@@ -61,8 +61,8 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - 스크립트 실행이 가능하도록 정책 변경: [`Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 - 참고: [PowerShell 실행 정책](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.4), [Set-ExecutionPolicy 문서](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 :::
-:::
 ::::
+:::::
 
 ## 자주 만나는 설치 문제
 

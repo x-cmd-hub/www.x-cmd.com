@@ -27,7 +27,7 @@ x theme
 
 ## Aktuell verwendetes Theme ansehen
 
-Theme-Namen folgen dem Format `<Komponentenschema/Farbschema>`, etwa `el/1`, `el/blue-2`.
+Theme-Namen folgen dem Format `<component_scheme/color_scheme>`, etwa `el/1`, `el/blue-2`.
 
 `el` steht für das Komponenten-Kombinationsschema, `blue` für Blau als Hauptton, `1` für hellere und `2` für dunklere Farben.
 

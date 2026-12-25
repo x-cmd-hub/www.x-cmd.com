@@ -33,11 +33,12 @@ x dns ls
 
 This command displays results in table format by default. You can use the following parameters to output results in different formats:
 
-::::ul
-:::: li `--json`: Output results in JSON format.
-:::: li `--yml`: Output results in YAML format.
-:::: li `--csv`: Output results in CSV format.
+:::::ul
+::::li `--json`: Output results in JSON format.
 ::::
+::::li `--yml`: Output results in YAML format.
+::::
+::::li `--csv`: Output results in CSV format.
 
 For example, to output results in JSON format:
 
@@ -48,7 +49,8 @@ x dns ls --json
 ::: tip
 Using the `--json` parameter makes it convenient to process results in scripts.
 :::
-
+::::
+:::::
 
 ## Refresh DNS Cache
 

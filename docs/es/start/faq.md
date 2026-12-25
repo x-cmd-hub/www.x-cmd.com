@@ -92,7 +92,7 @@ Sí, y ese es el objetivo más importante.
 
 1. Como equipo de desarrollo profesional de POSIX Shell, no recomendamos desarrollar con POSIX Shell — hay demasiados problemas de compatibilidad que tener en cuenta
 2. Casi siempre conviene desarrollar con python/node/perl/ruby; estos lenguajes están estandarizados y cuentan con herramientas universales de gestión de paquetes. Los problemas de despliegue los resuelven x-cmd pkg y mod
-3. Una vez escrito el script, en cualquier entorno con x-cmd instalado basta con ejecutar `x <ruta del script>`, y x-cmd resolverá las dependencias automáticamente y lo ejecutará
+3. Una vez escrito el script, en cualquier entorno con x-cmd instalado basta con ejecutar `x <script path>`, y x-cmd resolverá las dependencias automáticamente y lo ejecutará
 
 ## Q5: Sincronización y exportación de la configuración
 

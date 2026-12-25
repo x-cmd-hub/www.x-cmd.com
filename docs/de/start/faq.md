@@ -92,7 +92,7 @@ Ja, und das ist das wichtigste Ziel.
 
 1. Als professionelles Entwicklungsteam für POSIX Shell empfehlen wir, nicht mit POSIX Shell zu entwickeln — es gibt zu viele Kompatibilitätsfragen zu bedenken
 2. In den meisten Fällen entwickelst du mit python/node/perl/ruby; diese Sprachen sind standardisiert und haben universelle Paketmanager. Deployment-Fragen lösen x-cmd pkg und mod
-3. Nachdem du das Skript geschrieben hast, genügt es, in jeder Umgebung mit installiertem x-cmd `x <Skriptpfad>` auszuführen, und x-cmd löst die Abhängigkeiten automatisch auf und führt es aus
+3. Nachdem du das Skript geschrieben hast, genügt es, in jeder Umgebung mit installiertem x-cmd `x <script path>` auszuführen, und x-cmd löst die Abhängigkeiten automatisch auf und führt es aus
 
 ## Q5: Konfigurations-Synchronisierung und -Export
 

@@ -83,7 +83,7 @@ Agent の prompt やスキル定義に直接 `x notify` のコマンドを書い
 
 ```bash
 # コマンドを連結する書き方
-x claude -p "長いタスク" && x notify --title "Agent" "完了"
+x claude -p "長いタスク" && x notify --title "Agent" "done"
 
 # 直接書き込む方式（prompt に記載）
 タスクを完了したら x notify --title "Agent タスク" "タスク完了" を実行して

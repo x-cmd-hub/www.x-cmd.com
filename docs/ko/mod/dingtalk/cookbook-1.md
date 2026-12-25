@@ -51,7 +51,7 @@ x dingtalk send --text "x-cmd 새 버전이 성공적으로 출시되었습니�
 더 정돈된 형식으로 메시지를 보내고 싶다면 Markdown 형식을 쓸 수 있습니다.
 
 ```sh
-x dingtalk send --markdown --title "x-cmd 새 버전 출시" "## ✅ x-cmd 새 버전 v1.0.0 이 성공적으로 출시되었습니다 <at>all</at>\n**x-cmd** 를 설치하신 분들은 빠른 시도로 `x upgrade` 로 업그레이드하세요!\n>웹사이트: [https://x-cmd.com](https://x-cmd.com)\n>GitHub: [github.com/x-cmd/x-cmd](https://github.com/x-cmd/x-cmd)"
+x dingtalk send --markdown --title "x-cmd 새 버전 출시" "## ✅ x-cmd new version v1.0.0 released successfully <at>all</at>\nUsers who have installed **x-cmd**, quickly use `x upgrade` to upgrade!\n>Website: [https://x-cmd.com](https://x-cmd.com)\n>Github: [github.com/x-cmd/x-cmd](https://github.com/x-cmd/x-cmd)"
 ```
 
 ::: warning

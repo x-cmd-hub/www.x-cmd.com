@@ -34,8 +34,7 @@ Polecenie `c` zachowuje oryginalne przyzwyczajenia związane z poleceniem `cd`. 
 
 ::::ul
 :::li `c ..` - Przejdź do katalogu nadrzędnego
-:::li `c -` - Przejdź do poprzedniego katalogu
 :::
-
+:::li `c -` - Przejdź do poprzedniego katalogu
 :::
 ::::

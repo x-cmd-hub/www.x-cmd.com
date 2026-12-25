@@ -29,11 +29,10 @@ Interfejs wyraźnie pokazuje daty gregoriańskie bieżącego miesiąca, a obok n
 
 ::::ul
 :::li **Nawigacja po stronach**: `Ctrl-p` przechodzi do poprzedniego miesiąca, `Ctrl-n` do następnego.
+:::
 :::li **Wyszukiwanie rozmyte**: wpisz datę gregoriańską (np. `2023-10-01`), nazwę święta (np. `Mid-Autumn Festival`, `Qingming`) albo nawet luźne słowo kluczowe. `fzf` szybko je znajdzie, co znacząco podnosi skuteczność wyszukiwania.
+:::
 :::li **Przełączanie widoków**: oprócz domyślnego widoku dnia x-cmd udostępnia także **widok miesiąca** i **widok roku**. Możesz przełączać się między nimi klawiszami TAB i ENTER.
-:::
-
-:::
 :::
 ::::
 

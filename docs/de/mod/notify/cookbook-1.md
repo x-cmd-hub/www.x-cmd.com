@@ -83,7 +83,7 @@ Schreibe `x notify`-Befehle direkt in den Prompt oder die Skill-Definition des A
 
 ```bash
 # Verkettete Variante
-x claude -p "lange Aufgabe" && x notify --title "Agent" "fertig"
+x claude -p "lange Aufgabe" && x notify --title "Agent" "done"
 
 # Inline-Variante (im Prompt formuliert)
 Führe nach Abschluss der Aufgabe x notify --title "Agent-Aufgabe" "Aufgabe abgeschlossen" aus

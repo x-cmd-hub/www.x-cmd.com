@@ -106,7 +106,7 @@ To połączenie Dockera i Snapa świetnie sprawdza się przy wypróbowywaniu cie
 Główne zasady i przebieg mechanizmu `snap` są następujące:
 
 * **Ponowne użycie obrazów i lekkość:** wszystkie aplikacje działają na wspólnym obrazie bazowym `x-cmd/alpine`, który jest bardzo mały i szybko się pobiera.
-* **Pobieranie i kompilowanie na żądanie:** przy wykonywaniu poleceń w formacie `cargo/<projekt>` `snap` automatycznie pobierze kod źródłowy danego projektu w Rustie z GitHuba i skompiluje go oraz uruchomi w kontenerze.
+* **Pobieranie i kompilowanie na żądanie:** przy wykonywaniu poleceń w formacie `cargo/<project>` `snap` automatycznie pobierze kod źródłowy danego projektu w Rustie z GitHuba i skompiluje go oraz uruchomi w kontenerze.
 * **Inteligentny mechanizm cache'owania:**
   * skompilowane pliki binarne są buforowane w lokalnej warstwie obrazu Dockera, dzięki czemu kolejne uruchomienia startują niemal natychmiast;
   * wykorzystujemy mechanizmy cache'owania obrazów Dockera, aby narzędzia takie jak `cargo` i `npm` nie musiały pobierać się wielokrotnie; użytkownik nie musi się też martwić o dokładanie pośrednich warstw obrazu;

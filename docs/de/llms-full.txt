@@ -21656,7 +21656,6 @@ Neben den Modulen env/pkg verwenden auch die folgenden Module diese Konzepte:
 | Theme-Verwaltung | [`x theme`](/de/mod/theme.md), [`x starship`](/de/mod/starship.md), [`x ohmyposh`](/de/mod/ohmyposh.md) |
 | Paketverwaltung | [`x pixi`](/de/mod/pixi.md) ([`x pixi use <pkg>`](/de/mod/pixi.md)), [`x asdf`](/de/mod/asdf.md) ([`x asdf use <pkg>`](/de/mod/asdf.md)), [`x cosmo`](/de/mod/cosmo.md) ([`x cosmo use <pkg>`](/de/mod/cosmo.md)) |
 :::
-::::
 :::li Warum nicht install/setup?
 Bewusst vermeiden wir Begriffe wie `install`, `setup` oder sogar `global`. Diese werden häufig verwendet, aber von verschiedenen Befehlen unterschiedlich ausgelegt, was zu deutlichen Abweichungen führt.
 
@@ -22484,7 +22483,7 @@ Ja, und das ist das wichtigste Ziel.
 
 1. Als professionelles Entwicklungsteam für POSIX Shell empfehlen wir, nicht mit POSIX Shell zu entwickeln — es gibt zu viele Kompatibilitätsfragen zu bedenken
 2. In den meisten Fällen entwickelst du mit python/node/perl/ruby; diese Sprachen sind standardisiert und haben universelle Paketmanager. Deployment-Fragen lösen x-cmd pkg und mod
-3. Nachdem du das Skript geschrieben hast, genügt es, in jeder Umgebung mit installiertem x-cmd `x <Skriptpfad>` auszuführen, und x-cmd löst die Abhängigkeiten automatisch auf und führt es aus
+3. Nachdem du das Skript geschrieben hast, genügt es, in jeder Umgebung mit installiertem x-cmd `x <script path>` auszuführen, und x-cmd löst die Abhängigkeiten automatisch auf und führt es aus
 
 ## Q5: Konfigurations-Synchronisierung und -Export
 
@@ -22799,8 +22798,8 @@ Integrierte **Cloud-Dienste und KI-Module** für Ein-Klick-Zugriff auf große Sp
 
 ## In drei Schritten startklar
 
-::::ol
-:::li Schritt 1 · X-CMD installieren
+:::::ol
+::::li Schritt 1 · X-CMD installieren
 
 Führe im Terminal folgenden Befehl aus:
 
@@ -22819,9 +22818,9 @@ Nutze den Befehl `x` direkt, zum Beispiel:
 :::
 
 👉 Weitere Installationswege findest du im [Installationsleitfaden](/de/start/.md) und in [x-install Schnellstart](/de/install/get-started.md)
-:::
+::::
 
-:::li Schritt 2 · Auto-Vervollständigung
+::::li Schritt 2 · Auto-Vervollständigung
 
 X-CMD bringt die Auto-Vervollständigung bereits mit:
 - Mit <kbd>Tab</kbd> Befehle und Optionen vervollständigen
@@ -22833,9 +22832,9 @@ Vervollständigungsressourcen manuell aktualisieren:
 ```sh
 x advise man update
 ```
-:::
+::::
 
-:::li Schritt 3 · Die Kommandozeile beherrschen
+::::li Schritt 3 · Die Kommandozeile beherrschen
 
 **🎨 Terminal aufwerten** Probiere über 130 Prompt-Themes aus:
 
@@ -22864,8 +22863,8 @@ x chat --init
 # Anfrage an das LLM senden
 @ "Wie richte ich MySQL in Docker persistent ein?"
 ```
-:::
 ::::
+:::::
 
 ## Aktualisieren und deinstallieren
 
@@ -25321,8 +25320,8 @@ url: /de/start/windows.md
 
 ## x-cmd installieren
 
-::::ol
-:::li Methode 1: Installation per Shell-Skript (für Nutzer der Kommandozeile)
+:::::ol
+::::li Methode 1: Installation per Shell-Skript (für Nutzer der Kommandozeile)
 Geeignet für WSL, Git-Bash (Git-For-Windows), Cygwin und MinGw. Die Installationsmethode ist dieselbe wie bei der [Installation unter Linux](/de/start/linux.md):
 
 ::: code-group
@@ -25341,9 +25340,9 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - `x-cmd` läuft auf `WSL1`, die Entwicklung von `WSL1` steht aber still und das PKG-System ist nicht auf `WSL1` abgestimmt. Empfohlen wird `WSL2`
 - `x-cmd` ist für `Git-Bash` leistungsoptimiert, durch seine Mechanik gibt es im Vergleich zu `WSL2` aber weiterhin noch Leistungsunterschiede
 :::
-:::
+::::
 
-:::li Methode 2: Installation per `x-cmd.bat` (für Einsteiger in die Kommandozeile)
+::::li Methode 2: Installation per `x-cmd.bat` (für Einsteiger in die Kommandozeile)
 [`x-cmd.bat`](https://get.x-cmd.com/x-cmd.bat) ist ein Batch-Skript, das eigens für Windows-Nutzer vorbereitet wurde und keine Administratorrechte braucht:
 
 1. [`x-cmd.bat` herunterladen](https://get.x-cmd.com/x-cmd.bat)
@@ -25359,9 +25358,9 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - Das von der offiziellen x-cmd-Website (HTTPS) geladene `x-cmd.bat` hat seinen Open-Source-Code auf [GitHub](https://github.com/x-cmd/get/blob/main/x-cmd.bat)
 - Wir streben eine Windows-SmartScreen-Zertifizierung an. Bis dahin musst du die Blockierung manuell erlauben
 :::
-:::
+::::
 
-:::li Methode 3: Installation per PowerShell-Skript (für PowerShell-Nutzer)
+::::li Methode 3: Installation per PowerShell-Skript (für PowerShell-Nutzer)
 ```powershell
 [System.Text.Encoding]::GetEncoding("utf-8").GetString($(Invoke-WebRequest -Uri "https://get.x-cmd.com/x-cmd.ps1").RawContentStream.ToArray()) | Invoke-Expression
 ```
@@ -25374,8 +25373,8 @@ Dieses Skript lädt automatisch `x-cmd.bat` herunter, führt die Installation au
 - Richtlinie so ändern, dass Skripte laufen dürfen: [`Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 - Referenz: [PowerShell Execution Policies](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.4), [Set-ExecutionPolicy Dokumentation](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 :::
-:::
 ::::
+:::::
 
 ## Häufige Installationsprobleme
 
@@ -30295,13 +30294,12 @@ Das Modul `x btop` bietet einen bequemen Weg, deine Systemressourcen zu überwac
 Führe einfach den folgenden Befehl aus, um `btop` zu starten:
 
 ::::ul
-::: li `x btop` starten
+:::li `x btop` starten
 
 ```bash
 x btop
 ```
 :::
-
 ::::
 
 Damit startet `btop` und zeigt die Systemressourcen in Echtzeit an. Du kannst `btop` mit Maus oder Tastatur bedienen, um genauere Informationen zu sehen.
@@ -30312,13 +30310,12 @@ Damit startet `btop` und zeigt die Systemressourcen in Echtzeit an. Du kannst `b
 Mit dem Parameter `--` kannst du Argumente direkt an `btop` übergeben:
 
 ::::ul
-::: li Flags mit `--` an `btop` übergeben
+:::li Flags mit `--` an `btop` übergeben
 
 ```bash
 x btop -- -h  # Entspricht btop -h, zeigt die Hilfe an
 ```
 :::
-
 ::::
 
 So kannst du alle Funktionen und Optionen von `btop` nutzen.
@@ -30330,11 +30327,8 @@ Wir planen, künftig weitere Funktionen hinzuzufügen, zum Beispiel:
 
 ::::ul
 :::li **Eigene Konfiguration:** Erlaubt Nutzern, Anzeige und Parameter von `btop` anzupassen.
-:::li **Datenexport:** Exportiert die Monitoring-Daten von `btop` in Dateien.
 :::
-
-
-
+:::li **Datenexport:** Exportiert die Monitoring-Daten von `btop` in Dateien.
 :::
 ::::
 
@@ -32325,26 +32319,24 @@ In China ist Codeberg erreichbar
 
 ::::ul
 :::li Gelegentlich nicht erreichbar
+:::
 :::li Keine Diskussion
 :::
+::::
 
 ::: tip
 Codebergs Action ist nicht standardmäßig aktiviert, aber Nutzer können die Aktivierung beantragen.
 :::
 
 
-:::
-::::
-
 ## Codeberg CLI
 
 ::::ul
 :::li Codeberg ist eine Betriebsseite auf Basis der forgejo-Struktur. x-cmd liefert bereits eine CLI für forgejo und gitea.
+:::
 :::li Deshalb haben wir auf dem fjo-Modul aufbauend ein auf Codeberg ausgerichtetes Modul gekapselt -- [cb-Modul](/de/mod/cb.md)
+:::
 :::li Einerseits bleibt es im Konzeptdesign GitHub ähnlich, weshalb auch das cb-Modul von x-cmd dem gh-Modul stark gleicht und Nutzer leicht migrieren können.
-:::
-
-:::
 :::
 ::::
 
@@ -35093,11 +35085,10 @@ Diese Ansicht zeigt klar die gregorianischen Daten des laufenden Monats und dane
 
 ::::ul
 :::li **Seitennavigation**: Mit `Ctrl-p` springst du zum vorherigen Monat, mit `Ctrl-n` zum nächsten Monat.
+:::
 :::li **Unscharfe Suche**: Gib gregorianische Daten (z. B. `2023-10-01`), Festnamen (z. B. `Mid-Autumn Festival`, `Qingming`) oder auch unscharfe Stichwörter ein - `fzf` findet sie schnell und macht die Suche deutlich effizienter.
+:::
 :::li **Ansichtswechsel**: Neben der Standard-Tagesansicht bietet x-cmd auch eine **Monatsansicht** und eine **Jahresansicht**. Mit TAB und ENTER wechselst du zwischen den Ansichten.
-:::
-
-:::
 :::
 ::::
 
@@ -36210,9 +36201,8 @@ Der Befehl `c` übernimmt die gewohnte Nutzung des `cd`-Befehls. Der Umstieg von
 
 ::::ul
 :::li `c ..` - Zum übergeordneten Verzeichnis springen
-:::li `c -` - Zum vorherigen Verzeichnis wechseln
 :::
-
+:::li `c -` - Zum vorherigen Verzeichnis wechseln
 :::
 ::::
 
@@ -37130,7 +37120,7 @@ Auf der [API-Schlüssel-Verwaltung von Volcano Ark](https://console.volcengine.c
 Der Coding Plan verwendet einen eigenen Konfigurationsschlüssel namens `codingapikey` (getrennt vom nutzungsbasierten `apikey`):
 
 ```bash
-x doubao --cfg codingapikey=<dein Coding-Plan-API-Schlüssel>
+x doubao --cfg codingapikey=<your Coding Plan API key>
 ```
 
 Der interaktive Assistent erledigt die gesamte Konfiguration in einem Durchgang:
@@ -37216,7 +37206,7 @@ Zuerst prüfen, ob der Schlüssel korrekt gespeichert ist:
 x doubao --cur codingapikey model
 ```
 
-Meldet die Ausgabe einen fehlenden Schlüssel, `x doubao --cfg codingapikey=<Schlüssel>` erneut ausführen. Schlägt die Authentifizierung trotzdem fehl, sicherstellen, dass das Konto des Schlüssels ein aktives Coding-Plan-Abonnement besitzt und nicht nur Pay-as-you-go-Guthaben.
+Meldet die Ausgabe einen fehlenden Schlüssel, `x doubao --cfg codingapikey=<key>` erneut ausführen. Schlägt die Authentifizierung trotzdem fehl, sicherstellen, dass das Konto des Schlüssels ein aktives Coding-Plan-Abonnement besitzt und nicht nur Pay-as-you-go-Guthaben.
 
 ---
 url: /de/mod/claude/cookbook-2.md
@@ -39072,19 +39062,18 @@ Mit x claw kannst du Feishu in eine **intelligente Monitoring-Zentrale** verwand
 ::::ul
 :::li Automatische Anomalieerkennung
 Ein Hintergrundskript läuft auf deinem Server; x claw überwacht kontinuierlich CPU, Arbeitsspeicher, Festplatte und API-Antwortzeiten — und löst den Alarm aus, sobald etwas schiefgeht
+:::
 
 :::li Intelligente Log-Analyse
 Sobald eine Anomalie erkannt wird, holt x claw die relevanten Log-Ausschnitte davor und danach, ruft ein großes Sprachmodell für die Ursachenanalyse hinzu — und klärt, ob es ein OOM, ein Traffic-Spike oder eine Endlosschleife war
+:::
 
 :::li Feishu-Karten-Benachrichtigungen
 x claw verdichtet die Analyse zu einer strukturierten Karte: betroffener Dienst, Zeitstempel, zentrale Fehlermeldung, x claws Fazit und die empfohlene Maßnahme — alles auf einen Blick
+:::
 
 :::li Fernsteuerung vom Handy
 Wenn der Alarm auslöst, musst du keinen Laptop aufklappen — antworte einfach mit einem Befehl oder tippe in der Feishu-Gruppe auf eine Schaltfläche, um ein Skript auf dem Server für den Neustart oder andere Operationen auszulösen
-:::
-:::
-
-:::
 :::
 ::::
 
@@ -39346,19 +39335,18 @@ Die erste KI fängt die neuesten Trends von X, Reddit und GitHub ein und filtert
 - **Info-Crawl-Skill**: Die neuesten Trends von X, Reddit und GitHub einfangen
 - **Topic-Filter-Skill**: Die TOP10-Themen erzeugen, denen es lohnt zu folgen, mit Ereignisbeschreibung, Kernwinkel und Empfehlungstitel
 - **Quality-Audit-Skill**: Eine feste Methodik anwenden, um die Themen zu prüfen und nicht-originelle oder veraltete Winkel herauszufiltern
+:::
 
 :::li Artikel-Generierungs-Bot
 Die zweite KI arbeitet als "Redakteurin" und erzeugt aus der Themenliste und dem Schreibstil vollständige Artikelentwürfe
+:::
 
 :::li Publish-Bot
 Die dritte KI nutzt den Agent Browser, um sich automatisch auf der Plattform des WeChat Public Account anzumelden und die erzeugten Artikel als Entwürfe zu veröffentlichen
 :::
-:::
+::::
 
 Das Endergebnis sind **veröffentlichungsfertige WeChat-Public-Account-Artikel**.
-
-:::
-::::
 
 ## Grundkonfiguration
 
@@ -39379,15 +39367,14 @@ Mit x claw kannst du Feishu in einen **Operations-Assistenten** verwandeln.
 ::::ul
 :::li Kommentar- und Nachrichtenfilterung
 Die KI liest mit dem Agent Browser automatisch Kommentare und private Nachrichten über alle Plattformen hinweg und sortiert sie nach vordefinierten Regeln ein
+:::
 
 :::li Video-Datenanalyse
 Regelmäßig Videodaten aller Plattformen exportieren (Aufrufe, Likes, Kommentare, geteilte Beiträge) und die KI analysieren lassen: welche Videos gut liefen, warum, und worauf sich das Feedback der Nutzer konzentriert
+:::
 
 :::li Automatische Antwortentwürfe
 Bei häufigen Fragen erstellt die KI Antwortentwürfe, die nach einer kurzen Bestätigung mit einem Klick verschickt werden können – so bleibt die Antwortrate hoch
-:::
-:::
-
 :::
 ::::
 
@@ -39424,19 +39411,18 @@ Mit x claw kannst du Feishu in eine **persönliche Wissensdatenbank** verwandeln
 ::::ul
 :::li Inhalte auf das Wesentliche verdichten
 Gute Artikel, die du in WeChat siehst, leitest du einfach an den x claw Bot in der Gruppe weiter - er fasst die Kernaussagen automatisch zusammen; nützliche Bilibili-Videos kannst du ebenfalls an die KI schicken, um die zentralen Erkenntnisse herauszulösen
+:::
 
 :::li Intelligente Auto-Archivierung
 Die KI sortiert Inhalte automatisch ein und legt sie in den passenden Ordnern der Feishu-Cloud-Dokumente ab - jederzeit einsehbar und mit Kollegen und Freunden teilbar
+:::
 
 :::li Verstreute Informationen ordnen
 Schick im Chat einfach einen spontanen Gedanken oder ein Wissensfragment - die KI erkennt automatisch die Absicht und legt den Inhalt als neues Dokument an oder hängt ihn an ein passendes bestehendes Dokument an
+:::
 
 :::li Wissensabruf
 Wenn du etwas wissen musst, fragst du einfach die KI - sie holt den Inhalt früherer Dokumente hervor und antwortet damit; so wird daraus eine Wissensdatenbank, die dich mit der Zeit immer besser versteht
-:::
-:::
-
-:::
 :::
 ::::
 
@@ -39470,19 +39456,18 @@ Mit der IM-Plattform-Anbindung und der AI-Agent-Ausführung von x claw habe ich 
 ::::ul
 :::li Datensammlung
 Über geplante Aufgaben werden jeden Tag vor Handelsbeginn automatisch Finanz-Schlagzeilen von X, Reddit und Xueqiu abgerufen
+:::
 
 :::li KI-Analyse
 Die KI filtert Nachrichten, die zu meinen Positionen passen (erneuerbare Energien, Halbleiter, Konsum), und wirft irrelevanten Ballast weg
+:::
 
 :::li Erstellung von Investment-Empfehlungen
 Die KI kombiniert Stimmung und technische Muster und gibt abgestufte Empfehlungen: "Genauer ansehen / Beobachten / Vorerst ignorieren"
+:::
 
 :::li Feishu-Archiv
 Die Ergebnisse werden automatisch in die mehrdimensionale Tabelle in Feishu geschrieben, mit Aktienname, Ereignisbeschreibung, Stimmungswert und empfohlener Aktion
-:::
-:::
-
-:::
 :::
 ::::
 
@@ -43137,7 +43122,7 @@ url: /de/mod/codex/cookbook-5.md
 ## Schnellstart
 
 ```bash
-x doubao --cfg codingapikey=<dein Coding-Plan-API-Schlüssel>
+x doubao --cfg codingapikey=<your Coding Plan API key>
 x codex doubao
 ```
 
@@ -43148,7 +43133,7 @@ Beim ersten Start installiert x-cmd Codex bei Bedarf automatisch. Gespräche, Be
 Wenn der Schlüssel nicht in einer Konfigurationsdatei gespeichert werden soll, kannst du ihn über eine Umgebungsvariable übergeben:
 
 ```bash
-export DOUBAO_API_KEY="<dein Coding-Plan-API-Schlüssel>"
+export DOUBAO_API_KEY="<your Coding Plan API key>"
 x codex doubao
 ```
 
@@ -43207,7 +43192,7 @@ Volcano Ark kennt zwei unabhängige Schlüsselsätze. `apikey` ist der normale A
 
 :::details Welches Modell ist voreingestellt und wie wechsle ich? {open}
 
-Voreingestellt ist `doubao-seed-evolving`, das Auto-Modell von Ark, das jede Aufgabe an ein passendes Basismodell weiterleitet. Der Wechsel funktioniert mit `x doubao --cfg model=<Modell>`, zum Beispiel `x doubao --cfg model=deepseek-v4-pro`, und greift beim nächsten Start von `x codex doubao`.
+Voreingestellt ist `doubao-seed-evolving`, das Auto-Modell von Ark, das jede Aufgabe an ein passendes Basismodell weiterleitet. Der Wechsel funktioniert mit `x doubao --cfg model=<model>`, zum Beispiel `x doubao --cfg model=deepseek-v4-pro`, und greift beim nächsten Start von `x codex doubao`.
 :::
 
 :::details Brauche ich ein ChatGPT-Konto? Funktioniert das direkt aus chinesischen Netzen? {open}
@@ -44253,11 +44238,10 @@ Cosmopolitan löst vor allem die folgenden Probleme:
 
 ::::ul
 :::li **Einheitliche Verteilung**: Entwickler müssen nur eine einzige Binärdatei bauen, die direkt auf mehreren Betriebssystemen läuft, was die Kosten für die Pflege plattformspezifischer Build-Systeme senkt.
+:::
 :::li **Keine Abhängigkeiten**: Es ist keine virtuelle Maschine und kein Interpreter nötig – die erzeugten nativen Binärdateien sind schlanker und effizienter.
+:::
 :::li **Performance-Garantie**: Im Vergleich zu anderen libc-Implementierungen setzt Cosmopolitan auf Vektorisierungsoptimierungen in Basisbibliotheken wie der String-Verarbeitung, und gängige CLI-Werkzeuge können dadurch sogar noch höhere Performance erzielen.
-:::
-
-:::
 :::
 ::::
 
@@ -44296,6 +44280,7 @@ x cosmo -i lua ~/tools
 ```
 
 So findest du die Lua-Ausführungsdatei unter `~/tools`.
+:::
 
 :::li Ein Installationsverzeichnis im PATH auswählen und `make` ablegen:
 
@@ -44305,12 +44290,10 @@ x cosmo -i make
 
 Das Werkzeug listet alle Verzeichnisse im PATH interaktiv auf. Nach der Auswahl eines Verzeichnisses installiert das Programm automatisch `make`, sofort einsatzbereit.
 :::
+::::
 
 Dieser Ansatz eignet sich besonders für Teamumgebungen, in denen Entwickler eine Reihe gängiger Werkzeuge schnell auf ihren Entwicklungsrechnern oder in Container-Umgebungen bereitstellen können.
 
-
-:::
-::::
 
 ### 3. Verwaltung der globalen Umgebung
 
@@ -44322,6 +44305,7 @@ Dieser Ansatz eignet sich besonders für Teamumgebungen, in denen Entwickler ein
 ```bash
 x cosmo --use lua
 ```
+:::
 
 :::li Aus der globalen Umgebung entfernen:
 
@@ -44329,12 +44313,10 @@ x cosmo --use lua
 x cosmo --unuse lua
 ```
 :::
+::::
 
 So kannst du eine Anwendung systemweit bequem aktivieren oder deaktivieren, ohne den PATH manuell anzupassen.
 
-
-:::
-::::
 
 ### 4. Programmort und Informationsabfrage
 
@@ -44344,18 +44326,21 @@ So kannst du eine Anwendung systemweit bequem aktivieren oder deaktivieren, ohne
 ```bash
 x cosmo --which lua
 ```
+:::
 
 :::li Alle verfügbaren Anwendungen interaktiv ansehen:
 
 ```bash
 x cosmo --ls
 ```
+:::
 
 :::li Alle unterstützten Cosmo-Anwendungen auflisten:
 
 ```bash
 x cosmo --ll
 ```
+:::
 
 :::li Autoreninfo zu Cosmopolitan anzeigen:
 
@@ -44363,27 +44348,21 @@ x cosmo --ll
 x cosmo --author
 ```
 :::
+::::
 
 Diese Funktionen machen `x cosmo` sowohl zu einem Werkzeugausführer als auch zu einem „Cosmo-Anwendungsindex“, der dir hilft, Anwendungen schnell zu finden und zu verstehen.
 
-
-:::
-:::
-:::
-::::
 
 ### 5. Beispiele für Einsatzszenarien
 
 ::::ul
 :::li **Schnell plattformübergreifende Anwendungen ausprobieren**: Neue Nutzer können einfach `x cosmo <bin>` ausführen, um ein plattformübergreifendes Programm ohne Abhängigkeiten zu testen.
+:::
 :::li **Team-Entwicklungsumgebung**: Teams können mit `x cosmo -i` Werkzeuge (wie `make`, `vim`, `lua`) gesammelt installieren und so Inkonsistenzen der Umgebung durch unterschiedliche Betriebssysteme vermeiden.
+:::
 :::li **Temporäre Werkzeugnutzung**: Für gelegentlich benötigte Programme kannst du sie mit `x cosmo --use` global aktivieren und mit `x cosmo --unuse` wieder deaktivieren, so bleibt die Umgebung sauber.
+:::
 :::li **Container- und CI/CD-Umgebungen**: Beim Bauen von Container-Images oder CI/CD-Pipelines installierst du Binärdateien direkt über `x cosmo`, was Abhängigkeitsebenen reduziert und das Image schlanker hält.
-:::
-
-
-:::
-:::
 :::
 ::::
 
@@ -46847,7 +46826,7 @@ Codex nutzt den Alias `imf.us.gdp`, um die US-GDP-Wachstumsdaten aus IMF WEO dir
 
 ### Q: Wie nutze ich dynamische IMF-WEO-Aliase?
 
-Das Format lautet `imf.<Ländercode>.<Indikatorsuffix>`:
+Das Format lautet `imf.<country code>.<indicator suffix>`:
 
 - `imf.us.gdp` - US-BIP (USD)
 - `imf.us.gdp.growth` - US-BIP-Wachstum (% Änderung)
@@ -46959,7 +46938,7 @@ Codex holt über den Alias `bis.rate.cn` historische Zinsdaten der chinesischen 
 
 ### Q: Wie benutzt du die BIS-Aliase für Notenbankzinsen?
 
-Das Format ist `bis.rate.<Ländercode>`:
+Das Format ist `bis.rate.<country code>`:
 
 - `bis.rate.us` — Leitzins der Fed
 - `bis.rate.cn` — Leitzins der PBOC
@@ -46991,7 +46970,7 @@ x dbnomics align bis.rate.us bis.rate.cn bis.rate.eu
 
 ### Q: Welche anderen Daten liefert das BIS?
 
-Das BIS liefert auch Wechselkursdaten im Format `bis.<Währungscode>`:
+Das BIS liefert auch Wechselkursdaten im Format `bis.<currency code>`:
 - `bis.eur` — EUR/USD-Wechselkurs
 - `bis.cny` — CNY/USD-Wechselkurs
 - `bis.jpy` — JPY/USD-Wechselkurs
@@ -47686,7 +47665,7 @@ So findest du schneller die wahrscheinlich relevantesten Treffer und sparst Zeit
 
 Ein Highlight von `x ddgo` sind die integrierten KI-Fähigkeiten. Mit der Option `--ai` kannst du die KI in die Verarbeitung der Suchergebnisse einbinden, damit sie die Relevanz bewertet und Zusammenfassungen erstellt.
 
-- Wenn du `x ddgo --ai <deine Suchanfrage>` verwendest:
+- Wenn du `x ddgo --ai <your query>` verwendest:
     1. `x ddgo` führt zuerst eine normale DuckDuckGo-Suche durch.
     2. Anschließend übergibt es die erhaltenen Ergebnisse an ein KI-Modell (etwa Gemini oder OpenAI GPT).
     3. Das KI-Modell analysiert jedes Suchergebnis, vergibt einen Relevanzwert (1-5, wobei 5 am höchsten ist) und erzeugt eine kurze Überschrift und einen Kommentar, die die Bewertung begründen.
@@ -48915,7 +48894,9 @@ In dieser Oberfläche:
 
 ::::ul
 :::li **Echtzeit-Suche**: Zeichen eingeben, um die Paketliste in Echtzeit zu filtern.
+:::
 :::li **Vorschau**: Wenn ein Paket ausgewählt ist, zeigt das rechte Fenster die Ausgabe von `dnf info`, sodass du die Paketdetails schnell erfährst.
+:::
 :::li **Aktion wählen**: Nach dem Drücken der Eingabetaste, um ein Paket auszuwählen, erscheint ein Menü, in dem du den nächsten Schritt wählst:
    - **Installieren**: Das ausgewählte Paket installieren.
    - **Neu installieren**: Das ausgewählte Paket neu installieren.
@@ -48924,12 +48905,9 @@ In dieser Oberfläche:
    - **dnf --help**: Die native Hilfe von dnf ansehen.
    - **EXIT**: Beenden.
 :::
+::::
 
 Diese interaktive Oberfläche vereinfacht das Finden und Installieren neuer Software erheblich – besonders wenn du den genauen Paketnamen nicht kennst.
-
-:::
-:::
-::::
 
 ## Komfortable Verwaltung von Spiegelquellen
 
@@ -48968,21 +48946,20 @@ x dnf mirror set ali
 
 ::::ol
 :::li **Sicherung**: Sichert die aktuellen Dateien `/etc/yum.repos.d/fedora.repo` und `/etc/yum.repos.d/fedora-updates.repo` (falls du sie wiederherstellen musst).
+:::
 :::li **Konfiguration ändern**: Ändert die Konfigurationsdateien der Repositorien, kommentiert die `metalink`-Zeilen aus und aktiviert und ändert `baseurl`, sodass es auf die Adresse des entsprechenden Aliyun-Spiegels zeigt.
+:::
 :::li **Berechtigungen**: Wenn der aktuelle Benutzer keine direkten Rechte zum Ändern der Konfigurationsdateien hat, fragt `x dnf` nach und führt die Änderung mit `sudo` aus.
+:::
 :::li **Cache aktualisieren**: Führt automatisch `dnf clean all` und `dnf makecache --refresh` aus, um den alten Cache zu leeren und die neue Spiegelquelle zu übernehmen.
 :::
+::::
 
 ::: warning
 Der Wechsel der Spiegelquelle verändert die Konfigurationsdateien der System-Repositorien. Verstehe bitte vorher die Auswirkungen dieser Änderungen. `x dnf` sichert die Originalkonfigurationsdateien automatisch; du kannst sie bei Bedarf manuell wiederherstellen.
 :::
 
 Ebenso kannst du `ali` durch `tuna`, `huawei` oder andere Codes ersetzen, die `x dnf mirror ls` auflistet, um zur entsprechenden Spiegelquelle zu wechseln.
-
-:::
-:::
-:::
-::::
 
 ## Zusammenfassung
 
@@ -49219,11 +49196,12 @@ x dns ls
 
 Dieser Befehl zeigt die Ergebnisse standardmäßig als Tabelle. Mit den folgenden Parametern kannst du sie in anderen Formaten ausgeben:
 
-::::ul
-:::: li `--json`: Ergebnisse im JSON-Format ausgeben.
-:::: li `--yml`: Ergebnisse im YAML-Format ausgeben.
-:::: li `--csv`: Ergebnisse im CSV-Format ausgeben.
+:::::ul
+::::li `--json`: Ergebnisse im JSON-Format ausgeben.
 ::::
+::::li `--yml`: Ergebnisse im YAML-Format ausgeben.
+::::
+::::li `--csv`: Ergebnisse im CSV-Format ausgeben.
 
 Beispielsweise, um die Ergebnisse im JSON-Format auszugeben:
 
@@ -49234,11 +49212,8 @@ x dns ls --json
 ::: tip
 Der Parameter `--json` erleichtert es, die Ergebnisse in Skripten weiterzuverarbeiten.
 :::
-
-
 ::::
-::::
-::::
+:::::
 
 ## DNS-Cache aktualisieren
 
@@ -93481,7 +93456,7 @@ Schreibe `x notify`-Befehle direkt in den Prompt oder die Skill-Definition des A
 
 ```bash
 # Verkettete Variante
-x claude -p "lange Aufgabe" && x notify --title "Agent" "fertig"
+x claude -p "lange Aufgabe" && x notify --title "Agent" "done"
 
 # Inline-Variante (im Prompt formuliert)
 Führe nach Abschluss der Aufgabe x notify --title "Agent-Aufgabe" "Aufgabe abgeschlossen" aus
@@ -113383,7 +113358,7 @@ x theme
 
 ## Aktuell verwendetes Theme ansehen
 
-Theme-Namen folgen dem Format `<Komponentenschema/Farbschema>`, etwa `el/1`, `el/blue-2`.
+Theme-Namen folgen dem Format `<component_scheme/color_scheme>`, etwa `el/1`, `el/blue-2`.
 
 `el` steht für das Komponenten-Kombinationsschema, `blue` für Blau als Hauptton, `1` für hellere und `2` für dunklere Farben.
 
@@ -114477,12 +114452,14 @@ Noch cooler: `x tldr` bringt das mächtige Fuzzy-Suchwerkzeug `fzf` mit! Mit `x 
 
 ::::ul
 :::li **Systemumschaltung**: Mit `Ctrl-a` schaltest du schnell zwischen allen Systembefehlen und nur den Befehlen deines aktuellen Systems um – so deckt du Abfragen auf unterschiedlichen Plattformen ab.
+:::
 :::li **Ansichtswechsel**: Mit `<TAB>` oder `Ctrl-s` wechselst du zwischen drei Ansichtsmodi – kompakte einzeilige Darstellung, Stichwartauszug und vollständige Liste – und findest so den Stil, der zu dir passt.
+:::
 :::li **Layout-Anpassung**: Mit `Ctrl-r` wechselst du frei das Layout des Vorschaufensters (aus / unten / rechts), und `Ctrl-w` legt fest, ob der Vorschauinhalt umbricht – so wird die Ansicht individuell.
+:::
 :::li **Echtzeit-Vorschau**: Das rechte Panel zeigt live den tldr-Inhalt des gewählten Befehls. Du kannst dir die Verwendung ansehen, ohne die aktuelle Ansicht zu verlassen, und mit Enter zur Detailansicht wechseln.
 :::
-
-::::ul
+::::
 
 - **x tldr**
 
@@ -114492,12 +114469,6 @@ Noch cooler: `x tldr` bringt das mächtige Fuzzy-Suchwerkzeug `fzf` mit! Mit `x 
 
   Da die tldr-Datenquellen auf GitHub liegen, kann der Zugriff in China eingeschränkt sein. Das x-cmd-Team hat die Daten sprachweise mit xz komprimiert und paketiert und auf Gitee gehostet, was Download-Geschwindigkeit und Nutzungserlebnis für Anwender im Land deutlich verbessert.
 
-::::
-
-:::
-:::
-:::
-::::
 
 ## Praktische Übung: Git-Befehle mühelos beherrschen
 

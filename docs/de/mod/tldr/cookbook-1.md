@@ -26,12 +26,14 @@ Noch cooler: `x tldr` bringt das mächtige Fuzzy-Suchwerkzeug `fzf` mit! Mit `x 
 
 ::::ul
 :::li **Systemumschaltung**: Mit `Ctrl-a` schaltest du schnell zwischen allen Systembefehlen und nur den Befehlen deines aktuellen Systems um – so deckt du Abfragen auf unterschiedlichen Plattformen ab.
+:::
 :::li **Ansichtswechsel**: Mit `<TAB>` oder `Ctrl-s` wechselst du zwischen drei Ansichtsmodi – kompakte einzeilige Darstellung, Stichwartauszug und vollständige Liste – und findest so den Stil, der zu dir passt.
+:::
 :::li **Layout-Anpassung**: Mit `Ctrl-r` wechselst du frei das Layout des Vorschaufensters (aus / unten / rechts), und `Ctrl-w` legt fest, ob der Vorschauinhalt umbricht – so wird die Ansicht individuell.
+:::
 :::li **Echtzeit-Vorschau**: Das rechte Panel zeigt live den tldr-Inhalt des gewählten Befehls. Du kannst dir die Verwendung ansehen, ohne die aktuelle Ansicht zu verlassen, und mit Enter zur Detailansicht wechseln.
 :::
-
-::::ul
+::::
 
 - **x tldr**
 
@@ -41,12 +43,6 @@ Noch cooler: `x tldr` bringt das mächtige Fuzzy-Suchwerkzeug `fzf` mit! Mit `x 
 
   Da die tldr-Datenquellen auf GitHub liegen, kann der Zugriff in China eingeschränkt sein. Das x-cmd-Team hat die Daten sprachweise mit xz komprimiert und paketiert und auf Gitee gehostet, was Download-Geschwindigkeit und Nutzungserlebnis für Anwender im Land deutlich verbessert.
 
-::::
-
-:::
-:::
-:::
-::::
 
 ## Praktische Übung: Git-Befehle mühelos beherrschen
 

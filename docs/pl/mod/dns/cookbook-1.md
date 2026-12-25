@@ -33,11 +33,12 @@ x dns ls
 
 To polecenie domyślnie wyświetla wyniki w formacie tabeli. Następujące parametry pozwalają wypisać wyniki w różnych formatach:
 
-::::ul
-:::: li `--json`: wypisuje wyniki w formacie JSON.
-:::: li `--yml`: wypisuje wyniki w formacie YAML.
-:::: li `--csv`: wypisuje wyniki w formacie CSV.
+:::::ul
+::::li `--json`: wypisuje wyniki w formacie JSON.
 ::::
+::::li `--yml`: wypisuje wyniki w formacie YAML.
+::::
+::::li `--csv`: wypisuje wyniki w formacie CSV.
 
 Na przykład, aby wypisać wyniki w formacie JSON:
 
@@ -48,11 +49,8 @@ x dns ls --json
 ::: tip
 Parametr `--json` ułatwia przetwarzanie wyników w skryptach.
 :::
-
-
 ::::
-::::
-::::
+:::::
 
 ## Odświeżanie pamięci podręcznej DNS
 

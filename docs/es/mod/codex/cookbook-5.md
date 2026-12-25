@@ -9,7 +9,7 @@ url: /es/mod/codex/cookbook-5.md
 ## Inicio rápido
 
 ```bash
-x doubao --cfg codingapikey=<tu API key del Coding Plan>
+x doubao --cfg codingapikey=<your Coding Plan API key>
 x codex doubao
 ```
 
@@ -20,7 +20,7 @@ En la primera ejecución, x-cmd instala Codex automáticamente si es necesario. 
 Si prefieres no guardar la clave en un archivo de configuración, pásala mediante una variable de entorno:
 
 ```bash
-export DOUBAO_API_KEY="<tu API key del Coding Plan>"
+export DOUBAO_API_KEY="<your Coding Plan API key>"
 x codex doubao
 ```
 
@@ -79,7 +79,7 @@ Volcano Ark utiliza dos conjuntos independientes de credenciales. `apikey` es la
 
 :::details ¿Qué modelo se usa por defecto y cómo se cambia? {open}
 
-El predeterminado es `doubao-seed-evolving`, el modelo Auto de Ark que dirige cada tarea al modelo subyacente adecuado. Para cambiar, usa `x doubao --cfg model=<modelo>`, por ejemplo `x doubao --cfg model=deepseek-v4-pro`; el cambio se aplica en el siguiente arranque de `x codex doubao`.
+El predeterminado es `doubao-seed-evolving`, el modelo Auto de Ark que dirige cada tarea al modelo subyacente adecuado. Para cambiar, usa `x doubao --cfg model=<model>`, por ejemplo `x doubao --cfg model=deepseek-v4-pro`; el cambio se aplica en el siguiente arranque de `x codex doubao`.
 :::
 
 :::details ¿Necesito una cuenta de ChatGPT? ¿Funciona directamente desde China? {open}

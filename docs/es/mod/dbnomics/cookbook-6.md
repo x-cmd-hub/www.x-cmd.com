@@ -20,7 +20,7 @@ Codex obtiene los datos históricos de tipos del banco central chino mediante el
 
 ### Q: ¿Cómo se usan los alias de tipos de interés de bancos centrales del BIS?
 
-El formato es `bis.rate.<código de país>`:
+El formato es `bis.rate.<country code>`:
 
 - `bis.rate.us` — tipo de interés oficial de la Fed
 - `bis.rate.cn` — tipo de interés oficial del PBOC
@@ -54,7 +54,7 @@ x dbnomics align bis.rate.us bis.rate.cn bis.rate.eu
 
 ### Q: ¿Qué otros datos ofrece el BIS?
 
-El BIS también ofrece datos de tipos de cambio con el formato `bis.<código de moneda>`:
+El BIS también ofrece datos de tipos de cambio con el formato `bis.<currency code>`:
 
 - `bis.eur` — tipo de cambio EUR/USD
 - `bis.cny` — tipo de cambio CNY/USD

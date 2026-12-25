@@ -8,8 +8,8 @@ url: /ja/start/windows.md
 
 ## x-cmd をインストールする
 
-::::ol
-:::li 方法 1: シェルスクリプトでのインストール (コマンドライン利用者向け)
+:::::ol
+::::li 方法 1: シェルスクリプトでのインストール (コマンドライン利用者向け)
 WSL、Git-Bash (Git-For-Windows)、Cygwin、MinGw 環境に適しています。インストール方法は [Linux でのインストール](/ja/start/linux.md) と同じです:
 
 ::: code-group
@@ -28,9 +28,9 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - `x-cmd` は `WSL1` でも動きますが、`WSL1` の開発は停滞しており、PKG システムも `WSL1` に対応していません。`WSL2` の使用を推奨します
 - `x-cmd` は `Git-Bash` 向けに性能最適化されていますが、その仕組みのため `WSL2` と比べて依然として性能差があります
 :::
-:::
+::::
 
-:::li 方法 2: `x-cmd.bat` スクリプトでのインストール (コマンドライン初心者向け)
+::::li 方法 2: `x-cmd.bat` スクリプトでのインストール (コマンドライン初心者向け)
 [`x-cmd.bat`](https://get.x-cmd.com/x-cmd.bat) は Windows ユーザー向けに特別に用意されたバッチスクリプトで、管理者権限は不要です:
 
 1. [`x-cmd.bat` をダウンロード](https://get.x-cmd.com/x-cmd.bat)
@@ -46,9 +46,9 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - x-cmd 公式サイト (HTTPS) から入手する `x-cmd.bat` のソースコードは [GitHub](https://github.com/x-cmd/get/blob/main/x-cmd.bat) で公開されています
 - Windows SmartScreen の認定を目指していますが、現時点ではブロックを回避するために手動での許可が必要です
 :::
-:::
+::::
 
-:::li 方法 3: PowerShell スクリプトでのインストール (PowerShell 利用者向け)
+::::li 方法 3: PowerShell スクリプトでのインストール (PowerShell 利用者向け)
 ```powershell
 [System.Text.Encoding]::GetEncoding("utf-8").GetString($(Invoke-WebRequest -Uri "https://get.x-cmd.com/x-cmd.ps1").RawContentStream.ToArray()) | Invoke-Expression
 ```
@@ -61,8 +61,8 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - スクリプトの実行を許可するポリシーに変更する: [`Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 - 参考: [PowerShell Execution Policies](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.4)、[Set-ExecutionPolicy のドキュメント](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 :::
-:::
 ::::
+:::::
 
 ## よくあるインストールのトラブル
 
@@ -150,4 +150,3 @@ x-cmd のインストール中に git for windows のインストール制限に
 2. WSL2 はほぼ完璧な Linux 体験を提供し、x-cmd もその上で効率よく動作します
 3. Windows ユーザー向けに [pwsh](/ja/mod/pwsh.md)、[scoop](/ja/mod/scoop.md)、[winget](/ja/mod/winget.md)、[choco](/ja/mod/choco.md) などのモジュールを用意しています
 :::
-

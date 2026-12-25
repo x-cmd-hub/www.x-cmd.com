@@ -2,7 +2,7 @@
 url: /ko/pkg/get-started.md
 ---
 
-# X-CMD 패키지 시작하기
+# X-CMD Package 시작하기
 
 ## 목적
 

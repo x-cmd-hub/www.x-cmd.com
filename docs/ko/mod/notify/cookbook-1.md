@@ -83,7 +83,7 @@ Agent의 prompt나 skill 정의에 `x notify` 명령을 직접 적으면 됩니�
 
 ```bash
 # 체이닝 방식
-x claude -p "긴 작업" && x notify --title "Agent" "완료"
+x claude -p "긴 작업" && x notify --title "Agent" "done"
 
 # 인라인 방식(prompt에 그대로 적기)
 작업을 마치면 x notify --title "에이전트 작업" "작업 완료"를 실행해 줘

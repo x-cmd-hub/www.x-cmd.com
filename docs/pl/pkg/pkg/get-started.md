@@ -2,7 +2,7 @@
 url: /pl/pkg/get-started.md
 ---
 
-# Pierwsze kroki z pakietem X-CMD
+# Pierwsze kroki z X-CMD Package
 
 ## Cel
 

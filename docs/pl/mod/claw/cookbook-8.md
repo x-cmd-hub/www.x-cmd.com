@@ -13,19 +13,18 @@ Dzięki x claw możesz zamienić Feishu w **osobistą bazę wiedzy**, centralizu
 ::::ul
 :::li Redukcja wymiaru treści
 Prześlij do bota x claw w grupie bezpośrednio dobre artykuły widziane w WeChat — automatycznie streszcza najważniejsze punkty; przydatne filmy z Bilibili również można przesłać do AI, aby wyłuskać z nich sedno
+:::
 
 :::li Inteligentne automatyczne archiwizowanie
 AI automatycznie klasyfikuje treść i zapisuje ją w odpowiednich folderach dokumentów chmury Feishu, co ułatwia przeglądanie i udostępnianie kolegom oraz znajomym
+:::
 
 :::li Porządkowanie rozproszonych informacji
 Wyślij w czacie losową myśl lub fragment wiedzy — AI automatycznie rozpoznaje intencję, tworząc nowy dokument albo dopisując do istniejącego, powiązanego
+:::
 
 :::li Wyszukiwanie wiedzy
 Gdy potrzebujesz jakiejś informacji, po prostu zapytaj AI — potrafi pobrać treść historycznych dokumentów i odpowiedzieć, dzięki czemu powstaje baza wiedzy, która z czasem rozumie Cię coraz lepiej
-:::
-:::
-
-:::
 :::
 ::::
 

@@ -1,0 +1,65 @@
+---
+url: /pt-pt/mod/gddy.md
+---
+# x gddy
+
+Gerir o site Godaddy através de comandos de terminal
+
+
+::: tip Obtém a chave de API e a chave secreta do Godaddy: https://developer.godaddy.com/keys
+- No ambiente interativo podes usar `x gddy init` para inicializar a configuração. A configuração será guardada localmente.
+- Também é possível executar o comando `x gddy --cfg key=<key> secret=<secret>` para adicionar um token de acesso.
+- - Define a chave e o segredo para o ambiente de produção
+- x gddy &lt;subcmd&gt;, se subcmd não for um subcomando válido, subcmd será considerado um nome de domínio e o x verificará se está disponível
+:::
+
+
+## Exemplos
+
+Listar todos os domínios da conta atual
+
+```sh
+x gddy domain ls
+```
+
+Verificar se o domínio google.com está disponível para compra
+
+```sh
+x gddy search google.com
+```
+
+Adicionar ao domínio especificado x-net.org um registo DNS chamado "hjj" com os dados "114.34.18.48"
+
+```sh
+x gddy domain record add --name hjj --data "114.34.18.48" x-net.org
+```
+
+Remover o registo DNS chamado "hjj" do domínio especificado x-net.org
+
+```sh
+x gddy domain record rm --name hjj  x-net.org
+```
+
+Remover o registo DNS chamado "hjj" do domínio especificado x-net.org
+
+```sh
+x gddy domain info x-net.org
+```
+## Introdução
+
+O módulo gddy é um encapsulamento da API do Godaddy feito pelo X-CMD, implementado com posix shell, awk e curl.
+
+
+
+## Visão geral dos recursos
+
+O módulo gddy oferece principalmente funções usadas no dia a dia para consultar informações de domínio e gerir os registos DNS do domínio, incluindo adicionar, excluir e modificar configurações de DNS.
+
+## Subcomandos
+
+| Nome | Descrição |
+| ------- | ------- |
+| [x gddy domain](/pt-pt/mod/gddy/domain.md) | Gestão de domínios |
+| [x gddy search](/pt-pt/mod/gddy/search.md) | Determinar se o domínio especificado está disponível (são necessários pelo menos 20 domínios na conta para usar esta API) |
+| [x gddy init](/pt-pt/mod/gddy/init.md) | Inicializar a configuração |
+| [x gddy --cfg](/pt-pt/mod/gddy/--cfg.md) | Gerir a configuração do godaddy |

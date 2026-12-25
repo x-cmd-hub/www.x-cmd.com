@@ -33,7 +33,6 @@ In addition to the env/pkg modules, the following modules also use these concept
 | Theme Management | [`x theme`](/mod/theme.md), [`x starship`](/mod/starship.md), [`x ohmyposh`](/mod/ohmyposh.md) |
 | Package Management | [`x pixi`](/mod/pixi.md) ([`x pixi use <pkg>`](/mod/pixi.md)), [`x asdf`](/mod/asdf.md) ([`x asdf use <pkg>`](/mod/asdf.md)), [`x cosmo`](/mod/cosmo.md) ([`x cosmo use <pkg>`](/mod/cosmo.md)) |
 :::
-:::
 
 :::li Why not install/setup?
 Deliberately avoiding terms like `install`, `setup`, or even `global`. These terms are widely used but interpreted differently by different commands, leading to significant deviations.

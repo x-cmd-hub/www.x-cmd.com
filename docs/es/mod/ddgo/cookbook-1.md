@@ -44,7 +44,7 @@ Esto te ayuda a centrarte más rápido en la información más relevante y ahorr
 
 Uno de los puntos fuertes de `x ddgo` son sus capacidades de IA integradas. Con la opción `--ai` puedes meter a la IA en el flujo de procesamiento de los resultados, para que evalúe la relevancia de la información y genere resúmenes.
 
-- Cuando usas `x ddgo --ai <tu consulta>`:
+- Cuando usas `x ddgo --ai <your query>`:
     1. `x ddgo` hace primero una búsqueda normal en DuckDuckGo.
     2. Después pasa los resultados obtenidos a un modelo de IA (como Gemini u OpenAI GPT).
     3. El modelo de IA analiza cada resultado, asigna una puntuación de relevancia (1-5, con 5 como la más alta) y genera un titular breve y un comentario que explican en qué se basa su valoración.

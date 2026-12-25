@@ -13,15 +13,14 @@ Mit x claw kannst du Feishu in einen **Operations-Assistenten** verwandeln.
 ::::ul
 :::li Kommentar- und Nachrichtenfilterung
 Die KI liest mit dem Agent Browser automatisch Kommentare und private Nachrichten über alle Plattformen hinweg und sortiert sie nach vordefinierten Regeln ein
+:::
 
 :::li Video-Datenanalyse
 Regelmäßig Videodaten aller Plattformen exportieren (Aufrufe, Likes, Kommentare, geteilte Beiträge) und die KI analysieren lassen: welche Videos gut liefen, warum, und worauf sich das Feedback der Nutzer konzentriert
+:::
 
 :::li Automatische Antwortentwürfe
 Bei häufigen Fragen erstellt die KI Antwortentwürfe, die nach einer kurzen Bestätigung mit einem Klick verschickt werden können – so bleibt die Antwortrate hoch
-:::
-:::
-
 :::
 ::::
 

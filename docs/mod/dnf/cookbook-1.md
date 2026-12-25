@@ -28,7 +28,9 @@ In this interface:
 
 ::::ul
 :::li **Real-time Search**: Enter characters to filter the package list in real-time.
+:::
 :::li **Preview Info**: When a package is selected, the right window displays `dnf info` output, letting you quickly understand package details.
+:::
 :::li **Select Action**: After pressing Enter to select a package, a menu pops up for you to choose the next action:
    - **Install**: Install the selected package.
    - **Reinstall**: Reinstall the selected package.
@@ -36,6 +38,7 @@ In this interface:
    - **Browse repo**: Open the package page on the Fedora Packages website in the browser.
    - **dnf --help**: View native dnf help.
    - **EXIT**: Exit.
+:::
 ::::
 
 This interactive interface greatly simplifies the process of finding and installing new software, especially when you're not sure of the exact package name.
@@ -77,9 +80,13 @@ x dnf mirror set ali
 
 ::::ol
 :::li **Backup**: Back up the current `/etc/yum.repos.d/fedora.repo` and `/etc/yum.repos.d/fedora-updates.repo` files (in case you need to restore).
+:::
 :::li **Modify Configuration**: Modify the repository configuration files, comment out `metalink` lines, enable and modify `baseurl` to point to the corresponding Aliyun mirror address.
+:::
 :::li **Permission Handling**: If the current user doesn't have direct permission to modify configuration files, `x dnf` will prompt and use `sudo` to execute the modification operation.
+:::
 :::li **Refresh Cache**: Automatically execute `dnf clean all` and `dnf makecache --refresh` to clear old cache and apply the new mirror source.
+:::
 ::::
 
 ::: warning

@@ -21,8 +21,8 @@ Integrierte **Cloud-Dienste und KI-Module** für Ein-Klick-Zugriff auf große Sp
 
 ## In drei Schritten startklar
 
-::::ol
-:::li Schritt 1 · X-CMD installieren
+:::::ol
+::::li Schritt 1 · X-CMD installieren
 
 Führe im Terminal folgenden Befehl aus:
 
@@ -41,9 +41,9 @@ Nutze den Befehl `x` direkt, zum Beispiel:
 :::
 
 👉 Weitere Installationswege findest du im [Installationsleitfaden](/de/start/.md) und in [x-install Schnellstart](/de/install/get-started.md)
-:::
+::::
 
-:::li Schritt 2 · Auto-Vervollständigung
+::::li Schritt 2 · Auto-Vervollständigung
 
 X-CMD bringt die Auto-Vervollständigung bereits mit:
 - Mit <kbd>Tab</kbd> Befehle und Optionen vervollständigen
@@ -55,9 +55,9 @@ Vervollständigungsressourcen manuell aktualisieren:
 ```sh
 x advise man update
 ```
-:::
+::::
 
-:::li Schritt 3 · Die Kommandozeile beherrschen
+::::li Schritt 3 · Die Kommandozeile beherrschen
 
 **🎨 Terminal aufwerten** Probiere über 130 Prompt-Themes aus:
 
@@ -86,8 +86,8 @@ x chat --init
 # Anfrage an das LLM senden
 @ "Wie richte ich MySQL in Docker persistent ein?"
 ```
-:::
 ::::
+:::::
 
 ## Aktualisieren und deinstallieren
 

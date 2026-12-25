@@ -13,19 +13,18 @@ Dzięki x claw możesz zamienić Feishu w **inteligentny hub monitoringu** — p
 ::::ul
 :::li Automatyczne wykrywanie anomalii
 Skrypt w tle działa na Twoim serwerze; x claw stale monitoruje CPU, pamięć, dysk i czasy odpowiedzi API — alert powstaje w momencie, gdy coś pójdzie nie tak
+:::
 
 :::li Inteligentna analiza logów
 Po wykryciu anomalii x claw pobiera odpowiednie fragmenty logów sprzed i po zdarzeniu i wzywa duży model językowy do analizy przyczyny — oceniając, czy to OOM, skok ruchu, czy nieskończona pętla
+:::
 
 :::li Bogate karty powiadomień w Feishu
 x claw zestawia analizę w uporządkowaną kartę: dotknięta usługa, znacznik czasu, kluczowy komunikat błędu, wniosek x claw i zalecane działanie — wszystko na pierwszy rzut oka
+:::
 
 :::li Sterowanie zdalne z telefonu
 Gdy alert się uruchomi, nie musisz otwierać laptopa — wystarczy odpowiedzieć poleceniem albo dotknąć przycisku w grupie Feishu, aby uruchomić skrypt serwerowy z restartem lub inną operacją
-:::
-:::
-
-:::
 :::
 ::::
 

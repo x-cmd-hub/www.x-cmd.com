@@ -8,8 +8,8 @@ url: /start/windows.md
 
 ## Installing x-cmd
 
-::::ol
-:::li Method 1: Using shell script installation (for command-line users)
+:::::ol
+::::li Method 1: Using shell script installation (for command-line users)
 Suitable for WSL, Git-Bash (Git-For-Windows), Cygwin, MinGw environments. The installation method is the same as [installation on Linux](/start/linux.md):
 
 ::: code-group
@@ -28,9 +28,9 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - `x-cmd` can run on `WSL1`, but `WSL1` development has stalled, and the PKG system is not adapted for `WSL1`. It is recommended to use `WSL2`
 - `x-cmd` has performance optimizations for `Git-Bash`, but due to its mechanisms, there is still some performance difference compared to `WSL2`
 :::
-:::
+::::
 
-:::li Method 2: Using `x-cmd.bat` script installation (for command-line beginners)
+::::li Method 2: Using `x-cmd.bat` script installation (for command-line beginners)
 [`x-cmd.bat`](https://get.x-cmd.com/x-cmd.bat) is a batch script specially prepared for Windows users, requiring no administrator privileges:
 
 1. [Download `x-cmd.bat`](https://get.x-cmd.com/x-cmd.bat)
@@ -46,9 +46,9 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - The `x-cmd.bat` downloaded from the x-cmd official website (HTTPS) has open-source code hosted on [GitHub](https://github.com/x-cmd/get/blob/main/x-cmd.bat)
 - We are seeking Windows SmartScreen certification. Currently, manual allowance is required to bypass the block
 :::
-:::
+::::
 
-:::li Method 3: Using PowerShell script installation (for PowerShell users)
+::::li Method 3: Using PowerShell script installation (for PowerShell users)
 ```powershell
 [System.Text.Encoding]::GetEncoding("utf-8").GetString($(Invoke-WebRequest -Uri "https://get.x-cmd.com/x-cmd.ps1").RawContentStream.ToArray()) | Invoke-Expression
 ```
@@ -61,8 +61,8 @@ This script will automatically download `x-cmd.bat`, execute the installation, a
 - Modify policy to allow script execution: [`Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 - Reference: [PowerShell Execution Policies](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.4), [Set-ExecutionPolicy Documentation](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 :::
-:::
 ::::
+:::::
 
 ## Common Installation Issues
 

@@ -26,12 +26,14 @@ Jeszcze lepiej, `x tldr` integruje potężne narzędzie wyszukiwania rozmytego `
 
 ::::ul
 :::li **Przełączanie systemów**: naciśnij `Ctrl-a`, aby szybko przełączać się między wyświetlaniem wszystkich poleceń systemowych a wyłącznie poleceniami dla bieżącego systemu, co odpowiada różnym potrzebom zależnie od platformy.
+:::
 :::li **Przełączanie widoków**: za pomocą `<TAB>` lub `Ctrl-s` możesz przełączać się między trzema trybami widoku — zwartym jednolinijkowym, kluczowymi informacjami i pełną listą — aby znaleźć sposób przeglądania, który Ci odpowiada.
+:::
 :::li **Dostosowywanie układu**: `Ctrl-r` pozwala dowolnie przełączać układ okna podglądu (ukryty / na dole / po prawej), a `Ctrl-w` steruje tym, czy zawartość podglądu jest zawijana, co daje spersonalizowane doświadczenie.
+:::
 :::li **Podgląd w czasie rzeczywistym**: prawy panel wyświetla na bieżąco treść tldr dla wybranego polecenia, dzięki czemu możesz zajrzeć do użycia bez opuszczania bieżącego interfejsu, a następnie nacisnąć Enter, aby zobaczyć szczegóły.
 :::
-
-::::ul
+::::
 
 - **x tldr**
 
@@ -41,12 +43,6 @@ Jeszcze lepiej, `x tldr` integruje potężne narzędzie wyszukiwania rozmytego `
 
   Ponieważ źródła danych tldr są hostowane na GitHubie, dostęp do nich może być w Chinach ograniczony. Zespół x-cmd skompresował i spakował dane według języków za pomocą xz i udostępnił je na Gitee, co znacząco poprawia prędkość pobierania i wygodę dla użytkowników w Chinach.
 
-::::
-
-:::
-:::
-:::
-::::
 
 ## Praktyka: łatwo opanuj polecenia git
 

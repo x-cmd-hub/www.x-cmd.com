@@ -8,8 +8,8 @@ url: /pl/start/windows.md
 
 ## Instalowanie x-cmd
 
-::::ol
-:::li Metoda 1: instalacja skryptem shella (dla użytkowników wiersza poleceń)
+:::::ol
+::::li Metoda 1: instalacja skryptem shella (dla użytkowników wiersza poleceń)
 Odpowiednia dla środowisk WSL, Git-Bash (Git-For-Windows), Cygwin i MinGw. Metoda instalacji jest taka sama jak w przypadku [instalacji w Linux](/pl/start/linux.md):
 
 ::: code-group
@@ -26,11 +26,11 @@ eval "$(wget -O- https://get.x-cmd.com)"
 
 :::tip
 - `x-cmd` działa na `WSL1`, ale rozwój `WSL1` zatrzymał się, a system PKG nie jest dla `WSL1` dostosowany. Zalecamy korzystanie z `WSL2`
-- `x-cmd` ma optymalizacje wydajnościowe dla `Git-Basha`, ale ze względu na jego mechanizmy nadal występuje pewna różnica w wydajności w porównaniu z `WSL2`
+- `x-cmd` ma optymalizacje wydajnościowe dla `Git-Bash`, ale ze względu na jego mechanizmy nadal występuje pewna różnica w wydajności w porównaniu z `WSL2`
 :::
-:::
+::::
 
-:::li Metoda 2: instalacja skryptem `x-cmd.bat` (dla początkujących użytkowników wiersza poleceń)
+::::li Metoda 2: instalacja skryptem `x-cmd.bat` (dla początkujących użytkowników wiersza poleceń)
 [`x-cmd.bat`](https://get.x-cmd.com/x-cmd.bat) to skrypt wsadowy przygotowany specjalnie dla użytkowników Windows, który nie wymaga uprawnień administratora:
 
 1. [Pobierz `x-cmd.bat`](https://get.x-cmd.com/x-cmd.bat)
@@ -46,9 +46,9 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - Plik `x-cmd.bat` pobrany z oficjalnej strony x-cmd (HTTPS) ma kod open source hostowany na [GitHubie](https://github.com/x-cmd/get/blob/main/x-cmd.bat)
 - Staramy się uzyskać certyfikat SmartScreen w Windows. Obecnie blokadę trzeba obejść ręcznie, zezwalając na uruchomienie
 :::
-:::
+::::
 
-:::li Metoda 3: instalacja skryptem PowerShell (dla użytkowników PowerShell)
+::::li Metoda 3: instalacja skryptem PowerShell (dla użytkowników PowerShell)
 ```powershell
 [System.Text.Encoding]::GetEncoding("utf-8").GetString($(Invoke-WebRequest -Uri "https://get.x-cmd.com/x-cmd.ps1").RawContentStream.ToArray()) | Invoke-Expression
 ```
@@ -61,8 +61,8 @@ Ten skrypt automatycznie pobierze `x-cmd.bat`, wykona instalację i skonfiguruje
 - Zmień zasadę, aby zezwolić na wykonywanie skryptów: [`Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 - Dokumentacja: [zasady wykonywania PowerShell](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.4), [dokumentacja Set-ExecutionPolicy](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 :::
-:::
 ::::
+:::::
 
 ## Typowe problemy z instalacją
 

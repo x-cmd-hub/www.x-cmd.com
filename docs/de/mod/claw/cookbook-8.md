@@ -13,19 +13,18 @@ Mit x claw kannst du Feishu in eine **persönliche Wissensdatenbank** verwandeln
 ::::ul
 :::li Inhalte auf das Wesentliche verdichten
 Gute Artikel, die du in WeChat siehst, leitest du einfach an den x claw Bot in der Gruppe weiter - er fasst die Kernaussagen automatisch zusammen; nützliche Bilibili-Videos kannst du ebenfalls an die KI schicken, um die zentralen Erkenntnisse herauszulösen
+:::
 
 :::li Intelligente Auto-Archivierung
 Die KI sortiert Inhalte automatisch ein und legt sie in den passenden Ordnern der Feishu-Cloud-Dokumente ab - jederzeit einsehbar und mit Kollegen und Freunden teilbar
+:::
 
 :::li Verstreute Informationen ordnen
 Schick im Chat einfach einen spontanen Gedanken oder ein Wissensfragment - die KI erkennt automatisch die Absicht und legt den Inhalt als neues Dokument an oder hängt ihn an ein passendes bestehendes Dokument an
+:::
 
 :::li Wissensabruf
 Wenn du etwas wissen musst, fragst du einfach die KI - sie holt den Inhalt früherer Dokumente hervor und antwortet damit; so wird daraus eine Wissensdatenbank, die dich mit der Zeit immer besser versteht
-:::
-:::
-
-:::
 :::
 ::::
 

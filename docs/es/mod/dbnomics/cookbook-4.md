@@ -20,7 +20,7 @@ Codex usa el alias `imf.us.gdp` para localizar directamente los datos de crecimi
 
 ### Q: ¿Cómo uso los alias dinámicos del WEO del FMI?
 
-El formato es `imf.<código de país>.<sufijo del indicador>`:
+El formato es `imf.<country code>.<indicator suffix>`:
 
 - `imf.us.gdp` - PIB de EE. UU. (USD)
 - `imf.us.gdp.growth` - crecimiento del PIB de EE. UU. (% de variación)

@@ -83,7 +83,7 @@ x mac sb -9 -d "$HOME/.ssh" -d "$HOME/.aws" claude
 
 ### Q: Jak uniemożliwić AI wykonanie destrukcyjnych operacji zapisu?
 
-Użyj `-d w:katalog`, aby zablokować zapis do wskazanych katalogów. Na przykład, aby zezwolić tylko na odczyt w katalogu projektu i zablokować zapis:
+Użyj `-d w:directory`, aby zablokować zapis do wskazanych katalogów. Na przykład, aby zezwolić tylko na odczyt w katalogu projektu i zablokować zapis:
 
 ```bash
 x mac sb -9 -d w:~/project claude

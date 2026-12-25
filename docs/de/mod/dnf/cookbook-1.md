@@ -28,7 +28,9 @@ In dieser Oberfläche:
 
 ::::ul
 :::li **Echtzeit-Suche**: Zeichen eingeben, um die Paketliste in Echtzeit zu filtern.
+:::
 :::li **Vorschau**: Wenn ein Paket ausgewählt ist, zeigt das rechte Fenster die Ausgabe von `dnf info`, sodass du die Paketdetails schnell erfährst.
+:::
 :::li **Aktion wählen**: Nach dem Drücken der Eingabetaste, um ein Paket auszuwählen, erscheint ein Menü, in dem du den nächsten Schritt wählst:
    - **Installieren**: Das ausgewählte Paket installieren.
    - **Neu installieren**: Das ausgewählte Paket neu installieren.
@@ -37,12 +39,9 @@ In dieser Oberfläche:
    - **dnf --help**: Die native Hilfe von dnf ansehen.
    - **EXIT**: Beenden.
 :::
+::::
 
 Diese interaktive Oberfläche vereinfacht das Finden und Installieren neuer Software erheblich – besonders wenn du den genauen Paketnamen nicht kennst.
-
-:::
-:::
-::::
 
 ## Komfortable Verwaltung von Spiegelquellen
 
@@ -81,21 +80,20 @@ x dnf mirror set ali
 
 ::::ol
 :::li **Sicherung**: Sichert die aktuellen Dateien `/etc/yum.repos.d/fedora.repo` und `/etc/yum.repos.d/fedora-updates.repo` (falls du sie wiederherstellen musst).
+:::
 :::li **Konfiguration ändern**: Ändert die Konfigurationsdateien der Repositorien, kommentiert die `metalink`-Zeilen aus und aktiviert und ändert `baseurl`, sodass es auf die Adresse des entsprechenden Aliyun-Spiegels zeigt.
+:::
 :::li **Berechtigungen**: Wenn der aktuelle Benutzer keine direkten Rechte zum Ändern der Konfigurationsdateien hat, fragt `x dnf` nach und führt die Änderung mit `sudo` aus.
+:::
 :::li **Cache aktualisieren**: Führt automatisch `dnf clean all` und `dnf makecache --refresh` aus, um den alten Cache zu leeren und die neue Spiegelquelle zu übernehmen.
 :::
+::::
 
 ::: warning
 Der Wechsel der Spiegelquelle verändert die Konfigurationsdateien der System-Repositorien. Verstehe bitte vorher die Auswirkungen dieser Änderungen. `x dnf` sichert die Originalkonfigurationsdateien automatisch; du kannst sie bei Bedarf manuell wiederherstellen.
 :::
 
 Ebenso kannst du `ali` durch `tuna`, `huawei` oder andere Codes ersetzen, die `x dnf mirror ls` auflistet, um zur entsprechenden Spiegelquelle zu wechseln.
-
-:::
-:::
-:::
-::::
 
 ## Zusammenfassung
 

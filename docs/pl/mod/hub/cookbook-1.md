@@ -38,7 +38,7 @@ x-cmd automatycznie pobiera skrypt z chmury i wykonuje go lokalnie — działa t
 
 ### Q: Jak działa ścieżka pliku w chmurze?
 
-W `me:example.sh` zapis `me:` to skrót twojej nazwy użytkownika — odpowiednik `twoja-nazwa:example.sh`. Gdy udostępniasz plik koledze, zamień `me` na swoją rzeczywistą nazwę użytkownika (na przykład `u-123456:example.sh`).
+W `me:example.sh` zapis `me:` to skrót twojej nazwy użytkownika — odpowiednik `your-username:example.sh`. Gdy udostępniasz plik koledze, zamień `me` na swoją rzeczywistą nazwę użytkownika (na przykład `u-123456:example.sh`).
 
 ### Q: Jak kolega ma uruchomić mój skrypt, jeśli nie ma x-cmd?
 

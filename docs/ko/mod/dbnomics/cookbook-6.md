@@ -20,7 +20,7 @@ Codex 는 `bis.rate.cn` 별칭으로 중국 중앙은행의 과거 금리 데이
 
 ### Q: BIS 중앙은행 금리 별칭은 어떻게 쓰나요?
 
-형식은 `bis.rate.<국가 코드>` 입니다:
+형식은 `bis.rate.<country code>` 입니다:
 
 - `bis.rate.us` — 연준 정책 금리
 - `bis.rate.cn` — 인민은행 정책 금리
@@ -52,7 +52,7 @@ x dbnomics align bis.rate.us bis.rate.cn bis.rate.eu
 
 ### Q: BIS 는 어떤 다른 데이터를 제공하나요?
 
-BIS 는 `bis.<통화 코드>` 형식의 환율 데이터도 제공합니다:
+BIS 는 `bis.<currency code>` 형식의 환율 데이터도 제공합니다:
 - `bis.eur` — EUR/USD 환율
 - `bis.cny` — CNY/USD 환율
 - `bis.jpy` — JPY/USD 환율

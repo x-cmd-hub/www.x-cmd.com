@@ -14,13 +14,12 @@ Das Modul `x btop` bietet einen bequemen Weg, deine Systemressourcen zu überwac
 Führe einfach den folgenden Befehl aus, um `btop` zu starten:
 
 ::::ul
-::: li `x btop` starten
+:::li `x btop` starten
 
 ```bash
 x btop
 ```
 :::
-
 ::::
 
 Damit startet `btop` und zeigt die Systemressourcen in Echtzeit an. Du kannst `btop` mit Maus oder Tastatur bedienen, um genauere Informationen zu sehen.
@@ -31,13 +30,12 @@ Damit startet `btop` und zeigt die Systemressourcen in Echtzeit an. Du kannst `b
 Mit dem Parameter `--` kannst du Argumente direkt an `btop` übergeben:
 
 ::::ul
-::: li Flags mit `--` an `btop` übergeben
+:::li Flags mit `--` an `btop` übergeben
 
 ```bash
 x btop -- -h  # Entspricht btop -h, zeigt die Hilfe an
 ```
 :::
-
 ::::
 
 So kannst du alle Funktionen und Optionen von `btop` nutzen.
@@ -49,11 +47,8 @@ Wir planen, künftig weitere Funktionen hinzuzufügen, zum Beispiel:
 
 ::::ul
 :::li **Eigene Konfiguration:** Erlaubt Nutzern, Anzeige und Parameter von `btop` anzupassen.
-:::li **Datenexport:** Exportiert die Monitoring-Daten von `btop` in Dateien.
 :::
-
-
-
+:::li **Datenexport:** Exportiert die Monitoring-Daten von `btop` in Dateien.
 :::
 ::::
 

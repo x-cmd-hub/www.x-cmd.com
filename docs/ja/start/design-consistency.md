@@ -32,7 +32,6 @@ env/pkg モジュールのほかに、次のモジュールもこれらの概念
 | テーマ管理 | [`x theme`](/ja/mod/theme.md), [`x starship`](/ja/mod/starship.md), [`x ohmyposh`](/ja/mod/ohmyposh.md) |
 | パッケージ管理 | [`x pixi`](/ja/mod/pixi.md) ([`x pixi use <pkg>`](/ja/mod/pixi.md)), [`x asdf`](/ja/mod/asdf.md) ([`x asdf use <pkg>`](/ja/mod/asdf.md)), [`x cosmo`](/ja/mod/cosmo.md) ([`x cosmo use <pkg>`](/ja/mod/cosmo.md)) |
 :::
-::::
 :::li なぜ install/setup ではないのか
 `install` や `setup`、さらに `global` といった用語は意図的に避けています。これらはとてもよく使われる用語ですが、コマンドごとに解釈が異なり、大きな食い違いを生みます。
 

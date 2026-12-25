@@ -44,7 +44,7 @@ So findest du schneller die wahrscheinlich relevantesten Treffer und sparst Zeit
 
 Ein Highlight von `x ddgo` sind die integrierten KI-Fähigkeiten. Mit der Option `--ai` kannst du die KI in die Verarbeitung der Suchergebnisse einbinden, damit sie die Relevanz bewertet und Zusammenfassungen erstellt.
 
-- Wenn du `x ddgo --ai <deine Suchanfrage>` verwendest:
+- Wenn du `x ddgo --ai <your query>` verwendest:
     1. `x ddgo` führt zuerst eine normale DuckDuckGo-Suche durch.
     2. Anschließend übergibt es die erhaltenen Ergebnisse an ein KI-Modell (etwa Gemini oder OpenAI GPT).
     3. Das KI-Modell analysiert jedes Suchergebnis, vergibt einen Relevanzwert (1-5, wobei 5 am höchsten ist) und erzeugt eine kurze Überschrift und einen Kommentar, die die Bewertung begründen.

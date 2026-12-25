@@ -34,8 +34,7 @@ El comando `c` conserva los hábitos de uso del comando `cd`. Pasar de `cd` a `c
 
 ::::ul
 :::li `c ..` - Saltar al directorio padre
-:::li `c -` - Cambiar al directorio anterior
 :::
-
+:::li `c -` - Cambiar al directorio anterior
 :::
 ::::

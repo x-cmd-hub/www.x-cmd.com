@@ -13,12 +13,15 @@ With x claw, you can turn Feishu into a **personal knowledge base**, centralizin
 ::::ul
 :::li Content Dimension Reduction
 Forward good articles you see on WeChat directly to the x claw bot in the group - it automatically summarizes key points; useful Bilibili videos can also be sent to AI to extract core insights
+:::
 
 :::li Smart Auto-archive
 AI automatically categorizes and stores content into corresponding folders in Feishu cloud documents, easy to view or share with colleagues and friends
+:::
 
 :::li Scattered Information Organization
 Send a random thought or knowledge fragment in the chat - AI automatically identifies intent, organizing into new documents or appending to existing related ones
+:::
 
 :::li Knowledge Retrieval
 When you need some knowledge, just ask AI - it can retrieve historical document content to answer, making this a knowledge base that understands you better over time

@@ -24,19 +24,18 @@ Mit der IM-Plattform-Anbindung und der AI-Agent-Ausführung von x claw habe ich 
 ::::ul
 :::li Datensammlung
 Über geplante Aufgaben werden jeden Tag vor Handelsbeginn automatisch Finanz-Schlagzeilen von X, Reddit und Xueqiu abgerufen
+:::
 
 :::li KI-Analyse
 Die KI filtert Nachrichten, die zu meinen Positionen passen (erneuerbare Energien, Halbleiter, Konsum), und wirft irrelevanten Ballast weg
+:::
 
 :::li Erstellung von Investment-Empfehlungen
 Die KI kombiniert Stimmung und technische Muster und gibt abgestufte Empfehlungen: "Genauer ansehen / Beobachten / Vorerst ignorieren"
+:::
 
 :::li Feishu-Archiv
 Die Ergebnisse werden automatisch in die mehrdimensionale Tabelle in Feishu geschrieben, mit Aktienname, Ereignisbeschreibung, Stimmungswert und empfohlener Aktion
-:::
-:::
-
-:::
 :::
 ::::
 

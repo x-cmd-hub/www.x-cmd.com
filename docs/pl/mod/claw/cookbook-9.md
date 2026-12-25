@@ -24,19 +24,18 @@ Dzięki integracji platform IM w x claw oraz możliwościom wykonywania zadań p
 ::::ul
 :::li Zbieranie danych
 Za pomocą zadań cron automatycznie przechwytuję najgorętsze tematy finansowe z X, Reddit i Xueqiu przed każdym otwarciem rynku
+:::
 
 :::li Analiza AI
 AI filtruje wiadomości dotyczące moich pozycji (nowa energia, półprzewodniki, konsumpcja), odsiewając nieistotny szum
+:::
 
 :::li Generowanie rekomendacji inwestycyjnych
 AI łączy sentyment i wzorce techniczne, dając rekomendacje w trzech kategoriach: „warto przyjrzeć się bliżej" / „obserwuj" / „na razie zignoruj"
+:::
 
 :::li Archiwum w Feishu
 Ostateczne wyniki są automatycznie zapisywane w tabeli wielowymiarowej Feishu, wraz z nazwą spółki, opisem zdarzenia, wynikiem sentymentu i zalecaną czynnością
-:::
-:::
-
-:::
 :::
 ::::
 

@@ -83,7 +83,7 @@ Escribe los comandos `x notify` directamente en el prompt o en la definición de
 
 ```bash
 # Encadenando comandos
-x claude -p "tarea larga" && x notify --title "Agent" "hecho"
+x claude -p "tarea larga" && x notify --title "Agent" "done"
 
 # Escribirlo directamente (en el prompt)
 Tras completar la tarea, ejecuta x notify --title "Tarea del agente" "Tarea completada"

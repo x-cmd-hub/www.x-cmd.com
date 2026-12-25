@@ -70,7 +70,7 @@ Jeśli instalujesz przez x-cmd narzędzia wymagające aktywacji lub konfiguracji
 :::details Bieżące problemy {open}
 1. **Problem z wywoływaniem poleceń @**
 
-   W xonsh `@<nazwa>` jest interpretowane jako adnotacja. Gdy nie podano argumentów (na przykład `@gemini`), xonsh czeka na przekazanie funkcji z adnotacją. Możesz wpisać `;`, żeby tego uniknąć, na przykład `@gemini ;`.
+   W xonsh `@<name>` jest interpretowane jako adnotacja. Gdy nie podano argumentów (na przykład `@gemini`), xonsh czeka na przekazanie funkcji z adnotacją. Możesz wpisać `;`, żeby tego uniknąć, na przykład `@gemini ;`.
 
 2. **Problem z potokami**
 

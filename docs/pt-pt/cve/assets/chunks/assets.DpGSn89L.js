@@ -1,0 +1,1 @@
+var e=`/pt-pt/cve/assets/MiraclePlus.CRYx7NWd.webp`,t=`/pt-pt/cve/assets/cve-growth.svg`;export{e as n,t};

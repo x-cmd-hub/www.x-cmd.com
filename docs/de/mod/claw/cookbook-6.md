@@ -17,19 +17,18 @@ Die erste KI fängt die neuesten Trends von X, Reddit und GitHub ein und filtert
 - **Info-Crawl-Skill**: Die neuesten Trends von X, Reddit und GitHub einfangen
 - **Topic-Filter-Skill**: Die TOP10-Themen erzeugen, denen es lohnt zu folgen, mit Ereignisbeschreibung, Kernwinkel und Empfehlungstitel
 - **Quality-Audit-Skill**: Eine feste Methodik anwenden, um die Themen zu prüfen und nicht-originelle oder veraltete Winkel herauszufiltern
+:::
 
 :::li Artikel-Generierungs-Bot
 Die zweite KI arbeitet als "Redakteurin" und erzeugt aus der Themenliste und dem Schreibstil vollständige Artikelentwürfe
+:::
 
 :::li Publish-Bot
 Die dritte KI nutzt den Agent Browser, um sich automatisch auf der Plattform des WeChat Public Account anzumelden und die erzeugten Artikel als Entwürfe zu veröffentlichen
 :::
-:::
+::::
 
 Das Endergebnis sind **veröffentlichungsfertige WeChat-Public-Account-Artikel**.
-
-:::
-::::
 
 ## Grundkonfiguration
 

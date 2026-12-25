@@ -14,8 +14,11 @@ Cosmopolitan mainly solves the following problems:
 
 ::::ul
 :::li **Unified Distribution**: Developers only need to build one binary file that can run directly on multiple operating systems, reducing the cost of maintaining multi-platform build systems.
+:::
 :::li **Zero Dependencies**: No virtual machine or interpreter needed, generating native binary files that are lighter and more efficient.
+:::
 :::li **Performance Guarantee**: Compared to other libc implementations, Cosmopolitan adopts vectorized optimization in basic libraries such as string processing, and common CLI tools can even achieve higher performance.
+:::
 ::::
 
 ## Running Cosmopolitan Applications
@@ -53,6 +56,7 @@ x cosmo -i lua ~/tools
 ```
 
 This allows users to find the Lua executable under `~/tools`.
+:::
 
 :::li Select installation directory in PATH and place `make`:
 
@@ -61,6 +65,7 @@ x cosmo -i make
 ```
 
 The tool interactively lists all directories in PATH. After users select a directory, the program automatically installs `make`, ready to use immediately.
+:::
 ::::
 
 This approach is particularly suitable for team environments, where developers can quickly deploy a batch of common tools on their development machines or container environments.
@@ -76,12 +81,14 @@ This approach is particularly suitable for team environments, where developers c
 ```bash
 x cosmo --use lua
 ```
+:::
 
 :::li Remove from global environment:
 
 ```bash
 x cosmo --unuse lua
 ```
+:::
 ::::
 
 This way, users can conveniently enable or disable an application system-wide without manually modifying PATH.
@@ -95,24 +102,28 @@ This way, users can conveniently enable or disable an application system-wide wi
 ```bash
 x cosmo --which lua
 ```
+:::
 
 :::li View all available applications interactively:
 
 ```bash
 x cosmo --ls
 ```
+:::
 
 :::li List all supported Cosmo applications:
 
 ```bash
 x cosmo --ll
 ```
+:::
 
 :::li View Cosmopolitan author information:
 
 ```bash
 x cosmo --author
 ```
+:::
 ::::
 
 These features make `x cosmo` serve as both a tool runner and a "Cosmo application indexer", helping users quickly locate and understand applications.
@@ -122,11 +133,14 @@ These features make `x cosmo` serve as both a tool runner and a "Cosmo applicati
 
 ::::ul
 :::li **Quickly Experience Cross-Platform Applications**: New users can simply `x cosmo <bin>` to experience a zero-dependency cross-platform program.
+:::
 :::li **Team Development Environment**: Teams can use `x cosmo -i` to batch install tools (such as `make`, `vim`, `lua`), avoiding environment inconsistencies due to operating system differences.
+:::
 :::li **Temporary Tool Usage**: For occasionally needed programs, you can `x cosmo --use` to enable globally, then `x cosmo --unuse` to disable, avoiding environment pollution.
+:::
 :::li **Container and CI/CD Environments**: When building container images or CI/CD pipelines, directly install binaries via `x cosmo`, reducing dependency layers and improving image lightness.
+:::
 ::::
-
 
 ## Typical Application Scenarios
 

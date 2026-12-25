@@ -17,19 +17,18 @@ La primera IA recoge las últimas tendencias de X, Reddit y GitHub y las filtra 
 - **Skill de rastreo de información**: recoge las últimas tendencias de X, Reddit y GitHub
 - **Skill de filtrado de temas**: genera los TOP10 temas que merece la pena seguir, con descripción del evento, ángulo principal y título recomendado
 - **Skill de auditoría de calidad**: aplica una metodología fija para revisar los temas y descartar los ángulos poco originales o anticuados
+:::
 
 :::li Bot generador de artículos
 La segunda IA actúa de "editora" y genera borradores de artículo completos a partir de la lista de temas y del estilo de escritura
+:::
 
 :::li Bot publicador
 La tercera IA usa Agent Browser para iniciar sesión automáticamente en la plataforma del WeChat Public Account y publicar los artículos generados como borradores
 :::
-:::
+::::
 
 El resultado final son **artículos de WeChat Public Account listos para publicar**.
-
-:::
-::::
 
 ## Configuración básica
 

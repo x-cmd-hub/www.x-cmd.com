@@ -21608,7 +21608,6 @@ In addition to the env/pkg modules, the following modules also use these concept
 | Theme Management | [`x theme`](/mod/theme.md), [`x starship`](/mod/starship.md), [`x ohmyposh`](/mod/ohmyposh.md) |
 | Package Management | [`x pixi`](/mod/pixi.md) ([`x pixi use <pkg>`](/mod/pixi.md)), [`x asdf`](/mod/asdf.md) ([`x asdf use <pkg>`](/mod/asdf.md)), [`x cosmo`](/mod/cosmo.md) ([`x cosmo use <pkg>`](/mod/cosmo.md)) |
 :::
-:::
 
 :::li Why not install/setup?
 Deliberately avoiding terms like `install`, `setup`, or even `global`. These terms are widely used but interpreted differently by different commands, leading to significant deviations.
@@ -22750,12 +22749,12 @@ Built-in package manager with **500+ tools**, no root required
 :::li ☁️ AI Support
 Integrated **cloud services and AI modules** for one-click access to large language models
 :::
-:::
+::::
 
 ## Three Steps to Get Started
 
-::::ol
-:::li Step 1 · Install X-CMD
+:::::ol
+::::li Step 1 · Install X-CMD
 
 Run the following command in your terminal:
 
@@ -22774,9 +22773,9 @@ Start using the `x` command directly, for example:
 :::
 
 👉 For more installation methods, see [Installation Guide](/start/.md), [x-install Getting Started](/install/get-started.md)
-:::
+::::
 
-:::li Step 2 · Auto-Completion
+::::li Step 2 · Auto-Completion
 
 X-CMD comes with auto-completion by default:
 - Press <kbd>Tab</kbd> to complete commands and options
@@ -22788,9 +22787,9 @@ Manually update completion resources:
 ```sh
 x advise man update
 ```
-:::
+::::
 
-:::li Step 3 · Master the Command Line
+::::li Step 3 · Master the Command Line
 
 **🎨 Beautify Your Terminal** Try 130+ prompt themes:
 
@@ -22819,8 +22818,8 @@ x chat --init
 # Send requests to LLM
 @ "How to set up persistent MySQL in Docker?"
 ```
-:::
 ::::
+:::::
 
 ## Update and Uninstall
 
@@ -25271,8 +25270,8 @@ url: /start/windows.md
 
 ## Installing x-cmd
 
-::::ol
-:::li Method 1: Using shell script installation (for command-line users)
+:::::ol
+::::li Method 1: Using shell script installation (for command-line users)
 Suitable for WSL, Git-Bash (Git-For-Windows), Cygwin, MinGw environments. The installation method is the same as [installation on Linux](/start/linux.md):
 
 ::: code-group
@@ -25291,9 +25290,9 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - `x-cmd` can run on `WSL1`, but `WSL1` development has stalled, and the PKG system is not adapted for `WSL1`. It is recommended to use `WSL2`
 - `x-cmd` has performance optimizations for `Git-Bash`, but due to its mechanisms, there is still some performance difference compared to `WSL2`
 :::
-:::
+::::
 
-:::li Method 2: Using `x-cmd.bat` script installation (for command-line beginners)
+::::li Method 2: Using `x-cmd.bat` script installation (for command-line beginners)
 [`x-cmd.bat`](https://get.x-cmd.com/x-cmd.bat) is a batch script specially prepared for Windows users, requiring no administrator privileges:
 
 1. [Download `x-cmd.bat`](https://get.x-cmd.com/x-cmd.bat)
@@ -25309,9 +25308,9 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - The `x-cmd.bat` downloaded from the x-cmd official website (HTTPS) has open-source code hosted on [GitHub](https://github.com/x-cmd/get/blob/main/x-cmd.bat)
 - We are seeking Windows SmartScreen certification. Currently, manual allowance is required to bypass the block
 :::
-:::
+::::
 
-:::li Method 3: Using PowerShell script installation (for PowerShell users)
+::::li Method 3: Using PowerShell script installation (for PowerShell users)
 ```powershell
 [System.Text.Encoding]::GetEncoding("utf-8").GetString($(Invoke-WebRequest -Uri "https://get.x-cmd.com/x-cmd.ps1").RawContentStream.ToArray()) | Invoke-Expression
 ```
@@ -25324,8 +25323,8 @@ This script will automatically download `x-cmd.bat`, execute the installation, a
 - Modify policy to allow script execution: [`Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 - Reference: [PowerShell Execution Policies](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.4), [Set-ExecutionPolicy Documentation](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 :::
-:::
 ::::
+:::::
 
 ## Common Installation Issues
 
@@ -30216,13 +30215,12 @@ The `x btop` module provides a convenient way to monitor your system resources, 
 Simply run the following command to start `btop`:
 
 ::::ul
-::: li Start `x btop`
+:::li Start `x btop`
 
 ```bash
 x btop
 ```
 :::
-
 ::::
 
 This launches `btop` and displays real-time system resource usage. You can interact with `btop` via mouse or keyboard to view more detailed information.
@@ -30233,13 +30231,12 @@ This launches `btop` and displays real-time system resource usage. You can inter
 You can pass arguments directly to `btop` using the `--` parameter:
 
 ::::ul
-::: li Pass flags to `btop` with `--`
+:::li Pass flags to `btop` with `--`
 
 ```bash
 x btop -- -h  # Equivalent to running btop -h, view help information
 ```
 :::
-
 ::::
 
 This allows you to use all features and options of `btop`.
@@ -30251,10 +30248,10 @@ We plan to add more features in the future, such as:
 
 ::::ul
 :::li **Custom Configuration:** Allow users to customize `btop` display and parameters.
+:::
 :::li **Data Export:** Export `btop` monitoring data to files.
+:::
 ::::
-
-
 
 ## Integration with Other Tools
 
@@ -32244,7 +32241,9 @@ In China, Codeberg is accessible
 
 ::::ul
 :::li Occasionally inaccessible
+:::
 :::li Lack of Discussion
+:::
 ::::
 
 ::: tip
@@ -32256,10 +32255,12 @@ Codeberg's Action is not enabled by default, but users may request to enable it.
 
 ::::ul
 :::li Codeberg is an operation site based on the forgejo structure. x-cmd already provides CLI for forgejo and gitea.
+:::
 :::li Therefore, we wrapped a module oriented to Codeberg on top of the fjo module -- [cb module](/mod/cb.md)
+:::
 :::li On the one hand, it maintains some similarity with GitHub in concept design, so x-cmd's cb module and gh module also maintain a certain similarity, allowing users to migrate easily.
+:::
 ::::
-
 
 ---
 url: /mod/cb/cookbook-2.md
@@ -35004,8 +35005,11 @@ This interface clearly displays the current month's Gregorian dates, with corres
 
 ::::ul
 :::li **Page Navigation**: Use `Ctrl-p` to jump to the previous month, `Ctrl-n` to jump to the next month.
+:::
 :::li **Fuzzy Search**: Input Gregorian dates (e.g., `2023-10-01`), festival names (e.g., `Mid-Autumn Festival`, `Qingming`), or even fuzzy keywords. `fzf` can quickly locate them, greatly improving search efficiency.
+:::
 :::li **View Switching**: Besides the default day view, x-cmd also provides **month view** and **year view**. You can switch between different views using TAB and ENTER.
+:::
 ::::
 
 ### Monthly Solar Terms and Holiday Overview (Month View)
@@ -36117,7 +36121,9 @@ The `c` command preserves the original usage habits of the `cd` command. Transit
 
 ::::ul
 :::li `c ..` - Jump to parent directory
+:::
 :::li `c -` - Switch to previous directory
+:::
 ::::
 
 ---
@@ -38977,12 +38983,15 @@ With x claw, you can turn Feishu into a **smart monitoring hub** — letting x c
 ::::ul
 :::li Automatic Anomaly Detection
 A background script runs on your server; x claw continuously monitors CPU, memory, disk, API response times — triggering alerts the moment something goes wrong
+:::
 
 :::li Intelligent Log Analysis
 Once an anomaly is detected, x claw grabs the relevant log slices before and after, calls in a large language model for root cause analysis — determining whether it's an OOM, traffic spike, or infinite loop
+:::
 
 :::li Feishu Rich Card Notifications
 x claw compiles the analysis into a structured card: affected service, timestamp, core error message, x claw's conclusion, and recommended action — everything at a glance
+:::
 
 :::li Remote Control from Your Phone
 When the alert fires, no need to open a laptop — just reply with an command or tap a button in Feishu group to trigger a server-side script for restart or other operations
@@ -39247,9 +39256,11 @@ The first AI captures latest trends from X, Reddit, and GitHub, filtering by top
 - **Info Crawl Skill**: Capture latest trends from X, Reddit, GitHub
 - **Topic Filter Skill**: Generate TOP10 worth-following topics with event description, core angle, and recommended title
 - **Quality Audit Skill**: Apply fixed methodology to audit topics, filtering out unoriginal or outdated angles
+:::
 
 :::li Article Generation Bot
 The second AI acts as an "editor," generating complete article drafts based on topic list and writing style
+:::
 
 :::li Publish Bot
 The third AI uses Agent Browser to automatically log into WeChat public account platform and publish generated articles as drafts
@@ -39277,9 +39288,11 @@ With x claw, you can turn Feishu into an **operations assistant**.
 ::::ul
 :::li Comment and Message Filtering
 AI uses Agent Browser to automatically read comments and private messages across platforms, classifying by preset rules
+:::
 
 :::li Video Data Analysis
 Regularly export video data from all platforms (views, likes, comments, shares), let AI analyze: which videos performed well, why, and where user feedback focuses
+:::
 
 :::li Auto-reply Generation
 For common questions, AI generates reply drafts that can be sent with one click after confirmation, maintaining high response rates
@@ -39319,12 +39332,15 @@ With x claw, you can turn Feishu into a **personal knowledge base**, centralizin
 ::::ul
 :::li Content Dimension Reduction
 Forward good articles you see on WeChat directly to the x claw bot in the group - it automatically summarizes key points; useful Bilibili videos can also be sent to AI to extract core insights
+:::
 
 :::li Smart Auto-archive
 AI automatically categorizes and stores content into corresponding folders in Feishu cloud documents, easy to view or share with colleagues and friends
+:::
 
 :::li Scattered Information Organization
 Send a random thought or knowledge fragment in the chat - AI automatically identifies intent, organizing into new documents or appending to existing related ones
+:::
 
 :::li Knowledge Retrieval
 When you need some knowledge, just ask AI - it can retrieve historical document content to answer, making this a knowledge base that understands you better over time
@@ -39361,12 +39377,15 @@ With x claw's IM platform integration and AI Agent execution capabilities, I bui
 ::::ul
 :::li Data Collection
 Through scheduled tasks, automatically capture financial hotspots from X, Reddit, Xueqiu before market open each day
+:::
 
 :::li AI Analysis
 Let AI filter news related to my positions (new energy, semiconductors, consumer), filtering out irrelevant noise
+:::
 
 :::li Investment Recommendation Generation
 AI combines sentiment and technical patterns, giving tiered recommendations: "Worth a closer look / Watch / Ignore for now"
+:::
 
 :::li Feishu Archive
 Final results automatically written to Feishu multi-dimensional table, including stock name, event description, sentiment score, recommended action
@@ -44111,8 +44130,11 @@ Cosmopolitan mainly solves the following problems:
 
 ::::ul
 :::li **Unified Distribution**: Developers only need to build one binary file that can run directly on multiple operating systems, reducing the cost of maintaining multi-platform build systems.
+:::
 :::li **Zero Dependencies**: No virtual machine or interpreter needed, generating native binary files that are lighter and more efficient.
+:::
 :::li **Performance Guarantee**: Compared to other libc implementations, Cosmopolitan adopts vectorized optimization in basic libraries such as string processing, and common CLI tools can even achieve higher performance.
+:::
 ::::
 
 ## Running Cosmopolitan Applications
@@ -44150,6 +44172,7 @@ x cosmo -i lua ~/tools
 ```
 
 This allows users to find the Lua executable under `~/tools`.
+:::
 
 :::li Select installation directory in PATH and place `make`:
 
@@ -44158,6 +44181,7 @@ x cosmo -i make
 ```
 
 The tool interactively lists all directories in PATH. After users select a directory, the program automatically installs `make`, ready to use immediately.
+:::
 ::::
 
 This approach is particularly suitable for team environments, where developers can quickly deploy a batch of common tools on their development machines or container environments.
@@ -44173,12 +44197,14 @@ This approach is particularly suitable for team environments, where developers c
 ```bash
 x cosmo --use lua
 ```
+:::
 
 :::li Remove from global environment:
 
 ```bash
 x cosmo --unuse lua
 ```
+:::
 ::::
 
 This way, users can conveniently enable or disable an application system-wide without manually modifying PATH.
@@ -44192,24 +44218,28 @@ This way, users can conveniently enable or disable an application system-wide wi
 ```bash
 x cosmo --which lua
 ```
+:::
 
 :::li View all available applications interactively:
 
 ```bash
 x cosmo --ls
 ```
+:::
 
 :::li List all supported Cosmo applications:
 
 ```bash
 x cosmo --ll
 ```
+:::
 
 :::li View Cosmopolitan author information:
 
 ```bash
 x cosmo --author
 ```
+:::
 ::::
 
 These features make `x cosmo` serve as both a tool runner and a "Cosmo application indexer", helping users quickly locate and understand applications.
@@ -44219,11 +44249,14 @@ These features make `x cosmo` serve as both a tool runner and a "Cosmo applicati
 
 ::::ul
 :::li **Quickly Experience Cross-Platform Applications**: New users can simply `x cosmo <bin>` to experience a zero-dependency cross-platform program.
+:::
 :::li **Team Development Environment**: Teams can use `x cosmo -i` to batch install tools (such as `make`, `vim`, `lua`), avoiding environment inconsistencies due to operating system differences.
+:::
 :::li **Temporary Tool Usage**: For occasionally needed programs, you can `x cosmo --use` to enable globally, then `x cosmo --unuse` to disable, avoiding environment pollution.
+:::
 :::li **Container and CI/CD Environments**: When building container images or CI/CD pipelines, directly install binaries via `x cosmo`, reducing dependency layers and improving image lightness.
+:::
 ::::
-
 
 ## Typical Application Scenarios
 
@@ -48751,7 +48784,9 @@ In this interface:
 
 ::::ul
 :::li **Real-time Search**: Enter characters to filter the package list in real-time.
+:::
 :::li **Preview Info**: When a package is selected, the right window displays `dnf info` output, letting you quickly understand package details.
+:::
 :::li **Select Action**: After pressing Enter to select a package, a menu pops up for you to choose the next action:
    - **Install**: Install the selected package.
    - **Reinstall**: Reinstall the selected package.
@@ -48759,6 +48794,7 @@ In this interface:
    - **Browse repo**: Open the package page on the Fedora Packages website in the browser.
    - **dnf --help**: View native dnf help.
    - **EXIT**: Exit.
+:::
 ::::
 
 This interactive interface greatly simplifies the process of finding and installing new software, especially when you're not sure of the exact package name.
@@ -48800,9 +48836,13 @@ x dnf mirror set ali
 
 ::::ol
 :::li **Backup**: Back up the current `/etc/yum.repos.d/fedora.repo` and `/etc/yum.repos.d/fedora-updates.repo` files (in case you need to restore).
+:::
 :::li **Modify Configuration**: Modify the repository configuration files, comment out `metalink` lines, enable and modify `baseurl` to point to the corresponding Aliyun mirror address.
+:::
 :::li **Permission Handling**: If the current user doesn't have direct permission to modify configuration files, `x dnf` will prompt and use `sudo` to execute the modification operation.
+:::
 :::li **Refresh Cache**: Automatically execute `dnf clean all` and `dnf makecache --refresh` to clear old cache and apply the new mirror source.
+:::
 ::::
 
 ::: warning
@@ -49046,11 +49086,12 @@ x dns ls
 
 This command displays results in table format by default. You can use the following parameters to output results in different formats:
 
-::::ul
-:::: li `--json`: Output results in JSON format.
-:::: li `--yml`: Output results in YAML format.
-:::: li `--csv`: Output results in CSV format.
+:::::ul
+::::li `--json`: Output results in JSON format.
 ::::
+::::li `--yml`: Output results in YAML format.
+::::
+::::li `--csv`: Output results in CSV format.
 
 For example, to output results in JSON format:
 
@@ -49061,7 +49102,8 @@ x dns ls --json
 ::: tip
 Using the `--json` parameter makes it convenient to process results in scripts.
 :::
-
+::::
+:::::
 
 ## Refresh DNS Cache
 
@@ -114300,12 +114342,14 @@ Even cooler, `x tldr` integrates the powerful fuzzy search tool `fzf`! Using the
 
 ::::ul
 :::li **System Switching**: Press `Ctrl-a` to quickly toggle between showing all system commands or only commands for your current system, meeting different platform query needs.
+:::
 :::li **View Switching**: Through `<TAB>` or `Ctrl-s`, you can cycle through three view modes—compact single-line, key info, and full list—to find the browsing style that suits you best.
+:::
 :::li **Layout Customization**: `Ctrl-r` lets you freely switch the preview window layout (hidden/bottom/right), while `Ctrl-w` controls whether preview content wraps, creating a personalized experience.
+:::
 :::li **Real-time Preview**: The right panel displays real-time tldr content for the selected command, allowing you to preview usage without leaving the current interface, then press Enter for detailed view.
+:::
 ::::
-
-::::ul
 
 - **x tldr**
 
@@ -114315,7 +114359,6 @@ Even cooler, `x tldr` integrates the powerful fuzzy search tool `fzf`! Using the
 
   Since tldr data sources are hosted on GitHub, access may be restricted in China. The x-cmd team has compressed and packaged the data by language using xz and hosted it on Gitee, greatly improving download speed and experience for domestic users.
 
-::::
 
 ## Hands-On Practice: Easily Master Git Commands
 

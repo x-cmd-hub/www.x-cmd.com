@@ -17,9 +17,11 @@ The first AI captures latest trends from X, Reddit, and GitHub, filtering by top
 - **Info Crawl Skill**: Capture latest trends from X, Reddit, GitHub
 - **Topic Filter Skill**: Generate TOP10 worth-following topics with event description, core angle, and recommended title
 - **Quality Audit Skill**: Apply fixed methodology to audit topics, filtering out unoriginal or outdated angles
+:::
 
 :::li Article Generation Bot
 The second AI acts as an "editor," generating complete article drafts based on topic list and writing style
+:::
 
 :::li Publish Bot
 The third AI uses Agent Browser to automatically log into WeChat public account platform and publish generated articles as drafts

@@ -9602,7 +9602,7 @@ Dla bieżącego użytkownika x-cmd pozwala użyć `me` zamiast nazwy użytkownik
 
 
 
-Moduł hub jest ściśle zintegrowany z x-cmd. Użytkownicy mogą uruchamiać pliki chmurowe, używając polecenia `x` w formacie `<nazwa_użytkownika|alias>:<ścieżka_pliku>`. Na przykład `x me:example.sh` uruchamia plik chmurowy example.sh.
+Moduł hub jest ściśle zintegrowany z x-cmd. Użytkownicy mogą uruchamiać pliki chmurowe, używając polecenia `x` w formacie `<username|alias>:<file path>`. Na przykład `x me:example.sh` uruchamia plik chmurowy example.sh.
 
 ## Podpolecenia
 
@@ -21635,7 +21635,6 @@ Poza modułami env/pkg następujące moduły również korzystają z tych poję�
 | Zarządzanie motywami | [`x theme`](/pl/mod/theme.md), [`x starship`](/pl/mod/starship.md), [`x ohmyposh`](/pl/mod/ohmyposh.md) |
 | Zarządzanie pakietami | [`x pixi`](/pl/mod/pixi.md) ([`x pixi use <pkg>`](/pl/mod/pixi.md)), [`x asdf`](/pl/mod/asdf.md) ([`x asdf use <pkg>`](/pl/mod/asdf.md)), [`x cosmo`](/pl/mod/cosmo.md) ([`x cosmo use <pkg>`](/pl/mod/cosmo.md)) |
 :::
-::::
 
 :::li Dlaczego nie install/setup?
 Celowo unikamy terminów takich jak `install`, `setup` czy nawet `global`. Terminy te są powszechnie używane, ale różne polecenia interpretują je inaczej, co prowadzi do znacznych rozbieżności.
@@ -22780,8 +22779,8 @@ Zintegrowane **usługi chmurowe i moduły AI** zapewniające dostęp do dużych 
 
 ## Trzy kroki na start
 
-::::ol
-:::li Krok 1 · Zainstaluj X-CMD
+:::::ol
+::::li Krok 1 · Zainstaluj X-CMD
 
 Wpisz w terminalu następujące polecenie:
 
@@ -22800,9 +22799,9 @@ Zacznij używać polecenia `x` bezpośrednio, na przykład:
 :::
 
 👉 Więcej metod instalacji znajdziesz w [Przewodniku instalacji](/pl/start/.md) oraz w [x-install — Szybki start](/pl/install/get-started.md)
-:::
+::::
 
-:::li Krok 2 · Automatyczne uzupełnianie
+::::li Krok 2 · Automatyczne uzupełnianie
 
 X-CMD ma automatyczne uzupełnianie w standardzie:
 - Naciśnij <kbd>Tab</kbd>, aby uzupełnić polecenia i opcje
@@ -22814,9 +22813,9 @@ Zaktualizuj ręcznie zasoby uzupełniania:
 ```sh
 x advise man update
 ```
-:::
+::::
 
-:::li Krok 3 · Opanuj wiersz poleceń
+::::li Krok 3 · Opanuj wiersz poleceń
 
 **🎨 Upiększ swój terminal** Wypróbuj ponad 130 motywów promptu:
 
@@ -22845,8 +22844,8 @@ x chat --init
 # Wysyłanie zapytań do LLM
 @ "Jak skonfigurować trwały MySQL w Dockerze?"
 ```
-:::
 ::::
+:::::
 
 ## Aktualizacja i odinstalowanie
 
@@ -25302,8 +25301,8 @@ url: /pl/start/windows.md
 
 ## Instalowanie x-cmd
 
-::::ol
-:::li Metoda 1: instalacja skryptem shella (dla użytkowników wiersza poleceń)
+:::::ol
+::::li Metoda 1: instalacja skryptem shella (dla użytkowników wiersza poleceń)
 Odpowiednia dla środowisk WSL, Git-Bash (Git-For-Windows), Cygwin i MinGw. Metoda instalacji jest taka sama jak w przypadku [instalacji w Linux](/pl/start/linux.md):
 
 ::: code-group
@@ -25320,11 +25319,11 @@ eval "$(wget -O- https://get.x-cmd.com)"
 
 :::tip
 - `x-cmd` działa na `WSL1`, ale rozwój `WSL1` zatrzymał się, a system PKG nie jest dla `WSL1` dostosowany. Zalecamy korzystanie z `WSL2`
-- `x-cmd` ma optymalizacje wydajnościowe dla `Git-Basha`, ale ze względu na jego mechanizmy nadal występuje pewna różnica w wydajności w porównaniu z `WSL2`
+- `x-cmd` ma optymalizacje wydajnościowe dla `Git-Bash`, ale ze względu na jego mechanizmy nadal występuje pewna różnica w wydajności w porównaniu z `WSL2`
 :::
-:::
+::::
 
-:::li Metoda 2: instalacja skryptem `x-cmd.bat` (dla początkujących użytkowników wiersza poleceń)
+::::li Metoda 2: instalacja skryptem `x-cmd.bat` (dla początkujących użytkowników wiersza poleceń)
 [`x-cmd.bat`](https://get.x-cmd.com/x-cmd.bat) to skrypt wsadowy przygotowany specjalnie dla użytkowników Windows, który nie wymaga uprawnień administratora:
 
 1. [Pobierz `x-cmd.bat`](https://get.x-cmd.com/x-cmd.bat)
@@ -25340,9 +25339,9 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - Plik `x-cmd.bat` pobrany z oficjalnej strony x-cmd (HTTPS) ma kod open source hostowany na [GitHubie](https://github.com/x-cmd/get/blob/main/x-cmd.bat)
 - Staramy się uzyskać certyfikat SmartScreen w Windows. Obecnie blokadę trzeba obejść ręcznie, zezwalając na uruchomienie
 :::
-:::
+::::
 
-:::li Metoda 3: instalacja skryptem PowerShell (dla użytkowników PowerShell)
+::::li Metoda 3: instalacja skryptem PowerShell (dla użytkowników PowerShell)
 ```powershell
 [System.Text.Encoding]::GetEncoding("utf-8").GetString($(Invoke-WebRequest -Uri "https://get.x-cmd.com/x-cmd.ps1").RawContentStream.ToArray()) | Invoke-Expression
 ```
@@ -25355,8 +25354,8 @@ Ten skrypt automatycznie pobierze `x-cmd.bat`, wykona instalację i skonfiguruje
 - Zmień zasadę, aby zezwolić na wykonywanie skryptów: [`Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 - Dokumentacja: [zasady wykonywania PowerShell](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.4), [dokumentacja Set-ExecutionPolicy](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 :::
-:::
 ::::
+:::::
 
 ## Typowe problemy z instalacją
 
@@ -25602,7 +25601,7 @@ Jeśli instalujesz przez x-cmd narzędzia wymagające aktywacji lub konfiguracji
 :::details Bieżące problemy {open}
 1. **Problem z wywoływaniem poleceń @**
 
-   W xonsh `@<nazwa>` jest interpretowane jako adnotacja. Gdy nie podano argumentów (na przykład `@gemini`), xonsh czeka na przekazanie funkcji z adnotacją. Możesz wpisać `;`, żeby tego uniknąć, na przykład `@gemini ;`.
+   W xonsh `@<name>` jest interpretowane jako adnotacja. Gdy nie podano argumentów (na przykład `@gemini`), xonsh czeka na przekazanie funkcji z adnotacją. Możesz wpisać `;`, żeby tego uniknąć, na przykład `@gemini ;`.
 
 2. **Problem z potokami**
 
@@ -30277,13 +30276,12 @@ Moduł `x btop` daje wygodny sposób monitorowania zasobów systemu, w tym proce
 Wystarczy uruchomić poniższe polecenie, aby wystartować `btop`:
 
 ::::ul
-::: li Uruchom `x btop`
+:::li Uruchom `x btop`
 
 ```bash
 x btop
 ```
 :::
-
 ::::
 
 To uruchamia `btop` i wyświetla zużycie zasobów systemu w czasie rzeczywistym. Z `btop` możesz pracować za pomocą myszy lub klawiatury, aby zobaczyć bardziej szczegółowe informacje.
@@ -30294,13 +30292,12 @@ To uruchamia `btop` i wyświetla zużycie zasobów systemu w czasie rzeczywistym
 Argumenty możesz przekazywać do `btop` za pomocą parametru `--`:
 
 ::::ul
-::: li Przekaż flagi do `btop` przez `--`
+:::li Przekaż flagi do `btop` przez `--`
 
 ```bash
 x btop -- -h  # To samo co uruchomienie btop -h, wyświetla informacje pomocy
 ```
 :::
-
 ::::
 
 Dzięki temu możesz korzystać ze wszystkich funkcji i opcji `btop`.
@@ -30312,11 +30309,8 @@ W przyszłości planujemy dodać więcej funkcji, takie jak:
 
 ::::ul
 :::li **Własna konfiguracja:** Pozwól użytkownikom dostosować wygląd i parametry `btop`.
-:::li **Eksport danych:** Eksportuj dane monitoringu `btop` do plików.
 :::
-
-
-
+:::li **Eksport danych:** Eksportuj dane monitoringu `btop` do plików.
 :::
 ::::
 
@@ -32307,26 +32301,24 @@ W Chinach Codeberg jest dostępny
 
 ::::ul
 :::li Czasem niedostępny
+:::
 :::li Brak dyskusji
 :::
+::::
 
 ::: tip
 Akcje Codeberg nie są domyślnie włączone, ale użytkownicy mogą poprosić o ich włączenie.
 :::
 
 
-:::
-::::
-
 ## CLI Codeberg
 
 ::::ul
 :::li Codeberg to serwis operacyjny oparty na strukturze forgejo. x-cmd udostępnia już CLI dla forgejo i gitea.
+:::
 :::li Dlatego na bazie modułu fjo zbudowaliśmy moduł zorientowany na Codeberg — [moduł cb](/pl/mod/cb.md)
+:::
 :::li Z jednej strony zachowuje on pewną zbieżność z GitHub pod względem projektu, dlatego moduł cb w x-cmd również utrzymuje pewną podobieństwo do modułu gh, co ułatwia migrację użytkownikom.
-:::
-
-:::
 :::
 ::::
 
@@ -35073,11 +35065,10 @@ Interfejs wyraźnie pokazuje daty gregoriańskie bieżącego miesiąca, a obok n
 
 ::::ul
 :::li **Nawigacja po stronach**: `Ctrl-p` przechodzi do poprzedniego miesiąca, `Ctrl-n` do następnego.
+:::
 :::li **Wyszukiwanie rozmyte**: wpisz datę gregoriańską (np. `2023-10-01`), nazwę święta (np. `Mid-Autumn Festival`, `Qingming`) albo nawet luźne słowo kluczowe. `fzf` szybko je znajdzie, co znacząco podnosi skuteczność wyszukiwania.
+:::
 :::li **Przełączanie widoków**: oprócz domyślnego widoku dnia x-cmd udostępnia także **widok miesiąca** i **widok roku**. Możesz przełączać się między nimi klawiszami TAB i ENTER.
-:::
-
-:::
 :::
 ::::
 
@@ -36190,9 +36181,8 @@ Polecenie `c` zachowuje oryginalne przyzwyczajenia związane z poleceniem `cd`. 
 
 ::::ul
 :::li `c ..` - Przejdź do katalogu nadrzędnego
-:::li `c -` - Przejdź do poprzedniego katalogu
 :::
-
+:::li `c -` - Przejdź do poprzedniego katalogu
 :::
 ::::
 
@@ -36611,19 +36601,19 @@ W porównaniu z obszerną dokumentacją pomocy `x cht` podaje bardziej zwięzłe
 :::: ul
 
 ::: li **Bezpośrednie wyszukiwanie**
-Uruchom `x cht <polecenie|język>`, aby otrzymać ściągawkę dla polecenia lub języka — na przykład `x cht ls`, `x cht python`.
+Uruchom `x cht <command|language>`, aby otrzymać ściągawkę dla polecenia lub języka — na przykład `x cht ls`, `x cht python`.
 :::
 
 ::: li **Wyszukiwanie po słowach kluczowych**
-`x cht -s <słowo_kluczowe>` przeszukuje ściągawki z opcjami ignorowania wielkości liter, rekurencyjności i granic słów — na przykład `x cht -s python`, `x cht -s -r regex`.
+`x cht -s <keyword>` przeszukuje ściągawki z opcjami ignorowania wielkości liter, rekurencyjności i granic słów — na przykład `x cht -s python`, `x cht -s -r regex`.
 :::
 
 ::: li **Specjalne rodzaje ściągawek**
 Dostępne są również:
 
-- `x cht :learn <język>` — wprowadzenia w stylu `learn-x-in-minutes`
-- `x cht :1line <język>` — zestawienia jednolinijkowców
-- `x cht :weirdness <język>` — dziwne lub zabawne fragmenty
+- `x cht :learn <language>` — wprowadzenia w stylu `learn-x-in-minutes`
+- `x cht :1line <language>` — zestawienia jednolinijkowców
+- `x cht :weirdness <language>` — dziwne lub zabawne fragmenty
 
 :::
 
@@ -39053,19 +39043,18 @@ Dzięki x claw możesz zamienić Feishu w **inteligentny hub monitoringu** — p
 ::::ul
 :::li Automatyczne wykrywanie anomalii
 Skrypt w tle działa na Twoim serwerze; x claw stale monitoruje CPU, pamięć, dysk i czasy odpowiedzi API — alert powstaje w momencie, gdy coś pójdzie nie tak
+:::
 
 :::li Inteligentna analiza logów
 Po wykryciu anomalii x claw pobiera odpowiednie fragmenty logów sprzed i po zdarzeniu i wzywa duży model językowy do analizy przyczyny — oceniając, czy to OOM, skok ruchu, czy nieskończona pętla
+:::
 
 :::li Bogate karty powiadomień w Feishu
 x claw zestawia analizę w uporządkowaną kartę: dotknięta usługa, znacznik czasu, kluczowy komunikat błędu, wniosek x claw i zalecane działanie — wszystko na pierwszy rzut oka
+:::
 
 :::li Sterowanie zdalne z telefonu
 Gdy alert się uruchomi, nie musisz otwierać laptopa — wystarczy odpowiedzieć poleceniem albo dotknąć przycisku w grupie Feishu, aby uruchomić skrypt serwerowy z restartem lub inną operacją
-:::
-:::
-
-:::
 :::
 ::::
 
@@ -39327,19 +39316,18 @@ Pierwsze AI zbiera najnowsze trendy z X, Reddit i GitHub, filtrując je według 
 - **Info Crawl Skill**: zbieranie najnowszych trendów z X, Reddit i GitHub
 - **Topic Filter Skill**: generowanie TOP10 tematów wartych obserwowania, z opisem zdarzenia, głównym kątem i proponowanym tytułem
 - **Quality Audit Skill**: stosowanie stałej metodologii do oceny tematów i odsiewania kątów nieoryginalnych lub nieaktualnych
+:::
 
 :::li Bot generujący artykuły
 Drugie AI pełni rolę „redaktora", generując kompletne szkice artykułów na podstawie listy tematów i stylu pisania
+:::
 
 :::li Bot publikujący
 Trzecie AI korzysta z Agent Browser, aby automatycznie zalogować się na platformę publicznego profilu WeChat i opublikować wygenerowane artykuły jako szkice
 :::
-:::
+::::
 
 Ostatecznym wynikiem są **artykuły na publiczny profil WeChat gotowe do publikacji**.
-
-:::
-::::
 
 ## Podstawowa konfiguracja
 
@@ -39360,15 +39348,14 @@ Dzięki x claw możesz zamienić Feishu w **asystenta operacyjnego**.
 ::::ul
 :::li Filtrowanie komentarzy i wiadomości
 AI korzysta z Agent Browser, aby automatycznie czytać komentarze i wiadomości prywatne na różnych platformach i klasyfikować je według z góry ustalonych reguł
+:::
 
 :::li Analiza danych wideo
 Regularnie eksportuj dane wideo ze wszystkich platform (wyświetlenia, polubienia, komentarze, udostępnienia), a AI je analizuje: które filmy wypadły dobrze, dlaczego i na czym skupia się opinia użytkowników
+:::
 
 :::li Generowanie automatycznych odpowiedzi
 W przypadku typowych pytań AI generuje szkice odpowiedzi, które po potwierdzeniu można wysłać jednym kliknięciem, utrzymując wysoki wskaźnik odpowiedzi
-:::
-:::
-
 :::
 ::::
 
@@ -39405,19 +39392,18 @@ Dzięki x claw możesz zamienić Feishu w **osobistą bazę wiedzy**, centralizu
 ::::ul
 :::li Redukcja wymiaru treści
 Prześlij do bota x claw w grupie bezpośrednio dobre artykuły widziane w WeChat — automatycznie streszcza najważniejsze punkty; przydatne filmy z Bilibili również można przesłać do AI, aby wyłuskać z nich sedno
+:::
 
 :::li Inteligentne automatyczne archiwizowanie
 AI automatycznie klasyfikuje treść i zapisuje ją w odpowiednich folderach dokumentów chmury Feishu, co ułatwia przeglądanie i udostępnianie kolegom oraz znajomym
+:::
 
 :::li Porządkowanie rozproszonych informacji
 Wyślij w czacie losową myśl lub fragment wiedzy — AI automatycznie rozpoznaje intencję, tworząc nowy dokument albo dopisując do istniejącego, powiązanego
+:::
 
 :::li Wyszukiwanie wiedzy
 Gdy potrzebujesz jakiejś informacji, po prostu zapytaj AI — potrafi pobrać treść historycznych dokumentów i odpowiedzieć, dzięki czemu powstaje baza wiedzy, która z czasem rozumie Cię coraz lepiej
-:::
-:::
-
-:::
 :::
 ::::
 
@@ -39451,19 +39437,18 @@ Dzięki integracji platform IM w x claw oraz możliwościom wykonywania zadań p
 ::::ul
 :::li Zbieranie danych
 Za pomocą zadań cron automatycznie przechwytuję najgorętsze tematy finansowe z X, Reddit i Xueqiu przed każdym otwarciem rynku
+:::
 
 :::li Analiza AI
 AI filtruje wiadomości dotyczące moich pozycji (nowa energia, półprzewodniki, konsumpcja), odsiewając nieistotny szum
+:::
 
 :::li Generowanie rekomendacji inwestycyjnych
 AI łączy sentyment i wzorce techniczne, dając rekomendacje w trzech kategoriach: „warto przyjrzeć się bliżej" / „obserwuj" / „na razie zignoruj"
+:::
 
 :::li Archiwum w Feishu
 Ostateczne wyniki są automatycznie zapisywane w tabeli wielowymiarowej Feishu, wraz z nazwą spółki, opisem zdarzenia, wynikiem sentymentu i zalecaną czynnością
-:::
-:::
-
-:::
 :::
 ::::
 
@@ -44234,11 +44219,10 @@ Cosmopolitan rozwiązuje przede wszystkim następujące problemy:
 
 ::::ul
 :::li **Ujednolicona dystrybucja**: deweloperzy muszą zbudować tylko jeden plik binarny, który działa bezpośrednio na wielu systemach operacyjnych, co obniża koszt utrzymania wieloplatformowych systemów budowania.
+:::
 :::li **Brak zależności**: nie potrzeba maszyny wirtualnej ani interpretera — generowane są natywne pliki binarne, lżejsze i bardziej wydajne.
+:::
 :::li **Gwarancja wydajności**: w porównaniu z innymi implementacjami libc Cosmopolitan stosuje optymalizacje wektorowe w podstawowych bibliotekach, takich jak obsługa ciągów znaków, a popularne narzędzia CLI potrafią osiągać nawet wyższą wydajność.
-:::
-
-:::
 :::
 ::::
 
@@ -44277,6 +44261,7 @@ x cosmo -i lua ~/tools
 ```
 
 Dzięki temu użytkownik znajdzie plik wykonywalny Lua w `~/tools`.
+:::
 
 :::li Wybierz katalog instalacji w PATH i umieść `make`:
 
@@ -44286,12 +44271,10 @@ x cosmo -i make
 
 Narzędzie interaktywnie wypisuje wszystkie katalogi z PATH. Po wybraniu katalogu program automatycznie instaluje `make`, gotowy do natychmiastowego użycia.
 :::
+::::
 
 Takie podejście sprawdza się szczególnie w środowiskach zespołowych, gdzie deweloperzy mogą szybko wdrożyć zestaw typowych narzędzi na swoich maszynach deweloperskich lub w kontenerach.
 
-
-:::
-::::
 
 ### 3. Zarządzanie środowiskiem globalnym
 
@@ -44303,6 +44286,7 @@ Takie podejście sprawdza się szczególnie w środowiskach zespołowych, gdzie 
 ```bash
 x cosmo --use lua
 ```
+:::
 
 :::li Usuń ze środowiska globalnego:
 
@@ -44310,12 +44294,10 @@ x cosmo --use lua
 x cosmo --unuse lua
 ```
 :::
+::::
 
 Dzięki temu użytkownik może wygodnie włączać lub wyłączać aplikację w całym systemie, bez ręcznej modyfikacji PATH.
 
-
-:::
-::::
 
 ### 4. Lokalizacja programu i odpytywanie informacji
 
@@ -44325,18 +44307,21 @@ Dzięki temu użytkownik może wygodnie włączać lub wyłączać aplikację w 
 ```bash
 x cosmo --which lua
 ```
+:::
 
 :::li Wyświetl wszystkie dostępne aplikacje interaktywnie:
 
 ```bash
 x cosmo --ls
 ```
+:::
 
 :::li Wypisz wszystkie obsługiwane aplikacje Cosmo:
 
 ```bash
 x cosmo --ll
 ```
+:::
 
 :::li Zobacz informacje o autorze Cosmopolitan:
 
@@ -44344,27 +44329,21 @@ x cosmo --ll
 x cosmo --author
 ```
 :::
+::::
 
 Te funkcje sprawiają, że `x cosmo` jest jednocześnie runnerem narzędzi i „indeksatorem aplikacji Cosmo", pomagając użytkownikom szybko odnaleźć i zrozumieć aplikacje.
 
-
-:::
-:::
-:::
-::::
 
 ### 5. Przykłady scenariuszy użycia
 
 ::::ul
 :::li **Szybkie poznanie aplikacji międzyplatformowych**: nowi użytkownicy mogą po prostu użyć `x cosmo <bin>`, aby wypróbować program międzyplatformowy bez żadnych zależności.
+:::
 :::li **Środowisko deweloperskie zespołu**: zespoły mogą użyć `x cosmo -i`, aby zbiorczo zainstalować narzędzia (takie jak `make`, `vim`, `lua`), unikając niespójności środowiska wynikających z różnic między systemami operacyjnymi.
+:::
 :::li **Sporadyczne użycie narzędzi**: przy programach potrzebnych od czasu do czasu możesz włączyć `x cosmo --use` globalnie, a potem wyłączyć `x cosmo --unuse`, unikając zaśmiecania środowiska.
+:::
 :::li **Środowiska kontenerowe i CI/CD**: przy budowaniu obrazów kontenerowych lub potoków CI/CD możesz instalować pliki binarne bezpośrednio przez `x cosmo`, co zmniejsza liczbę warstw zależności i poprawia lekkość obrazu.
-:::
-
-
-:::
-:::
 :::
 ::::
 
@@ -46828,7 +46807,7 @@ Codex używa aliasu `imf.us.gdp`, aby bezpośrednio odnaleźć dane o wzroście 
 
 ### P: Jak używać dynamicznych aliasów IMF WEO?
 
-Format to `imf.<kod kraju>.<przyrostek wskaźnika>`:
+Format to `imf.<country code>.<indicator suffix>`:
 
 - `imf.us.gdp` — PKB USA (USD)
 - `imf.us.gdp.growth` — wzrost PKB USA (% zmiany)
@@ -46940,7 +46919,7 @@ Codex pobiera historyczne dane o stopach banku centralnego Chin przez alias `bis
 
 ### P: Jak używać aliasów stóp banków centralnych BIS?
 
-Format to `bis.rate.<kod kraju>`:
+Format to `bis.rate.<country code>`:
 
 - `bis.rate.us` — stopa polityczna Fed
 - `bis.rate.cn` — stopa polityczna PBOC
@@ -46972,7 +46951,7 @@ x dbnomics align bis.rate.us bis.rate.cn bis.rate.eu
 
 ### P: Jakie inne dane udostępnia BIS?
 
-BIS udostępnia również dane o kursach walut w formacie `bis.<kod waluty>`:
+BIS udostępnia również dane o kursach walut w formacie `bis.<currency code>`:
 - `bis.eur` — kurs EUR/USD
 - `bis.cny` — kurs CNY/USD
 - `bis.jpy` — kurs JPY/USD
@@ -48893,7 +48872,9 @@ W tym interfejsie:
 
 ::::ul
 :::li **Wyszukiwanie w czasie rzeczywistym**: wpisz znaki, aby filtrować listę pakietów w czasie rzeczywistym.
+:::
 :::li **Podgląd informacji**: po wybraniu pakietu prawe okno wyświetla wynik `dnf info`, dzięki czemu szybko rozumiesz szczegóły pakietu.
+:::
 :::li **Wybór działania**: po naciśnięciu Enter i wybraniu pakietu pojawia się menu, z którego wybierasz następne działanie:
    - **Install**: instaluje wybrany pakiet.
    - **Reinstall**: instaluje ponownie wybrany pakiet.
@@ -48902,12 +48883,9 @@ W tym interfejsie:
    - **dnf --help**: wyświetla natywną pomoc dnf.
    - **EXIT**: wyjście.
 :::
+::::
 
 Ten interaktywny interfejs bardzo upraszcza znajdowanie i instalowanie nowego oprogramowania, zwłaszcza gdy nie jesteś pewien dokładnej nazwy pakietu.
-
-:::
-:::
-::::
 
 ## Wygodne zarządzanie źródłem mirror
 
@@ -48946,21 +48924,20 @@ x dnf mirror set ali
 
 ::::ol
 :::li **Kopia zapasowa**: wykonuje kopię bieżących plików `/etc/yum.repos.d/fedora.repo` i `/etc/yum.repos.d/fedora-updates.repo` (na wypadek potrzeby przywrócenia).
+:::
 :::li **Modyfikacja konfiguracji**: modyfikuje pliki konfiguracyjne repozytoriów, zakomentowuje linie `metalink`, włącza i modyfikuje `baseurl`, aby wskazywał na odpowiedni adres mirrora Aliyun.
+:::
 :::li **Obsługa uprawnień**: jeśli bieżący użytkownik nie ma bezpośrednich uprawnień do modyfikacji plików konfiguracyjnych, `x dnf` zapyta i użyje `sudo`, aby wykonać modyfikację.
+:::
 :::li **Odświeżenie pamięci podręcznej**: automatycznie wykonuje `dnf clean all` i `dnf makecache --refresh`, aby wyczyścić starą pamięć podręczną i zastosować nowe źródło mirror.
 :::
+::::
 
 ::: warning
 Przełączenie źródła mirror zmodyfikuje pliki konfiguracji repozytoriów systemu. Upewnij się, że rozumiesz skutek tych zmian, zanim przejdziesz dalej. `x dnf` automatycznie tworzy kopię zapasową oryginalnych plików konfiguracyjnych; w razie potrzeby możesz je przywrócić ręcznie.
 :::
 
 Podobnie możesz zastąpić `ali` przez `tuna`, `huawei` lub inne kody wypisane przez `x dnf mirror ls`, aby przejść na odpowiednie źródło mirror.
-
-:::
-:::
-:::
-::::
 
 ## Podsumowanie
 
@@ -49197,11 +49174,12 @@ x dns ls
 
 To polecenie domyślnie wyświetla wyniki w formacie tabeli. Następujące parametry pozwalają wypisać wyniki w różnych formatach:
 
-::::ul
-:::: li `--json`: wypisuje wyniki w formacie JSON.
-:::: li `--yml`: wypisuje wyniki w formacie YAML.
-:::: li `--csv`: wypisuje wyniki w formacie CSV.
+:::::ul
+::::li `--json`: wypisuje wyniki w formacie JSON.
 ::::
+::::li `--yml`: wypisuje wyniki w formacie YAML.
+::::
+::::li `--csv`: wypisuje wyniki w formacie CSV.
 
 Na przykład, aby wypisać wyniki w formacie JSON:
 
@@ -49212,11 +49190,8 @@ x dns ls --json
 ::: tip
 Parametr `--json` ułatwia przetwarzanie wyników w skryptach.
 :::
-
-
 ::::
-::::
-::::
+:::::
 
 ## Odświeżanie pamięci podręcznej DNS
 
@@ -50079,7 +50054,7 @@ To połączenie Dockera i Snapa świetnie sprawdza się przy wypróbowywaniu cie
 Główne zasady i przebieg mechanizmu `snap` są następujące:
 
 * **Ponowne użycie obrazów i lekkość:** wszystkie aplikacje działają na wspólnym obrazie bazowym `x-cmd/alpine`, który jest bardzo mały i szybko się pobiera.
-* **Pobieranie i kompilowanie na żądanie:** przy wykonywaniu poleceń w formacie `cargo/<projekt>` `snap` automatycznie pobierze kod źródłowy danego projektu w Rustie z GitHuba i skompiluje go oraz uruchomi w kontenerze.
+* **Pobieranie i kompilowanie na żądanie:** przy wykonywaniu poleceń w formacie `cargo/<project>` `snap` automatycznie pobierze kod źródłowy danego projektu w Rustie z GitHuba i skompiluje go oraz uruchomi w kontenerze.
 * **Inteligentny mechanizm cache'owania:**
   * skompilowane pliki binarne są buforowane w lokalnej warstwie obrazu Dockera, dzięki czemu kolejne uruchomienia startują niemal natychmiast;
   * wykorzystujemy mechanizmy cache'owania obrazów Dockera, aby narzędzia takie jak `cargo` i `npm` nie musiały pobierać się wielokrotnie; użytkownik nie musi się też martwić o dokładanie pośrednich warstw obrazu;
@@ -56314,7 +56289,7 @@ Boty Feishu obsługują wysyłanie wiadomości bogatych w treść, zawierającyc
 x feishu send --richtext \
    --title "Demo feishu"  \
    --text "Witaj na stronie x-cmd — szczegóły tam." \
-   --url "strona" "https://x-cmd.com/mod/feishu"
+   --url "website" "https://x-cmd.com/mod/feishu"
 ```
 
 **demo obrazu**
@@ -60750,7 +60725,7 @@ Kiedy jednak wdrożyliśmy kod na **Macu 128GiB**, problem stał się nie do pod
 1. **Podejrzenie błędu obliczeń**: sprawdziliśmy skrypty AWK i potwierdziliśmy brak przepełnienia ani problemów z zaokrąglaniem
 2. **Podejrzenie pominięcia w vm_stat**: porównaliśmy `vm_stat` z `sysctl hw.memsize` i potwierdziliśmy, że ta ostatnia wartość rzeczywiście wynosi 128GiB
 3. **Kluczowe odkrycie**: `sysctl hw.memsize_usable` zwracał **126,1GiB**
-4. **Prawda wyszła na jaw**: `hw.memsize - hw.memsize_usable = 1,9GiB` — dokładnie brakująca wartość
+4. **Prawda wyszła na jaw**: `hw.memsize - hw.memsize_usable = 1.9GiB` — dokładnie brakująca wartość
 
 **Czym jest pamięć zarezerwowana przez sprzęt?**
 ```
@@ -81013,7 +80988,7 @@ x-cmd automatycznie pobiera skrypt z chmury i wykonuje go lokalnie — działa t
 
 ### Q: Jak działa ścieżka pliku w chmurze?
 
-W `me:example.sh` zapis `me:` to skrót twojej nazwy użytkownika — odpowiednik `twoja-nazwa:example.sh`. Gdy udostępniasz plik koledze, zamień `me` na swoją rzeczywistą nazwę użytkownika (na przykład `u-123456:example.sh`).
+W `me:example.sh` zapis `me:` to skrót twojej nazwy użytkownika — odpowiednik `your-username:example.sh`. Gdy udostępniasz plik koledze, zamień `me` na swoją rzeczywistą nazwę użytkownika (na przykład `u-123456:example.sh`).
 
 ### Q: Jak kolega ma uruchomić mój skrypt, jeśli nie ma x-cmd?
 
@@ -81209,7 +81184,7 @@ Przed wdrożeniem edytuj `deploy.conf` wewnątrz pakietu (a potem uruchom ponown
 
 ### O domenie (SHARE_DOMAIN)
 
-**Dlaczego konfigurować domenę**: jedyną funkcją, na którą ma wpływ, jest **udostępnianie przez subdomeny** — po skonfigurowaniu każdy użytkownik dostaje własną stronę udostępniania pod `username.twoja-domena` (np. `alice.example.com`). Wymaga to powiązania trasy wieloznacznej `*.domena` z Workerem, co działa tylko z domeną hostowaną w Cloudflare; `workers.dev` tego nie obsługuje. Własna domena daje też czystsze adresy (`api.domena` / `hub.domena`) i zdejmuje zależność od domen publicznych takich jak `workers.dev` / `pages.dev` (które są blokowane w niektórych sieciach).
+**Dlaczego konfigurować domenę**: jedyną funkcją, na którą ma wpływ, jest **udostępnianie przez subdomeny** — po skonfigurowaniu każdy użytkownik dostaje własną stronę udostępniania pod `username.your-domain` (np. `alice.example.com`). Wymaga to powiązania trasy wieloznacznej `*.domain` z Workerem, co działa tylko z domeną hostowaną w Cloudflare; `workers.dev` tego nie obsługuje. Własna domena daje też czystsze adresy (`api.domain` / `hub.domain`) i zdejmuje zależność od domen publicznych takich jak `workers.dev` / `pages.dev` (które są blokowane w niektórych sieciach).
 
 **Bez domeny**: wszystko działa. Backend działa pod `<worker>.workers.dev`, a frontend pod `<project>.pages.dev`; synchronizacja, pliki, udostępnianie ścieżek przez `/s/:id` i wszystkie pozostałe funkcje podstawowe działają bez problemów — niedostępne jest tylko udostępnianie przez subdomeny. Jeśli kupisz domenę później, umieść ją w Cloudflare, ustaw `SHARE_DOMAIN` i uruchom ponownie `bash deploy.sh`, aby ją włączyć.
 
@@ -88257,7 +88232,7 @@ x mac sb -9 -d "$HOME/.ssh" -d "$HOME/.aws" claude
 
 ### Q: Jak uniemożliwić AI wykonanie destrukcyjnych operacji zapisu?
 
-Użyj `-d w:katalog`, aby zablokować zapis do wskazanych katalogów. Na przykład, aby zezwolić tylko na odczyt w katalogu projektu i zablokować zapis:
+Użyj `-d w:directory`, aby zablokować zapis do wskazanych katalogów. Na przykład, aby zezwolić tylko na odczyt w katalogu projektu i zablokować zapis:
 
 ```bash
 x mac sb -9 -d w:~/project claude
@@ -93459,7 +93434,7 @@ Wpisz polecenia `x notify` bezpośrednio do promptu Agenta lub definicji skill. 
 
 ```bash
 # Wariant łańcuuchowy
-x claude -p "długie zadanie" && x notify --title "Agent" "gotowe"
+x claude -p "długie zadanie" && x notify --title "Agent" "done"
 
 # Wariant w treści promptu
 Po zakończeniu zadania uruchom x notify --title "Zadanie agenta" "Zadanie ukończone"
@@ -113361,7 +113336,7 @@ x theme
 
 ## Podgląd aktualnie używanego motywu
 
-Nazwy motywów przyjmują format `<schemat_komponentów/schemat_kolorów>`, na przykład `el/1`, `el/blue-2`.
+Nazwy motywów przyjmują format `<component_scheme/color_scheme>`, na przykład `el/1`, `el/blue-2`.
 
 `el` oznacza schemat kombinacji komponentów, `blue` oznacza odcień niebieski jako dominujący, `1` oznacza jaśniejsze kolory, a `2` — ciemniejsze.
 
@@ -114455,12 +114430,14 @@ Jeszcze lepiej, `x tldr` integruje potężne narzędzie wyszukiwania rozmytego `
 
 ::::ul
 :::li **Przełączanie systemów**: naciśnij `Ctrl-a`, aby szybko przełączać się między wyświetlaniem wszystkich poleceń systemowych a wyłącznie poleceniami dla bieżącego systemu, co odpowiada różnym potrzebom zależnie od platformy.
+:::
 :::li **Przełączanie widoków**: za pomocą `<TAB>` lub `Ctrl-s` możesz przełączać się między trzema trybami widoku — zwartym jednolinijkowym, kluczowymi informacjami i pełną listą — aby znaleźć sposób przeglądania, który Ci odpowiada.
+:::
 :::li **Dostosowywanie układu**: `Ctrl-r` pozwala dowolnie przełączać układ okna podglądu (ukryty / na dole / po prawej), a `Ctrl-w` steruje tym, czy zawartość podglądu jest zawijana, co daje spersonalizowane doświadczenie.
+:::
 :::li **Podgląd w czasie rzeczywistym**: prawy panel wyświetla na bieżąco treść tldr dla wybranego polecenia, dzięki czemu możesz zajrzeć do użycia bez opuszczania bieżącego interfejsu, a następnie nacisnąć Enter, aby zobaczyć szczegóły.
 :::
-
-::::ul
+::::
 
 - **x tldr**
 
@@ -114470,12 +114447,6 @@ Jeszcze lepiej, `x tldr` integruje potężne narzędzie wyszukiwania rozmytego `
 
   Ponieważ źródła danych tldr są hostowane na GitHubie, dostęp do nich może być w Chinach ograniczony. Zespół x-cmd skompresował i spakował dane według języków za pomocą xz i udostępnił je na Gitee, co znacząco poprawia prędkość pobierania i wygodę dla użytkowników w Chinach.
 
-::::
-
-:::
-:::
-:::
-::::
 
 ## Praktyka: łatwo opanuj polecenia git
 

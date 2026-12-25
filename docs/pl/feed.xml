@@ -3,8 +3,8 @@
     <channel>
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/pl/blog/</link>
-        <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Fri, 25 Dec 2026 03:52:01 GMT</lastBuildDate>
+        <description>Oficjalny blog X-CMD. Piszemy o narzędziach CLI, programowaniu i technologii.</description>
+        <lastBuildDate>Fri, 25 Dec 2026 13:19:10 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,36 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/pl/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Claude Code's Creator Spills 12 Private Workflows — and Says a Year Changed Everything]]></title>
+            <link>https://www.x-cmd.com/pl/blog/261225-claude-code-12-workflows/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/pl/blog/261225-claude-code-12-workflows/</guid>
+            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[95% of the work lives in Projects: Boris Cherny rarely touches the CLI now — 95% of his work happens in Projects, the other 5% through Slack tags... (2026-12-25 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>95% of the work lives in Projects</strong>: Boris Cherny rarely touches the CLI now — <strong>95% of his work happens in Projects</strong>, the other 5% through Slack tags, with Claude coordinating multiple Subagents in parallel.</li><li><strong>Most development moved to the cloud</strong>: since he made the move half a year ago, Claude can run for hours, days or even weeks, and local sessions are only for troubleshooting Wi-Fi and clearing disk.</li><li><strong>Auto Mode cuts the interruptions</strong>: it does not remove permissions — another Claude model judges whether each tool call should be allowed, and the rules stay tunable through <code>/permissions</code>.</li><li><strong>Let Claude verify its own work</strong>: give it a real environment (iOS Simulator, the Claude Chrome extension, Docker) and put the build-and-check steps in <code>.claude/skills/verify/SKILL.md</code>.</li><li><strong>Shorter prompts, clearer goals</strong>: stop specifying every step and give the goal, the data source and the schedule instead — &quot;fix the root causes of all our flakies, use the data from CI to find flakes, be exhaustive, do it weekly&quot;.</li></ul><p><a href="https://www.x-cmd.com/pl/blog/261225-claude-code-12-workflows/">Czytaj dalej<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Tencent's QClaw Officially Shuts Down: Barely a Year After the AI "Lobster" Frenzy]]></title>
+            <link>https://www.x-cmd.com/pl/blog/261225-tencent-qclaw-shutdown/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/pl/blog/261225-tencent-qclaw-shutdown/</guid>
+            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[QClaw Shuts Down: Operations ended at midnight on December 24, just over nine months after closed beta began in March; users can export their... (2026-12-25 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>QClaw Shuts Down</strong>: Operations ended at midnight on December 24, just over nine months after closed beta began in March; users can export their configs, memories, agent personas, and chat records before midnight on March 24, 2027</li><li><strong>The &quot;Lobsters&quot; Diverge</strong>: Alibaba Cloud's JVS Claw goes through adjustments, ByteDance's ArkClaw trims plan benefits, Kimi Claw slows its update cadence, and Tencent concentrates resources on WorkBuddy</li><li><strong>User Numbers</strong>: Nearly 70% quit within two weeks; 23.5% bought a new Mac mini just for OpenClaw, and 41% spend over 200 yuan a month; 96.1% of lapsed users would return</li><li><strong>Security Concerns</strong>: CNNVD logged 82 OpenClaw-related vulnerabilities between January and March, including 12 critical and 21 high-severity ones</li></ul><p><a href="https://www.x-cmd.com/pl/blog/261225-tencent-qclaw-shutdown/">Czytaj dalej<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Registered for $10, Sold for $99 Million: How Wild Is the Domain Flipping Game?]]></title>
+            <link>https://www.x-cmd.com/pl/blog/261224-domain-flipping/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/pl/blog/261224-domain-flipping/</guid>
+            <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[$10 to register, tens of millions to resell: AI.com sold for $70 million and Shop.com for $99 million; the 25 priciest public sales of 2026 alone add... (2026-12-24 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>$10 to register, tens of millions to resell</strong>: <code>AI.com</code> sold for <strong>$70 million</strong> and <code>Shop.com</code> for <strong>$99 million</strong>; the 25 priciest public sales of 2026 alone add up to more than <strong>$200 million</strong>.</li><li><strong>Only half of 400 million domains are in use</strong>: by 2026 more than <strong>400 million</strong> domains are registered worldwide, but only about <strong>218 million</strong> correspond to active sites — nearly half have no live site.</li><li><strong>Short names are long gone</strong>: about <strong>94% of 1-to-5 character domains are already registered</strong>, leaving very little room for newcomers.</li><li><strong><code>.com</code> still dominates the top end</strong>: of the public Top 25 sales in 2026, <code>.com</code> takes <strong>22 slots</strong> and <code>.ai</code> just 3; the median sale is <strong>$750,000</strong>, and 11 deals went past $1 million.</li><li><strong>New suffixes barely get renewed</strong>: <code>.org</code> renews at 86.2% and <code>.com</code>/<code>.net</code> together at 75.3%, while new generic top-level domains average about 32% and <code>.shop</code> is as low as <strong>12.2%</strong> — of 100 domains registered in year one, only about 12 renew.</li></ul><p><a href="https://www.x-cmd.com/pl/blog/261224-domain-flipping/">Czytaj dalej<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[One Cheat Made $77 Million: The $8.5 Billion Black Market Inside Games]]></title>
             <link>https://www.x-cmd.com/pl/blog/261224-game-cheat-economy/</link>
@@ -2979,36 +3009,6 @@
             <pubDate>Thu, 13 Nov 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Heroku oficjalnie ogłosiło wsparcie dla wersji .NET 10 LTS, dzięki czemu deweloperzy mogą już teraz budować i uruchamiać aplikacje .NET 10 na Heroku... (2025-11-13 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Heroku oficjalnie ogłosiło wsparcie dla wersji .NET 10 LTS, dzięki czemu deweloperzy mogą już teraz budować i uruchamiać aplikacje .NET 10 na Heroku. Nowa wersja wprowadza między innymi aplikacje oparte na plikach (file-based apps) oraz pliki rozwiązań <code>.slnx</code>, upraszczając proces wdrażania. Heroku CI również automatycznie obsłuży platformę testową .NET 10. Artykuł podkreśla stabilność .NET 10 jako wersji LTS, zachęca deweloperów do zaplanowania migracji, a także prezentuje przewodnik migracji i zasoby.</p><p><a href="https://www.x-cmd.com/pl/blog/251113/">Czytaj dalej<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Gemini API z ważną aktualizacją: File Search Tool już dostępny, aby Twoje dane precyzyjniej zasilały AI!]]></title>
-            <link>https://www.x-cmd.com/pl/blog/251112/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/pl/blog/251112/</guid>
-            <pubDate>Wed, 12 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Google Gemini API wprowadziło nowy File Search Tool – w pełni zarządzany system RAG (generowanie z rozszerzonym wyszukiwaniem), który ma uprościć... (2025-11-12 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Google Gemini API wprowadziło nowy File Search Tool – w pełni zarządzany system RAG (generowanie z rozszerzonym wyszukiwaniem), który ma uprościć proces integracji własnych danych deweloperów z modelami Gemini. Narzędzie zajmuje się przechowywaniem plików, dzieleniem ich na fragmenty, generowaniembeddingów i wstrzykiwaniem kontekstu. Deweloperzy płacą wyłącznie za początkowe indeksowanie (0,15 USD za milion tokenów), a generowanie embeddingów i przechowywanie podczas zapytań są bezpłatne. File Search Tool obsługuje wiele formatów plików i automatycznie udostępnia źródła cytowań w odpowiedziach. Znalazł już zastosowanie m.in. w chatbotach, asystentach wiedzy i platformach treści.</p><p><a href="https://www.x-cmd.com/pl/blog/251112/">Czytaj dalej<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Wydanie X-CMD v0.7.3: lepsza interaktywność umiejętności i optymalizacja zarządzania sesjami czatu]]></title>
-            <link>https://www.x-cmd.com/pl/blog/251111/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/pl/blog/251111/</guid>
-            <pubDate>Tue, 11 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[X-CMD wydało wersję v0.7.3 z następującymi głównymi aktualizacjami:; Polecenie ll dla funkcji skill obsługuje teraz fzf, umożliwiając interaktywny... (2025-11-11 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>X-CMD wydało wersję v0.7.3 z następującymi głównymi aktualizacjami:</p><ul><li>Polecenie <code>ll</code> dla funkcji <code>skill</code> obsługuje teraz <code>fzf</code>, umożliwiając interaktywny wybór i podgląd umiejętności.</li><li>Funkcja <code>skill</code> otrzymała polecenia <code>use</code> i <code>unuse</code>.</li><li>Tryb REPL <code>chat</code> otrzymał polecenie <code>/export</code> do eksportowania treści rozmowy oraz obsługuje interaktywne zarządzanie historią sesji za pomocą <code>fzf</code>.</li></ul><p><a href="https://www.x-cmd.com/pl/blog/251111/">Czytaj dalej<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[cURL 8.17.0 wydany: wycofano stare wsparcie, dodano API, kompleksowa modernizacja wydajności i bezpieczeństwa!]]></title>
-            <link>https://www.x-cmd.com/pl/blog/251110/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/pl/blog/251110/</guid>
-            <pubDate>Mon, 10 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Wersja cURL 8.17.0 została już wydana. Ta aktualizacja zawiera 11 głównych zmian oraz poprawia 448 błędów. Szczególnie warte uwagi jest to, że... (2025-11-10 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Wersja cURL 8.17.0 została już wydana. Ta aktualizacja zawiera 11 głównych zmian oraz poprawia 448 błędów. Szczególnie warte uwagi jest to, że wydanie naprawia lukę bezpieczeństwa CVE-2025-10966, która dotyczy braku weryfikacji hosta w backendzie wolfSSH dla SFTP. Ponadto nowa wersja wycofuje wsparcie dla Heimdal, systemu budowania winbuild, Kerberos FTP oraz wolfSSH, a także podnosi minimalne wymagania libssh2 do 1.9.0. Pozostałe zmiany obejmują nowe API libcurl <code>curl_multi_notify_enable</code>, optymalizację wyświetlania paska postępu oraz wsparcie dla natywnego magazynu certyfikatów CA Apple.</p><p><a href="https://www.x-cmd.com/pl/blog/251110/">Czytaj dalej<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

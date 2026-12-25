@@ -27,7 +27,7 @@ url: /ja/mod/claude/cookbook-12.md
 Coding Plan は専用の設定キー `codingapikey` を使います（従量課金用の `apikey` とは別です）。
 
 ```bash
-x doubao --cfg codingapikey=<Coding Plan の API キー>
+x doubao --cfg codingapikey=<your Coding Plan API key>
 ```
 
 対話型ウィザードでまとめて設定することもできます。
@@ -113,4 +113,4 @@ Volcano Engine のサブスクリプションサービスです。固定の月�
 x doubao --cur codingapikey model
 ```
 
-キーが未設定と表示されたら、`x doubao --cfg codingapikey=<キー>` を再実行してください。それでも認証に失敗する場合は、そのキーのアカウントで Coding Plan が有効になっているか（従量課金の残高だけではないか）を確認してください。
+キーが未設定と表示されたら、`x doubao --cfg codingapikey=<key>` を再実行してください。それでも認証に失敗する場合は、そのキーのアカウントで Coding Plan が有効になっているか（従量課金の残高だけではないか）を確認してください。

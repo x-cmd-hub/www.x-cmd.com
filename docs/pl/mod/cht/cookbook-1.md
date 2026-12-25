@@ -23,19 +23,19 @@ W porównaniu z obszerną dokumentacją pomocy `x cht` podaje bardziej zwięzłe
 :::: ul
 
 ::: li **Bezpośrednie wyszukiwanie**
-Uruchom `x cht <polecenie|język>`, aby otrzymać ściągawkę dla polecenia lub języka — na przykład `x cht ls`, `x cht python`.
+Uruchom `x cht <command|language>`, aby otrzymać ściągawkę dla polecenia lub języka — na przykład `x cht ls`, `x cht python`.
 :::
 
 ::: li **Wyszukiwanie po słowach kluczowych**
-`x cht -s <słowo_kluczowe>` przeszukuje ściągawki z opcjami ignorowania wielkości liter, rekurencyjności i granic słów — na przykład `x cht -s python`, `x cht -s -r regex`.
+`x cht -s <keyword>` przeszukuje ściągawki z opcjami ignorowania wielkości liter, rekurencyjności i granic słów — na przykład `x cht -s python`, `x cht -s -r regex`.
 :::
 
 ::: li **Specjalne rodzaje ściągawek**
 Dostępne są również:
 
-- `x cht :learn <język>` — wprowadzenia w stylu `learn-x-in-minutes`
-- `x cht :1line <język>` — zestawienia jednolinijkowców
-- `x cht :weirdness <język>` — dziwne lub zabawne fragmenty
+- `x cht :learn <language>` — wprowadzenia w stylu `learn-x-in-minutes`
+- `x cht :1line <language>` — zestawienia jednolinijkowców
+- `x cht :weirdness <language>` — dziwne lub zabawne fragmenty
 
 :::
 

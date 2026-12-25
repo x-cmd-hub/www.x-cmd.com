@@ -20,7 +20,7 @@ Codex holt über den Alias `bis.rate.cn` historische Zinsdaten der chinesischen 
 
 ### Q: Wie benutzt du die BIS-Aliase für Notenbankzinsen?
 
-Das Format ist `bis.rate.<Ländercode>`:
+Das Format ist `bis.rate.<country code>`:
 
 - `bis.rate.us` — Leitzins der Fed
 - `bis.rate.cn` — Leitzins der PBOC
@@ -52,7 +52,7 @@ x dbnomics align bis.rate.us bis.rate.cn bis.rate.eu
 
 ### Q: Welche anderen Daten liefert das BIS?
 
-Das BIS liefert auch Wechselkursdaten im Format `bis.<Währungscode>`:
+Das BIS liefert auch Wechselkursdaten im Format `bis.<currency code>`:
 - `bis.eur` — EUR/USD-Wechselkurs
 - `bis.cny` — CNY/USD-Wechselkurs
 - `bis.jpy` — JPY/USD-Wechselkurs

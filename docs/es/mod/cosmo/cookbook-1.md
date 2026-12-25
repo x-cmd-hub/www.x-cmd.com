@@ -14,11 +14,10 @@ Cosmopolitan resuelve sobre todo los siguientes problemas:
 
 ::::ul
 :::li **Distribución unificada**: los desarrolladores solo tienen que construir un único binario que se ejecuta directamente en varios sistemas operativos, lo que reduce el coste de mantener sistemas de compilación multiplataforma.
+:::
 :::li **Sin dependencias**: no hace falta máquina virtual ni intérprete; los archivos binarios nativos generados son más ligeros y eficientes.
+:::
 :::li **Garantía de rendimiento**: frente a otras implementaciones de libc, Cosmopolitan aplica optimización vectorizada en bibliotecas básicas como el procesamiento de cadenas, y las herramientas de CLI habituales incluso pueden alcanzar un rendimiento mayor.
-:::
-
-:::
 :::
 ::::
 
@@ -57,6 +56,7 @@ x cosmo -i lua ~/tools
 ```
 
 Así encuentras el ejecutable de Lua dentro de `~/tools`.
+:::
 
 :::li Elegir el directorio de instalación dentro del PATH y colocar `make`:
 
@@ -66,12 +66,10 @@ x cosmo -i make
 
 La herramienta muestra de forma interactiva todos los directorios del PATH. Cuando eliges uno, el programa instala automáticamente `make`, listo para usarse.
 :::
+::::
 
 Este enfoque funciona especialmente bien en entornos de equipo, donde los desarrolladores pueden desplegar rápido un lote de herramientas habituales en sus máquinas de desarrollo o en entornos de contenedor.
 
-
-:::
-::::
 
 ### 3. Gestión del entorno global
 
@@ -83,6 +81,7 @@ Este enfoque funciona especialmente bien en entornos de equipo, donde los desarr
 ```bash
 x cosmo --use lua
 ```
+:::
 
 :::li Quitar del entorno global:
 
@@ -90,12 +89,10 @@ x cosmo --use lua
 x cosmo --unuse lua
 ```
 :::
+::::
 
 Así puedes activar o desactivar una aplicación en todo el sistema sin tener que tocar el PATH a mano.
 
-
-:::
-::::
 
 ### 4. Ubicación del programa y consulta de información
 
@@ -105,18 +102,21 @@ Así puedes activar o desactivar una aplicación en todo el sistema sin tener qu
 ```bash
 x cosmo --which lua
 ```
+:::
 
 :::li Ver todas las aplicaciones disponibles de forma interactiva:
 
 ```bash
 x cosmo --ls
 ```
+:::
 
 :::li Listar todas las aplicaciones de Cosmo soportadas:
 
 ```bash
 x cosmo --ll
 ```
+:::
 
 :::li Ver la información del autor de Cosmopolitan:
 
@@ -124,27 +124,21 @@ x cosmo --ll
 x cosmo --author
 ```
 :::
+::::
 
 Estas funciones hacen que `x cosmo` sirva tanto de lanzador de herramientas como de «índice de aplicaciones de Cosmo», y ayudan a localizar y entender las aplicaciones con rapidez.
 
-
-:::
-:::
-:::
-::::
 
 ### 5. Ejemplos de escenarios de uso
 
 ::::ul
 :::li **Probar rápido una aplicación multiplataforma**: un usuario nuevo solo tiene que ejecutar `x cosmo <bin>` para probar un programa multiplataforma sin dependencias.
+:::
 :::li **Entorno de desarrollo en equipo**: los equipos pueden usar `x cosmo -i` para instalar herramientas en lote (como `make`, `vim`, `lua`) y evitar que las diferencias entre sistemas operativos provoquen entornos inconsistentes.
+:::
 :::li **Uso temporal de herramientas**: para programas que solo necesitas de vez en cuando, activa `x cosmo --use` globalmente y luego desactívalo con `x cosmo --unuse`, así no contaminas el entorno.
+:::
 :::li **Entornos de contenedores y CI/CD**: al construir imágenes de contenedor o pipelines de CI/CD, instala los binarios directamente con `x cosmo`, lo que reduce las capas de dependencias y aligera la imagen.
-:::
-
-
-:::
-:::
 :::
 ::::
 

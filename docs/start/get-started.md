@@ -17,12 +17,12 @@ Built-in package manager with **500+ tools**, no root required
 :::li ☁️ AI Support
 Integrated **cloud services and AI modules** for one-click access to large language models
 :::
-:::
+::::
 
 ## Three Steps to Get Started
 
-::::ol
-:::li Step 1 · Install X-CMD
+:::::ol
+::::li Step 1 · Install X-CMD
 
 Run the following command in your terminal:
 
@@ -41,9 +41,9 @@ Start using the `x` command directly, for example:
 :::
 
 👉 For more installation methods, see [Installation Guide](/start/.md), [x-install Getting Started](/install/get-started.md)
-:::
+::::
 
-:::li Step 2 · Auto-Completion
+::::li Step 2 · Auto-Completion
 
 X-CMD comes with auto-completion by default:
 - Press <kbd>Tab</kbd> to complete commands and options
@@ -55,9 +55,9 @@ Manually update completion resources:
 ```sh
 x advise man update
 ```
-:::
+::::
 
-:::li Step 3 · Master the Command Line
+::::li Step 3 · Master the Command Line
 
 **🎨 Beautify Your Terminal** Try 130+ prompt themes:
 
@@ -86,8 +86,8 @@ x chat --init
 # Send requests to LLM
 @ "How to set up persistent MySQL in Docker?"
 ```
-:::
 ::::
+:::::
 
 ## Update and Uninstall
 

@@ -27,7 +27,7 @@ Crea una clave en la [página de gestión de API keys de Volcano Ark](https://co
 El Coding Plan usa su propio ajuste, `codingapikey` (independiente del `apikey` de pago por uso):
 
 ```bash
-x doubao --cfg codingapikey=<tu API key del Coding Plan>
+x doubao --cfg codingapikey=<your Coding Plan API key>
 ```
 
 El asistente interactivo permite configurar todo de una vez:
@@ -113,4 +113,4 @@ Primero verifica que la clave se guardó correctamente:
 x doubao --cur codingapikey model
 ```
 
-Si indica que falta la clave, vuelve a ejecutar `x doubao --cfg codingapikey=<clave>`. Si la autenticación falla, asegúrate de que la cuenta de la clave tiene una suscripción activa al Coding Plan y no solo saldo de pago por uso.
+Si indica que falta la clave, vuelve a ejecutar `x doubao --cfg codingapikey=<key>`. Si la autenticación falla, asegúrate de que la cuenta de la clave tiene una suscripción activa al Coding Plan y no solo saldo de pago por uso.

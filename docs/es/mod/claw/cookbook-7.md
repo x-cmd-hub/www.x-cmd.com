@@ -13,15 +13,14 @@ Con x claw puedes convertir Feishu en un **asistente de operaciones**.
 ::::ul
 :::li Filtrado de comentarios y mensajes
 La IA usa Agent Browser para leer automáticamente los comentarios y mensajes privados de todas las plataformas y clasificarlos según reglas predefinidas
+:::
 
 :::li Análisis de datos de vídeo
 Exporta con regularidad los datos de vídeo de todas las plataformas (visualizaciones, me gusta, comentarios, compartidos) y deja que la IA los analice: qué vídeos han funcionado bien, por qué y en qué se concentran los comentarios de los usuarios
+:::
 
 :::li Generación de respuestas automáticas
 Para las preguntas frecuentes, la IA genera borradores de respuesta que se pueden enviar con un clic tras confirmarlos, así el porcentaje de respuesta se mantiene alto
-:::
-:::
-
 :::
 ::::
 

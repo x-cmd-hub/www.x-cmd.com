@@ -58,7 +58,7 @@ Boty Feishu obsługują wysyłanie wiadomości bogatych w treść, zawierającyc
 x feishu send --richtext \
    --title "Demo feishu"  \
    --text "Witaj na stronie x-cmd — szczegóły tam." \
-   --url "strona" "https://x-cmd.com/mod/feishu"
+   --url "website" "https://x-cmd.com/mod/feishu"
 ```
 
 **demo obrazu**

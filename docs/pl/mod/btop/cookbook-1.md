@@ -14,13 +14,12 @@ Moduł `x btop` daje wygodny sposób monitorowania zasobów systemu, w tym proce
 Wystarczy uruchomić poniższe polecenie, aby wystartować `btop`:
 
 ::::ul
-::: li Uruchom `x btop`
+:::li Uruchom `x btop`
 
 ```bash
 x btop
 ```
 :::
-
 ::::
 
 To uruchamia `btop` i wyświetla zużycie zasobów systemu w czasie rzeczywistym. Z `btop` możesz pracować za pomocą myszy lub klawiatury, aby zobaczyć bardziej szczegółowe informacje.
@@ -31,13 +30,12 @@ To uruchamia `btop` i wyświetla zużycie zasobów systemu w czasie rzeczywistym
 Argumenty możesz przekazywać do `btop` za pomocą parametru `--`:
 
 ::::ul
-::: li Przekaż flagi do `btop` przez `--`
+:::li Przekaż flagi do `btop` przez `--`
 
 ```bash
 x btop -- -h  # To samo co uruchomienie btop -h, wyświetla informacje pomocy
 ```
 :::
-
 ::::
 
 Dzięki temu możesz korzystać ze wszystkich funkcji i opcji `btop`.
@@ -49,11 +47,8 @@ W przyszłości planujemy dodać więcej funkcji, takie jak:
 
 ::::ul
 :::li **Własna konfiguracja:** Pozwól użytkownikom dostosować wygląd i parametry `btop`.
-:::li **Eksport danych:** Eksportuj dane monitoringu `btop` do plików.
 :::
-
-
-
+:::li **Eksport danych:** Eksportuj dane monitoringu `btop` do plików.
 :::
 ::::
 
