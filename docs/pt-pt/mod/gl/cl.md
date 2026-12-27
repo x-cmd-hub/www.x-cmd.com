@@ -15,5 +15,5 @@ x gl cl <#1> <#2>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | &lt;caminho_do_proprietário&gt;/&lt;caminho_do_repositório&gt; (caminho_do_proprietário predefinido: utilizador atual) |
+| `#1` | &lt;caminho_do_proprietário&gt;/&lt;caminho_do_repositório&gt; (caminho_do_proprietário padrão: usuário atual) |
 | `#2` | diretório |

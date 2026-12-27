@@ -3,7 +3,7 @@ url: /pt-pt/mod/cwe/update.md
 ---
 # x cwe update
 
-Atualizar a cache local do CWE a partir do MITRE
+Atualizar o cache local do CWE a partir do MITRE
 
 ## Utilização
 

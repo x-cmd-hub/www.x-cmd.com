@@ -3,23 +3,23 @@ url: /pt-pt/mod/dbnomics/provider.md
 ---
 # x dbnomics provider
 
-Consultar providers de dados
+Consultar provedores de dados
 
 ## Exemplos
 
-Exemplo: listar todos os providers de dados
+Exemplo: listar todos os provedores de dados
 
 ```sh
 x dbnomics provider
 ```
 
-Exemplo: limitar a 20 providers
+Exemplo: limitar a 20 provedores
 
 ```sh
 x dbnomics provider --limit 20
 ```
 
-Exemplo: obter os detalhes do provider BCE
+Exemplo: obter os detalhes do provedor BCE
 
 ```sh
 x dbnomics provider ECB
@@ -35,5 +35,5 @@ x dbnomics provider [FLAGS]
 
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
-| `--limit` | Número de itens a devolver |
+| `--limit` | Número de itens a retornar |
 | `--offset` | Número de itens a ignorar |

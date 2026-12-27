@@ -3,7 +3,7 @@ url: /pt-pt/mod/githook/clear.md
 ---
 # x githook clear
 
-Apagar os ficheiros de hooks e anular a configuração
+Apagar os arquivos de hooks e cancelar a configuração
 
 ## Utilização
 
@@ -15,4 +15,4 @@ x githook clear <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | Caminho de destino para limpar os hooks. Predefinição .git/.x-cmd/hooks |
+| `#1` | Caminho de destino para limpar os hooks. Padrão .git/.x-cmd/hooks |

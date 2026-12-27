@@ -23,4 +23,4 @@ x gddy search|s [FLAGS] <#1>
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
 | `--checktype` | Otimizar para velocidade ('FAST') ou precisão ('FULL') |
-| `--json`, `-j` | Mostrar dados JSON em bruto |
+| `--json`, `-j` | Exibir dados JSON brutos |

@@ -3,7 +3,7 @@ url: /pt-pt/mod/pb/c.md
 ---
 # x pb c
 
-Copiar a saída da linha de comandos para a área de transferência
+Copiar a saída da linha de comando para a área de transferência
 
 ## Utilização
 

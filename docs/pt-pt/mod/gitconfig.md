@@ -3,7 +3,7 @@ url: /pt-pt/mod/gitconfig.md
 ---
 # x gitconfig
 
-Gestão da configuração do Git
+Gerenciamento da configuração do Git
 ## Introdução
 
 

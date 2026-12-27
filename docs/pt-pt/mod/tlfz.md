@@ -5,13 +5,13 @@ url: /pt-pt/mod/tlfz.md
 
 Navegador interativo de páginas TLDR com fzf.
 
-Permite pesquisar e pré-visualizar rapidamente páginas TLDR de comandos de consola.
+Permite pesquisar e pré-visualizar rapidamente páginas TLDR de comandos de console.
 
 Conteúdo proveniente do projeto tldr-pages.
 
 
 ::: tip As páginas TLDR são páginas de manual simplificadas e mantidas pela comunidade.
-Usa o fzf para pesquisar e navegar pelos comandos interativamente.
+Use fzf para pesquisar e navegar pelos comandos interativamente.
 :::
 
 
@@ -23,7 +23,7 @@ Exemplo: pesquisar e navegar pelas páginas TLDR com fzf
 x tlfz
 ```
 
-Exemplo: navegar pelas páginas TLDR para todos os sistemas operativos
+Exemplo: navegar pelas páginas TLDR para todos os sistemas operacionais
 
 ```sh
 x tlfz -a

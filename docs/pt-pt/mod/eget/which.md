@@ -3,7 +3,7 @@ url: /pt-pt/mod/eget/which.md
 ---
 # x eget which
 
-Encontrar o caminho completo de um binário na cache do snap (sem extrair, sem descarregar — apenas devolve o caminho em cache)
+Encontrar o caminho completo de um binário em cache do snap (sem extrair, sem baixar — apenas retorna o caminho em cache)
 
 ## Exemplos
 
@@ -13,7 +13,7 @@ Consultar o caminho em cache por owner/repo
 x eget which BurntSushi/ripgrep
 ```
 
-Consultar por nome simples (owner resolvido automaticamente através do x install)
+Consultar por nome simples (owner resolvido automaticamente via x install)
 
 ```sh
 x eget which rg
@@ -31,7 +31,7 @@ Consultar o caminho em cache por owner/repo
 x eget which BurntSushi/ripgrep
 ```
 
-Consultar por nome simples (owner resolvido automaticamente através do x install)
+Consultar por nome simples (owner resolvido automaticamente via x install)
 
 ```sh
 x eget which rg

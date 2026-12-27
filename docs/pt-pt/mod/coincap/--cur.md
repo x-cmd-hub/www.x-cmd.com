@@ -3,12 +3,12 @@ url: /pt-pt/mod/coincap/--cur.md
 ---
 # x coincap --cur
 
-Gestão dos valores predefinidos da sessão atual
+Gerenciamento de valores padrão da sessão atual
 
 
 ::: info
 - apikey: Configurar a chave de API do CoinCap
-- proxy: Configurar o proxy de rede para pedidos à API
+- proxy: Configurar o proxy de rede para requisições à API
 :::
 
 
@@ -29,12 +29,12 @@ x coincap --cur [SUB_COMMAND] <#n>
 
 | Nome | Descrição |
 | ------- | ------- |
-| [x coincap --cur clear](#x-coincap-cur-clear) | Limpa todos os valores predefinidos definidos na sessão atual e restaura os valores predefinidos do registo de configuração |
+| [x coincap --cur clear](#x-coincap-cur-clear) | Limpa todos os valores padrão definidos na sessão atual e restaura os valores padrão do registro de configuração |
 
 
 ### x coincap --cur clear
 
-Limpa todos os valores predefinidos definidos na sessão atual e restaura os valores predefinidos do registo de configuração
+Limpa todos os valores padrão definidos na sessão atual e restaura os valores padrão do registro de configuração
 
 
 - **Utilização**:

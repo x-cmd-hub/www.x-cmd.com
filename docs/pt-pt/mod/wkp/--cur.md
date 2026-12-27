@@ -3,12 +3,12 @@ url: /pt-pt/mod/wkp/--cur.md
 ---
 # x wkp --cur
 
-gestão de valores predefinidos da sessão atual
+gerenciamento de valores padrão da sessão atual
 
 
 ::: info
 - endpoint: Definir o endpoint, não é necessário
-- proxy: Configurar o proxy de rede para os pedidos à API
+- proxy: Configurar o proxy de rede para as requisições da API
 :::
 
 
@@ -16,12 +16,12 @@ gestão de valores predefinidos da sessão atual
 
 | Nome | Descrição |
 | ------- | ------- |
-| [x wkp --cur set](#x-wkp-cur-set) | A definir a configuração da Wikipédia |
+| [x wkp --cur set](#x-wkp-cur-set) | Definindo a configuração da Wikipédia |
 
 
 ### x wkp --cur set
 
-A definir a configuração da Wikipédia
+Definindo a configuração da Wikipédia
 
 
 - **Utilização**:

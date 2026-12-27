@@ -7,7 +7,7 @@ Gerar e consultar o índice local de conjuntos de dados
 
 ## Exemplos
 
-Exemplo: descarregar o índice completo de conjuntos de dados do servidor remoto
+Exemplo: baixar o índice completo de conjuntos de dados do remoto
 
 ```sh
 x dbnomics index generate

@@ -3,23 +3,23 @@ url: /pt-pt/mod/route.md
 ---
 # x route
 
-Obter a tabela de encaminhamento
+Obter a tabela de roteamento
 
 
 ::: tip
-O projeto está atualmente na sua fase experimental
+O projeto atualmente está em sua fase experimental
 :::
 
 
 ## Exemplos
 
-Obter a tabela de encaminhamento
+Obter a tabela de roteamento
 
 ```sh
 x route
 ```
 
-Apresentar a tabela de encaminhamento em formato CSV
+Exibir a tabela de roteamento em formato CSV
 
 ```sh
 x route --csv
@@ -29,4 +29,4 @@ x route --csv
 
 | Nome | Descrição |
 | ------- | ------- |
-| [x route ls](/pt-pt/mod/route/ls.md) | Obter a tabela de encaminhamento |
+| [x route ls](/pt-pt/mod/route/ls.md) | Obter a tabela de roteamento |

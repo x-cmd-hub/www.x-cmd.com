@@ -3,7 +3,7 @@ url: /pt-pt/mod/lua.md
 ---
 # x lua
 
-Módulo para melhorar a experiência de desenvolvimento em Lua, que adiciona as funções comuns necessárias para projetos em Lua
+Módulo para melhorar a experiência de desenvolvimento em Lua, adicionando as funções comuns necessárias para projetos em Lua
 
 ## Exemplos
 
@@ -102,7 +102,7 @@ x lua [SUB_COMMAND] <#1>
 | [x lua install](#x-lua-install) | Instalar módulos Lua (usando luarocks) |
 | [x lua check](#x-lua-check) | Verificar a sintaxe e o formato do código Lua |
 | [x lua format](#x-lua-format) | Formatar o código Lua |
-| [x lua static](#x-lua-static) | Compilar o código Lua num único binário |
+| [x lua static](#x-lua-static) | Compilar o código Lua em um único binário |
 
 
 ### x lua --exec
@@ -213,7 +213,7 @@ x lua format <#1>
 
 ### x lua static
 
-Compilar o código Lua num único binário
+Compilar o código Lua em um único binário
 
 
 - **Utilização**:

@@ -7,31 +7,31 @@ Obter múltiplas séries alinhadas a um eixo temporal unificado
 
 
 ::: tip
-Sem uma flag de formato, os terminais interativos abrem o csv app; por pipe ou redirecionamento a saída é TSV.
+Sem uma flag de formato, terminais interativos abrem csv app; por pipe ou redirecionamento a saída é TSV.
 :::
 
 ::: tip
-Usa internamente a API JSON (align_periods=1) para um alinhamento real; os valores em falta são preenchidos com null.
+Usa internamente a API JSON (align_periods=1) para alinhamento real; valores ausentes são preenchidos com null.
 :::
 
 ::: tip
-Alinha em conjunto séries do mesmo provider e com a mesma frequência para evitar valores null em excesso.
+Alinhe em conjunto séries do mesmo provedor e com a mesma frequência para evitar valores null em excesso.
 :::
 
 ::: tip
-Vê x dbnomics --help para os métodos de pesquisa de alias e ID completo
+Veja x dbnomics --help para os métodos de busca de alias e ID completo
 :::
 
 
 ## Exemplos
 
-Comparar CPI dos EUA/Alemanha/Japão; um terminal interativo abre o csv app, por pipe a saída é TSV
+Comparar CPI dos EUA/Alemanha/Japão; terminal interativo abre csv app, por pipe a saída é TSV
 
 ```sh
 x dbnomics align imf.us.cpi imf.de.cpi imf.jp.cpi
 ```
 
-Formato CSV: comparar o PIB dos EUA/China, adequado para importação em base de dados, folhas de cálculo ou scripts
+Formato CSV: comparar o PIB dos EUA/China, adequado para importação em banco de dados, planilhas ou scripts
 
 ```sh
 x dbnomics align --csv imf.us.gdp imf.cn.gdp
@@ -61,7 +61,7 @@ Comparar o crescimento do PIB da China/Alemanha/Japão (IMF anual)
 x dbnomics align imf.cn.gdp.growth imf.de.gdp.growth imf.jp.gdp.growth
 ```
 
-Comparar o crescimento do PIB da China/Índia/Vietname (Ásia emergente)
+Comparar o crescimento do PIB da China/Índia/Vietnã (Ásia emergente)
 
 ```sh
 x dbnomics align imf.cn.gdp.growth imf.in.gdp.growth imf.vn.gdp.growth
@@ -91,7 +91,7 @@ Comparar o PIB per capita em PPP dos EUA/Singapura/Coreia
 x dbnomics align imf.us.ppp.pc imf.sg.ppp.pc imf.kr.ppp.pc
 ```
 
-Comparar as taxas de juro diretoras do Fed, do BCE e do Banco do Japão
+Comparar as taxas de juros da política do Fed, do BCE e do Banco do Japão
 
 ```sh
 x dbnomics align bis.rate.us bis.rate.eu bis.rate.jp
@@ -163,7 +163,7 @@ Comparar inflação em economias avançadas vs emergentes
 x dbnomics align imf.advanced.inflation imf.emerging.inflation
 ```
 
-Comparar desemprego na UE/EUA/zona euro
+Comparar desemprego na UE/EUA/área do euro
 
 ```sh
 x dbnomics align imf.eu.unemployment imf.us.unemployment imf.euro.unemployment
@@ -187,7 +187,7 @@ Crescimento dos BRICS: crescimento do PIB da China/Brasil/Índia/Rússia
 x dbnomics align imf.cn.gdp.growth imf.br.gdp.growth imf.in.gdp.growth imf.ru.gdp.growth
 ```
 
-Curva de Beveridge: desemprego nos EUA vs ofertas de emprego
+Curva de Beveridge: desemprego nos EUA vs vagas abertas
 
 ```sh
 x dbnomics align bls.unemployment bls.jolts
@@ -271,85 +271,85 @@ EUA vs mundo: PIB dos EUA vs crescimento global
 x dbnomics align imf.us.gdp.growth imf.world.gdp.growth
 ```
 
-Inflação emergente: América Latina/Médio Oriente/África
+Inflação emergente: América Latina/Oriente Médio/África
 
 ```sh
 x dbnomics align imf.latam.inflation imf.mideast.inflation imf.africa.inflation
 ```
 
-PIB pela ótica da despesa: consumo/investimento/exportações/importações da Alemanha em CSV para folhas de cálculo (Eurostat anual)
+PIB pela abordagem pelas despesas: consumo/investimento/exportações/importações da Alemanha em CSV para planilhas (Eurostat anual)
 
 ```sh
 x dbnomics align --csv "Eurostat/nama_10_gdp/A.CLV05_MEUR.P3.DE" "Eurostat/nama_10_gdp/A.CLV05_MEUR.P51G.DE" "Eurostat/nama_10_gdp/A.CLV05_MEUR.P6.DE" "Eurostat/nama_10_gdp/A.CLV05_MEUR.B1G.DE"
 ```
 
-PIB pela ótica da produção: valor acrescentado da Alemanha por setor em CSV para folhas de cálculo (agricultura/indústria/construção/serviços, Eurostat anual)
+PIB pela abordagem pela produção: valor acrescentado da Alemanha por setor em CSV para planilhas (agricultura/indústria/construção/serviços, Eurostat anual)
 
 ```sh
 x dbnomics align --csv "Eurostat/nama_10_a10/A.CLV05_MEUR.A.B1G.DE" "Eurostat/nama_10_a10/A.CLV05_MEUR.B-E.B1G.DE" "Eurostat/nama_10_a10/A.CLV05_MEUR.F.B1G.DE" "Eurostat/nama_10_a10/A.CLV05_MEUR.G-I.B1G.DE" "Eurostat/nama_10_a10/A.CLV05_MEUR.J.B1G.DE"
 ```
 
-PIB pela ótica da despesa: PIB e consumo dos EUA em CSV para folhas de cálculo (OCDE anual, USD)
+PIB pela abordagem pelas despesas: PIB e consumo dos EUA em CSV para planilhas (OCDE anual, USD)
 
 ```sh
 x dbnomics align --csv "OECD/DSD_NAMAIN10@DF_TABLE1_EXPENDITURE/A.USA.S1.S1.B1GQ._Z._Z._Z.XDC.V.N.T0102" "OECD/DSD_NAMAIN10@DF_TABLE1_EXPENDITURE/A.USA.S1.S1.P3._Z._Z._T.XDC.V.N.T0102"
 ```
 
-PIB pela ótica da despesa: PIB e consumo da China em CSV para folhas de cálculo (OCDE anual, CNY)
+PIB pela abordagem pelas despesas: PIB e consumo da China em CSV para planilhas (OCDE anual, CNY)
 
 ```sh
 x dbnomics align --csv "OECD/DSD_NAMAIN10@DF_TABLE1_EXPENDITURE/A.CHN.S1.S1.B1GQ._Z._Z._Z.XDC.V.N.T0102" "OECD/DSD_NAMAIN10@DF_TABLE1_EXPENDITURE/A.CHN.S1.S1.P3._Z._Z._T.XDC.V.N.T0102"
 ```
 
-PIB pela ótica da despesa: consumo/investimento/exportações/importações da China em % do PIB em CSV (UNCTAD anual)
+PIB pela abordagem pelas despesas: consumo/investimento/exportações/importações da China em % do PIB em CSV (UNCTAD anual)
 
 ```sh
 x dbnomics align --csv gdp=unctad.cn.gdp consumption=unctad.cn.consumption investment=unctad.cn.investment exports=unctad.cn.exports imports=unctad.cn.imports
 ```
 
-PIB pela ótica da despesa: consumo/investimento/exportações/importações do Japão em % do PIB em CSV (UNCTAD anual)
+PIB pela abordagem pelas despesas: consumo/investimento/exportações/importações do Japão em % do PIB em CSV (UNCTAD anual)
 
 ```sh
 x dbnomics align --csv gdp=unctad.jp.gdp consumption=unctad.jp.consumption investment=unctad.jp.investment exports=unctad.jp.exports imports=unctad.jp.imports
 ```
 
-PIB pela ótica da despesa: consumo/investimento/exportações/importações da Europa em % do PIB em CSV (UNCTAD anual)
+PIB pela abordagem pelas despesas: consumo/investimento/exportações/importações da Europa em % do PIB em CSV (UNCTAD anual)
 
 ```sh
 x dbnomics align --csv gdp=unctad.eu.gdp consumption=unctad.eu.consumption investment=unctad.eu.investment exports=unctad.eu.exports imports=unctad.eu.imports
 ```
 
-PIB pela ótica da despesa: consumo/investimento/exportações/importações dos EUA em % do PIB em CSV (UNCTAD anual)
+PIB pela abordagem pelas despesas: consumo/investimento/exportações/importações dos EUA em % do PIB em CSV (UNCTAD anual)
 
 ```sh
 x dbnomics align --csv gdp=unctad.us.gdp consumption=unctad.us.consumption investment=unctad.us.investment exports=unctad.us.exports imports=unctad.us.imports
 ```
 
-PIB pela ótica da produção: indústria extrativa/serviços/agricultura/outros da China em % do PIB em CSV (UNCTAD anual, soma=100%)
+PIB pela abordagem pela produção: mineração/serviços/agricultura/outros da China em % do PIB em CSV (UNCTAD anual, soma=100%)
 
 ```sh
 x dbnomics align --csv gdp=unctad.cn.gdp mining=unctad.cn.mining services=unctad.cn.services agriculture=unctad.cn.agri other=unctad.cn.other total=unctad.cn.total-va
 ```
 
-PIB pela ótica da produção: indústria/serviços/agricultura/outros da França em % do PIB em CSV (UNCTAD anual, soma=100%)
+PIB pela abordagem pela produção: indústria/serviços/agricultura/outros da França em % do PIB em CSV (UNCTAD anual, soma=100%)
 
 ```sh
 x dbnomics align --csv gdp=unctad.fr.gdp manufacturing=unctad.fr.manufacturing services=unctad.fr.services agriculture=unctad.fr.agri other=unctad.fr.other total=unctad.fr.total-va
 ```
 
-PIB pela ótica da produção: indústria/serviços/agricultura/outros dos EUA em % do PIB em CSV (UNCTAD anual, soma=100%)
+PIB pela abordagem pela produção: indústria/serviços/agricultura/outros dos EUA em % do PIB em CSV (UNCTAD anual, soma=100%)
 
 ```sh
 x dbnomics align --csv gdp=unctad.us.gdp manufacturing=unctad.us.manufacturing services=unctad.us.services agriculture=unctad.us.agri other=unctad.us.other total=unctad.us.total-va
 ```
 
-PIB pela ótica da produção: indústria/serviços/agricultura/outros do Japão em % do PIB em CSV (UNCTAD anual, soma=100%)
+PIB pela abordagem pela produção: indústria/serviços/agricultura/outros do Japão em % do PIB em CSV (UNCTAD anual, soma=100%)
 
 ```sh
 x dbnomics align --csv gdp=unctad.jp.gdp manufacturing=unctad.jp.manufacturing services=unctad.jp.services agriculture=unctad.jp.agri other=unctad.jp.other total=unctad.jp.total-va
 ```
 
-PIB pela ótica da produção: indústria/serviços/agricultura/outros da Alemanha em % do PIB em CSV (UNCTAD anual, soma=100%)
+PIB pela abordagem pela produção: indústria/serviços/agricultura/outros da Alemanha em % do PIB em CSV (UNCTAD anual, soma=100%)
 
 ```sh
 x dbnomics align --csv gdp=unctad.de.gdp manufacturing=unctad.de.manufacturing services=unctad.de.services agriculture=unctad.de.agri other=unctad.de.other total=unctad.de.total-va
@@ -367,16 +367,16 @@ x dbnomics align [FLAGS] <#1> <#2> <#n>
 | ------- | ------- |
 | `#1` | Primeiro ID da série ou alias |
 | `#2` | Segundo ID da série ou alias |
-| `#n` | IDs ou aliases de séries adicionais (recomenda-se o mesmo provider e frequência) |
+| `#n` | IDs ou aliases de séries adicionais (mesmo provedor e frequência recomendados) |
 
 
 ## Flags
 
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
-| `--csv` | Saída em formato CSV (predefinição) |
+| `--csv` | Saída em formato CSV (padrão) |
 | `--tsv` | Saída em formato TSV |
 | `--json` | Saída em formato JSON |
-| `--raw` | Resposta JSON em bruto da API |
-| `--limit` | Número de observações a devolver |
+| `--raw` | Resposta JSON bruta da API |
+| `--limit` | Número de observações a retornar |
 | `--offset` | Número de observações a omitir |

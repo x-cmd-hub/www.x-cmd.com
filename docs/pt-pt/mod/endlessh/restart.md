@@ -3,7 +3,7 @@ url: /pt-pt/mod/endlessh/restart.md
 ---
 # x endlessh restart
 
-Reiniciar o contentor endlessh
+Reiniciar o contêiner endlessh
 
 ## Utilização
 
@@ -15,4 +15,4 @@ x endlessh restart <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | nome do contentor |
+| `#1` | nome do contêiner |

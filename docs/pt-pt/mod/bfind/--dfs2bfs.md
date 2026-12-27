@@ -3,7 +3,7 @@ url: /pt-pt/mod/bfind/--dfs2bfs.md
 ---
 # x bfind --dfs2bfs
 
-Reordenar os caminhos DFS do stdin para a ordem BFS
+Reordenar os caminhos DFS da stdin para a ordem BFS
 
 ## Utilização
 

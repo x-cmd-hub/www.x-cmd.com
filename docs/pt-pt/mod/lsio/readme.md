@@ -23,4 +23,4 @@ x lsio readme [FLAGS] <#1>
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
 | `--raw` | Saída em formato de texto |
-| `--app` | Usar a aplicação interativa |
+| `--app` | Usando o aplicativo interativo |

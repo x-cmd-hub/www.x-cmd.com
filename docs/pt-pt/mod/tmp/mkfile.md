@@ -3,7 +3,7 @@ url: /pt-pt/mod/tmp/mkfile.md
 ---
 # x tmp mkfile
 
-Criar um ficheiro vazio no diretório temporário
+Criar um arquivo vazio no diretório temporário
 
 ## Utilização
 
@@ -15,4 +15,4 @@ x tmp mkfile <#n>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#n` | Caminho do ficheiro (permite subdiretórios, por exemplo myapp/data.txt) |
+| `#n` | Caminho do arquivo (suporta subdiretórios, por exemplo myapp/data.txt) |

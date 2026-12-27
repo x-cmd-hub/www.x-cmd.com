@@ -3,7 +3,7 @@ url: /pt-pt/mod/lsio/init.md
 ---
 # x lsio init
 
-Gerar um ficheiro de modelo compose para construir uma imagem de configuração
+Gerar um arquivo de modelo compose para construir uma imagem de configuração
 
 ## Utilização
 

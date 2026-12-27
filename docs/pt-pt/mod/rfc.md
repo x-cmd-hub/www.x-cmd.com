@@ -3,11 +3,11 @@ url: /pt-pt/mod/rfc.md
 ---
 # x rfc
 
-Os documentos RFC abrangem uma ampla gama de protocolos, procedimentos, processos e conceitos da Internet e constituem o principal conjunto de documentos para normas e práticas da Internet.
+Os documentos RFC cobrem uma ampla gama de protocolos, procedimentos, processos e conceitos da Internet e constituem o principal conjunto de documentos para padrões e práticas da Internet.
 
 ## Exemplos
 
-A saída predefinida em pipe é TSV — envia diretamente para grep/awk/etc
+A saída padrão em pipe é TSV — envie diretamente para grep/awk/etc
 
 ```sh
 x rfc ls
@@ -19,7 +19,7 @@ Gerar saída CSV para importação no Excel/pandas
 x rfc ls --csv
 ```
 
-Navega pelos documentos RFC numa TUI interativa
+Navegue pelos documentos RFC em uma TUI interativa
 
 ```sh
 x rfc ls --app
@@ -37,7 +37,7 @@ Pesquisar csv no site da RFC
 x rfc : csv
 ```
 
-Pesquisa assistida por IA sobre o protocolo HTTP
+Busca assistida por IA para o protocolo HTTP
 
 ```sh
 x rfc :: http protocol

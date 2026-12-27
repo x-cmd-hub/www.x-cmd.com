@@ -3,12 +3,12 @@ url: /pt-pt/mod/coincap/--cfg.md
 ---
 # x coincap --cfg
 
-Gerir itens de configuração como apikey, etc.
+Gerenciar itens de configuração como apikey, etc.
 
 
 ::: info
 - apikey: Configurar a chave de API do CoinCap
-- proxy: Configurar o proxy de rede para pedidos à API
+- proxy: Configurar o proxy de rede para requisições à API
 :::
 
 
@@ -16,7 +16,7 @@ Gerir itens de configuração como apikey, etc.
 
 | Nome | Descrição |
 | ------- | ------- |
-| [x coincap --cfg cat](#x-coincap-cfg-cat) | Apresentar os itens de configuração |
+| [x coincap --cfg cat](#x-coincap-cfg-cat) | Exibir os itens de configuração |
 | [x coincap --cfg apikey=](#x-coincap-cfg-apikey) | apikey |
 | [x coincap --cfg proxy=](#x-coincap-cfg-proxy) | definir proxy |
 | [x coincap --cfg set](#x-coincap-cfg-set) | Definir a configuração do CoinCap |
@@ -24,7 +24,7 @@ Gerir itens de configuração como apikey, etc.
 
 ### x coincap --cfg cat
 
-Apresentar os itens de configuração
+Exibir os itens de configuração
 
 
 - **Utilização**:

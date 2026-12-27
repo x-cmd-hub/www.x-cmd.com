@@ -7,13 +7,13 @@ Transmite todas as linhas de CVE em cache. TTY → seletor fzf; pipe → TSV. At
 
 ## Exemplos
 
-Automático: seletor fzf se stdout for um TTY, TSV em bruto se estiver em pipe; atualiza automaticamente este ano e o anterior se tiverem mais de 1 hora
+Automático: seletor fzf se stdout for um TTY, TSV bruto se estiver em pipe; atualiza automaticamente este ano e o anterior se tiverem mais de 1 hora
 
 ```sh
 x cve ls
 ```
 
-Forçar TSV em bruto (bom para canalizar para awk/grep/fzf --filter)
+Forçar TSV bruto (bom para canalizar para awk/grep/fzf --filter)
 
 ```sh
 x cve ls --tsv
@@ -25,7 +25,7 @@ Transmitir cada linha como blocos legíveis por humanos
 x cve ls --yml
 ```
 
-Transmitir cada linha como JSON (um registo por linha)
+Transmitir cada linha como JSON (um registro por linha)
 
 ```sh
 x cve ls --json

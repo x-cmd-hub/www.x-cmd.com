@@ -3,7 +3,7 @@ url: /pt-pt/mod/eget/detect-orig.md
 ---
 # x eget detect-orig
 
-Executar o algoritmo original de tier matching (estilo zyedidia/eget), sem descarregar
+Executar o algoritmo original de tier matching (estilo zyedidia/eget), sem download
 
 ## Exemplos
 
@@ -24,4 +24,4 @@ x eget detect-orig [OPTIONS]
 | Nome, abreviatura | Predefinição | Descrição |
 | ------- | ------- | ------- |
 | `-s`, `--system` |  | Plataforma de destino |
-| `-t`, `--tag` |  | Especificar a tag de versão da release |
+| `-t`, `--tag` |  | Especificar a tag de versão do release |

@@ -3,7 +3,7 @@ url: /pt-pt/mod/font/install.md
 ---
 # x font install
 
-Instalar tipo de letra
+Instalar fonte
 
 ## Exemplos
 
@@ -24,4 +24,4 @@ x font install|i <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | Nome do tipo de letra |
+| `#1` | Nome da fonte |

@@ -3,7 +3,7 @@ url: /pt-pt/mod/cowrie/test.md
 ---
 # x cowrie test
 
-Ligar-se ao contentor Cowrie em execução usando ssh
+Conectar-se ao contêiner Cowrie em execução usando ssh
 
 ## Utilização
 

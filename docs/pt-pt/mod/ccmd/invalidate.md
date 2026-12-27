@@ -3,17 +3,17 @@ url: /pt-pt/mod/ccmd/invalidate.md
 ---
 # x ccmd invalidate
 
-Invalidar a cache do comando especificado, será regenerada na próxima execução
+Invalidar o cache do comando especificado, será regenerado na próxima execução
 
 ## Exemplos
 
-Exemplo: limpar a cache do comando curl
+Exemplo: limpar o cache do comando curl
 
 ```sh
 x ccmd invalidate curl
 ```
 
-Exemplo: limpar a cache de um comando específico com argumentos
+Exemplo: limpar o cache de um comando específico com argumentos
 
 ```sh
 x ccmd invalidate "curl https://api.example.com"
@@ -29,4 +29,4 @@ x ccmd invalidate|- <#n>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#n` | Comando e argumentos para invalidar a cache |
+| `#n` | Comando e argumentos para invalidar o cache |

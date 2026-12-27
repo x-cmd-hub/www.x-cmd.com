@@ -3,12 +3,12 @@ url: /pt-pt/mod/gl.md
 ---
 # x gl
 
-Gerir o trabalho do GitLab pela linha de comandos
+Gerenciar o trabalho do GitLab pela linha de comando
 
 
 ::: tip Obter o token de acesso do GitLab: https://gitlab.com/-/profile/personal_access_tokens
-- No modo interativo, usa `x gl --init` para inicializar a configuração. A configuração será guardada localmente.
-- Executa o comando `x gl --cfg token=<token>` para adicionar um token de acesso.
+- No modo interativo, use `x gl --init` para inicializar a configuração. A configuração será salva localmente.
+- Execute o comando `x gl --cfg token=<token>` para adicionar um token de acesso.
 :::
 
 
@@ -22,7 +22,7 @@ x gl [OPTIONS] [FLAGS] [SUB_COMMAND]
 
 | Nome, abreviatura | Predefinição | Descrição |
 | ------- | ------- | ------- |
-| `--config` &lt;path&gt; |  | O caminho do ficheiro de configuração usado pelo comando atual |
+| `--config` &lt;path&gt; |  | O caminho do arquivo de configuração usado pelo comando atual |
 | `--profile` &lt;name&gt; |  | O nome do perfil de configuração usado pelo comando atual |
 
 
@@ -30,22 +30,22 @@ x gl [OPTIONS] [FLAGS] [SUB_COMMAND]
 
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
-| `--cur` | Gestão dos valores predefinidos da sessão atual |
-| `--cfg` | Gerir a configuração do gl |
+| `--cur` | Gerenciamento de valores padrão da sessão atual |
+| `--cfg` | Gerenciar a configuração do gl |
 
 
 ## Subcomandos
 
 | Nome | Descrição |
 | ------- | ------- |
-| [x gl repo](/pt-pt/mod/gl/repo.md) | Gestão de repositórios |
-| [x gl issue](/pt-pt/mod/gl/issue.md) | Gestão de issues |
-| [x gl user](/pt-pt/mod/gl/user.md) | Gestão de utilizadores |
-| [x gl group](/pt-pt/mod/gl/group.md) | Gestão de grupos |
-| [x gl deploy](/pt-pt/mod/gl/deploy.md) | Gestão de implementações |
-| [x gl snippet](/pt-pt/mod/gl/snippet.md) | Gestão de fragmentos de código |
-| [x gl subgroup](/pt-pt/mod/gl/subgroup.md) | Gestão de subgrupos |
-| [x gl avatar](/pt-pt/mod/gl/avatar.md) | Gestão do catálogo de endereços de utilizadores |
+| [x gl repo](/pt-pt/mod/gl/repo.md) | Gerenciamento de repositórios |
+| [x gl issue](/pt-pt/mod/gl/issue.md) | Gerenciamento de issues |
+| [x gl user](/pt-pt/mod/gl/user.md) | Gerenciamento de usuários |
+| [x gl group](/pt-pt/mod/gl/group.md) | Gerenciamento de grupos |
+| [x gl deploy](/pt-pt/mod/gl/deploy.md) | Gerenciamento de implantações |
+| [x gl snippet](/pt-pt/mod/gl/snippet.md) | Gerenciamento de trechos de código |
+| [x gl subgroup](/pt-pt/mod/gl/subgroup.md) | Gerenciamento de subgrupos |
+| [x gl avatar](/pt-pt/mod/gl/avatar.md) | Gerenciamento do catálogo de endereços de usuários |
 | [x gl codeurl](/pt-pt/mod/gl/codeurl.md) | Obter a URL de origem do GitLab |
 | [x gl init](/pt-pt/mod/gl/init.md) | Inicializar a configuração no modo interativo |
 | [x gl cl](/pt-pt/mod/gl/cl.md) | atalho para `x gl repo clone` |

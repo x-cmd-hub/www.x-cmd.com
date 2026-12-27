@@ -48,12 +48,12 @@ url: /pt-pt/mod.md
 - [x tailer](/pt-pt/mod/tailer.md): Monitor de fila de mensagens
 - [x service](/pt-pt/mod/service.md): Gestor de serviços do sistema
 - [x worker](/pt-pt/mod/worker.md): Gestor de processos worker
-- [x sudo](/pt-pt/mod/sudo.md): Executar comandos com privilégios elevados, preservando o PATH e o ambiente do utilizador
+- [x sudo](/pt-pt/mod/sudo.md): Executar comandos com privilégios elevados, preservando o PATH e o ambiente do usuário
 - [x os](/pt-pt/mod/os.md): Informações do sistema operativo
 - [x is](/pt-pt/mod/is.md): Verificar se os valores correspondem às expectativas
-- [x tmp](/pt-pt/mod/tmp.md): Gestor de ficheiros e diretórios temporários
+- [x tmp](/pt-pt/mod/tmp.md): Gerenciador de arquivos e diretórios temporários
 - [x ccmd](/pt-pt/mod/ccmd.md): Cache de resultados de comandos
-- [x tee](/pt-pt/mod/tee.md): Redirecionar a saída para ficheiro e stdout (preserva o código de saída)
+- [x tee](/pt-pt/mod/tee.md): Redirecionar a saída para arquivo e stdout (preserva o código de saída)
 - [x str](/pt-pt/mod/str.md): Ferramenta de manipulação de strings
 - [x rand](/pt-pt/mod/rand.md): Gerador de dados aleatórios
 - [x uuid](/pt-pt/mod/uuid.md): Gerador de UUID
@@ -64,7 +64,7 @@ url: /pt-pt/mod.md
 - [x humantime](/pt-pt/mod/humantime.md): Conversor de tempo legível
 - [x timeout](/pt-pt/mod/timeout.md): Executar um comando com limite de tempo
 - [x tmo](/pt-pt/mod/tmo.md): Executar um comando com tempo limite
-- [x sleep](/pt-pt/mod/sleep.md): Suspender e agendar tarefas
+- [x sleep](/pt-pt/mod/sleep.md): Dormir e agendar tarefas
 - [x fsiter](/pt-pt/mod/fsiter.md): Iterador e localizador do sistema de ficheiros
 - [x seq](/pt-pt/mod/seq.md): Imprimir ou gerar sequências de números
 - [x cutt](/pt-pt/mod/cutt.md): Semelhante ao cut, usado para selecionar intervalos de linhas e colunas de dados tabulares para a saída
@@ -82,7 +82,7 @@ url: /pt-pt/mod.md
 - [x advise](/pt-pt/mod/advise.md): Gerar o preenchimento automático de comandos com base no advise jso
 - [x starship](/pt-pt/mod/starship.md): Módulos melhorados concebidos para o starship
 - [x ohmyposh](/pt-pt/mod/ohmyposh.md): Módulos de extensão desenvolvidos para o oh-my-posh
-- [x font](/pt-pt/mod/font.md): Kit de ferramentas de tipos de letra
+- [x font](/pt-pt/mod/font.md): Kit de ferramentas de fontes
 - [x cd](/pt-pt/mod/cd.md): Comando cd melhorado
 - [x hotkey](/pt-pt/mod/hotkey.md): Gerir widgets associados a atalhos de teclado
 - [x colr](/pt-pt/mod/colr.md): Localizador de cores
@@ -94,41 +94,41 @@ url: /pt-pt/mod.md
 - [x termux](/pt-pt/mod/termux.md): Ambiente Termux para Android
 - [x mac](/pt-pt/mod/mac.md): Utilitários para macOS
 - [x ps](/pt-pt/mod/ps.md): Apresentar processos
-- [x neo](/pt-pt/mod/neo.md): Apresentar informações do sistema com logótipos em arte ASCII (semelhante ao neofetch)
+- [x neo](/pt-pt/mod/neo.md): Exibir informações do sistema com logotipos em arte ASCII (semelhante a neofetch)
 - [x top](/pt-pt/mod/top.md): Visualizador de processos com interface interativa
 - [x btop](/pt-pt/mod/btop.md): Monitor de recursos do sistema
 - [x htop](/pt-pt/mod/htop.md): Módulos melhorados para o htop
-- [x id](/pt-pt/mod/id.md): Mostrar a identidade do utilizador
+- [x id](/pt-pt/mod/id.md): Exibir a identidade do usuário
 - [x uname](/pt-pt/mod/uname.md): Apresentar informações do sistema
 - [x sysctl](/pt-pt/mod/sysctl.md): Módulos de extensão para sysctl
 - [x uptime](/pt-pt/mod/uptime.md): Mostrar o tempo de atividade do sistema e as cargas médias
 - [x kill](/pt-pt/mod/kill.md): Melhoria do comando kill
-- [x last](/pt-pt/mod/last.md): Mostrar o histórico de login do utilizador
+- [x last](/pt-pt/mod/last.md): Exibir o histórico de login do usuário
 - [x pb](/pt-pt/mod/pb.md): Ferramenta de área de transferência multiplataforma
 
 ### Hardware
 
 - [x hw](/pt-pt/mod/hw.md): Visão geral dos periféricos de hardware
 - [x free](/pt-pt/mod/free.md): Mostrar a utilização da memória
-- [x cpu](/pt-pt/mod/cpu.md): Informações, estatísticas e deteção do CPU
+- [x cpu](/pt-pt/mod/cpu.md): Informações, estatísticas e detecção da CPU
 - [x gpu](/pt-pt/mod/gpu.md): Informações da GPU, estatísticas e detalhes do monitor
-- [x df](/pt-pt/mod/df.md): Apresentar a utilização do espaço em disco
+- [x df](/pt-pt/mod/df.md): Exibir o uso do espaço em disco
 - [x smart](/pt-pt/mod/smart.md): Melhoria do comando smartctl
 - [x ncdu](/pt-pt/mod/ncdu.md): Módulos melhorados para ncdu
 - [x disk](/pt-pt/mod/disk.md): Informações de disco, uso do sistema de ficheiros e lista de partições
 - [x wifi](/pt-pt/mod/wifi.md): Informações da interface WiFi, pesquisa de redes e gestão de ligações
 - [x usb](/pt-pt/mod/usb.md): Informações e listagem de dispositivos USB
-- [x display](/pt-pt/mod/display.md): Informações e estado de apresentação/monitorização
+- [x display](/pt-pt/mod/display.md): Informações e status de exibição/monitoramento
 
 ### Ficheiros e armazenamento
 
-- [x zuz](/pt-pt/mod/zuz.md): Compactar, descompactar ficheiros e visualizar o conteúdo dos ficheiros
+- [x zuz](/pt-pt/mod/zuz.md): Compactar, descompactar arquivos e visualizar o conteúdo dos arquivos
 - [x ls](/pt-pt/mod/ls.md): Comando ls aprimorado
 - [x ll](/pt-pt/mod/ll.md): Informações de listagem
 - [x lsof](/pt-pt/mod/lsof.md): Módulos aprimorados para lsof
 - [x path](/pt-pt/mod/path.md): Gerir a variável PATH pela linha de comandos
-- [x stat](/pt-pt/mod/stat.md): Apresentar o estado de um ficheiro ou sistema de ficheiros
-- [x facl](/pt-pt/mod/facl.md): Obter listas de controlo de acesso de ficheiros
+- [x stat](/pt-pt/mod/stat.md): Exibir o status de um arquivo ou sistema de arquivos
+- [x facl](/pt-pt/mod/facl.md): Obter listas de controle de acesso de arquivos
 
 ### Rede
 
@@ -139,10 +139,10 @@ url: /pt-pt/mod.md
 - [x ip](/pt-pt/mod/ip.md): Consultar o endereço IP
 - [x arp](/pt-pt/mod/arp.md): Obter a tabela ARP
 - [x dns](/pt-pt/mod/dns.md): Utilitários de DNS
-- [x nets](/pt-pt/mod/nets.md): Módulos melhorados para netstat
+- [x nets](/pt-pt/mod/nets.md): Módulos aprimorados para netstat
 - [x host](/pt-pt/mod/host.md): Gestão da tabela de hosts com base no ficheiro /etc/hosts
 - [x hostname](/pt-pt/mod/hostname.md): Gestão do nome de host do sistema
-- [x route](/pt-pt/mod/route.md): Obter a tabela de encaminhamento
+- [x route](/pt-pt/mod/route.md): Obter a tabela de roteamento
 - [x proxy](/pt-pt/mod/proxy.md): Ferramenta para configurar o proxy
 
 ### XaaS
@@ -159,8 +159,8 @@ url: /pt-pt/mod.md
 - [x tlfz](/pt-pt/mod/tlfz.md): TLDR FZF - Navegador TLDR interativo com fzf
 - [x man](/pt-pt/mod/man.md): Comando man aprimorado
 - [x mankier](/pt-pt/mod/mankier.md): Pesquisar e navegar nas páginas de manual do ManKier
-- [x cht](/pt-pt/mod/cht.md): Guias de referência para programadores
-- [x dbnomics](/pt-pt/mod/dbnomics.md): Cliente da API de dados económicos do DBnomics
+- [x cht](/pt-pt/mod/cht.md): Guias de referência para desenvolvedores
+- [x dbnomics](/pt-pt/mod/dbnomics.md): Cliente da API de dados econômicos do DBnomics
 - [x hn](/pt-pt/mod/hn.md): Navegar no Hacker News numa interface de tabela interativa de linha de comandos
 - [x se](/pt-pt/mod/se.md): Pesquisar e navegar no Stack Exchange
 - [x wkp](/pt-pt/mod/wkp.md): Pesquisar na Wikipédia, obter o excerto do artigo
@@ -177,8 +177,8 @@ url: /pt-pt/mod.md
 ### Calendário
 
 - [x ccal](/pt-pt/mod/ccal.md): Calendário lunar chinês
-- [x gcal](/pt-pt/mod/gcal.md): Módulo melhorado para o utilitário de calendário GNU gcal
-- [x cal](/pt-pt/mod/cal.md): Um comando cal melhor que usa o calendário gregoriano por defeito
+- [x gcal](/pt-pt/mod/gcal.md): Módulo aprimado para o utilitário de calendário GNU gcal
+- [x cal](/pt-pt/mod/cal.md): Um comando cal melhor que usa o calendário gregoriano por padrão
 
 ### Processamento de dados
 
@@ -189,7 +189,7 @@ url: /pt-pt/mod.md
 - [x grep](/pt-pt/mod/grep.md): Pesquisa de padrões com funcionalidades interativas
 - [x rg](/pt-pt/mod/rg.md): Módulo melhorado para rg
 - [x find](/pt-pt/mod/find.md): Wrapper de shell do find com poda predefinida para agentes de IA. Gere a poda por três dimensões: diretórios ocultos, ruído do projeto e diretórios de plataforma em HOME.
-- [x bfind](/pt-pt/mod/bfind.md): Wrapper BFS com poda predefinida, níveis superficiais primeiro, para agentes de IA
+- [x bfind](/pt-pt/mod/bfind.md): Wrapper BFS com poda padrão, superficial primeiro, para agentes de IA
 
 ### Gestão de pacotes
 
@@ -197,18 +197,18 @@ url: /pt-pt/mod.md
 - [x uninstall](/pt-pt/mod/uninstall.md): Desinstalador de software
 - [x env](/pt-pt/mod/env.md): Gestão do ambiente
 - [x pkg](/pt-pt/mod/pkg.md): Gestor de pacotes
-- [x eget](/pt-pt/mod/eget.md): Binários prontos a executar, diretamente do repositório oficial do projeto, qualquer versão, da mais recente à mais antiga; e ainda instalação num único passo com um nome simples — sem sudo, com aceleração alojada integrada para a região da China
+- [x eget](/pt-pt/mod/eget.md): Binários prontos para executar, direto do repositório oficial do projeto, qualquer versão, da mais recente até a mais antiga; mais instalação em um único passo com nome simples — sem sudo, com aceleração hospedada integrada para a região da China
 - [x cosmo](/pt-pt/mod/cosmo.md): Executar a aplicação criada com Cosmopolitan
 - [x asdf](/pt-pt/mod/asdf.md): Criado para melhorar o asdf
 - [x pixi](/pt-pt/mod/pixi.md): Módulos melhorados para pixi
 - [x pkgx](/pt-pt/mod/pkgx.md): Módulos melhorados para pkgx
 - [x apt](/pt-pt/mod/apt.md): Melhorias no comando apt
 - [x pacman](/pt-pt/mod/pacman.md): Melhorias no comando pacman
-- [x aur](/pt-pt/mod/aur.md): Pesquisar e navegar pelas aplicações no AUR
+- [x aur](/pt-pt/mod/aur.md): Pesquisar e navegar pelos aplicativos no AUR
 - [x paru](/pt-pt/mod/paru.md): Melhorias no comando paru
 - [x dnf](/pt-pt/mod/dnf.md): Melhorias do comando dnf
 - [x yum](/pt-pt/mod/yum.md): Melhorias do comando yum
-- [x brew](/pt-pt/mod/brew.md): Wrapper do gestor de pacotes Homebrew
+- [x brew](/pt-pt/mod/brew.md): Wrapper do gerenciador de pacotes Homebrew
 - [x apk](/pt-pt/mod/apk.md): Melhorias no comando apk
 - [x scoop](/pt-pt/mod/scoop.md): Ferramenta de gestão de pacotes do Windows
 - [x choco](/pt-pt/mod/choco.md): O gestor de pacotes Windows de terceiros para software open source.
@@ -232,8 +232,8 @@ url: /pt-pt/mod.md
 ### Segurança e criptografia 🌟
 
 - [x keyring](/pt-pt/mod/keyring.md): Nota local cifrada — guarda chaves / credenciais / informações críticas no armazenamento cifrado do sistema operativo, com proteção ao nível do sistema e recuperação entre sessões
-- [x cve](/pt-pt/mod/cve.md): A interface de linha de comandos do CVE, baseada no x-cmd, obtém índices CVE de x-cmd/cve via curl.
-- [x cwe](/pt-pt/mod/cwe.md): A interface de linha de comandos do CWE, impulsionada pelo x-cmd, obtém o catálogo MITRE CWE via curl.
+- [x cve](/pt-pt/mod/cve.md): A interface de linha de comando do CVE, movida pelo x-cmd, busca índices CVE de x-cmd/cve via curl.
+- [x cwe](/pt-pt/mod/cwe.md): A interface de linha de comando do CWE, impulsionada pelo x-cmd, obtém o catálogo MITRE CWE via curl.
 - [x osv](/pt-pt/mod/osv.md): CLI do projeto OSV (Open Source Vulnerabilities)
 - [x scorecard](/pt-pt/mod/scorecard.md): Módulos desenvolvidos para o projeto OpenSSF scorecard
 - [x shodan](/pt-pt/mod/shodan.md): A interface de linha de comandos do shodan é movida pelo x-cmd, usando principalmente posix shell, awk e curl.
@@ -245,32 +245,32 @@ url: /pt-pt/mod.md
 
 - [x ssh](/pt-pt/mod/ssh.md): Módulos melhorados para ssh
 - [x cowrie](/pt-pt/mod/cowrie.md): Iniciar o Cowrie rapidamente usando Docker
-- [x endlessh](/pt-pt/mod/endlessh.md): Iniciar rapidamente o endlessh-go com Docker
+- [x endlessh](/pt-pt/mod/endlessh.md): Iniciando o endlessh-go rapidamente com Docker
 - [x mosh](/pt-pt/mod/mosh.md): Módulos melhorados para mosh
 
 ### Serviços de nuvem
 
 - [x bwh](/pt-pt/mod/bwh.md): Gestor de VPS da BandwagonHost
-- [x gddy](/pt-pt/mod/gddy.md): Ferramenta de linha de comandos para gerir sites Godaddy
+- [x gddy](/pt-pt/mod/gddy.md): Ferramenta de linha de comando para gerenciar sites Godaddy
 
 ### Git
 
 - [x gh](/pt-pt/mod/gh.md): Gerir o trabalho do GitHub a partir da linha de comandos
 - [x gt](/pt-pt/mod/gt.md): Gere o trabalho no Gitee a partir da linha de comandos
-- [x gl](/pt-pt/mod/gl.md): Gerir o trabalho do GitLab pela linha de comandos
+- [x gl](/pt-pt/mod/gl.md): Gerenciar o trabalho do GitLab pela linha de comando
 - [x tea](/pt-pt/mod/tea.md): Gerir o trabalho do gitea a partir da linha de comandos
 - [x cb](/pt-pt/mod/cb.md): Uma CLI leve para o Codeberg
 - [x fjo](/pt-pt/mod/fjo.md): Gerir o trabalho do forgejo pela linha de comandos
 - [x git](/pt-pt/mod/git.md): Módulos melhorados para o git
-- [x gitconfig](/pt-pt/mod/gitconfig.md): Gestão da configuração do Git
-- [x githook](/pt-pt/mod/githook.md): Gestão de Git Hooks
+- [x gitconfig](/pt-pt/mod/gitconfig.md): Gerenciamento da configuração do Git
+- [x githook](/pt-pt/mod/githook.md): Gerenciamento de Git Hooks
 
 ### Contentores
 
 - [x docker](/pt-pt/mod/docker.md): Comando docker melhorado
 - [x webtop](/pt-pt/mod/webtop.md): Um módulo concebido para o linuxserver/webtop
-- [x sb](/pt-pt/mod/sb.md): Executar comandos com segurança num ambiente restrito, como um sandbox com permissões mínimas
-- [x lsio](/pt-pt/mod/lsio.md): Para consultar as imagens Docker construídas pela linuxserver.io
+- [x sb](/pt-pt/mod/sb.md): Executar comandos com segurança em um ambiente restrito, como um sandbox com permissões mínimas
+- [x lsio](/pt-pt/mod/lsio.md): Para consultar as imagens Docker construídas pelo linuxserver.io
 
 ### Shell
 
@@ -283,7 +283,7 @@ url: /pt-pt/mod.md
 
 ### Editores
 
-- [x nano](/pt-pt/mod/nano.md): Wrapper para o comando nano, instala e usa o GNU nano automaticamente a pedido
+- [x nano](/pt-pt/mod/nano.md): Wrapper para o comando nano, instala e usa o GNU nano automaticamente sob demanda
 - [x nanorc](/pt-pt/mod/nanorc.md): Realce de sintaxe e configuração do Nano
 
 ### Linguagens de programação
@@ -313,4 +313,4 @@ url: /pt-pt/mod.md
 ### Java
 
 - [x java](/pt-pt/mod/java.md): Comando java melhorado
-- [x groovy](/pt-pt/mod/groovy.md): Comando groovy melhorado
+- [x groovy](/pt-pt/mod/groovy.md): Comando groovy aprimorado

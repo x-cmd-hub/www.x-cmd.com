@@ -3,7 +3,7 @@ url: /pt-pt/mod/dns/set.md
 ---
 # x dns set
 
-Definir servidores DNS (em todo o sistema por defeito; por alvo se for indicado um alvo)
+Definir servidores DNS (em todo o sistema por padrão; por alvo se um alvo for informado)
 
 
 ::: tip Sem alvo: em todo o sistema.
@@ -17,7 +17,7 @@ Com alvo: específico do alvo.
 
   Windows -&gt; Set-DnsClientServerAddress.
 
-IPv4 / IPv6 detetados automaticamente. Requer privilégios de root (sudo).
+IPv4 / IPv6 detectados automaticamente. Requer privilégios de root (sudo).
 :::
 
 
@@ -31,7 +31,7 @@ x dns set [FLAGS]
 
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
-| `--file` | Gravar diretamente em /etc/resolv.conf (apenas Linux; contorna o NetworkManager) |
-| `--dry-run` | Apresentar os comandos que seriam executados, sem os executar |
+| `--file` | Gravar diretamente em /etc/resolv.conf (somente Linux; contorna o NetworkManager) |
+| `--dry-run` | Exibir os comandos que seriam executados, sem executá-los |
 | `--no-ipv4` | Ignorar servidores IPv4 |
 | `--no-ipv6` | Ignorar servidores IPv6 |

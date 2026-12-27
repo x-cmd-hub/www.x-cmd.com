@@ -3,7 +3,7 @@ url: /pt-pt/mod/aur/top.md
 ---
 # x aur top
 
-Listar os pacotes mais populares (mostra 1000 por predefinição)
+Listar os pacotes mais populares (exibe 1000 por padrão)
 
 ## Utilização
 
@@ -15,4 +15,4 @@ x aur top <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | Número de destinos a mostrar |
+| `#1` | Número de destinos a exibir |

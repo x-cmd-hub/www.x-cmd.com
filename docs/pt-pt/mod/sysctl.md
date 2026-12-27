@@ -3,25 +3,25 @@ url: /pt-pt/mod/sysctl.md
 ---
 # x sysctl
 
-Um módulo melhorado para sysctl, com o objetivo de oferecer uma forma mais intuitiva de ver os parâmetros do kernel.
+Um módulo aprimorado para sysctl, com o objetivo de oferecer uma maneira mais intuitiva de visualizar os parâmetros do kernel.
 
-Suporta o modo interativo, vários formatos de saída e funcionalidades de filtragem flexíveis, simplificando muito a visualização e a análise dos parâmetros do kernel.
+Ele oferece suporte ao modo interativo, a vários formatos de saída e a recursos de filtragem flexíveis, simplificando muito a visualização e a análise dos parâmetros do kernel.
 
 ## Exemplos
 
-Apresenta os parâmetros do kernel numa aplicação TUI interativa se a saída for para um terminal; caso contrário, em formato TSV
+Exibe os parâmetros do kernel em um aplicativo TUI interativo se a saída for para um terminal; caso contrário, em formato TSV
 
 ```sh
 x sysctl
 ```
 
-Pesquisar e ver interativamente os parâmetros do kernel usando fzf
+Pesquisar e visualizar interativamente os parâmetros do kernel usando fzf
 
 ```sh
 x sysctl fz
 ```
 
-Listar os parâmetros do kernel em formato TSV (valores separados por tabulações)
+Listar os parâmetros do kernel em formato TSV (valores separados por tabulação)
 
 ```sh
 x sysctl --tsv
@@ -31,4 +31,4 @@ x sysctl --tsv
 
 | Nome | Descrição |
 | ------- | ------- |
-| [x sysctl fz](/pt-pt/mod/sysctl/fz.md) | Pesquisar e ver interativamente os parâmetros do kernel usando fzf |
+| [x sysctl fz](/pt-pt/mod/sysctl/fz.md) | Pesquisar e visualizar interativamente os parâmetros do kernel usando fzf |

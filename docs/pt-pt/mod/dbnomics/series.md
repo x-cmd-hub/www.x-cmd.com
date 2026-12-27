@@ -35,7 +35,7 @@ x dbnomics series [FLAGS] <#1> <#2> <#3>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | Código do provider |
+| `#1` | Código do provedor |
 | `#2` | Código do conjunto de dados |
 | `#3` | Código da série (opcional) |
 
@@ -44,12 +44,12 @@ x dbnomics series [FLAGS] <#1> <#2> <#3>
 
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
-| `--observations` | Devolver observações |
-| `--facets` | Devolver facetas de dimensões |
-| `--no-metadata` | Não devolver metadata |
+| `--observations` | Retornar observações |
+| `--facets` | Retornar facetas de dimensões |
+| `--no-metadata` | Não retornar metadados |
 | `--format` | Formato de saída (json, csv) |
 | `--align-periods` | Alinhar os períodos em todas as séries |
 | `--dimensions` | Objeto JSON de filtro de dimensões |
-| `--q` | Consulta de pesquisa de texto integral |
-| `--limit` | Número de itens a devolver (máx. 1000) |
+| `--q` | Consulta de pesquisa de texto completo |
+| `--limit` | Número de itens a retornar (máx. 1000) |
 | `--offset` | Número de itens a ignorar |

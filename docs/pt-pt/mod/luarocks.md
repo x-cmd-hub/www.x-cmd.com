@@ -7,7 +7,7 @@ Módulo de extensão para luarocks
 
 
 ::: tip
-Executa `x luarocks help` para obter a ajuda dos comandos nativos do luarocks
+Execute `x luarocks help` para obter a ajuda dos comandos nativos do luarocks
 :::
 
 
@@ -79,23 +79,23 @@ x luarocks [SUB_COMMAND] <#n>
 
 | Nome | Descrição |
 | ------- | ------- |
-| [x luarocks open](#x-luarocks-open) | Apresentar no navegador informações sobre o luarocks ou módulos Lua |
+| [x luarocks open](#x-luarocks-open) | Exibir no navegador informações sobre o luarocks ou módulos Lua |
 | [x luarocks install](#x-luarocks-install) | Instalar módulos Lua |
-| [x luarocks proxy](#x-luarocks-proxy) | Apresentar ou alterar o proxy atual usado pelo luarocks |
-| [x luarocks admin](#x-luarocks-admin) | Gerir repositórios do LuaRocks usando luarocks-admin |
+| [x luarocks proxy](#x-luarocks-proxy) | Exibir ou alterar o proxy atual usado pelo luarocks |
+| [x luarocks admin](#x-luarocks-admin) | Gerenciar repositórios do LuaRocks usando luarocks-admin |
 | [x luarocks help](#x-luarocks-help) | Mostrar a ajuda dos comandos. |
 | [x luarocks completion](#x-luarocks-completion) | Emitir um script de conclusão automática do shell. |
 | [x luarocks build](#x-luarocks-build) | Construir/compilar um rock. |
 | [x luarocks config](#x-luarocks-config) | Consultar informações sobre a configuração do LuaRocks. |
 | [x luarocks doc](#x-luarocks-doc) | Mostrar a documentação de um rock instalado. |
-| [x luarocks download](#x-luarocks-download) | Descarregar um ficheiro de rock específico de um servidor de rocks. |
+| [x luarocks download](#x-luarocks-download) | Baixar um ficheiro de rock específico de um servidor de rocks. |
 | [x luarocks init](#x-luarocks-init) | Inicializar um diretório para um projeto Lua usando o LuaRocks. |
 | [x luarocks lint](#x-luarocks-lint) | Verificar a sintaxe de um rockspec. |
 | [x luarocks list](#x-luarocks-list) | Listar os rocks atualmente instalados. |
 | [x luarocks make](#x-luarocks-make) | Compilar o pacote no diretório atual usando um rockspec. |
 | [x luarocks new_version](#x-luarocks-new-version) | Escrever automaticamente um rockspec para uma nova versão de um rock. |
 | [x luarocks pack](#x-luarocks-pack) | Criar um rock empacotando fontes ou binários. |
-| [x luarocks path](#x-luarocks-path) | Devolver o caminho de pacotes configurado atualmente. |
+| [x luarocks path](#x-luarocks-path) | Retornar o caminho de pacotes configurado atualmente. |
 | [x luarocks purge](#x-luarocks-purge) | Remover todos os rocks instalados de uma árvore. |
 | [x luarocks remove](#x-luarocks-remove) | Desinstalar um rock. |
 | [x luarocks search](#x-luarocks-search) | Consultar os servidores do LuaRocks. |
@@ -109,7 +109,7 @@ x luarocks [SUB_COMMAND] <#n>
 
 ### x luarocks open
 
-Apresentar no navegador informações sobre o luarocks ou módulos Lua
+Exibir no navegador informações sobre o luarocks ou módulos Lua
 
 
 - **Utilização**:
@@ -149,7 +149,7 @@ x luarocks install|i <#1>
 
 ### x luarocks proxy
 
-Apresentar ou alterar o proxy atual usado pelo luarocks
+Exibir ou alterar o proxy atual usado pelo luarocks
 
 
 - **Subcomandos**:
@@ -160,8 +160,8 @@ Apresentar ou alterar o proxy atual usado pelo luarocks
 | [x luarocks proxy ls](#x-luarocks-proxy-ls) | Listar o proxy usado pelo luarocks |
 | [x luarocks proxy use](#x-luarocks-proxy-use) | Definir o proxy usado pelo luarocks |
 | [x luarocks proxy unuse](#x-luarocks-proxy-unuse) | Remover o proxy usado pelo luarocks |
-| [x luarocks proxy try](#x-luarocks-proxy-try) | Definir um proxy válido apenas para a Shell atual |
-| [x luarocks proxy untry](#x-luarocks-proxy-untry) | Remover um proxy válido apenas para a Shell atual |
+| [x luarocks proxy try](#x-luarocks-proxy-try) | Definir um proxy válido apenas para o Shell atual |
+| [x luarocks proxy untry](#x-luarocks-proxy-untry) | Remover um proxy válido apenas para o Shell atual |
 
 
 ### x luarocks proxy ls
@@ -199,7 +199,7 @@ x luarocks proxy|--xproxy unuse
 
 ### x luarocks proxy try
 
-Definir um proxy válido apenas para a Shell atual
+Definir um proxy válido apenas para o Shell atual
 
 
 - **Utilização**:
@@ -210,7 +210,7 @@ x luarocks proxy|--xproxy try
 
 ### x luarocks proxy untry
 
-Remover um proxy válido apenas para a Shell atual
+Remover um proxy válido apenas para o Shell atual
 
 
 - **Utilização**:
@@ -221,7 +221,7 @@ x luarocks proxy|--xproxy untry
 
 ### x luarocks admin
 
-Gerir repositórios do LuaRocks usando luarocks-admin
+Gerenciar repositórios do LuaRocks usando luarocks-admin
 
 
 - **Subcomandos**:
@@ -233,7 +233,7 @@ Gerir repositórios do LuaRocks usando luarocks-admin
 | [x luarocks admin completion](#x-luarocks-admin-completion) | Emitir um script de conclusão automática do shell. |
 | [x luarocks admin add](#x-luarocks-admin-add) | Adicionar um rock ou rockspec a um servidor de rocks. |
 | [x luarocks admin make_manifest](#x-luarocks-admin-make-manifest) | Compilar um ficheiro de manifesto para um repositório. |
-| [x luarocks admin refresh_cache](#x-luarocks-admin-refresh-cache) | Atualizar a cache local de um servidor de rocks remoto. |
+| [x luarocks admin refresh_cache](#x-luarocks-admin-refresh-cache) | Atualizar o cache local de um servidor de rocks remoto. |
 | [x luarocks admin remove](#x-luarocks-admin-remove) | Remover um rock ou rockspec de um servidor de rocks. |
 
 
@@ -283,7 +283,7 @@ x luarocks admin make_manifest
 
 ### x luarocks admin refresh_cache
 
-Atualizar a cache local de um servidor de rocks remoto.
+Atualizar o cache local de um servidor de rocks remoto.
 
 
 - **Utilização**:
@@ -360,7 +360,7 @@ x luarocks doc
 
 ### x luarocks download
 
-Descarregar um ficheiro de rock específico de um servidor de rocks.
+Baixar um ficheiro de rock específico de um servidor de rocks.
 
 
 - **Utilização**:
@@ -437,7 +437,7 @@ x luarocks pack
 
 ### x luarocks path
 
-Devolver o caminho de pacotes configurado atualmente.
+Retornar o caminho de pacotes configurado atualmente.
 
 
 - **Utilização**:

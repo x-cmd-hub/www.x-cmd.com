@@ -3,7 +3,7 @@ url: /pt-pt/mod/id/cat.md
 ---
 # x id cat
 
-Mostrar a identidade do utilizador formatada (predefinição)
+Exibir a identidade do usuário formatada (padrão)
 
 ## Utilização
 

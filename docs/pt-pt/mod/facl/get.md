@@ -3,17 +3,17 @@ url: /pt-pt/mod/facl/get.md
 ---
 # x facl get
 
-Obter listas de controlo de acesso de ficheiros
+Obter listas de controle de acesso de arquivos
 
 ## Exemplos
 
-obter a lista de controlo de acesso (ACL) do caminho atual
+obter a lista de controle de acesso (ACL) do caminho atual
 
 ```sh
 x facl get
 ```
 
-obter a lista de controlo de acesso (ACL) do ficheiro test
+obter a lista de controle de acesso (ACL) do arquivo test
 
 ```sh
 x facl get test

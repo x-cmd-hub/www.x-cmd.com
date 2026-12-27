@@ -3,21 +3,21 @@ url: /pt-pt/mod/eget/upgrade.md
 ---
 # x eget upgrade
 
-Atualizar os binários instalados com use para a release mais recente (a cache snap faz com que repetir 'use' não atualize automaticamente)
+Atualizar os binários instalados com use para o release mais recente (o cache snap significa que 'use' repetido não atualiza automaticamente)
 
 
-::: tip `x eget use <name>` NÃO verifica atualizações automaticamente — após a primeira instalação, as chamadas repetidas acertam sempre na cache snap, sem qualquer acesso à rede.
-Para obter a release mais recente, tens de executar explicitamente `x eget upgrade`.
+::: tip `x eget use <name>` NÃO verifica atualizações automaticamente — após a primeira instalação, chamadas repetidas sempre atingem o cache snap, sem nenhuma rede.
+Para obter o release mais recente você precisa executar explicitamente `x eget upgrade`.
 
-Um `x eget upgrade` simples (sem argumentos, sem --all) devolve um erro para evitar utilizações indevidas — passa um nome ou --all.
+Um `x eget upgrade` puro (sem argumentos, sem --all) retorna erro para evitar erros de uso — passe um nome ou --all.
 
-`update` é um alias de `upgrade` (o eget não tem índice de pacotes, por isso os dois são sinónimos).
+`update` é um apelido de `upgrade` (eget não tem índice de pacotes, então os dois são sinônimos).
 :::
 
 
 ## Exemplos
 
-Pré-visualizar todos os binários atualizáveis (sem alterações no sistema de ficheiros)
+Pré-visualizar todos os binários atualizáveis (sem alterações no sistema de arquivos)
 
 ```sh
 x eget upgrade --dry-run --all
@@ -53,4 +53,4 @@ x eget upgrade [FLAGS] <#1>
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
 | `--all` | Atualizar todos os binários rastreados pelo use |
-| `--dry-run` | Mostrar apenas a comparação atual→mais recente; não descarregar nem substituir ficheiros |
+| `--dry-run` | Mostrar apenas a comparação atual→mais recente; não baixar nem substituir arquivos |

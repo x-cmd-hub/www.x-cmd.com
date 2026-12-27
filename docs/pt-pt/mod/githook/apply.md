@@ -3,7 +3,7 @@ url: /pt-pt/mod/githook/apply.md
 ---
 # x githook apply
 
-Aplicar um ficheiro de configuração yml
+Aplicar um arquivo de configuração yml
 
 ## Utilização
 
@@ -15,4 +15,4 @@ x githook apply <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | Caminho do ficheiro de configuração. Predefinição .x-cmd/git/hook.yml |
+| `#1` | Caminho do arquivo de configuração. Padrão .x-cmd/git/hook.yml |

@@ -3,7 +3,7 @@ url: /pt-pt/mod/lsio/ls.md
 ---
 # x lsio ls
 
-Listar todas as imagens Docker fornecidas pelo linuxserver.io
+Listar todas as imagens de Docker fornecidas pelo linuxserver.io
 
 ## Utilização
 
@@ -15,7 +15,7 @@ x lsio ls [FLAGS]
 
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
-| `--app` | Listar imagens Docker usando uma tabela interativa |
+| `--app` | Listar imagens de Docker usando uma tabela interativa |
 | `--csv` | Saída em formato CSV |
 | `--json` | Saída em formato JSON |
 | `--yml` | Saída em formato YAML |

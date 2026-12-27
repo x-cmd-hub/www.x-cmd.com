@@ -15,5 +15,5 @@ x rand lower <#1> <#2>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | Comprimento da string (por defeito 16) |
-| `#2` | Quantidade a gerar (por defeito 1) |
+| `#1` | Comprimento da string (padrão 16) |
+| `#2` | Quantidade a gerar (padrão 1) |

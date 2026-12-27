@@ -3,10 +3,10 @@ url: /pt-pt/mod/nanorc.md
 ---
 # x nanorc
 
-Configuração com um clique do realce de sintaxe do nano (126 tipos de ficheiro) e das definições recomendadas. Ativa, atualiza ou remove rapidamente
+Configuração com um clique para o realce de sintaxe do nano (126 tipos de arquivo) e as configurações recomendadas. Ative, atualize ou remova rapidamente
 
 
-::: tip Aliases de comandos para escrita rápida:
+::: tip Aliases de comandos para entrada rápida:
 - `x nanorc teardown` -&gt; `x nanorc tdown`
 - `x nanorc status` -&gt; `x nanorc cat`
 :::
@@ -26,13 +26,13 @@ Remover a configuração do nano
 x nanorc tdown
 ```
 
-Listar os ficheiros de sintaxe instalados
+Listar os arquivos de sintaxe instalados
 
 ```sh
 x nanorc ls
 ```
 
-Atualizar os ficheiros de sintaxe para a versão mais recente
+Atualizar os arquivos de sintaxe para a versão mais recente
 
 ```sh
 x nanorc update
@@ -43,10 +43,10 @@ x nanorc update
 | Nome | Descrição |
 | ------- | ------- |
 | [x nanorc setup](#x-nanorc-setup) | Configurar o realce de sintaxe e a configuração do nano |
-| [x nanorc tdown](#x-nanorc-tdown) | Remover a configuração do nano e os ficheiros de realce de sintaxe |
-| [x nanorc update](#x-nanorc-update) | Atualizar os ficheiros de realce de sintaxe do nano para a versão mais recente |
-| [x nanorc ls](#x-nanorc-ls) | Listar os ficheiros de realce de sintaxe do nano instalados |
-| [x nanorc status](#x-nanorc-status) | Mostrar o estado e o conteúdo da configuração do nano |
+| [x nanorc tdown](#x-nanorc-tdown) | Remover a configuração do nano e os arquivos de realce de sintaxe |
+| [x nanorc update](#x-nanorc-update) | Atualizar os arquivos de realce de sintaxe do nano para a versão mais recente |
+| [x nanorc ls](#x-nanorc-ls) | Listar os arquivos de realce de sintaxe do nano instalados |
+| [x nanorc status](#x-nanorc-status) | Mostrar o status e o conteúdo da configuração do nano |
 
 
 ### x nanorc setup
@@ -56,7 +56,7 @@ Configurar o realce de sintaxe e a configuração do nano
 
 - **Exemplos**:
 
-Descarregar e configurar os ficheiros de realce de sintaxe do nano
+Baixar e configurar os arquivos de realce de sintaxe do nano
 
 ```sh
 x nanorc setup
@@ -70,12 +70,12 @@ x nanorc setup
 
 ### x nanorc tdown
 
-Remover a configuração do nano e os ficheiros de realce de sintaxe
+Remover a configuração do nano e os arquivos de realce de sintaxe
 
 
 - **Exemplos**:
 
-Limpar todos os ficheiros de configuração do nano instalados pelo setup
+Limpar todos os arquivos de configuração do nano instalados por setup
 
 ```sh
 x nanorc tdown
@@ -89,12 +89,12 @@ x nanorc tdown|teardown
 
 ### x nanorc update
 
-Atualizar os ficheiros de realce de sintaxe do nano para a versão mais recente
+Atualizar os arquivos de realce de sintaxe do nano para a versão mais recente
 
 
 - **Exemplos**:
 
-Descarregar os ficheiros de realce de sintaxe mais recentes
+Baixar os arquivos de realce de sintaxe mais recentes
 
 ```sh
 x nanorc update
@@ -108,12 +108,12 @@ x nanorc update
 
 ### x nanorc ls
 
-Listar os ficheiros de realce de sintaxe do nano instalados
+Listar os arquivos de realce de sintaxe do nano instalados
 
 
 - **Exemplos**:
 
-Mostrar todos os ficheiros nanorc instalados
+Mostrar todos os arquivos nanorc instalados
 
 ```sh
 x nanorc ls
@@ -127,12 +127,12 @@ x nanorc ls
 
 ### x nanorc status
 
-Mostrar o estado e o conteúdo da configuração do nano
+Mostrar o status e o conteúdo da configuração do nano
 
 
 - **Exemplos**:
 
-Mostrar o estado de ~/.nanorc e se o estilo x-cmd está ativado
+Mostrar o status de ~/.nanorc e se o estilo x-cmd está habilitado
 
 ```sh
 x nanorc status

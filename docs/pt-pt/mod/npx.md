@@ -7,9 +7,9 @@ Executa um comando a partir de um pacote npm local ou remoto
 
 
 ::: info Estende as opções do comando 'npx'.
-Vê o site oficial https://docs.npmjs.com/commands/npx
+Veja o site oficial https://docs.npmjs.com/commands/npx
 
-Para mais informações, usa `x npx --help`.
+Para mais informações, use `x npx --help`.
 :::
 
 

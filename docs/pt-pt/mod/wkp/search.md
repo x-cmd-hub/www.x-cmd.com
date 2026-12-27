@@ -25,4 +25,4 @@ x wkp search [FLAGS] <#1>
 | `-j`, `--json` | Saída em formato JSON |
 | `-y`, `--yml` | Saída em formato YML |
 | `--csv` | Saída em formato CSV |
-| `--app` | Apresentar com interface interativa |
+| `--app` | Exibir com interface interativa |

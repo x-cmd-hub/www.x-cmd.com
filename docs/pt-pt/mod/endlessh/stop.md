@@ -3,7 +3,7 @@ url: /pt-pt/mod/endlessh/stop.md
 ---
 # x endlessh stop
 
-Parar o contentor endlessh
+Parar o contêiner endlessh
 
 ## Utilização
 
@@ -15,4 +15,4 @@ x endlessh stop <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | nome do contentor |
+| `#1` | nome do contêiner |

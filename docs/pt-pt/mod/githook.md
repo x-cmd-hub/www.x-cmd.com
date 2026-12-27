@@ -3,7 +3,7 @@ url: /pt-pt/mod/githook.md
 ---
 # x githook
 
-Gestão de Git Hooks
+Gerenciamento de Git Hooks
 ## Introdução
 
 
@@ -74,5 +74,5 @@ Ao usar `x git clone`, `x gh cl`, `x gt cl` e outros comandos de CLI da série g
 
 | Nome | Descrição |
 | ------- | ------- |
-| [x githook apply](/pt-pt/mod/githook/apply.md) | Aplicar um ficheiro de configuração yml |
-| [x githook clear](/pt-pt/mod/githook/clear.md) | Apagar os ficheiros de hooks e anular a configuração |
+| [x githook apply](/pt-pt/mod/githook/apply.md) | Aplicar um arquivo de configuração yml |
+| [x githook clear](/pt-pt/mod/githook/clear.md) | Apagar os arquivos de hooks e cancelar a configuração |

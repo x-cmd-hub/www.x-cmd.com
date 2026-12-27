@@ -3,7 +3,7 @@ url: /pt-pt/mod/tmux/load.md
 ---
 # x tmux load
 
-Carregar o layout do tmux a partir de um ficheiro de configuração JSON/YAML (predefinição: ws.{yml,json} / tmux.{yml,json})
+Carregar o layout do tmux a partir de um arquivo de configuração JSON/YAML (padrão: ws.{yml,json} / tmux.{yml,json})
 
 ## Utilização
 
@@ -15,4 +15,4 @@ x tmux load <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | Caminho do ficheiro de configuração do tmux |
+| `#1` | Caminho do arquivo de configuração do tmux |

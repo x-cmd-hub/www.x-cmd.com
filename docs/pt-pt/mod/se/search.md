@@ -24,4 +24,4 @@ x se search|s [FLAGS] <#1>
 | ------- | ------- |
 | `-j`, `--json` | Saída em formato JSON |
 | `-c`, `--csv` | Saída em formato CSV |
-| `--app` | Visualizar com uma interface de utilizador interativa |
+| `--app` | Visualizar com uma interface de usuário interativa |

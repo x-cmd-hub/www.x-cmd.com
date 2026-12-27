@@ -15,4 +15,4 @@ x rand digit <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | Número de dígitos (por defeito 3) |
+| `#1` | Número de dígitos (padrão 3) |

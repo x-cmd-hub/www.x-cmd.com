@@ -3,25 +3,25 @@ url: /pt-pt/mod/tmp.md
 ---
 # x tmp
 
-Ferramenta multiplataforma de gestão de ficheiros e diretórios temporários.
+Ferramenta multiplataforma de gerenciamento de arquivos e diretórios temporários.
 
-Permite obter caminhos temporários, criar ficheiros/diretórios temporários e definir a raiz temporária.
+Suporta obter caminhos temporários, criar arquivos/diretórios temporários e definir a raiz temporária.
 
 Reconhece automaticamente o diretório temporário do sistema ($TMPDIR), garantindo compatibilidade multiplataforma.
 
 
-::: tip Usa a variável de ambiente $TMPDIR do sistema como diretório temporário predefinido.
-Usa `x tmp root set <path>` para definir uma raiz temporária personalizada.
+::: tip Usa a variável de ambiente $TMPDIR do sistema como diretório temporário padrão.
+Use `x tmp root set <path>` para definir uma raiz temporária personalizada.
 
-Usa `x tmp root` ou `x tmp root get` para ver a configuração atual.
+Use `x tmp root` ou `x tmp root get` para ver a configuração atual.
 
 
 
-**Para programadores**: os subcomandos com o sufixo `_` (path_, mkdir_, mkfile_, root_) são versões internas
+**Para desenvolvedores**: Os subcomandos com sufixo `_` (path_, mkdir_, mkfile_, root_) são versões internas
 
 de alto desempenho que guardam o resultado na variável `x_` em vez do stdout,
 
-adequadas para reutilização em scripts. Não têm suporte a ajuda nem a conclusão, para reduzir a sobrecarga.
+adequados para reutilização em scripts. Não oferecem suporte a ajuda nem conclusão, para reduzir a sobrecarga.
 :::
 
 
@@ -39,7 +39,7 @@ Exemplo: obter o caminho temporário completo do subcaminho
 x tmp path myapp/logs
 ```
 
-Exemplo: ver a raiz temporária atual (get por predefinição)
+Exemplo: ver a raiz temporária atual (get por padrão)
 
 ```sh
 x tmp root
@@ -69,7 +69,7 @@ Exemplo: criar um diretório temporário com sufixo aleatório
 x tmp mkdir --prefix myapp
 ```
 
-Exemplo: criar um ficheiro vazio no diretório temporário
+Exemplo: criar um arquivo vazio no diretório temporário
 
 ```sh
 x tmp mkfile myfile.txt
@@ -80,6 +80,6 @@ x tmp mkfile myfile.txt
 | Nome | Descrição |
 | ------- | ------- |
 | [x tmp path](/pt-pt/mod/tmp/path.md) | Obter o caminho do diretório temporário, opcionalmente com um subcaminho |
-| [x tmp mkfile](/pt-pt/mod/tmp/mkfile.md) | Criar um ficheiro vazio no diretório temporário |
-| [x tmp mkdir](/pt-pt/mod/tmp/mkdir.md) | Criar um subdiretório temporário, usa --prefix para sufixo aleatório |
-| [x tmp root](/pt-pt/mod/tmp/root.md) | Gestão do diretório raiz temporário (predefinição: get) |
+| [x tmp mkfile](/pt-pt/mod/tmp/mkfile.md) | Criar um arquivo vazio no diretório temporário |
+| [x tmp mkdir](/pt-pt/mod/tmp/mkdir.md) | Criar um subdiretório temporário, use --prefix para sufixo aleatório |
+| [x tmp root](/pt-pt/mod/tmp/root.md) | Gerenciamento do diretório raiz temporário (padrão: get) |

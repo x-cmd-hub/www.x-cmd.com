@@ -3,7 +3,7 @@ url: /pt-pt/mod/cowrie/restart.md
 ---
 # x cowrie restart
 
-Reiniciar o contentor cowrie
+Reiniciar o contêiner cowrie
 
 ## Utilização
 
@@ -15,4 +15,4 @@ x cowrie restart <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | nome do contentor |
+| `#1` | nome do contêiner |

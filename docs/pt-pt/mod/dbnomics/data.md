@@ -7,27 +7,27 @@ Obter diretamente as observações de uma única série
 
 
 ::: tip
-Apenas é suportada uma única série. Usa align para várias séries.
+Apenas uma única série é suportada. Use align para várias séries.
 :::
 
 ::: tip
-Sem a opção de formato, os terminais interativos abrem o csv app; pipe ou redirecionamento produz TSV.
+Sem a opção de formato, terminais interativos abrem o csv app; pipe ou redirecionamento produz TSV.
 :::
 
 ::: tip
-Aliases: IDs sem / correspondem primeiro aos padrões dinâmicos e depois à tabela de aliases. Vê x dbnomics --help
+Aliases: IDs sem / correspondem primeiro aos padrões dinâmicos e depois à tabela de aliases. Veja x dbnomics --help
 :::
 
 
 ## Exemplos
 
-Obter a taxa de crescimento do PIB da China; num terminal interativo abre o csv app, com pipe a saída é TSV
+Obter a taxa de crescimento do PIB da China; em terminal interativo abre o csv app, com pipe a saída é TSV
 
 ```sh
 x dbnomics data imf.cn.gdp.growth
 ```
 
-Formato CSV: PIB dos EUA, adequado para importação em base de dados, folhas de cálculo ou scripts
+Formato CSV: PIB dos EUA, adequado para importação em banco de dados, planilhas ou scripts
 
 ```sh
 x dbnomics data --csv imf.us.gdp
@@ -63,7 +63,7 @@ x dbnomics data imf.jp.inflation
 x dbnomics data imf.us.core.inflation
 ```
 
-[IMF] Hiato do produto dos EUA
+[IMF] Brecha de produção dos EUA
 
 ```sh
 x dbnomics data imf.us.output.gap
@@ -81,13 +81,13 @@ x dbnomics data imf.us.gov.debt.gdp
 x dbnomics data imf.jp.gov.revenue.gdp
 ```
 
-[IMF] Despesa pública da Alemanha (% do PIB)
+[IMF] Gasto do governo da Alemanha (% do PIB)
 
 ```sh
 x dbnomics data imf.de.gov.expenditure.gdp
 ```
 
-[IMF] Financiamento líquido concedido pelo governo dos EUA (% do PIB)
+[IMF] Empréstimo líquido do governo dos EUA (% do PIB)
 
 ```sh
 x dbnomics data imf.us.gov.net.lending.gdp
@@ -147,7 +147,7 @@ x dbnomics data imf.us.goods.exports
 x dbnomics data imf.us.gdp.deflator
 ```
 
-[IMF] Quota da China no PIB mundial (PPP)
+[IMF] Participação da China no PIB mundial (PPP)
 
 ```sh
 x dbnomics data imf.cn.ppp.share
@@ -171,7 +171,7 @@ x dbnomics data imf.us.gov.net.debt.gdp
 x dbnomics data imf.us.gov.balance.gdp
 ```
 
-[IMF] Nível do índice do CPI subjacente dos EUA
+[IMF] Nível do índice do núcleo do CPI dos EUA
 
 ```sh
 x dbnomics data imf.us.cpi.core
@@ -189,19 +189,19 @@ x dbnomics data bis.eur
 x dbnomics data bis.cny
 ```
 
-[BIS Rate] Taxa de juro diretora do Fed
+[BIS Rate] Taxa de juros da política do Fed
 
 ```sh
 x dbnomics data bis.rate.us
 ```
 
-[BIS Rate] Taxa de juro diretora do BCE
+[BIS Rate] Taxa de juros da política do BCE
 
 ```sh
 x dbnomics data bis.rate.eu
 ```
 
-[BIS Rate] Taxa de juro diretora do Banco do Japão
+[BIS Rate] Taxa de juros da política do Banco do Japão
 
 ```sh
 x dbnomics data bis.rate.jp
@@ -281,6 +281,6 @@ x dbnomics data [FLAGS] <#1>
 | `--csv` | Saída em formato CSV |
 | `--tsv` | Saída em formato TSV |
 | `--json` | Saída em formato JSON |
-| `--raw` | Resposta JSON em bruto da API |
-| `--limit` | Número de observações a devolver |
+| `--raw` | Resposta JSON bruta da API |
+| `--limit` | Número de observações a retornar |
 | `--offset` | Número de observações a ignorar |

@@ -3,7 +3,7 @@ url: /pt-pt/mod/tmux/theme.md
 ---
 # x tmux theme
 
-Gerir os temas do tmux (ls / use / unuse / current / --app)
+Gerenciar os temas do tmux (ls / use / unuse / current / --app)
 
 ## Utilização
 
@@ -24,7 +24,7 @@ x tmux theme [FLAGS] [SUB_COMMAND]
 | ------- | ------- |
 | [x tmux theme ls](#x-tmux-theme-ls) | Listar os temas disponíveis |
 | [x tmux theme use](#x-tmux-theme-use) | Mudar para um tema |
-| [x tmux theme unuse](#x-tmux-theme-unuse) | Voltar ao tema predefinido |
+| [x tmux theme unuse](#x-tmux-theme-unuse) | Voltar ao tema padrão |
 | [x tmux theme current](#x-tmux-theme-current) | Mostrar o tema atual |
 
 
@@ -52,7 +52,7 @@ x tmux theme use
 
 ### x tmux theme unuse
 
-Voltar ao tema predefinido
+Voltar ao tema padrão
 
 
 - **Utilização**:

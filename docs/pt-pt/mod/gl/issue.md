@@ -3,7 +3,7 @@ url: /pt-pt/mod/gl/issue.md
 ---
 # x gl issue
 
-Gestão de issues
+Gerenciamento de issues
 
 ## Subcomandos
 
@@ -12,7 +12,7 @@ Gestão de issues
 | [x gl issue ls](#x-gl-issue-ls) | Listar issues do repositório |
 | [x gl issue create](#x-gl-issue-create) | Criar issue no repositório |
 | [x gl issue edit](#x-gl-issue-edit) | Editar issue do repositório |
-| [x gl issue rm](#x-gl-issue-rm) | Eliminar issue do repositório |
+| [x gl issue rm](#x-gl-issue-rm) | Excluir issue do repositório |
 | [x gl issue reopen](#x-gl-issue-reopen) | Reabrir issue do repositório |
 | [x gl issue close](#x-gl-issue-close) | Fechar issue do repositório |
 
@@ -55,12 +55,12 @@ x gl issue edit|ed <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | O iid interno de uma issue do repositório |
+| `#1` | O iid interno de um issue do repositório |
 
 
 ### x gl issue rm
 
-Eliminar issue do repositório
+Excluir issue do repositório
 
 
 - **Utilização**:
@@ -74,7 +74,7 @@ x gl issue rm <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | O iid interno de uma issue do repositório |
+| `#1` | O iid interno de um issue do repositório |
 
 
 ### x gl issue reopen
@@ -93,7 +93,7 @@ x gl issue reopen <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | O iid interno de uma issue do repositório |
+| `#1` | O iid interno de um issue do repositório |
 
 
 ### x gl issue close
@@ -112,4 +112,4 @@ x gl issue close <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | O iid interno de uma issue do repositório |
+| `#1` | O iid interno de um issue do repositório |

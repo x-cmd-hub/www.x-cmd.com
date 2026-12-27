@@ -3,7 +3,7 @@ url: /pt-pt/mod/gl/repo-tag.md
 ---
 # x gl repo tag
 
-Gestão de tags do repositório
+Gerenciamento de tags do repositório
 
 ## Subcomandos
 
@@ -32,10 +32,10 @@ x gl repo tag ls [FLAGS]
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
 | `--repo`, `-r` &lt;owner/repo&gt; | &lt;owner_path&gt;/&lt;repo_path&gt; ou .id=&lt;repo_id&gt; |
-| `--order_by` | Devolver as tags ordenadas por nome ou por campos de atualização. A predefinição é updated |
-| `--sort` | Devolver as tags por ordem asc ou desc. A predefinição é desc |
-| `--include_html_description` | Devolver a lista de tags que correspondem aos critérios de pesquisa |
-| `--json`, `-j` | Mostrar dados JSON em bruto |
+| `--order_by` | Retornar as tags ordenadas por nome ou por campos de atualização. O padrão é updated |
+| `--sort` | Retornar as tags ordenadas em ordem asc ou desc. O padrão é desc |
+| `--include_html_description` | Retornar a lista de tags que correspondem aos critérios de pesquisa |
+| `--json`, `-j` | Exibir dados JSON brutos |
 
 
 ### x gl repo tag info
@@ -63,7 +63,7 @@ x gl repo tag info [FLAGS] <#1>
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
 | `--repo`, `-r` &lt;owner/repo&gt; | &lt;owner_path&gt;/&lt;repo_path&gt; ou .id=&lt;repo_id&gt; |
-| `--json`, `-j` | Mostrar dados JSON em bruto |
+| `--json`, `-j` | Exibir dados JSON brutos |
 
 
 ### x gl repo tag create
@@ -93,7 +93,7 @@ x gl repo tag create [FLAGS] <#1>
 | `--repo`, `-r` &lt;owner/repo&gt; | &lt;owner_path&gt;/&lt;repo_path&gt; ou .id=&lt;repo_id&gt; |
 | `--ref` | Criar uma tag usando o SHA de um commit, outro nome de tag ou um nome de branch |
 | `--message` | Cria uma tag anotada |
-| `--json`, `-j` | Mostrar dados JSON em bruto |
+| `--json`, `-j` | Exibir dados JSON brutos |
 
 
 ### x gl repo tag rm

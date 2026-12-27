@@ -3,7 +3,7 @@ url: /pt-pt/mod/gl/snippet.md
 ---
 # x gl snippet
 
-Gestão de fragmentos de código
+Gerenciamento de trechos de código
 
 ## Subcomandos
 
@@ -12,7 +12,7 @@ Gestão de fragmentos de código
 | [x gl snippet list](#x-gl-snippet-list) | Listar todos os snippets |
 | [x gl snippet add](#x-gl-snippet-add) | Criar um novo snippet |
 | [x gl snippet get](#x-gl-snippet-get) | Obter um único snippet |
-| [x gl snippet file](#x-gl-snippet-file) | Devolve o conteúdo em bruto do ficheiro como texto simples |
+| [x gl snippet file](#x-gl-snippet-file) | Retorna o conteúdo bruto do ficheiro como texto simples |
 | [x gl snippet edit](#x-gl-snippet-edit) | Atualizar um snippet existente |
 | [x gl snippet rm](#x-gl-snippet-rm) | Eliminar um snippet existente |
 | [x gl snippet public](#x-gl-snippet-public) | Listar todos os snippets públicos |
@@ -61,7 +61,7 @@ x gl snippet get <#1>
 
 ### x gl snippet file
 
-Devolve o conteúdo em bruto do ficheiro como texto simples
+Retorna o conteúdo bruto do ficheiro como texto simples
 
 
 - **Utilização**:

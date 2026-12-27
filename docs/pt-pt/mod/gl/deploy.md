@@ -3,7 +3,7 @@ url: /pt-pt/mod/gl/deploy.md
 ---
 # x gl deploy
 
-Gestão de implementações
+Gerenciamento de implantações
 
 ## Subcomandos
 
@@ -14,7 +14,7 @@ Gestão de implementações
 | [x gl deploy add](#x-gl-deploy-add) | Criar um deploy |
 | [x gl deploy edit](#x-gl-deploy-edit) | Atualizar um deploy |
 | [x gl deploy rm](#x-gl-deploy-rm) | Remover um deploy |
-| [x gl deploy key](#x-gl-deploy-key) | Gestão de chaves de deploy |
+| [x gl deploy key](#x-gl-deploy-key) | Gerenciamento de chaves de deploy |
 
 
 ### x gl deploy list
@@ -114,7 +114,7 @@ x gl deploy rm <#1>
 
 ### x gl deploy key
 
-Gestão de chaves de deploy
+Gerenciamento de chaves de deploy
 
 
 - **Subcomandos**:
@@ -126,8 +126,8 @@ Gestão de chaves de deploy
 | [x gl deploy key get](#x-gl-deploy-key-get) | Obter uma única chave |
 | [x gl deploy key add](#x-gl-deploy-key-add) | Adicionar uma chave de deploy |
 | [x gl deploy key edit](#x-gl-deploy-key-edit) | Atualizar a chave de deploy |
-| [x gl deploy key rm](#x-gl-deploy-key-rm) | Eliminar a chave de deploy |
-| [x gl deploy key enable](#x-gl-deploy-key-enable) | Ativar uma chave de deploy |
+| [x gl deploy key rm](#x-gl-deploy-key-rm) | Excluir a chave de deploy |
+| [x gl deploy key enable](#x-gl-deploy-key-enable) | Habilitar uma chave de deploy |
 
 
 ### x gl deploy key list
@@ -208,7 +208,7 @@ x gl deploy key edit|ed <#1>
 
 ### x gl deploy key rm
 
-Eliminar a chave de deploy
+Excluir a chave de deploy
 
 
 - **Utilização**:
@@ -227,7 +227,7 @@ x gl deploy key rm <#1>
 
 ### x gl deploy key enable
 
-Ativar uma chave de deploy
+Habilitar uma chave de deploy
 
 
 - **Utilização**:

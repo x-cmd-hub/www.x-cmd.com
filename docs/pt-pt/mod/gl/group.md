@@ -3,7 +3,7 @@ url: /pt-pt/mod/gl/group.md
 ---
 # x gl group
 
-Gestão de grupos
+Gerenciamento de grupos
 
 ## Subcomandos
 

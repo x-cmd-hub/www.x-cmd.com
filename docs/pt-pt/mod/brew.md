@@ -3,21 +3,21 @@ url: /pt-pt/mod/brew.md
 ---
 # x brew
 
-Wrapper melhorado do comando Homebrew para gestão de pacotes no macOS e Linux.
+Wrapper aprimorado do comando Homebrew para gerenciamento de pacotes no macOS e Linux.
 
-Disponibiliza subcomandos práticos para instalar e listar pacotes,
+Fornece subcomandos convenientes para instalar e listar pacotes,
 
-gerir mirrors, proxies e análises.
+gerenciar espelhos, proxies e análises.
 
 ## Exemplos
 
-Exemplo: selecionar o software a instalar usando a aplicação TUI
+Exemplo: selecionar os softwares a instalar usando o aplicativo TUI
 
 ```sh
 x brew
 ```
 
-Exemplo: instalar vários pacotes com o brew
+Exemplo: instalar vários pacotes com brew
 
 ```sh
 x brew install curl wget git

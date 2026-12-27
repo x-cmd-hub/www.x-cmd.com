@@ -3,7 +3,7 @@ url: /pt-pt/mod/sysctl/fz.md
 ---
 # x sysctl fz
 
-Pesquisar e ver interativamente os parâmetros do kernel usando fzf
+Pesquisar e visualizar interativamente os parâmetros do kernel usando fzf
 
 ## Utilização
 

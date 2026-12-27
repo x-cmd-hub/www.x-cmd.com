@@ -3,7 +3,7 @@ url: /pt-pt/mod/tmp/root.md
 ---
 # x tmp root
 
-Gestão do diretório raiz temporário (predefinição: get)
+Gerenciamento do diretório raiz temporário (padrão: get)
 
 ## Utilização
 

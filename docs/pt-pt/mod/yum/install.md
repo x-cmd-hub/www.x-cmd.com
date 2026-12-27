@@ -3,7 +3,7 @@ url: /pt-pt/mod/yum/install.md
 ---
 # x yum install
 
-Instalar aplicações com o yum
+Instalar aplicativos usando o yum
 
 ## Utilização
 

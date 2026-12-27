@@ -3,7 +3,7 @@ url: /pt-pt/mod/seq/awk.md
 ---
 # x seq awk
 
-Usa `x seq awk <range> '<awk-body>'` para executar um programa awk completo. A iteração é conduzida internamente pelo awk. O corpo do awk deve definir o corpo de uma função `iter(e)` (predefinição: `{ print e; }`). Também podes incluir blocos BEGIN/END para a preparação e o encerramento.
+Use `x seq awk <range> '<awk-body>'` para executar um programa awk completo. A iteração é conduzida internamente pelo awk. O corpo do awk deve definir o corpo de uma função `iter(e)` (padrão: `{ print e; }`). Você também pode incluir blocos BEGIN/END para a preparação e o encerramento.
 
 ## Exemplos
 

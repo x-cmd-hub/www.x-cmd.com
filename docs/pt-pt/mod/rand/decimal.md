@@ -15,4 +15,4 @@ x rand decimal <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | Casas decimais (por defeito 3) |
+| `#1` | Casas decimais (padrão 3) |

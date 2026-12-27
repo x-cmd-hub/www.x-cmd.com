@@ -3,7 +3,7 @@ url: /pt-pt/mod/cowrie/stop.md
 ---
 # x cowrie stop
 
-Parar o contentor cowrie
+Parar o contêiner cowrie
 
 ## Utilização
 
@@ -15,4 +15,4 @@ x cowrie stop <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | nome do contentor |
+| `#1` | nome do contêiner |

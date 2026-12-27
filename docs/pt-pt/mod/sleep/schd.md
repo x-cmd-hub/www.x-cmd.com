@@ -23,5 +23,5 @@ x sleep schd [FLAGS] <#1> <#2>
 
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
-| `-i`, `--interval` | Intervalo entre execuções (predefinição 5s) |
-| `-n` | Número de execuções (predefinição 0 = infinito) |
+| `-i`, `--interval` | Intervalo entre execuções (padrão 5s) |
+| `-n` | Número de execuções (padrão 0 = infinito) |

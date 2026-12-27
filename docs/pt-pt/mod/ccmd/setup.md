@@ -3,7 +3,7 @@ url: /pt-pt/mod/ccmd/setup.md
 ---
 # x ccmd setup
 
-Definir um diretório de cache personalizado (por defeito usa o diretório temporário do sistema)
+Definir um diretório de cache personalizado (por padrão usa o diretório temporário do sistema)
 
 ## Exemplos
 

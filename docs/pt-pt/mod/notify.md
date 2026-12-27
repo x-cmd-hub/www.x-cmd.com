@@ -3,7 +3,7 @@ url: /pt-pt/mod/notify.md
 ---
 # x notify
 
-Enviar notificações de ambiente de trabalho multiplataforma com o backend nativo do sistema operativo (macOS, Linux, Windows / WSL)
+Enviar notificações de desktop multiplataforma usando o backend nativo do sistema operacional (macOS, Linux, Windows / WSL)
 
 
 ::: tip
@@ -11,17 +11,17 @@ Dependências do backend: osascript no macOS, notify-send (libnotify) no Linux, 
 :::
 
 ::: tip
-As aspas e barras invertidas em msg e title são escapadas automaticamente consoante a plataforma.
+Aspas e barras invertidas em msg e title são escapadas automaticamente por plataforma.
 :::
 
 ::: tip
-`display notification` no macOS não tem suporte a ícones personalizados; --icon é ignorado no macOS.
+`display notification` no macOS não oferece suporte a ícones personalizados; --icon é ignorado no macOS.
 :::
 
 
 ## Exemplos
 
-Exemplo: Enviar uma notificação com o título predefinido
+Exemplo: Enviar uma notificação com o título padrão
 
 ```sh
 x notify "build finished"

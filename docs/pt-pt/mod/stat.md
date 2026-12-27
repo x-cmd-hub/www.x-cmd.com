@@ -3,39 +3,39 @@ url: /pt-pt/mod/stat.md
 ---
 # x stat
 
-Apresenta informações de estado de ficheiros ou sistemas de ficheiros.
+Exibe informações de status de arquivos ou sistemas de arquivos.
 
-Apresenta metadados detalhados como permissões, proprietário, tamanho,
+Exibe metadados detalhados como permissões, proprietário, tamanho,
 
-carimbos de data/hora e outros atributos do ficheiro.
+carimbos de data/hora e outros atributos do arquivo.
 
 ## Exemplos
 
-Exemplo: Apresentar os detalhes de todos os ficheiros no caminho atual usando a TUI
+Exemplo: Exibir os detalhes de todos os arquivos no caminho atual usando a TUI
 
 ```sh
 x stat
 ```
 
-Exemplo: Apresentar o estado detalhado de file.txt
+Exemplo: Exibir o status detalhado de file.txt
 
 ```sh
 x stat file.txt
 ```
 
-Exemplo: Apresentar o estado do sistema de ficheiros do diretório raiz
+Exemplo: Exibir o status do sistema de arquivos do diretório raiz
 
 ```sh
 x stat -f /
 ```
 
-Exemplo: Apresentar o estado do ficheiro em formato JSON
+Exemplo: Exibir o status do arquivo em formato JSON
 
 ```sh
 x stat -j file.txt
 ```
 
-Exemplo: Iniciar a interface interativa para navegar pelo estado dos ficheiros
+Exemplo: Iniciar a interface interativa para navegar pelo status dos arquivos
 
 ```sh
 x stat --app
@@ -51,4 +51,4 @@ x stat <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | ficheiro |
+| `#1` | arquivo |

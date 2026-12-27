@@ -15,4 +15,4 @@ x rand ip <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | Quantidade a gerar (por defeito 1) |
+| `#1` | Quantidade a gerar (padrão 1) |

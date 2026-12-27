@@ -5,33 +5,33 @@ url: /pt-pt/mod/sudo.md
 
 Encapsula sudo/doas/su para executar comandos com privilégios elevados,
 
-preservando o PATH e as variáveis de ambiente do utilizador no processo
+preservando o PATH e as variáveis de ambiente do usuário no processo
 
 privilegiado.
 
 
-::: tip Ordem de recurso: prefere sudo, depois doas e por fim su.
+::: tip Ordem de reserva: prefere sudo, depois doas e por fim su.
 Se a autenticação do sudo falhar, pergunta se deve tentar novamente com su.
 :::
 
-::: tip su vs sudo: o su é executado através de `su <user> -s /bin/sh <script>`, exige a
-palavra-passe de root (não a palavra-passe do utilizador) e por defeito muda para root.
+::: tip su vs sudo: su é executado via `su <user> -s /bin/sh <script>`, exige a
+senha de root (não a senha do usuário) e por padrão muda para root.
 
-Usa --suuser para especificar um utilizador; por defeito é root.
+Use --suuser para especificar um usuário; por padrão é root.
 :::
 
-::: tip Porquê x sudo em vez do sudo simples: por exemplo, instalaste o jq através de
+::: tip Por que x sudo em vez do sudo puro: por exemplo, você instalou o jq via
 `x env use jq` em HOME, `sudo jq` falha com "command not found" porque o sudo
 
-repõe o PATH. `x sudo jq` funciona porque o PATH é preservado. O mesmo se aplica
+redefine o PATH. `x sudo jq` funciona porque o PATH é preservado. O mesmo vale
 
-a qualquer software instalado sob HOME (node, python, etc.).
+para qualquer software instalado sob HOME (node, python, etc.).
 :::
 
 
 ## Exemplos
 
-Editar o ficheiro hosts do sistema com privilégios de root
+Editar o arquivo hosts do sistema com privilégios de root
 
 ```sh
 x sudo vim /etc/hosts
@@ -43,7 +43,7 @@ Atualizar o índice de pacotes (escolhe automaticamente sudo/doas/su)
 x sudo apt update
 ```
 
-Executar como um utilizador específico usando su
+Executar como um usuário específico usando su
 
 ```sh
 x sudo --suuser admin whoami
@@ -65,4 +65,4 @@ x sudo <#n>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#n` | Comando e argumentos a executar com privilégios elevados |
+| `#n` | Comando e argumentos a serem executados com privilégios elevados |

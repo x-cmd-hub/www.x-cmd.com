@@ -7,15 +7,15 @@ Listar todos os documentos RFC
 
 
 ::: tip
-Vais usar um pipe com grep/awk/jq? A saída predefinida é TSV
+Vai usar pipe com grep/awk/jq? A saída padrão é TSV
 :::
 
 ::: tip
-A importar para Excel/pandas para análise? Usa --csv para obter CSV
+Importando para Excel/pandas para análise? Use --csv para obter CSV
 :::
 
 ::: tip
-Queres navegar interativamente no tty? Omite a flag — a TUI é a predefinição no tty
+Quer navegar interativamente no tty? Omita a flag — a TUI é o padrão no tty
 :::
 
 
@@ -43,6 +43,6 @@ x rfc ls [FLAGS]
 
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
-| `--csv` | Gerar saída CSV (para folha de cálculo ou importação no pandas) |
-| `--tsv` | Gerar saída TSV — predefinição para uso em pipe, mantida explícita por clareza |
-| `--app` | Abrir a TUI interativa (também a predefinição no tty) |
+| `--csv` | Gerar saída CSV (para planilha ou importação no pandas) |
+| `--tsv` | Gerar saída TSV — padrão para uso em pipe, mantido explícito por clareza |
+| `--app` | Abrir a TUI interativa (também o padrão no tty) |

@@ -3,16 +3,16 @@ url: /pt-pt/mod/font/nerd.md
 ---
 # x font nerd
 
-Gestão de Nerd Fonts
+Gerenciamento de Nerd Fonts
 
 ## Subcomandos
 
 | Nome | Descrição |
 | ------- | ------- |
 | [x font nerd ls](#x-font-nerd-ls) | Listar Nerd Fonts |
-| [x font nerd preview](#x-font-nerd-preview) | Abrir a pré-visualização web do tipo de letra |
+| [x font nerd preview](#x-font-nerd-preview) | Abrir a pré-visualização web da fonte |
 | [x font nerd install](#x-font-nerd-install) | Instalar FiraCode Nerd Fonts |
-| [x font nerd info](#x-font-nerd-info) | Ver informações do tipo de letra Nerd Fonts |
+| [x font nerd info](#x-font-nerd-info) | Ver informações da fonte Nerd Fonts |
 
 
 ### x font nerd ls
@@ -28,7 +28,7 @@ x font nerd ls
 
 ### x font nerd preview
 
-Abrir a pré-visualização web do tipo de letra
+Abrir a pré-visualização web da fonte
 
 
 - **Utilização**:
@@ -42,7 +42,7 @@ x font nerd preview <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | Nome do tipo de letra |
+| `#1` | Nome da fonte |
 
 
 ### x font nerd install
@@ -70,12 +70,12 @@ x font nerd install|i <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | Nome do tipo de letra |
+| `#1` | Nome da fonte |
 
 
 ### x font nerd info
 
-Ver informações do tipo de letra Nerd Fonts
+Ver informações da fonte Nerd Fonts
 
 
 - **Utilização**:
@@ -89,4 +89,4 @@ x font nerd info <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | Nome do tipo de letra |
+| `#1` | Nome da fonte |

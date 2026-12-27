@@ -3,21 +3,21 @@ url: /pt-pt/mod/gl/repo-label.md
 ---
 # x gl repo label
 
-Gestão de etiquetas do repositório
+Gerenciamento de rótulos do repositório
 
 ## Subcomandos
 
 | Nome | Descrição |
 | ------- | ------- |
-| [x gl repo label ls](#x-gl-repo-label-ls) | Listar as etiquetas do repositório |
-| [x gl repo label create](#x-gl-repo-label-create) | Criar uma etiqueta do repositório |
-| [x gl repo label get](#x-gl-repo-label-get) | Obter uma única etiqueta |
-| [x gl repo label rm](#x-gl-repo-label-rm) | Eliminar uma etiqueta |
+| [x gl repo label ls](#x-gl-repo-label-ls) | Listar os rótulos do repositório |
+| [x gl repo label create](#x-gl-repo-label-create) | Criar um rótulo do repositório |
+| [x gl repo label get](#x-gl-repo-label-get) | Obter um único rótulo |
+| [x gl repo label rm](#x-gl-repo-label-rm) | Excluir um rótulo |
 
 
 ### x gl repo label ls
 
-Listar as etiquetas do repositório
+Listar os rótulos do repositório
 
 
 - **Utilização**:
@@ -32,7 +32,7 @@ x gl repo label ls [OPTIONS] [FLAGS]
 | Nome, abreviatura | Predefinição | Descrição |
 | ------- | ------- | ------- |
 | `--with_counts` |  | Se devem ser incluídas as contagens de issues e merge requests |
-| `--include_ancestor_groups` |  | Devolver a lista de etiquetas que correspondem aos critérios de pesquisa |
+| `--include_ancestor_groups` |  | Retornar a lista de rótulos que correspondem aos critérios de pesquisa |
 
 
 - **Flags**:
@@ -41,13 +41,13 @@ x gl repo label ls [OPTIONS] [FLAGS]
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
 | `--repo`, `-r` &lt;owner/repo&gt; | &lt;owner_path&gt;/&lt;repo_path&gt; ou .id=&lt;repo_id&gt; |
-| `--search` | Palavra-chave para filtrar as etiquetas |
-| `--json`, `-j` | Mostrar dados JSON em bruto |
+| `--search` | Palavra-chave para filtrar os rótulos |
+| `--json`, `-j` | Exibir dados JSON brutos |
 
 
 ### x gl repo label create
 
-Criar uma etiqueta do repositório
+Criar um rótulo do repositório
 
 
 - **Utilização**:
@@ -61,7 +61,7 @@ x gl repo label create [FLAGS] <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | O nome de uma etiqueta |
+| `#1` | O nome de um rótulo |
 
 
 - **Flags**:
@@ -70,15 +70,15 @@ x gl repo label create [FLAGS] <#1>
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
 | `--repo`, `-r` &lt;owner/repo&gt; | &lt;owner_path&gt;/&lt;repo_path&gt; ou .id=&lt;repo_id&gt; |
-| `--color` | A cor da etiqueta indicada em notação hexadecimal de 6 dígitos com o sinal # à frente |
-| `--description` | A descrição da etiqueta |
-| `--priority` | A prioridade da etiqueta. Deve ser maior ou igual a zero, ou null para remover a prioridade |
-| `--json`, `-j` | Mostrar dados JSON em bruto |
+| `--color` | A cor do rótulo indicada em notação hexadecimal de 6 dígitos com o sinal # à frente |
+| `--description` | A descrição do rótulo |
+| `--priority` | A prioridade do rótulo. Deve ser maior ou igual a zero, ou null para remover a prioridade |
+| `--json`, `-j` | Exibir dados JSON brutos |
 
 
 ### x gl repo label get
 
-Obter uma única etiqueta
+Obter um único rótulo
 
 
 - **Utilização**:
@@ -92,7 +92,7 @@ x gl repo label get [OPTIONS] [FLAGS]
 
 | Nome, abreviatura | Predefinição | Descrição |
 | ------- | ------- | ------- |
-| `--include_ancestor_groups` |  | Devolver a lista de etiquetas que correspondem aos critérios de pesquisa |
+| `--include_ancestor_groups` |  | Retornar a lista de rótulos que correspondem aos critérios de pesquisa |
 
 
 - **Flags**:
@@ -101,13 +101,13 @@ x gl repo label get [OPTIONS] [FLAGS]
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
 | `--repo`, `-r` &lt;owner/repo&gt; | &lt;owner_path&gt;/&lt;repo_path&gt; ou .id=&lt;repo_id&gt; |
-| `--label_id` | O ID ou o título de uma etiqueta do projeto |
-| `--json`, `-j` | Mostrar dados JSON em bruto |
+| `--label_id` | O ID ou o título de um rótulo do projeto |
+| `--json`, `-j` | Exibir dados JSON brutos |
 
 
 ### x gl repo label rm
 
-Eliminar uma etiqueta
+Excluir um rótulo
 
 
 - **Utilização**:
@@ -122,5 +122,5 @@ x gl repo label rm [FLAGS]
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
 | `--repo`, `-r` &lt;owner/repo&gt; | &lt;owner_path&gt;/&lt;repo_path&gt; ou .id=&lt;repo_id&gt; |
-| `--label_id` | O ID ou o título de uma etiqueta do projeto |
+| `--label_id` | O ID ou o título de um rótulo do projeto |
 | `--yes`, `-y` | Ignorar a confirmação de remoção |

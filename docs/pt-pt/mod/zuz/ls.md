@@ -3,11 +3,11 @@ url: /pt-pt/mod/zuz/ls.md
 ---
 # x zuz ls
 
-Listar o conteúdo dentro do ficheiro compactado
+Listar o conteúdo dentro do arquivo compactado
 
 ## Exemplos
 
-Listar os ficheiros contidos no ficheiro compactado especificado.
+Listar os arquivos contidos no arquivo compactado especificado.
 
 ```sh
 x zuz ls <Compressed file name>
@@ -23,4 +23,4 @@ x zuz ls <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | O pacote que precisa de ser visualizado |
+| `#1` | O pacote que precisa ser visualizado |

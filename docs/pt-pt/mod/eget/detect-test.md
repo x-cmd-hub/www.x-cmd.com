@@ -3,7 +3,7 @@ url: /pt-pt/mod/eget/detect-test.md
 ---
 # x eget detect-test
 
-Executar o algoritmo de pontuação com saída detalhada, sem descarregar
+Executar o algoritmo de pontuação com saída detalhada, sem baixar
 
 ## Exemplos
 
@@ -29,5 +29,5 @@ x eget detect-test [OPTIONS]
 
 | Nome, abreviatura | Predefinição | Descrição |
 | ------- | ------- | ------- |
-| `-s`, `--system` |  | Plataforma de destino (predefinição: o sistema atual) |
+| `-s`, `--system` |  | Plataforma de destino (padrão: o sistema atual) |
 | `-t`, `--tag` |  | Especificar a tag de versão da release |

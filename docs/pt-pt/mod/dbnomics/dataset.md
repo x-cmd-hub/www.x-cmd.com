@@ -35,12 +35,12 @@ x dbnomics dataset [FLAGS] <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | Código do provider |
+| `#1` | Código do provedor |
 
 
 ## Flags
 
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
-| `--limit` | Número de itens a devolver |
+| `--limit` | Número de itens a retornar |
 | `--offset` | Número de itens a ignorar |

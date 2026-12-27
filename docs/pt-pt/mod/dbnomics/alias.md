@@ -19,7 +19,7 @@ Exemplo: pesquisar aliases relacionados a CPI
 x dbnomics alias cpi
 ```
 
-Exemplo: saída em formato CSV, adequada para folhas de cálculo ou scripts
+Exemplo: saída em formato CSV, adequada para planilhas ou scripts
 
 ```sh
 x dbnomics alias --csv

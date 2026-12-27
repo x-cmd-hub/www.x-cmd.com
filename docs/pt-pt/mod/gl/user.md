@@ -3,22 +3,22 @@ url: /pt-pt/mod/gl/user.md
 ---
 # x gl user
 
-Gestão de utilizadores
+Gerenciamento de usuários
 
 ## Subcomandos
 
 | Nome | Descrição |
 | ------- | ------- |
-| [x gl user info](#x-gl-user-info) | Mostrar informações do utilizador |
+| [x gl user info](#x-gl-user-info) | Mostrar informações do usuário |
 | [x gl user email](#x-gl-user-email) | Obter o e-mail do utilizador atual |
-| [x gl user ssh](#x-gl-user-ssh) | Gestão de chaves SSH do utilizador |
-| [x gl user gpg](#x-gl-user-gpg) | Gestão de chaves GPG do utilizador |
-| [x gl user repo](#x-gl-user-repo) | Gestão de repositórios do utilizador |
+| [x gl user ssh](#x-gl-user-ssh) | Gerenciamento de chaves SSH do usuário |
+| [x gl user gpg](#x-gl-user-gpg) | Gerenciamento de chaves GPG do usuário |
+| [x gl user repo](#x-gl-user-repo) | Gerenciamento de repositórios do usuário |
 
 
 ### x gl user info
 
-Mostrar informações do utilizador
+Mostrar informações do usuário
 
 
 - **Utilização**:
@@ -48,7 +48,7 @@ x gl user email
 
 ### x gl user ssh
 
-Gestão de chaves SSH do utilizador
+Gerenciamento de chaves SSH do usuário
 
 
 - **Subcomandos**:
@@ -56,15 +56,15 @@ Gestão de chaves SSH do utilizador
 
 | Nome | Descrição |
 | ------- | ------- |
-| [x gl user ssh ls](#x-gl-user-ssh-ls) | Listar as chaves SSH públicas do utilizador |
-| [x gl user ssh info](#x-gl-user-ssh-info) | Mostrar informações de uma chave SSH pública |
-| [x gl user ssh create](#x-gl-user-ssh-create) | Criar uma chave SSH pública para o utilizador |
-| [x gl user ssh rm](#x-gl-user-ssh-rm) | Remover uma chave SSH pública do utilizador |
+| [x gl user ssh ls](#x-gl-user-ssh-ls) | Listar as chaves SSH públicas do usuário |
+| [x gl user ssh info](#x-gl-user-ssh-info) | Exibir informações de uma chave SSH pública |
+| [x gl user ssh create](#x-gl-user-ssh-create) | Criar uma chave SSH pública para o usuário |
+| [x gl user ssh rm](#x-gl-user-ssh-rm) | Remover uma chave SSH pública do usuário |
 
 
 ### x gl user ssh ls
 
-Listar as chaves SSH públicas do utilizador
+Listar as chaves SSH públicas do usuário
 
 
 - **Utilização**:
@@ -75,7 +75,7 @@ x gl user ssh ls
 
 ### x gl user ssh info
 
-Mostrar informações de uma chave SSH pública
+Exibir informações de uma chave SSH pública
 
 
 - **Utilização**:
@@ -94,7 +94,7 @@ x gl user ssh info <#1>
 
 ### x gl user ssh create
 
-Criar uma chave SSH pública para o utilizador
+Criar uma chave SSH pública para o usuário
 
 
 - **Utilização**:
@@ -113,7 +113,7 @@ x gl user ssh create <#1>
 
 ### x gl user ssh rm
 
-Remover uma chave SSH pública do utilizador
+Remover uma chave SSH pública do usuário
 
 
 - **Utilização**:
@@ -132,7 +132,7 @@ x gl user ssh rm <#1>
 
 ### x gl user gpg
 
-Gestão de chaves GPG do utilizador
+Gerenciamento de chaves GPG do usuário
 
 
 - **Subcomandos**:
@@ -140,15 +140,15 @@ Gestão de chaves GPG do utilizador
 
 | Nome | Descrição |
 | ------- | ------- |
-| [x gl user gpg ls](#x-gl-user-gpg-ls) | Listar as chaves GPG do utilizador |
-| [x gl user gpg info](#x-gl-user-gpg-info) | Mostrar informações de uma chave GPG |
-| [x gl user gpg create](#x-gl-user-gpg-create) | Criar uma chave GPG para o utilizador |
-| [x gl user gpg rm](#x-gl-user-gpg-rm) | Remover uma chave GPG do utilizador |
+| [x gl user gpg ls](#x-gl-user-gpg-ls) | Listar as chaves GPG do usuário |
+| [x gl user gpg info](#x-gl-user-gpg-info) | Exibir informações de uma chave GPG |
+| [x gl user gpg create](#x-gl-user-gpg-create) | Criar uma chave GPG para o usuário |
+| [x gl user gpg rm](#x-gl-user-gpg-rm) | Remover uma chave GPG do usuário |
 
 
 ### x gl user gpg ls
 
-Listar as chaves GPG do utilizador
+Listar as chaves GPG do usuário
 
 
 - **Utilização**:
@@ -159,7 +159,7 @@ x gl user gpg ls
 
 ### x gl user gpg info
 
-Mostrar informações de uma chave GPG
+Exibir informações de uma chave GPG
 
 
 - **Utilização**:
@@ -178,7 +178,7 @@ x gl user gpg info <#1>
 
 ### x gl user gpg create
 
-Criar uma chave GPG para o utilizador
+Criar uma chave GPG para o usuário
 
 
 - **Utilização**:
@@ -197,7 +197,7 @@ x gl user gpg create <#1>
 
 ### x gl user gpg rm
 
-Remover uma chave GPG do utilizador
+Remover uma chave GPG do usuário
 
 
 - **Utilização**:
@@ -216,7 +216,7 @@ x gl user gpg rm <#1>
 
 ### x gl user repo
 
-Gestão de repositórios do utilizador
+Gerenciamento de repositórios do usuário
 
 
 - **Subcomandos**:
@@ -224,12 +224,12 @@ Gestão de repositórios do utilizador
 
 | Nome | Descrição |
 | ------- | ------- |
-| [x gl user repo ls](#x-gl-user-repo-ls) | Listar os repositórios do utilizador |
+| [x gl user repo ls](#x-gl-user-repo-ls) | Listar os repositórios do usuário |
 
 
 ### x gl user repo ls
 
-Listar os repositórios do utilizador
+Listar os repositórios do usuário
 
 
 - **Utilização**:

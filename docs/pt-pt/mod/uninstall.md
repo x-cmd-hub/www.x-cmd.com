@@ -3,17 +3,17 @@ url: /pt-pt/mod/uninstall.md
 ---
 # x uninstall
 
-Consulta rapidamente o software instalado em diferentes sistemas operativos e desinstala-o.
+Consulte rapidamente o software instalado em diferentes sistemas operacionais e desinstale-o.
 
 
 ::: tip
-Atualmente, apenas há suporte aos seguintes gestores de pacotes: brew, scoop, apt, dnf, apk, pacman, pixi, xpkg.
+Atualmente, apenas os seguintes gerenciadores de pacotes são suportados: brew, scoop, apt, dnf, apk, pacman, pixi, xpkg.
 :::
 
 
 ## Exemplos
 
-Usa a aplicação interativa para listar o software instalado e proceder à desinstalação
+Use o aplicativo interativo para listar o software instalado e realizar a desinstalação
 
 ```sh
 x uninstall
@@ -35,6 +35,6 @@ x uninstall self
 
 | Nome | Descrição |
 | ------- | ------- |
-| [x uninstall ls](/pt-pt/mod/uninstall/ls.md) | Listar o software instalado por gestores de pacotes do sistema e de terceiros |
-| [x uninstall rm](/pt-pt/mod/uninstall/rm.md) | Desinstalar o software instalado pelo gestor de pacotes especificado |
+| [x uninstall ls](/pt-pt/mod/uninstall/ls.md) | Listar o software instalado por gerenciadores de pacotes do sistema e de terceiros |
+| [x uninstall rm](/pt-pt/mod/uninstall/rm.md) | Desinstalar o software instalado pelo gerenciador de pacotes especificado |
 | [x uninstall self](/pt-pt/mod/uninstall/self.md) | Desinstalar o x-cmd |

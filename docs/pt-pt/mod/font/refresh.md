@@ -3,11 +3,11 @@ url: /pt-pt/mod/font/refresh.md
 ---
 # x font refresh
 
-Atualizar a cache de tipos de letra
+Atualizar o cache de fontes
 
 ## Exemplos
 
-Atualizar a cache de tipos de letra
+Atualizar o cache de fontes
 
 ```sh
 x font refresh
@@ -23,4 +23,4 @@ x font refresh <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | Diretório de tipos de letra |
+| `#1` | Diretório de fontes |

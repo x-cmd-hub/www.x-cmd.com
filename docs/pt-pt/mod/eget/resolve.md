@@ -3,7 +3,7 @@ url: /pt-pt/mod/eget/resolve.md
 ---
 # x eget resolve
 
-Resolver o asset com melhor correspondência sem o descarregar
+Resolver o asset com melhor correspondência sem baixá-lo
 
 ## Exemplos
 

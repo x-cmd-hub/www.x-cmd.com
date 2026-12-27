@@ -3,11 +3,11 @@ url: /pt-pt/mod/dbnomics/search.md
 ---
 # x dbnomics search
 
-Pesquisar conjuntos de dados em texto integral
+Pesquisar conjuntos de dados em texto completo
 
 
 ::: tip
-Os resultados da pesquisa costumam ser imprecisos. Prefere o caminho provider → dataset → series para encontrar dados.
+Os resultados da busca costuma ser imprecisos. Prefira o caminho provider → dataset → series para encontrar dados.
 :::
 
 
@@ -19,7 +19,7 @@ Exemplo: pesquisar GDP France
 x dbnomics search "GDP France"
 ```
 
-Exemplo: apresentar os resultados da pesquisa em JSON para uso programático
+Exemplo: exibe os resultados da busca em JSON para uso programático
 
 ```sh
 x dbnomics search --json "unemployment"
@@ -42,5 +42,5 @@ x dbnomics search [FLAGS] <#1>
 
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
-| `--limit` | Número de itens a devolver (máx. 100) |
+| `--limit` | Número de itens a retornar (máx. 100) |
 | `--offset` | Número de itens a ignorar |

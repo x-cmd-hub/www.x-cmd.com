@@ -3,11 +3,11 @@ url: /pt-pt/mod/zuz/z.md
 ---
 # x zuz z
 
-Compactar ficheiro
+Compactar arquivo
 
 ## Exemplos
 
-Compactar o ficheiro ou pasta especificado num ficheiro compactado do formato especificado.
+Compactar o arquivo ou pasta especificado em um arquivo compactado do formato especificado.
 
 ```sh
 x z <file name>.<Compression format> <file or folder>
@@ -23,5 +23,5 @@ x zuz z|compress <#1> <#n>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | O nome do ficheiro compactado e o formato do ficheiro |
-| `#n` | Os ficheiros ou pastas de destino que precisam de ser compactados |
+| `#1` | O nome do arquivo compactado e o formato do arquivo |
+| `#n` | Os arquivos ou pastas de destino que precisam ser compactados |

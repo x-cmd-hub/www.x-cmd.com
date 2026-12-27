@@ -3,11 +3,11 @@ url: /pt-pt/mod/eget/usels.md
 ---
 # x eget usels
 
-Listar todos os registos instalados com use (owner/repo e nome do binário), TSV com cabeçalho
+Listar todos os registros instalados com use (owner/repo e nome do binário), TSV com cabeçalho
 
 ## Exemplos
 
-Listar todos os registos de instalação
+Listar todos os registros de instalação
 
 ```sh
 x eget usels

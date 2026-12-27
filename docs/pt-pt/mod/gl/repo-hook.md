@@ -3,14 +3,14 @@ url: /pt-pt/mod/gl/repo-hook.md
 ---
 # x gl repo hook
 
-Gestão de hooks do repositório
+Gerenciamento de hooks do repositório
 
 ## Subcomandos
 
 | Nome | Descrição |
 | ------- | ------- |
 | [x gl repo hook ls](#x-gl-repo-hook-ls) | Listar os hooks do repositório |
-| [x gl repo hook info](#x-gl-repo-hook-info) | Mostrar as informações dos hooks do repositório |
+| [x gl repo hook info](#x-gl-repo-hook-info) | Exibir as informações dos hooks do repositório |
 | [x gl repo hook create](#x-gl-repo-hook-create) | Criar um hook do repositório |
 | [x gl repo hook edit](#x-gl-repo-hook-edit) | Editar um hook do repositório |
 | [x gl repo hook rm](#x-gl-repo-hook-rm) | Remover um hook do repositório |
@@ -33,12 +33,12 @@ x gl repo hook ls [FLAGS]
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
 | `--repo`, `-r` &lt;owner/repo&gt; | &lt;owner_path&gt;/&lt;repo_path&gt; ou .id=&lt;repo_id&gt; |
-| `--json`, `-j` | Mostrar dados JSON em bruto |
+| `--json`, `-j` | Exibir dados JSON brutos |
 
 
 ### x gl repo hook info
 
-Mostrar as informações dos hooks do repositório
+Exibir as informações dos hooks do repositório
 
 
 - **Exemplos**:
@@ -69,7 +69,7 @@ x gl repo hook info [FLAGS] <#1>
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
 | `--repo`, `-r` &lt;owner/repo&gt; | &lt;owner_path&gt;/&lt;repo_path&gt; ou .id=&lt;repo_id&gt; |
-| `--json`, `-j` | Mostrar dados JSON em bruto |
+| `--json`, `-j` | Exibir dados JSON brutos |
 
 
 ### x gl repo hook create
@@ -79,7 +79,7 @@ Criar um hook do repositório
 
 - **Exemplos**:
 
-Adicionar um hook com o url &lt;url&gt; ao repositório &lt;owner/repo&gt;
+Adicionar um hook com a url &lt;url&gt; para o repositório &lt;owner/repo&gt;
 
 ```sh
 x gl repo hook create --repo <owner/repo> --url <url>
@@ -97,22 +97,22 @@ x gl repo hook create [FLAGS]
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
 | `--repo`, `-r` &lt;owner/repo&gt; | &lt;owner_path&gt;/&lt;repo_path&gt; ou .id=&lt;repo_id&gt; |
-| `--url` | O URL do hook |
+| `--url` | A URL do hook |
 | `--token` | Token secreto para validar os payloads recebidos |
-| `--push_events_branch_filter` | Despoletar o hook em eventos de push apenas para os branches correspondentes |
-| `--issues_events` | Despoletar o hook em eventos de issues |
-| `--job_events` | Despoletar o hook em eventos de jobs |
-| `--note_events` | Despoletar o hook em eventos de notas |
+| `--push_events_branch_filter` | Disparar o hook em eventos de push apenas para branches correspondentes |
+| `--issues_events` | Disparar o hook em eventos de issues |
+| `--job_events` | Disparar o hook em eventos de jobs |
+| `--note_events` | Disparar o hook em eventos de notas |
 | `--push_events` | Disparar o hook em eventos de push |
 | `--pipeline_events` | Disparar o hook em eventos de pipeline |
-| `--tag_push_events` | Despoletar o hook em eventos de push de tags |
-| `--wiki_page_events` | Despoletar o hook em eventos da wiki |
-| `--deployment_events` | Despoletar o hook em eventos da wiki |
-| `--merge_requests_events` | Despoletar o hook em eventos da wiki |
-| `--enable_ssl_verification` | Realizar a verificação SSL ao despoletar o hook |
+| `--tag_push_events` | Disparar o hook em eventos de push de tags |
+| `--wiki_page_events` | Disparar o hook em eventos do wiki |
+| `--deployment_events` | Disparar o hook em eventos do wiki |
+| `--merge_requests_events` | Disparar o hook em eventos do wiki |
+| `--enable_ssl_verification` | Realizar a verificação SSL ao disparar o hook |
 | `--confidential_note_events` | Disparar o hook em eventos de notas confidenciais |
 | `--confidential_issues_events` | Disparar o hook em eventos de issues confidenciais |
-| `--json`, `-j` | Mostrar dados JSON em bruto |
+| `--json`, `-j` | Exibir dados JSON brutos |
 
 
 ### x gl repo hook edit
@@ -122,7 +122,7 @@ Editar um hook do repositório
 
 - **Exemplos**:
 
-Editar o url do hook com id 16533 no repositório &lt;owner/repo&gt;
+Editar a url do hook com id 16533 no repositório &lt;owner/repo&gt;
 
 ```sh
 x gl repo hook edit --repo <owner/repo> --url <url> 16533
@@ -148,23 +148,23 @@ x gl repo hook edit|ed [FLAGS] <#1>
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
 | `--repo`, `-r` &lt;owner/repo&gt; | &lt;owner_path&gt;/&lt;repo_path&gt; ou .id=&lt;repo_id&gt; |
-| `--url` | O URL do hook |
+| `--url` | A URL do hook |
 | `--token` | Token secreto para validar os payloads recebidos |
-| `--push_events_branch_filter` | Despoletar o hook em eventos de push apenas para os branches correspondentes |
-| `--issues_events` | Despoletar o hook em eventos de issues |
-| `--job_events` | Despoletar o hook em eventos de jobs |
-| `--note_events` | Despoletar o hook em eventos de notas |
+| `--push_events_branch_filter` | Disparar o hook em eventos de push apenas para branches correspondentes |
+| `--issues_events` | Disparar o hook em eventos de issues |
+| `--job_events` | Disparar o hook em eventos de jobs |
+| `--note_events` | Disparar o hook em eventos de notas |
 | `--push_events` | Disparar o hook em eventos de push |
 | `--pipeline_events` | Disparar o hook em eventos de pipeline |
-| `--releases_events` | Despoletar o hook em eventos de versão |
-| `--tag_push_events` | Despoletar o hook em eventos de push de tags |
-| `--wiki_events` | Despoletar o hook em eventos da wiki |
-| `--deployment_events` | Despoletar o hook em eventos da wiki |
-| `--merge_requests_events` | Despoletar o hook em eventos da wiki |
-| `--enable_ssl_verification` | Realizar a verificação SSL ao despoletar o hook |
+| `--releases_events` | Disparar o hook em eventos de versão |
+| `--tag_push_events` | Disparar o hook em eventos de push de tags |
+| `--wiki_events` | Disparar o hook em eventos do wiki |
+| `--deployment_events` | Disparar o hook em eventos do wiki |
+| `--merge_requests_events` | Disparar o hook em eventos do wiki |
+| `--enable_ssl_verification` | Realizar a verificação SSL ao disparar o hook |
 | `--confidential_note_events` | Disparar o hook em eventos de notas confidenciais |
 | `--confidential_issues_events` | Disparar o hook em eventos de issues confidenciais |
-| `--json`, `-j` | Mostrar dados JSON em bruto |
+| `--json`, `-j` | Exibir dados JSON brutos |
 
 
 ### x gl repo hook rm

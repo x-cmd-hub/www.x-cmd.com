@@ -3,7 +3,7 @@ url: /pt-pt/mod/tping/run.md
 ---
 # x tping run
 
-Envia uma ligação TCP
+Envia uma conexão TCP
 
 ## Utilização
 

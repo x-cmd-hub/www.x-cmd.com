@@ -3,21 +3,21 @@ url: /pt-pt/mod/pacman/mirror.md
 ---
 # x pacman mirror
 
-Mostrar ou alterar o espelho atual usado pelo pacman
+Exibir ou alterar o espelho atual usado pelo pacman
 
 ## Subcomandos
 
 | Nome | Descrição |
 | ------- | ------- |
-| [x pacman mirror ls](#x-pacman-mirror-ls) | Listar as fontes de mirror disponíveis |
-| [x pacman mirror current](#x-pacman-mirror-current) | Obter o URL da fonte de espelho atual |
-| [x pacman mirror set](#x-pacman-mirror-set) | Definir a fonte de espelho: seleciona uma das fontes atuais e depois configura-a |
+| [x pacman mirror ls](#x-pacman-mirror-ls) | Listar as fontes de espelho disponíveis |
+| [x pacman mirror current](#x-pacman-mirror-current) | Obter a URL da fonte de espelho atual |
+| [x pacman mirror set](#x-pacman-mirror-set) | Definir a fonte de espelho: selecione uma das fontes atuais e depois configure-a |
 | [x pacman mirror unset](#x-pacman-mirror-unset) | Restaurar a configuração de espelho |
 
 
 ### x pacman mirror ls
 
-Listar as fontes de mirror disponíveis
+Listar as fontes de espelho disponíveis
 
 
 - **Utilização**:
@@ -28,7 +28,7 @@ x pacman mirror ls
 
 ### x pacman mirror current
 
-Obter o URL da fonte de espelho atual
+Obter a URL da fonte de espelho atual
 
 
 - **Utilização**:
@@ -39,7 +39,7 @@ x pacman mirror current
 
 ### x pacman mirror set
 
-Definir a fonte de espelho: seleciona uma das fontes atuais e depois configura-a
+Definir a fonte de espelho: selecione uma das fontes atuais e depois configure-a
 
 
 - **Utilização**:
@@ -53,7 +53,7 @@ x pacman mirror set <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | O nome da fonte de mirror |
+| `#1` | O nome da fonte de espelho |
 
 
 ### x pacman mirror unset

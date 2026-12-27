@@ -3,7 +3,7 @@ url: /pt-pt/mod/gcal/-V.md
 ---
 # x gcal -V
 
-Apresentar as informações de versão e sair do programa
+Exibir as informações de versão e sair do programa
 
 ## Utilização
 

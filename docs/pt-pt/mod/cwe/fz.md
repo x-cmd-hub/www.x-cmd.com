@@ -7,7 +7,7 @@ Seletor fzf interativo sobre todos os CWE em cache
 
 ## Exemplos
 
-Seletor fzf interativo sobre cada CWE em cache (painel de pré-visualização = registo completo)
+Seletor fzf interativo sobre cada CWE em cache (painel de pré-visualização = registro completo)
 
 ```sh
 x cwe fz

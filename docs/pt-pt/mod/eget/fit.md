@@ -3,15 +3,15 @@ url: /pt-pt/mod/eget/fit.md
 ---
 # x eget fit
 
-Encaminhamento para o melhor asset por slot (platform/* + runtime/*)
+Roteamento para o melhor asset por slot (platform/* + runtime/*)
 
 
 ::: tip Uma linha por slot: `platform/<os>/<arch>` (6 slots: darwin/linux/win × arm64/x64),
-mais `runtime/<type>` (independente da plataforma: pex whl jar pyz js sh py crate wasm),
+mais `runtime/<type>` (independente de plataforma: pex whl jar pyz js sh py crate wasm),
 
-mais `runtime/<type>/<x64|arm64>` (ligado ao SO: rpm deb dmg msi apk appimage flatpak snap pkg.tar.zst .node).
+mais `runtime/<type>/<x64|arm64>` (vinculado ao SO: rpm deb dmg msi apk appimage flatpak snap pkg.tar.zst .node).
 
-Os slots vazios são descartados (não há linha para um slot que o projeto não distribui). Cada slot de runtime escolhe o asset mais pequeno.
+Slots vazios são descartados (sem linha para um slot que o projeto não distribui). Cada slot de runtime escolhe o menor asset.
 
 Pontuação: platform/* usa BISCORING (0-100+, limiar=5); runtime/* é fixo em 0.
 
@@ -29,7 +29,7 @@ Melhor asset do ripgrep entre 6 plataformas + slots de runtime
 x eget fit BurntSushi/ripgrep
 ```
 
-Plataformas em falta no h5i (os slots vazios são descartados)
+Plataformas ausentes no h5i (slots vazios são descartados)
 
 ```sh
 x eget fit h5i-dev/h5i
@@ -51,5 +51,5 @@ x eget fit [FLAGS]
 
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
-| `-t`, `--tag` | Especificar a tag de versão da release |
-| `--pre-release` | Permitir versões preliminares (apenas quando --tag não é indicado) |
+| `-t`, `--tag` | Especificar a tag de versão do release |
+| `--pre-release` | Permitir versões preliminares (somente quando --tag não é informado) |

@@ -10,9 +10,9 @@ Definir o espelho do yum para Debian/Ubuntu
 | Nome | Descrição |
 | ------- | ------- |
 | [x yum mirror ls](#x-yum-mirror-ls) | Listar os espelhos disponíveis |
-| [x yum mirror current](#x-yum-mirror-current) | Obter o URL do espelho atual |
+| [x yum mirror current](#x-yum-mirror-current) | Obter a URL do espelho atual |
 | [x yum mirror set](#x-yum-mirror-set) | Definir o espelho, escolhendo um dos atuais e aplicando-o |
-| [x yum mirror unset](#x-yum-mirror-unset) | Repor a fonte oficial original |
+| [x yum mirror unset](#x-yum-mirror-unset) | Redefinir a fonte para a oficial original |
 
 
 ### x yum mirror ls
@@ -28,7 +28,7 @@ x yum mirror|--xmirror ls
 
 ### x yum mirror current
 
-Obter o URL do espelho atual
+Obter a URL do espelho atual
 
 
 - **Utilização**:
@@ -58,7 +58,7 @@ x yum mirror|--xmirror set <#1>
 
 ### x yum mirror unset
 
-Repor a fonte oficial original
+Redefinir a fonte para a oficial original
 
 
 - **Utilização**:

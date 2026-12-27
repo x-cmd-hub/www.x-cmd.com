@@ -3,7 +3,7 @@ url: /pt-pt/mod/se/ddgo.md
 ---
 # x se ddgo
 
-Pesquisar informações relevantes no site Stack Exchange usando o DuckDuckGo
+Pesquisar informações relevantes no site Stack Exchange usando DuckDuckGo
 
 ## Utilização
 

@@ -7,7 +7,7 @@ Instalar o binário em ~/.local/bin
 
 
 ::: tip
-Não é preciso usar snap antes — descarrega e instala automaticamente. Usa a cache do snap quando disponível.
+Não é preciso usar snap antes — baixa e instala automaticamente. Usa o cache do snap quando disponível.
 :::
 
 
@@ -31,13 +31,13 @@ Instalar uma versão específica
 x eget use --tag 0.55.0 junegunn/fzf
 ```
 
-Instalar num diretório personalizado
+Instalar em um diretório personalizado
 
 ```sh
 x eget use --to /usr/local/bin cli/cli
 ```
 
-Substituir o binário existente
+Sobrescrever o binário existente
 
 ```sh
 x eget use --force fzf
@@ -53,7 +53,7 @@ x eget use [OPTIONS] [FLAGS]
 
 | Nome, abreviatura | Predefinição | Descrição |
 | ------- | ------- | ------- |
-| `--to` |  | Diretório de destino (predefinição ~/.local/bin) |
+| `--to` |  | Diretório de destino (padrão ~/.local/bin) |
 | `-t`, `--tag` |  | Especificar a tag de versão da release |
 
 
@@ -61,4 +61,4 @@ x eget use [OPTIONS] [FLAGS]
 
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
-| `--force` | Substituir o ficheiro existente |
+| `--force` | Sobrescrever o arquivo existente |

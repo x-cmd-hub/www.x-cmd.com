@@ -3,7 +3,7 @@ url: /pt-pt/mod/rand/string.md
 ---
 # x rand string
 
-Gerar uma string aleatória (incluindo letras, números e carateres especiais)
+Gerar uma string aleatória (incluindo letras, números e caracteres especiais)
 
 ## Utilização
 
@@ -15,5 +15,5 @@ x rand string <#1> <#2>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | Comprimento da string (por defeito 16) |
-| `#2` | Quantidade a gerar (por defeito 1) |
+| `#1` | Comprimento da string (padrão 16) |
+| `#2` | Quantidade a gerar (padrão 1) |

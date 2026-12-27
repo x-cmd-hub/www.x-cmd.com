@@ -3,11 +3,11 @@ url: /pt-pt/mod/hua.md
 ---
 # x hua
 
-O módulo hua é um leitor de poesia clássica chinesa baseado no terminal, concebido especificamente para utilizadores de língua chinesa, que te permite apreciar a beleza da literatura chinesa antiga no teu terminal.
+O módulo hua é um leitor de poesia clássica chinesa baseado em terminal, projetado especificamente para usuários de língua chinesa, permitindo que você aprecie a beleza da literatura chinesa antiga em seu terminal.
 
-Selecionámos cuidadosamente uma coleção que vai dos sons simples e sem ornamentos do «Shijing» e do «Chu Ci» aos debates filosóficos dos «Trezentos Poemas Tang» e do «Mengzi», passando pela beleza rítmica dos «Trezentos Poemas Tang» e dos «Trezentos Ci» até à essência em prosa do «Guwen Guanzhi».
+Selecionamos cuidadosamente uma coleção que vai dos sons simples e sem ornamentos do «Shijing» e do «Chu Ci» aos debates filosóficos dos «Trezentos Poemas Tang» e do «Mengzi», passando pela beleza rítmica dos «Trezentos Poemas Tang» e dos «Trezentos Ci» até a essência em prosa do «Guwen Guanzhi».
 
-Podes explorar livremente no modo interativo ou entrar diretamente numa coleção específica através de subcomandos.
+Você pode explorar livremente no modo interativo ou entrar diretamente em uma coleção específica via subcomandos.
 
 
 ::: tip

@@ -3,7 +3,7 @@ url: /pt-pt/mod/id/gid.md
 ---
 # x id gid
 
-Mostrar apenas o GID numérico
+Exibir apenas o GID numérico
 
 ## Utilização
 

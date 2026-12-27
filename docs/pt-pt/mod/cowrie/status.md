@@ -3,7 +3,7 @@ url: /pt-pt/mod/cowrie/status.md
 ---
 # x cowrie status
 
-Mostrar o estado do contentor cowrie
+Mostrar o status do contêiner cowrie
 
 ## Utilização
 
@@ -15,4 +15,4 @@ x cowrie status <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | nome do contentor |
+| `#1` | nome do contêiner |

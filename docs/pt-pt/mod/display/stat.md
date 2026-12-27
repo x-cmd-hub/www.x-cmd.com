@@ -3,7 +3,7 @@ url: /pt-pt/mod/display/stat.md
 ---
 # x display stat
 
-Apresentar o estado do ecrã em tempo real.
+Exibir o status de exibição em tempo real.
 
 ## Utilização
 

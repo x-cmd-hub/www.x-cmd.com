@@ -3,7 +3,7 @@ url: /pt-pt/mod/cwe/data.md
 ---
 # x cwe data
 
-Gerir a cache local do CWE; consultar o seu local, estado e URL base
+Gerenciar o cache local do CWE; consultar seu local, status e URL base
 
 ## Exemplos
 

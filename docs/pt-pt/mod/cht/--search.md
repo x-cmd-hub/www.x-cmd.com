@@ -22,6 +22,6 @@ x cht --search|-s [FLAGS] <#1>
 
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
-| `-r` | Para uma pesquisa recursiva em todos os guias de referência |
-| `-i` | Pesquisa sem distinguir maiúsculas de minúsculas |
+| `-r` | Para uma busca recursiva em todos os guias de referência |
+| `-i` | Busca sem diferenciar maiúsculas de minúsculas |
 | `-b` | Palavra-chave como limites de palavra |

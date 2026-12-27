@@ -3,15 +3,15 @@ url: /pt-pt/mod/eget/snap.md
 ---
 # x eget snap
 
-Descarregar e executar instantaneamente sem instalar no PATH; como npx
+Baixar e executar instantaneamente sem instalar no PATH; como npx
 
 
 ::: tip
-A primeira execução descarrega e guarda em cache localmente; as execuções seguintes não têm qualquer custo de rede.
+A primeira execução baixa e armazena em cache localmente; as execuções seguintes não têm nenhum custo de rede.
 :::
 
 ::: tip
---auto-check-update 1d: verifica automaticamente na GitHub Release se há novas versões após 1 dia. Intervalo mínimo 5m; em caso de falha, o mesmo intervalo de 5m antes de tentar novamente.
+--auto-check-update 1d: verifica automaticamente no GitHub Release por novas versões após 1 dia. Intervalo mínimo 5m; em caso de falha, o mesmo intervalo de 5m antes de tentar novamente.
 :::
 
 
@@ -23,7 +23,7 @@ Executar o ripgrep diretamente
 x eget snap BurntSushi/ripgrep --version
 ```
 
-Pesquisar ficheiros por extensão
+Pesquisar arquivos por extensão
 
 ```sh
 x eget snap sharkdp/fd -e py -e js .
@@ -63,14 +63,14 @@ x eget snap [OPTIONS] [FLAGS]
 
 | Nome, abreviatura | Predefinição | Descrição |
 | ------- | ------- | ------- |
-| `--auto-check-update` |  | Verificar periodicamente na GitHub Release se há novas versões (por exemplo, 1d, 1h, 5m, mínimo 5m) |
+| `--auto-check-update` |  | Verificar periodicamente o GitHub Release por novas versões (por exemplo, 1d, 1h, 5m, mínimo 5m) |
 
 
 ## Flags
 
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
-| `--update` | Forçar a verificação de atualizações, ignorar a cache |
+| `--update` | Forçar a verificação de atualizações, ignorar o cache |
 | `-t`, `--tag` | Especificar a tag de versão |
 | `-s`, `--system` | Especificar a plataforma de destino (por exemplo, linux/amd64) |
 | `-q`, `--quiet` | Modo silencioso |

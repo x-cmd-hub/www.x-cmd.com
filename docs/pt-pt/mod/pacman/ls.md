@@ -17,6 +17,6 @@ x pacman ls [FLAGS]
 | ------- | ------- |
 | `-i`, `--installed` | Listar os programas instalados |
 | `-a`, `--all` | Listar os programas instaláveis |
-| `-l`, `--local` | Ver o software instalado localmente (interface interativa ativada por predefinição) |
-| `-A`, `--available` | Ver o software instalável (interface interativa ativada por predefinição) |
-| `--app` | Ver o software através de aplicações interativas (ver o software instalável no modo interativo e o software instalado localmente no modo não interativo) |
+| `-l`, `--local` | Ver o software instalado localmente (interface interativa ativada por padrão) |
+| `-A`, `--available` | Ver o software instalável (interface interativa ativada por padrão) |
+| `--app` | Ver o software usando aplicativos interativos (ver o software instalável no modo interativo e o software instalado localmente no modo não interativo) |

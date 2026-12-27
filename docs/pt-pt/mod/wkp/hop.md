@@ -3,7 +3,7 @@ url: /pt-pt/mod/wkp/hop.md
 ---
 # x wkp hop
 
-Pesquisar o título da página e mostrar um excerto do primeiro resultado
+Pesquisar o título da página e exibir um excerto do primeiro resultado
 
 ## Utilização
 

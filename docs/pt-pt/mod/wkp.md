@@ -56,9 +56,9 @@ x wkp open Linux
 | [x wkp extract](/pt-pt/mod/wkp/extract.md) | Obter o excerto da página |
 | [x wkp search](/pt-pt/mod/wkp/search.md) | Pesquisar páginas da Wikipédia por título |
 | [x wkp suggest](/pt-pt/mod/wkp/suggest.md) | Obter uma sugestão de pesquisa da Wikipédia para a consulta |
-| [x wkp hop](/pt-pt/mod/wkp/hop.md) | Pesquisar o título da página e mostrar um excerto do primeiro resultado |
+| [x wkp hop](/pt-pt/mod/wkp/hop.md) | Pesquisar o título da página e exibir um excerto do primeiro resultado |
 | [x wkp ddgo](/pt-pt/mod/wkp/ddgo.md) | Pesquisar informações relevantes no site da Wikipédia usando o DuckDuckGo |
-| [x wkp open](/pt-pt/mod/wkp/open.md) | Abrir a página da Wikipédia pesquisada com o navegador predefinido |
+| [x wkp open](/pt-pt/mod/wkp/open.md) | Abrir a página da Wikipédia pesquisada com o navegador padrão |
 | [x wkp init](/pt-pt/mod/wkp/init.md) | Inicializar a configuração no modo interativo |
-| [x wkp --cur](/pt-pt/mod/wkp/--cur.md) | gestão de valores predefinidos da sessão atual |
-| [x wkp --cfg](/pt-pt/mod/wkp/--cfg.md) | Gerir itens de configuração como proxy e endpoint da API |
+| [x wkp --cur](/pt-pt/mod/wkp/--cur.md) | gerenciamento de valores padrão da sessão atual |
+| [x wkp --cfg](/pt-pt/mod/wkp/--cfg.md) | Gerenciar itens de configuração como proxy e endpoint da API |

@@ -3,7 +3,7 @@ url: /pt-pt/mod/eget/classify.md
 ---
 # x eget classify
 
-Lê o JSON do release a partir do stdin e rotula cada asset com o seu fit (operador apenas-stdin)
+Lê o JSON do release a partir do stdin e rotula cada asset com seu fit (operador apenas-stdin)
 
 
 ::: tip Mesma origem pelo stdin que `x eget parse`: lê o JSON do release e emite um rótulo fit por asset.
@@ -14,17 +14,17 @@ As formas de rótulo correspondem a `x eget assetfit`:
 
 `--json` / `--yml` adicionam dois campos opcionais: `sha256` (do asset irmão `<name>.sha256`), `sig` (de `<name>.sig` / `.asc` / `.minisig`).
 
-`--tsv` tem apenas 5 colunas (sem sha256/sig), ideal para canalizar para `awk` / `column`; usa `--json` / `--yml` quando precisares de cobertura de assinatura ou hash.
+`--tsv` tem apenas 5 colunas (sem sha256/sig), ideal para canalizar para `awk` / `column`; use `--json` / `--yml` quando precisar de cobertura de assinatura ou hash.
 :::
 
-::: tip Executa exatamente o mesmo classificador awk que `x eget assetfit` (`lib/awk/share.awk` + `lib/awk/assetfit.awk`) — apenas a origem da entrada muda da API do GitHub para JSON em bruto no stdin.
+::: tip Executa exatamente o mesmo classificador awk que `x eget assetfit` (`lib/awk/share.awk` + `lib/awk/assetfit.awk`) — apenas a origem da entrada muda da API do GitHub para JSON bruto no stdin.
 Assim `x eget classify --json < release.json` produz o mesmo formato (sem envelope) que `x eget assetfit --json --yml` — é o alvo de alinhamento do porte para TypeScript de `lib/ts/AssetReport.ts`.
 :::
 
 
 ## Exemplos
 
-Rotular cada asset com o seu fit (TSV de 5 colunas: name / url / size / digest / fit)
+Rotular cada asset com seu fit (TSV de 5 colunas: name / url / size / digest / fit)
 
 ```sh
 < release.json x eget classify --tsv
@@ -55,5 +55,5 @@ x eget classify [FLAGS]
 | `--json` | Um objeto por asset: `{name, url, size, fit, sha256?, sig?}` |
 | `--tsv` | TSV de 5 colunas: `name \t url \t size \t digest \t fit` (com cabeçalho) |
 | `--yml` | Array yml plano, com o mesmo formato de --json |
-| `--tty` | Predefinição quando stdout é um tty: tabela de 5 colunas |
+| `--tty` | Padrão quando stdout é um tty: tabela de 5 colunas |
 | `--auto` | Escolher automaticamente tty ou tsv conforme o stdout |

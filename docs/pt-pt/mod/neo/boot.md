@@ -3,7 +3,7 @@ url: /pt-pt/mod/neo/boot.md
 ---
 # x neo boot
 
-Operações de inicialização para a apresentação no arranque
+Operações de inicialização para a exibição na inicialização
 
 ## Utilização
 

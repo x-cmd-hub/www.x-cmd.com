@@ -3,7 +3,7 @@ url: /pt-pt/mod/pacman/install.md
 ---
 # x pacman install
 
-Instalar programas (num ambiente interativo, é usada por defeito a APP interativa).
+Instalar programas (em um ambiente interativo, o APP interativo é usado por padrão).
 
 ## Utilização
 

@@ -3,12 +3,12 @@ url: /pt-pt/mod/gl/avatar.md
 ---
 # x gl avatar
 
-Gestão do catálogo de endereços de utilizadores
+Gerenciamento do catálogo de endereços de usuários
 
 ## Exemplos
 
-Adicionar o utilizador &lt;user_id&gt; à agenda da sessão atual
-Usar o utilizador &lt;user_id&gt; registado na agenda &lt;key&gt; para o adicionar como membro do repositório
+Adicionar o usuário &lt;user_id&gt; na agenda da sessão atual
+Usar o usuário &lt;user_id&gt; registrado na agenda &lt;key&gt; para adicioná-lo como membro do repositório
 
 
 ```sh
@@ -21,14 +21,14 @@ x gl repo member add --repo <owner/repo> <key>
 
 | Nome | Descrição |
 | ------- | ------- |
-| [x gl avatar ls](#x-gl-avatar-ls) | Listar todas as agendas do registo da sessão atual |
+| [x gl avatar ls](#x-gl-avatar-ls) | Listar todas as agendas do registro da sessão atual |
 | [x gl avatar add](#x-gl-avatar-add) | Adicionar ou editar a chave e o valor na agenda |
-| [x gl avatar get](#x-gl-avatar-get) | Obter o valor do registo da agenda pela chave |
+| [x gl avatar get](#x-gl-avatar-get) | Obter o valor do registro da agenda pela chave |
 
 
 ### x gl avatar ls
 
-Listar todas as agendas do registo da sessão atual
+Listar todas as agendas do registro da sessão atual
 
 
 - **Utilização**:
@@ -59,7 +59,7 @@ x gl avatar add|put <#1> <#2>
 
 ### x gl avatar get
 
-Obter o valor do registo da agenda pela chave
+Obter o valor do registro da agenda pela chave
 
 
 - **Utilização**:

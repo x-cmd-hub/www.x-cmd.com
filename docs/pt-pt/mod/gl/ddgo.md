@@ -7,7 +7,7 @@ Pesquisar informações relacionadas ao GitLab usando DuckDuckGo
 
 ## Exemplos
 
-Pesquisar no GitLab uma CLI para converter mkv em mp4
+Pesquisar uma CLI para converter mkv em mp4 no GitLab
 
 ```sh
 x gl ddgo convert mkv to mp4 CLI
@@ -31,4 +31,4 @@ x gl ddgo|: [FLAGS] <#1>
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
 | `--repo`, `-r` &lt;owner/repo&gt; | Associação &lt;caminho_do_proprietário&gt;/&lt;caminho_do_repositório&gt; |
-| `--json`, `-j` | Mostrar os dados JSON em bruto |
+| `--json`, `-j` | Exibir os dados JSON brutos |

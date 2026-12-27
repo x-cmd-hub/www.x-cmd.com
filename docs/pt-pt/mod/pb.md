@@ -3,11 +3,11 @@ url: /pt-pt/mod/pb.md
 ---
 # x pb
 
-Utilitário universal de área de transferência para a linha de comandos. Tem suporte a macOS (pbcopy/pbpaste),
+Utilitário universal de área de transferência para a linha de comando. Suporta macOS (pbcopy/pbpaste),
 
 Windows (clip/powershell), Linux (xclip/xsel/wl-copy) e Termux.
 
-Deteta a plataforma automaticamente e usa OSC52 para sessões SSH.
+Detecta a plataforma automaticamente e usa OSC52 para sessões SSH.
 
 
 ::: tip
@@ -17,7 +17,7 @@ Suportado: macOS(pbcopy), Windows(clip/PowerShell), Linux(xclip/xsel/wl-copy), T
 
 ## Exemplos
 
-Copiar o conteúdo recebido por pipe para a área de transferência (predefinição)
+Copiar o conteúdo canalizado para a área de transferência (padrão)
 
 ```sh
 echo "hello" | x pb
@@ -29,7 +29,7 @@ Copiar o texto dos argumentos para a área de transferência
 x pb c hello world
 ```
 
-Cola o conteúdo da área de transferência
+Cole o conteúdo da área de transferência
 
 ```sh
 x pb p
@@ -39,5 +39,5 @@ x pb p
 
 | Nome | Descrição |
 | ------- | ------- |
-| [x pb c](/pt-pt/mod/pb/c.md) | Copiar a saída da linha de comandos para a área de transferência |
-| [x pb p](/pt-pt/mod/pb/p.md) | Cola o conteúdo da área de transferência na linha de comandos |
+| [x pb c](/pt-pt/mod/pb/c.md) | Copiar a saída da linha de comando para a área de transferência |
+| [x pb p](/pt-pt/mod/pb/p.md) | Cole o conteúdo da área de transferência na linha de comando |

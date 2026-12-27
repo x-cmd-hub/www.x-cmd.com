@@ -3,19 +3,19 @@ url: /pt-pt/mod/dbnomics.md
 ---
 # x dbnomics
 
-O DBnomics é um dos maiores agregadores de dados económicos do mundo, abrangendo dados gratuitos do FMI, Banco Mundial, BCE e mais.
+O DBnomics é um dos maiores agregadores de dados econômicos do mundo, cobrindo dados gratuitos do FMI, Banco Mundial, BCE e mais.
 
 Este módulo é um wrapper CLI leve do x-cmd para a DBnomics Web API (v22).
 
 
-::: tip Não é necessária autenticação. Todos os pedidos da API são armazenados em cache durante 1 hora via x ccmd.
+::: tip Não é necessária autenticação. Todas as requisições da API são armazenadas em cache por 1 hora via x ccmd.
 Documentação: https://api.db.nomics.world/v22
 :::
 
-::: tip Percurso de exploração recomendado:
+::: tip Caminho de exploração recomendado:
 1. x dbnomics alias — ver os aliases predefinidos (us.cpi, bis.eur etc.)
-2. x dbnomics search &lt;keyword&gt; — pesquisa de texto integral em conjuntos de dados
-3. x dbnomics provider — navegar pelos providers de dados
+2. x dbnomics search &lt;keyword&gt; — busca de texto completo em conjuntos de dados
+3. x dbnomics provider — navegar pelos provedores de dados
 4. x dbnomics dataset &lt;provider&gt; — navegar por conjuntos de dados específicos
 5. x dbnomics series &lt;provider&gt; &lt;dataset&gt; — listar séries
 :::
@@ -29,11 +29,11 @@ Formato do ID completo: provider_code/dataset_code/series_code
 :::
 
 ::: tip
-O subcomando data tem suporte apenas a uma única série. Usa align para a saída alinhada de várias séries.
+O subcomando data suporta apenas uma única série. Use align para a saída alinhada de várias séries.
 :::
 
-::: tip Notas sobre unidades do WEO do FMI: persons = milhões, us_dollars = milhares de milhões, pcent_change = variação percentual.
-A API do DBnomics não fornece informação de magnitude; consulta a documentação oficial de cada fonte de dados.
+::: tip Notas sobre unidades do WEO do FMI: persons = milhões, us_dollars = bilhões, pcent_change = variação percentual.
+A API do DBnomics não fornece informação de magnitude; consulte a documentação oficial de cada fonte de dados.
 :::
 
 ::: tip Alias dinâmico do WEO do FMI — imf.&lt;cc&gt;.&lt;suffix&gt;
@@ -44,10 +44,10 @@ Códigos de país: x dbnomics code region2
 Sufixos de indicador: x dbnomics code weoseries
 :::
 
-::: tip Alias dinâmico de grupos económicos do WEO do FMI — imf.&lt;group&gt;.&lt;suffix&gt;
+::: tip Alias dinâmico de grupos econômicos do WEO do FMI — imf.&lt;group&gt;.&lt;suffix&gt;
 Exemplos: imf.eu.gdp (PIB da UE), imf.g7.gdp.growth (crescimento do G7), imf.asean.ppp (PPC da ASEAN)
 
-Grupos: eu (UE), euro (zona euro), g7, asean, world, advanced, emerging, latam, mideast, devasia, africa, deveur
+Grupos: eu (UE), euro (zona do euro), g7, asean, world, advanced, emerging, latam, mideast, devasia, africa, deveur
 
 Lista completa: x dbnomics code weoagg
 :::
@@ -58,14 +58,14 @@ Exemplos: bis.eur (euro), bis.cny (CNY), bis.jpy (JPY)
 Códigos de moeda: x dbnomics code currency
 :::
 
-::: tip Alias dinâmico de taxas de juro de bancos centrais do BIS — bis.rate.&lt;cc&gt; (taxa diretora mensal)
+::: tip Alias dinâmico de taxas de juros de bancos centrais do BIS — bis.rate.&lt;cc&gt; (taxa de política mensal)
 Exemplos: bis.rate.us (Fed), bis.rate.eu (BCE), bis.rate.jp (BOJ)
 
 Códigos de país: x dbnomics code cbpol
 :::
 
-::: tip Os aliases predefinidos (bls.cpi, fed.10y, wb.gold etc.) são geridos por x dbnomics alias.
-IDs sem / são comparados primeiro com os padrões dinâmicos e depois com a tabela de aliases predefinidos.
+::: tip Os aliases predefinidos (bls.cpi, fed.10y, wb.gold etc.) são gerenciados por x dbnomics alias.
+IDs sem / são comparados primeiro aos padrões dinâmicos e depois à tabela de aliases predefinidos.
 :::
 
 ::: tip Os indicadores gov.* distinguem valores absolutos de razões: gov.revenue é em moeda nacional, gov.revenue.gdp é % do PIB.
@@ -99,13 +99,13 @@ Obter a receita pública dos EUA (% do PIB)
 x dbnomics data imf.us.gov.revenue.gdp
 ```
 
-Obter a inflação subjacente dos EUA (excluindo alimentos e energia)
+Obter a inflação núcleo dos EUA (excluindo alimentos e energia)
 
 ```sh
 x dbnomics data imf.us.core.inflation
 ```
 
-Obter o hiato do produto dos EUA (% do PIB potencial)
+Obter o hiato de produção dos EUA (% do PIB potencial)
 
 ```sh
 x dbnomics data imf.us.output.gap
@@ -129,7 +129,7 @@ Obter o saldo da conta corrente da Alemanha (% do PIB)
 x dbnomics data imf.de.ca
 ```
 
-Obter a quota da China no PIB mundial (base PPP)
+Obter a participação da China no PIB mundial (base PPP)
 
 ```sh
 x dbnomics data imf.cn.ppp.share
@@ -171,7 +171,7 @@ Obter a taxa de câmbio EUR/USD
 x dbnomics data bis.eur
 ```
 
-Obter a taxa de juro diretora do Fed
+Obter a taxa de juros básica do Fed
 
 ```sh
 x dbnomics data bis.rate.us
@@ -189,7 +189,7 @@ Comparar o IPC dos EUA/Alemanha/Japão (WEO do FMI anual)
 x dbnomics align imf.us.cpi imf.de.cpi imf.jp.cpi
 ```
 
-Comparar receitas, despesas e financiamento líquido concedido dos EUA (% do PIB)
+Comparar receitas, despesas e empréstimo líquido dos EUA (% do PIB)
 
 ```sh
 x dbnomics align imf.us.gov.revenue.gdp imf.us.gov.expenditure.gdp imf.us.gov.net.lending.gdp
@@ -223,11 +223,11 @@ x dbnomics code weoseries
 
 | Nome | Descrição |
 | ------- | ------- |
-| [x dbnomics provider](/pt-pt/mod/dbnomics/provider.md) | Consultar providers de dados |
+| [x dbnomics provider](/pt-pt/mod/dbnomics/provider.md) | Consultar provedores de dados |
 | [x dbnomics dataset](/pt-pt/mod/dbnomics/dataset.md) | Consultar conjuntos de dados |
 | [x dbnomics series](/pt-pt/mod/dbnomics/series.md) | Consultar séries temporais |
-| [x dbnomics search](/pt-pt/mod/dbnomics/search.md) | Pesquisar conjuntos de dados em texto integral |
-| [x dbnomics lastupdate](/pt-pt/mod/dbnomics/lastupdate.md) | Listar conjuntos de dados e providers atualizados recentemente |
+| [x dbnomics search](/pt-pt/mod/dbnomics/search.md) | Pesquisar conjuntos de dados em texto completo |
+| [x dbnomics lastupdate](/pt-pt/mod/dbnomics/lastupdate.md) | Listar conjuntos de dados e provedores atualizados recentemente |
 | [x dbnomics index](/pt-pt/mod/dbnomics/index.md) | Gerar e consultar o índice local de conjuntos de dados |
 | [x dbnomics alias](/pt-pt/mod/dbnomics/alias.md) | Ver a tabela de alias predefinidos de indicadores |
 | [x dbnomics data](/pt-pt/mod/dbnomics/data.md) | Obter diretamente as observações de uma única série |

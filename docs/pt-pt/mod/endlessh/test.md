@@ -3,7 +3,7 @@ url: /pt-pt/mod/endlessh/test.md
 ---
 # x endlessh test
 
-Ligar-se via ssh ao contentor endlessh em execução
+Conectar-se via ssh ao contêiner endlessh em execução
 
 ## Utilização
 

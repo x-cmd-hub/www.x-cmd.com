@@ -3,7 +3,7 @@ url: /pt-pt/mod/apk/install.md
 ---
 # x apk install
 
-Instalar ferramentas de software (num ambiente interativo, é usada por predefinição a APP interativa)
+Instalar ferramentas de software (em um ambiente interativo, o APP interativo é usado por padrão)
 
 ## Utilização
 

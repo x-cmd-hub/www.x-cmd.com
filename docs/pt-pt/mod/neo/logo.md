@@ -3,21 +3,21 @@ url: /pt-pt/mod/neo/logo.md
 ---
 # x neo logo
 
-Operações de logótipo - imprimir logótipos em arte ASCII
+Operações de logotipo - imprimir logotipos em arte ASCII
 
 ## Subcomandos
 
 | Nome | Descrição |
 | ------- | ------- |
-| [x neo logo ls](#x-neo-logo-ls) | Listar todos os logótipos disponíveis |
-| [x neo logo print](#x-neo-logo-print) | Imprimir o logótipo especificado |
-| [x neo logo get](#x-neo-logo-get) | Obter a string do logótipo (o mesmo que print) |
-| [x neo logo large](#x-neo-logo-large) | Imprimir logótipo grande em arte ASCII |
+| [x neo logo ls](#x-neo-logo-ls) | Listar todos os logotipos disponíveis |
+| [x neo logo print](#x-neo-logo-print) | Imprimir o logotipo especificado |
+| [x neo logo get](#x-neo-logo-get) | Obter a string do logotipo (o mesmo que print) |
+| [x neo logo large](#x-neo-logo-large) | Imprimir logotipo grande em arte ASCII |
 
 
 ### x neo logo ls
 
-Listar todos os logótipos disponíveis
+Listar todos os logotipos disponíveis
 
 
 - **Utilização**:
@@ -28,7 +28,7 @@ x neo logo ls
 
 ### x neo logo print
 
-Imprimir o logótipo especificado
+Imprimir o logotipo especificado
 
 
 - **Utilização**:
@@ -42,12 +42,12 @@ x neo logo print <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | Nome do logótipo (ex.: arch, debian, ubuntu) |
+| `#1` | Nome do logotipo (ex.: arch, debian, ubuntu) |
 
 
 ### x neo logo get
 
-Obter a string do logótipo (o mesmo que print)
+Obter a string do logotipo (o mesmo que print)
 
 
 - **Utilização**:
@@ -61,12 +61,12 @@ x neo logo get <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | Nome do logótipo |
+| `#1` | Nome do logotipo |
 
 
 ### x neo logo large
 
-Imprimir logótipo grande em arte ASCII
+Imprimir logotipo grande em arte ASCII
 
 
 - **Utilização**:
@@ -80,4 +80,4 @@ x neo logo large <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | Nome do logótipo (arch, debian, ubuntu, fedora, gentoo, nixos, alpine, void, opensuse, manjaro) |
+| `#1` | Nome do logotipo (arch, debian, ubuntu, fedora, gentoo, nixos, alpine, void, opensuse, manjaro) |

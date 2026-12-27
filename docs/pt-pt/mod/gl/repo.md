@@ -3,7 +3,7 @@ url: /pt-pt/mod/gl/repo.md
 ---
 # x gl repo
 
-Gestão de repositórios
+Gerenciamento de repositórios
 
 ## Subcomandos
 
@@ -14,17 +14,17 @@ Gestão de repositórios
 | [x gl repo create](#x-gl-repo-create) | Criar repositório |
 | [x gl repo edit](#x-gl-repo-edit) | Configurar o repositório |
 | [x gl repo cl](#x-gl-repo-cl) | Clonar o repositório do Gitlab |
-| [x gl repo member](/pt-pt/mod/gl/repo-member.md) | Gestão de membros do repositório |
-| [x gl repo release](/pt-pt/mod/gl/repo-release.md) | Gestão de versões do repositório |
-| [x gl repo mr](/pt-pt/mod/gl/repo-mr.md) | Gestão de merge requests do repositório |
-| [x gl repo hook](/pt-pt/mod/gl/repo-hook.md) | Gestão de hooks do repositório |
-| [x gl repo rename](#x-gl-repo-rename) | Mudar o nome do repositório |
-| [x gl repo apply](#x-gl-repo-apply) | Gerir o repositório através da declaração de configuração |
-| [x gl repo branch](/pt-pt/mod/gl/repo-branch.md) | Gestão de branches do repositório |
+| [x gl repo member](/pt-pt/mod/gl/repo-member.md) | Gerenciamento de membros do repositório |
+| [x gl repo release](/pt-pt/mod/gl/repo-release.md) | Gerenciamento de versões do repositório |
+| [x gl repo mr](/pt-pt/mod/gl/repo-mr.md) | Gerenciamento de merge requests do repositório |
+| [x gl repo hook](/pt-pt/mod/gl/repo-hook.md) | Gerenciamento de hooks do repositório |
+| [x gl repo rename](#x-gl-repo-rename) | Renomear o repositório |
+| [x gl repo apply](#x-gl-repo-apply) | Gerenciar o repositório pela declaração de configuração |
+| [x gl repo branch](/pt-pt/mod/gl/repo-branch.md) | Gerenciamento de branches do repositório |
 | [x gl repo info](#x-gl-repo-info) | Mostrar informações detalhadas do repositório |
 | [x gl repo rm](#x-gl-repo-rm) | Remover o repositório |
-| [x gl repo tag](/pt-pt/mod/gl/repo-tag.md) | Gestão de tags do repositório |
-| [x gl repo label](/pt-pt/mod/gl/repo-label.md) | Gestão de etiquetas do repositório |
+| [x gl repo tag](/pt-pt/mod/gl/repo-tag.md) | Gerenciamento de tags do repositório |
+| [x gl repo label](/pt-pt/mod/gl/repo-label.md) | Gerenciamento de rótulos do repositório |
 
 
 ### x gl repo ls
@@ -43,7 +43,7 @@ x gl repo ls [OPTIONS] [FLAGS] <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | caminho do proprietário (por defeito, o utilizador atual) |
+| `#1` | caminho do proprietário (por padrão, o usuário atual) |
 
 
 - **Opções**:
@@ -59,10 +59,10 @@ x gl repo ls [OPTIONS] [FLAGS] <#1>
 
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
-| `--owned` | Propriedade do utilizador |
+| `--owned` | De propriedade do usuário |
 | `--page` | página de destino |
 | `--per_page` | número de dados por página |
-| `--json`, `-j` | Mostrar dados JSON em bruto |
+| `--json`, `-j` | Exibir dados JSON brutos |
 
 
 ### x gl repo export
@@ -81,7 +81,7 @@ x gl repo export [OPTIONS] [FLAGS] <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | caminho do utilizador (por defeito, o utilizador autenticado) |
+| `#1` | caminho do usuário (por padrão, o usuário autenticado) |
 
 
 - **Opções**:
@@ -97,7 +97,7 @@ x gl repo export [OPTIONS] [FLAGS] <#1>
 
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
-| `--owned` | Propriedade do utilizador |
+| `--owned` | De propriedade do usuário |
 
 
 ### x gl repo create
@@ -107,7 +107,7 @@ Criar repositório
 
 - **Exemplos**:
 
-criar um repositório público &lt;repo_name&gt; para o utilizador atual
+criar um repositório público &lt;repo_name&gt; para o usuário atual
 
 ```sh
 x gl repo create --visibility public <repo_name>
@@ -154,12 +154,12 @@ x gl repo create [OPTIONS] [FLAGS] <#1>
 | ------- | ------- |
 | `-p`, `--path` &lt;path&gt; | caminho do repositório |
 | `--group`, `-g` &lt;group_path&#124;.id=group_id&gt; | Namespace do novo repositório ou .id=ID do namespace |
-| `--default_branch` &lt;branch&gt; | Branch predefinido do projeto |
+| `--default_branch` &lt;branch&gt; | Branch padrão do projeto |
 | `--tag_list` &lt;tag1,tag2&gt; | A lista de tags de um projeto |
 | `--description` &lt;str&gt; | Descrição do projeto |
-| `--ci_config_path` &lt;path&gt; | O caminho para o ficheiro de configuração de CI |
-| `--initialize_with_readme` &lt;path&gt; | Se se deve criar um repositório Git apenas com um ficheiro README.md |
-| `--json`, `-j` | Mostrar dados JSON em bruto |
+| `--ci_config_path` &lt;path&gt; | O caminho para o arquivo de configuração de CI |
+| `--initialize_with_readme` &lt;path&gt; | Se deve criar um repositório Git com apenas um arquivo README.md |
+| `--json`, `-j` | Exibir dados JSON brutos |
 
 
 ### x gl repo edit
@@ -196,12 +196,12 @@ x gl repo edit|ed [OPTIONS] [FLAGS] <#1>
 | ------- | ------- |
 | `--tag_list` &lt;tag1,tag2&gt; | A lista de tags de um repositório |
 | `--description` | Descrição curta do repositório |
-| `--default_branch` | O nome do branch predefinido |
+| `--default_branch` | O nome do branch padrão |
 | `--name` | O nome do repositório |
 | `-p`, `--path` | Nome de repositório personalizado para o repositório |
-| `-ci_config_path` | O caminho para o ficheiro de configuração de CI |
+| `-ci_config_path` | O caminho para o arquivo de configuração de CI |
 | `--yes`, `-y` | Ignorar a confirmação de remoção |
-| `--json`, `-j` | Mostrar dados JSON em bruto |
+| `--json`, `-j` | Exibir dados JSON brutos |
 
 
 ### x gl repo cl
@@ -220,13 +220,13 @@ x gl repo cl|clone <#1> <#2>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | &lt;ownerPath&gt;/&lt;repoPath&gt; (ownerPath predefinido: utilizador atual) |
+| `#1` | &lt;ownerPath&gt;/&lt;repoPath&gt; (ownerPath padrão: usuário atual) |
 | `#2` | diretório |
 
 
 ### x gl repo rename
 
-Mudar o nome do repositório
+Renomear o repositório
 
 
 - **Utilização**:
@@ -249,12 +249,12 @@ x gl repo rename [FLAGS] <#1>
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
 | `--repo`, `-r` &lt;owner/repo&gt; | &lt;owner_path&gt;/&lt;repo_path&gt; |
-| `--yes`, `-y` | Ignorar a confirmação de mudança de nome |
+| `--yes`, `-y` | Ignorar a confirmação de renomeação |
 
 
 ### x gl repo apply
 
-Gerir o repositório através da declaração de configuração
+Gerenciar o repositório pela declaração de configuração
 
 
 - **Utilização**:

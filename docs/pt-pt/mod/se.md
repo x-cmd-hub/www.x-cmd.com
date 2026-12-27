@@ -69,4 +69,4 @@ x se site domain stackoverflow
 | [x se question](/pt-pt/mod/se/question.md) | Obter a resposta da pergunta |
 | [x se answer](/pt-pt/mod/se/answer.md) | Obter a resposta indicada |
 | [x se site](/pt-pt/mod/se/site.md) | Ver a lista de sites |
-| [x se ddgo](/pt-pt/mod/se/ddgo.md) | Pesquisar informações relevantes no site Stack Exchange usando o DuckDuckGo |
+| [x se ddgo](/pt-pt/mod/se/ddgo.md) | Pesquisar informações relevantes no site Stack Exchange usando DuckDuckGo |

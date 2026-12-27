@@ -15,7 +15,7 @@ x dns ls [FLAGS]
 
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
-| `--json` | Apresentar a configuração de DNS no formato JSON |
-| `--yml` | Apresentar a configuração de DNS no formato YAML |
-| `--csv` | Apresentar a configuração de DNS no formato CSV |
-| `--tsv` | Apresentar a configuração de DNS no formato TSV (predefinido quando stdout não é um TTY) |
+| `--json` | Exibir a configuração de DNS no formato JSON |
+| `--yml` | Exibir a configuração de DNS no formato YAML |
+| `--csv` | Exibir a configuração de DNS no formato CSV |
+| `--tsv` | Exibir a configuração de DNS no formato TSV (padrão quando stdout não é um TTY) |

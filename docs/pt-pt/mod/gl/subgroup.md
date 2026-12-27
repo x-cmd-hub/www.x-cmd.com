@@ -3,7 +3,7 @@ url: /pt-pt/mod/gl/subgroup.md
 ---
 # x gl subgroup
 
-Gestão de subgrupos
+Gerenciamento de subgrupos
 
 ## Subcomandos
 
@@ -29,7 +29,7 @@ x gl subgroup ls <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | O ID ou o caminho codificado em URL do grupo pai imediato |
+| `#1` | O ID ou o caminho codificado por URL do grupo do grupo pai imediato |
 
 
 ### x gl subgroup create

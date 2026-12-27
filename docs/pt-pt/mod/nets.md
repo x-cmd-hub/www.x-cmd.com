@@ -3,9 +3,9 @@ url: /pt-pt/mod/nets.md
 ---
 # x nets
 
-nets é um módulo melhorado concebido para o comando `netstat`, com o objetivo de oferecer uma forma mais intuitiva de apresentar estatísticas de rede.
+nets é um módulo aprimorado projetado para o comando `netstat`, com o objetivo de fornecer uma maneira mais intuitiva de exibir estatísticas de rede.
 
-Tem suporte a modo interativo, vários formatos de saída e capacidades de filtragem flexíveis, simplificando bastante a visualização e a análise do estado da rede.
+Ele oferece suporte ao modo interativo, vários formatos de saída e capacidades flexíveis de filtragem, simplificando bastante a visualização e a análise do estado da rede.
 
 ## Exemplos
 
@@ -21,13 +21,13 @@ Atualizar os dados de todas as tabelas
 x nets update
 ```
 
-Ver informações da tabela 'internet' (ligações TCP/UDP)
+Ver informações da tabela 'internet' (conexões TCP/UDP)
 
 ```sh
 x nets view internet
 ```
 
-Apresentar as informações da tabela 'route' em formato TSV
+Exibir as informações da tabela 'route' em formato TSV
 
 ```sh
 x nets view --tsv route
@@ -37,6 +37,6 @@ x nets view --tsv route
 
 | Nome | Descrição |
 | ------- | ------- |
-| [x nets view](/pt-pt/mod/nets/view.md) | Apresenta informações detalhadas de uma tabela especificada, com seleção interativa ou indicação direta do nome da tabela |
+| [x nets view](/pt-pt/mod/nets/view.md) | Exibe informações detalhadas de uma tabela especificada, com seleção interativa ou indicação direta do nome da tabela |
 | [x nets update](/pt-pt/mod/nets/update.md) | Atualizar os dados de todas as tabelas |
 | [x nets ls](/pt-pt/mod/nets/ls.md) | Listar todas as tabelas disponíveis |

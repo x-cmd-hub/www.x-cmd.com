@@ -23,6 +23,6 @@ x yum [SUB_COMMAND] <#n>
 | Nome | Descrição |
 | ------- | ------- |
 | [x yum mirror](/pt-pt/mod/yum/mirror.md) | Definir o espelho do yum para Debian/Ubuntu |
-| [x yum proxy](/pt-pt/mod/yum/proxy.md) | Mostrar ou alterar o proxy atual usado pelo yum |
-| [x yum install](/pt-pt/mod/yum/install.md) | Instalar aplicações com o yum |
-| [x yum fz](/pt-pt/mod/yum/fz.md) | Usar o fzf como interface interativa para selecionar as aplicações que pretendes instalar |
+| [x yum proxy](/pt-pt/mod/yum/proxy.md) | Exibir ou alterar o proxy atual usado pelo yum |
+| [x yum install](/pt-pt/mod/yum/install.md) | Instalar aplicativos usando o yum |
+| [x yum fz](/pt-pt/mod/yum/fz.md) | Usar o fzf como interface interativa para selecionar os aplicativos que deseja instalar |

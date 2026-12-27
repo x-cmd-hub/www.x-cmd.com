@@ -15,5 +15,5 @@ x rand int <#1> <#2>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | Valor inicial (por defeito 0) |
-| `#2` | Valor final (por defeito 32767) |
+| `#1` | Valor inicial (padrão 0) |
+| `#2` | Valor final (padrão 32767) |

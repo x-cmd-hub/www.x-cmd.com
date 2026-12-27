@@ -3,11 +3,11 @@ url: /pt-pt/mod/cve/year.md
 ---
 # x cve year
 
-Navegar pelos CVEs publicados num determinado ano
+Navegar pelos CVEs publicados em um determinado ano
 
 ## Exemplos
 
-Transmitir todos os CVE publicados em 2024 (TSV em bruto)
+Transmitir todos os CVE publicados em 2024 (TSV bruto)
 
 ```sh
 x cve year --tsv 2024

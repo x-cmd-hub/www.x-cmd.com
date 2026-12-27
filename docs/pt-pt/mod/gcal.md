@@ -3,7 +3,7 @@ url: /pt-pt/mod/gcal.md
 ---
 # x gcal
 
-Este módulo de melhoria fornece um wrapper em torno do GNU gcal para simplificar a configuração e a personalização do comportamento, alargando ainda mais a sua funcionalidade.
+Este módulo de melhoria fornece um wrapper em torno do GNU gcal para simplificar a configuração e a personalização do comportamento, estendendo ainda mais sua funcionalidade.
 
 ## Exemplos
 
@@ -41,12 +41,12 @@ x gcal --cfg cc=CN
 
 | Nome | Descrição |
 | ------- | ------- |
-| [x gcal -hh](/pt-pt/mod/gcal/-hh.md) | Apresentar o texto de ajuda alargado e sair do programa |
-| [x gcal -L](/pt-pt/mod/gcal/-L.md) | Apresentar a licença do software e sair do programa |
-| [x gcal -V](/pt-pt/mod/gcal/-V.md) | Apresentar as informações de versão e sair do programa |
+| [x gcal -hh](/pt-pt/mod/gcal/-hh.md) | Exibir o texto de ajuda estendido e sair do programa |
+| [x gcal -L](/pt-pt/mod/gcal/-L.md) | Exibir a licença do software e sair do programa |
+| [x gcal -V](/pt-pt/mod/gcal/-V.md) | Exibir as informações de versão e sair do programa |
 | [x gcal -p](/pt-pt/mod/gcal/-p.md) | Direcionar a saída através do paginador externo `less` |
 | [x gcal init](/pt-pt/mod/gcal/init.md) | Inicializar a configuração no modo interativo |
-| [x gcal cfg](/pt-pt/mod/gcal/cfg.md) | Gerir ficheiros de configuração e preferências, como o código do país e o tipo de calendário |
-| [x gcal cur](/pt-pt/mod/gcal/cur.md) | Gestão dos valores predefinidos da sessão atual |
+| [x gcal cfg](/pt-pt/mod/gcal/cfg.md) | Gerenciar arquivos de configuração e preferências, como o código do país e o tipo de calendário |
+| [x gcal cur](/pt-pt/mod/gcal/cur.md) | Gerenciamento dos valores padrão da sessão atual |
 | [x gcal cc](/pt-pt/mod/gcal/cc.md) | Mostrar os códigos de país suportados para a configuração de feriados |
 | [x gcal --runmain](/pt-pt/mod/gcal/--runmain.md) | Executar diretamente o comando gcal (o gcal instalado no sistema será usado primeiro; caso contrário, será usado o gcal fornecido pelo pixi exec). |

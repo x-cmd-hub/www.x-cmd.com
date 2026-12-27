@@ -3,7 +3,7 @@ url: /pt-pt/mod/apk/proxy.md
 ---
 # x apk proxy
 
-Mostrar ou alterar o proxy atual usado pelo apk
+Exibir ou alterar o proxy atual usado pelo apk
 
 ## Exemplos
 
@@ -13,7 +13,7 @@ Definir o proxy usado pelo apk
 x apk proxy use http://127.0.0.1:8234
 ```
 
-Definir um proxy temporário válido apenas para a Shell atual (prioridade superior à de use)
+Definir um proxy temporário válido apenas para o Shell atual (prioridade maior que use)
 
 ```sh
 x apk proxy try http://127.0.0.1:8234
@@ -25,8 +25,8 @@ x apk proxy try http://127.0.0.1:8234
 | ------- | ------- |
 | [x apk proxy use](#x-apk-proxy-use) | Definir o proxy usado pelo apk |
 | [x apk proxy unuse](#x-apk-proxy-unuse) | Remover o proxy usado pelo apk |
-| [x apk proxy try](#x-apk-proxy-try) | Definir um proxy válido apenas para a Shell atual |
-| [x apk proxy untry](#x-apk-proxy-untry) | Remover um proxy válido apenas para a Shell atual |
+| [x apk proxy try](#x-apk-proxy-try) | Definir um proxy válido apenas para o Shell atual |
+| [x apk proxy untry](#x-apk-proxy-untry) | Remover um proxy válido apenas para o Shell atual |
 | [x apk proxy run](#x-apk-proxy-run) | Executar o código do proxy |
 
 
@@ -54,7 +54,7 @@ x apk proxy unuse
 
 ### x apk proxy try
 
-Definir um proxy válido apenas para a Shell atual
+Definir um proxy válido apenas para o Shell atual
 
 
 - **Utilização**:
@@ -65,7 +65,7 @@ x apk proxy try
 
 ### x apk proxy untry
 
-Remover um proxy válido apenas para a Shell atual
+Remover um proxy válido apenas para o Shell atual
 
 
 - **Utilização**:

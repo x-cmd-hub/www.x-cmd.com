@@ -3,7 +3,7 @@ url: /pt-pt/mod/aur/fz.md
 ---
 # x aur fz
 
-Pesquisar e ver listas de pacotes interativamente com fzf
+Pesquisar e ver listas de pacotes interativamente usando fzf
 
 ## Utilização
 

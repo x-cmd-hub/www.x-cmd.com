@@ -7,7 +7,7 @@ Seletor fzf interativo sobre todos os CVEs em cache
 
 ## Exemplos
 
-Seletor interativo do fzf sobre todas as CVEs em cache (painel de pré-visualização = x cve info --yml)
+Seletor interativo do fzf sobre todas as CVEs em cache (painel de visualização = x cve info --yml)
 
 ```sh
 x cve fz

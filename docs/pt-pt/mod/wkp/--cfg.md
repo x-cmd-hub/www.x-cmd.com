@@ -3,12 +3,12 @@ url: /pt-pt/mod/wkp/--cfg.md
 ---
 # x wkp --cfg
 
-Gerir itens de configuração como proxy e endpoint da API
+Gerenciar itens de configuração como proxy e endpoint da API
 
 
 ::: info
-- proxy: Configurar o proxy de rede para os pedidos à API
-- endpoint: Definir o endpoint da API para os pedidos, não é necessário
+- proxy: Configurar o proxy de rede para as requisições da API
+- endpoint: Definir o endpoint da API para as requisições, não é necessário
 :::
 
 
@@ -29,13 +29,13 @@ x wkp --cfg [SUB_COMMAND] <#n>
 
 | Nome | Descrição |
 | ------- | ------- |
-| [x wkp --cfg clear](#x-wkp-cfg-clear) | Limpar todos os valores predefinidos da sessão atual e restaurar os valores predefinidos do registo de configuração |
+| [x wkp --cfg clear](#x-wkp-cfg-clear) | Limpar todos os valores padrão da sessão atual e restaurar os valores padrão do registro de configuração |
 | [x wkp --cfg cat](#x-wkp-cfg-cat) | Obter todos os valores atuais da sessão |
 
 
 ### x wkp --cfg clear
 
-Limpar todos os valores predefinidos da sessão atual e restaurar os valores predefinidos do registo de configuração
+Limpar todos os valores padrão da sessão atual e restaurar os valores padrão do registro de configuração
 
 
 - **Utilização**:

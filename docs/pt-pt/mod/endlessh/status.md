@@ -3,7 +3,7 @@ url: /pt-pt/mod/endlessh/status.md
 ---
 # x endlessh status
 
-Mostrar o estado do contentor endlessh
+Mostrar o status do contêiner endlessh
 
 ## Utilização
 
@@ -15,4 +15,4 @@ x endlessh status <#1>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | nome do contentor |
+| `#1` | nome do contêiner |

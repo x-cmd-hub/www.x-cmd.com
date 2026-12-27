@@ -6,10 +6,10 @@ url: /pt-pt/mod/bun.md
 Um runtime JavaScript rápido e completo
 
 
-::: info Estende as opções do 'bun'.
-Vê o site oficial https://bun.sh/docs.
+::: info Estende as opções de 'bun'.
+Veja o site oficial https://bun.sh/docs.
 
-Vê `x bun --help` para mais informações.
+Veja `x bun --help` para mais informações.
 :::
 
 
@@ -23,5 +23,5 @@ x bun <#1> <#n>
 
 | Argumento | Descrição |
 | ------- | ------- |
-| `#1` | ficheiro de script ou subcomando ou opções do `bun` |
+| `#1` | arquivo de script ou subcomando ou opções do `bun` |
 | `#n` | estende o subcomando ou as opções do `bun` |

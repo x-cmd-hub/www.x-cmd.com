@@ -3,7 +3,7 @@ url: /pt-pt/mod/wttr.md
 ---
 # x wttr
 
-wttr é um módulo de previsão do tempo que obtém, através de wttr.in, informações meteorológicas em tempo real e previsões de 3 dias para qualquer local. Tem suporte a cidades, aeroportos (códigos IATA), coordenadas GPS e códigos de área. Também podes consultar as fases da lua e personalizar as unidades de temperatura e velocidade do vento.
+wttr é um módulo de previsão do tempo que obtém, via wttr.in, informações meteorológicas em tempo real e previsões de 3 dias para qualquer local. Ele oferece suporte a cidades, aeroportos (códigos IATA), coordenadas GPS e códigos de área. Você também pode consultar as fases da lua e personalizar as unidades de temperatura e velocidade do vento.
 
 ## Exemplos
 
@@ -31,13 +31,13 @@ Exemplo: Ver a fase atual da lua
 x wttr moon
 ```
 
-Exemplo: Ver a fase da lua numa data específica
+Exemplo: Ver a fase da lua em uma data específica
 
 ```sh
 x wttr moon@2024-01-01
 ```
 
-Exemplo: Ver o tempo na aplicação interativa
+Exemplo: Ver o tempo no aplicativo interativo
 
 ```sh
 x wttr --app
@@ -66,6 +66,6 @@ x wttr --unit u
 | Nome | Descrição |
 | ------- | ------- |
 | [x wttr :help](/pt-pt/mod/wttr/:help.md) | Ver a documentação oficial de ajuda do wttr.in |
-| [x wttr --app](/pt-pt/mod/wttr/--app.md) | Mostra a previsão do tempo para o local atual |
+| [x wttr --app](/pt-pt/mod/wttr/--app.md) | Exibe a previsão do tempo para o local atual |
 | [x wttr --api](/pt-pt/mod/wttr/--api.md) | Fornecer os parâmetros especificados |
-| [x wttr --unit](/pt-pt/mod/wttr/--unit.md) | Definir globalmente a unidade de temperatura e velocidade do vento; por defeito é usado o parâmetro adapt(deteção automática) |
+| [x wttr --unit](/pt-pt/mod/wttr/--unit.md) | Definir globalmente a unidade de temperatura e velocidade do vento; por padrão é usado o parâmetro adapt(detecção automática) |

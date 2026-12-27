@@ -3,26 +3,26 @@ url: /pt-pt/mod/eget/assetfit.md
 ---
 # x eget assetfit
 
-Vista por asset — rotula cada asset com o respetivo rótulo fit
+Visão por asset — rotula cada asset com seu rótulo fit
 
 
-::: tip Uma linha por asset, com um único rótulo fit (e não vários rótulos unidos por `+`).
+::: tip Uma linha por asset, com um único rótulo fit (não rótulos múltiplos unidos por `+`).
 Três formas de rótulo:
   - `platform/<os>/<arch>` — uma única plataforma (por exemplo `platform/darwin/arm64`)
   - `platform/<os>/universal` — binário fat/universal genuíno (o nome contém o token `universal` ou ambos os tokens de arquitetura)
-  - `runtime/<type>` ou `runtime/<type>/<arch>` — formato de pacote/interpretador (rpm/deb/dmg/whl/jar/pex/wasm)
+  - `runtime/<type>` ou `runtime/<type>/<arch>` — formato de pacote/intérprete (rpm/deb/dmg/whl/jar/pex/wasm)
 
-Relação com `x eget fit`: fit é por slot (um asset por slot), assetfit é por asset (um rótulo por asset). A mesma release, cortes diferentes.
+Relação com `x eget fit`: fit é por slot (um asset por slot), assetfit é por asset (um rótulo por asset). Mesma release, fatias diferentes.
 
-O yml predefinido é um array plano (os mesmos campos do tsv). `--verbose` envolve-o sob `eget/collectedAt/assets[]`.
+O yml padrão é um array plano (os mesmos campos do tsv). `--verbose` o envolve sob `eget/collectedAt/assets[]`.
 
-Para ferramentas de estatísticas: cobertura por asset — que projetos fornecem que runtimes, quais têm binários universais, etc.
+Para ferramentas de estatísticas: cobertura por asset — quais projetos fornecem quais runtimes, quais têm binários universais, etc.
 :::
 
 
 ## Exemplos
 
-Rotular cada asset do ripgrep com o seu fit (slot de plataforma)
+Rotular cada asset do ripgrep com seu fit (slot de plataforma)
 
 ```sh
 x eget assetfit BurntSushi/ripgrep
@@ -62,6 +62,6 @@ x eget assetfit [FLAGS]
 
 | Nome, abreviatura | Descrição |
 | ------- | ------- |
-| `-t`, `--tag` | Especificar a tag de versão da release |
-| `--pre-release` | Permitir versões preliminares (apenas quando --tag não é indicado) |
+| `-t`, `--tag` | Especificar a tag de versão do release |
+| `--pre-release` | Permitir versões preliminares (somente quando --tag não é informado) |
 | `--verbose` | yml usa um invólucro (eget/collectedAt + assets[]) em vez de um array plano |

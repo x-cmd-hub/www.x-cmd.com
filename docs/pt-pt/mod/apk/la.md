@@ -3,7 +3,7 @@ url: /pt-pt/mod/apk/la.md
 ---
 # x apk la
 
-Listar o software instalável
+Listar os softwares instaláveis
 
 ## Utilização
 

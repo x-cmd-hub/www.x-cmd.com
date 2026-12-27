@@ -3,7 +3,7 @@ url: /pt-pt/mod/lsof/fz.md
 ---
 # x lsof fz
 
-Pesquisa e visualiza ficheiros abertos interativamente usando o fzf
+Pesquise e visualize arquivos abertos interativamente usando o fzf
 
 ## Utilização
 

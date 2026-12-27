@@ -31,7 +31,7 @@ Códigos de país das taxas dos bancos centrais (para aliases bis.rate.&lt;cc&gt
 x dbnomics code cbpol
 ```
 
-Códigos de grupos económicos (para aliases imf.&lt;group&gt;.*, por exemplo eu, g7, asean)
+Códigos de grupos econômicos (para aliases imf.&lt;group&gt;.*, por exemplo eu, g7, asean)
 
 ```sh
 x dbnomics code weoagg

@@ -3,7 +3,7 @@ url: /pt-pt/mod/rand.md
 ---
 # x rand
 
-Gerar dados aleatórios, incluindo UUIDs, inteiros, vírgula flutuante, strings, endereços de e-mail, endereços IP, etc.
+Gerar dados aleatórios, incluindo UUIDs, inteiros, pontos flutuantes, strings, endereços de e-mail, endereços IP, etc.
 
 ## Exemplos
 
@@ -25,7 +25,7 @@ Exemplo: gerar um número inteiro aleatório entre 1 e 100
 x rand int 1 100
 ```
 
-Exemplo: gerar um número de vírgula flutuante aleatório entre 0 e 100 com 4 casas decimais
+Exemplo: gerar um número de ponto flutuante aleatório entre 0 e 100 com 4 casas decimais
 
 ```sh
 x rand float 0 100 4
@@ -116,10 +116,10 @@ x rand ip 10
 | [x rand uuid](/pt-pt/mod/rand/uuid.md) | Gerar UUID (Identificador Universal Único) |
 | [x rand uuidv7](/pt-pt/mod/rand/uuidv7.md) | Gerar um identificador único no formato UUIDv7 |
 | [x rand int](/pt-pt/mod/rand/int.md) | Gerar um número inteiro aleatório no intervalo especificado |
-| [x rand float](/pt-pt/mod/rand/float.md) | Gerar um número de vírgula flutuante aleatório no intervalo especificado |
+| [x rand float](/pt-pt/mod/rand/float.md) | Gerar um número de ponto flutuante aleatório no intervalo especificado |
 | [x rand decimal](/pt-pt/mod/rand/decimal.md) | Gerar um número decimal aleatório entre 0 e 1 |
 | [x rand digit](/pt-pt/mod/rand/digit.md) | Gerar uma string de dígitos aleatória com o comprimento especificado |
-| [x rand string](/pt-pt/mod/rand/string.md) | Gerar uma string aleatória (incluindo letras, números e carateres especiais) |
+| [x rand string](/pt-pt/mod/rand/string.md) | Gerar uma string aleatória (incluindo letras, números e caracteres especiais) |
 | [x rand alpha](/pt-pt/mod/rand/alpha.md) | Gerar uma string alfabética aleatória |
 | [x rand alphanum](/pt-pt/mod/rand/alphanum.md) | Gerar uma string alfanumérica aleatória |
 | [x rand lower](/pt-pt/mod/rand/lower.md) | Gerar uma string alfabética aleatória em minúsculas |

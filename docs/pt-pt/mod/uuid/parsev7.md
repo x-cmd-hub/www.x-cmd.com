@@ -3,7 +3,7 @@ url: /pt-pt/mod/uuid/parsev7.md
 ---
 # x uuid parsev7
 
-Extrair o timestamp Unix em milissegundos codificado numa cadeia UUIDv7
+Extrair o timestamp Unix em milissegundos codificado de uma string UUIDv7
 
 ## Subcomandos
 
@@ -15,8 +15,7 @@ Extrair o timestamp Unix em milissegundos codificado numa cadeia UUIDv7
 | [x uuid parsev7 es](#x-uuid-parsev7-es) |  |
 | [x uuid parsev7 fr](#x-uuid-parsev7-fr) |  |
 | [x uuid parsev7 it](#x-uuid-parsev7-it) |  |
-| [x uuid parsev7 pt-br](#x-uuid-parsev7-pt-br) |  |
-| [x uuid parsev7 pt-pt](#x-uuid-parsev7-pt-pt) |  |
+| [x uuid parsev7 pt](#x-uuid-parsev7-pt) |  |
 | [x uuid parsev7 ru](#x-uuid-parsev7-ru) |  |
 | [x uuid parsev7 uk](#x-uuid-parsev7-uk) |  |
 | [x uuid parsev7 ja](#x-uuid-parsev7-ja) |  |
@@ -96,7 +95,7 @@ x uuid parsev7 fr
 x uuid parsev7 it
 ```
 
-### x uuid parsev7 pt-br
+### x uuid parsev7 pt
 
 
 
@@ -104,18 +103,7 @@ x uuid parsev7 it
 - **Utilização**:
 
 ```sh
-x uuid parsev7 pt-br
-```
-
-### x uuid parsev7 pt-pt
-
-
-
-
-- **Utilização**:
-
-```sh
-x uuid parsev7 pt-pt
+x uuid parsev7 pt
 ```
 
 ### x uuid parsev7 ru

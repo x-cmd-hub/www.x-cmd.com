@@ -3,7 +3,7 @@ url: /pt-pt/mod/yum/proxy.md
 ---
 # x yum proxy
 
-Mostrar ou alterar o proxy atual usado pelo yum
+Exibir ou alterar o proxy atual usado pelo yum
 
 ## Exemplos
 
@@ -25,8 +25,8 @@ x yum proxy try http://127.0.0.1:8234
 | ------- | ------- |
 | [x yum proxy use](#x-yum-proxy-use) | Definir o proxy usado pelo yum |
 | [x yum proxy unuse](#x-yum-proxy-unuse) | Remover o proxy usado pelo yum |
-| [x yum proxy try](#x-yum-proxy-try) | Definir um proxy válido apenas para a shell atual |
-| [x yum proxy untry](#x-yum-proxy-untry) | Remover um proxy válido apenas para a shell atual |
+| [x yum proxy try](#x-yum-proxy-try) | Definir um proxy válido apenas para o shell atual |
+| [x yum proxy untry](#x-yum-proxy-untry) | Remover um proxy válido apenas para o shell atual |
 | [x yum proxy run](#x-yum-proxy-run) | Executar o código do proxy |
 
 
@@ -54,7 +54,7 @@ x yum proxy|--xproxy unuse
 
 ### x yum proxy try
 
-Definir um proxy válido apenas para a shell atual
+Definir um proxy válido apenas para o shell atual
 
 
 - **Utilização**:
@@ -65,7 +65,7 @@ x yum proxy|--xproxy try
 
 ### x yum proxy untry
 
-Remover um proxy válido apenas para a shell atual
+Remover um proxy válido apenas para o shell atual
 
 
 - **Utilização**:

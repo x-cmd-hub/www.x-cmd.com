@@ -3,7 +3,7 @@ url: /pt-pt/mod/neo/fetch.md
 ---
 # x neo fetch
 
-Apresentar informações do sistema (comando predefinido)
+Exibir informações do sistema (comando padrão)
 
 ## Utilização
 
@@ -19,28 +19,28 @@ x neo fetch [FLAGS]
 | `--std` | Modo padrão - mostrar informações padrão |
 | `--all` | Modo all - mostrar todas as informações disponíveis |
 | `--llm` | Modo LLM - saída em texto simples adequada para IA |
-| `--ui` | Modo UI - apresentação lado a lado do logótipo e das informações |
-| `--logo` | Especificar o nome do logótipo |
-| `--no-logo` | Desativar a apresentação do logótipo |
-| `--color` | Ativar a saída a cores |
+| `--ui` | Modo UI - exibição lado a lado do logotipo e das informações |
+| `--logo` | Especificar o nome do logotipo |
+| `--no-logo` | Desativar a exibição do logotipo |
+| `--color` | Ativar a saída colorida |
 | `--no-color` | Desativar a saída colorida |
-| `--title` | Apresentar o título (utilizador@host) |
-| `--os` | Apresentar o sistema operativo |
-| `--host` | Apresentar informações do host |
-| `--kernel` | Apresentar a versão do kernel |
-| `--uptime` | Apresentar o tempo de atividade do sistema |
-| `--pkgs` | Apresentar a contagem de pacotes |
-| `--shell` | Apresentar informações da shell |
-| `--resolution` | Apresentar a resolução do ecrã |
-| `--de` | Apresentar o ambiente de trabalho |
-| `--wm` | Apresentar o gestor de janelas |
-| `--wmtheme` | Apresentar o tema do gestor de janelas |
-| `--theme` | Apresentar o tema do GTK |
-| `--icons` | Apresentar o tema de ícones |
-| `--terminal` | Apresentar informações do terminal |
-| `--terminalfont` | Apresentar o tipo de letra do terminal |
-| `--cpu` | Apresentar informações da CPU |
-| `--gpu` | Apresentar informações da GPU |
-| `--memory` | Apresentar a utilização de memória |
+| `--title` | Exibir o título (usuário@host) |
+| `--os` | Exibir o sistema operacional |
+| `--host` | Exibir informações do host |
+| `--kernel` | Exibir a versão do kernel |
+| `--uptime` | Exibir o tempo de atividade do sistema |
+| `--pkgs` | Exibir a contagem de pacotes |
+| `--shell` | Exibir informações do shell |
+| `--resolution` | Exibir a resolução da tela |
+| `--de` | Exibir o ambiente de área de trabalho |
+| `--wm` | Exibir o gerenciador de janelas |
+| `--wmtheme` | Exibir o tema do gerenciador de janelas |
+| `--theme` | Exibir o tema do GTK |
+| `--icons` | Exibir o tema de ícones |
+| `--terminal` | Exibir informações do terminal |
+| `--terminalfont` | Exibir a fonte do terminal |
+| `--cpu` | Exibir informações da CPU |
+| `--gpu` | Exibir informações da GPU |
+| `--memory` | Exibir o uso de memória |
 | `--info` | String de formato de informação personalizada |
-| `--indent` | Definir a indentação do logótipo |
+| `--indent` | Definir a indentação do logotipo |
