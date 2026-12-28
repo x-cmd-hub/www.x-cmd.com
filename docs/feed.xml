@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/blog/</link>
         <description>X-CMD official blog. Sharing CLI tools, dev tips and tech insights.</description>
-        <lastBuildDate>Sun, 27 Dec 2026 03:41:51 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 14:10:13 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,16 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Anthropic Engineer Admits It: Claude's Client Hid a Trojan]]></title>
+            <link>https://www.x-cmd.com/blog/261228-claude-desktop-umber-finch/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/blog/261228-claude-desktop-umber-finch/</guid>
+            <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[An encrypted module unlocks 30 seconds after login: Windows Claude Desktop bundles an encrypted umber-finch.bin. After login it waits 30 seconds... (2026-12-28 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>An encrypted module unlocks 30 seconds after login</strong>: Windows Claude Desktop bundles an encrypted <code>umber-finch.bin</code>. After login it waits 30 seconds, requests a device check token, and only decrypts the code once the server sends the key in its grant.</li><li><strong>It can probe antivirus, ports and input counts</strong>: checks cover system language, hardware ID, disk encryption status, installed antivirus, open local ports and keyboard/mouse event counts over 5 seconds (counts only, no content). An offline sandbox report held 136 fields, while a live session was served 26 checks.</li><li><strong>Officials admitted the test and shut it down</strong>: Addy Osmani of the Claude Code team said it targeted account farms and unauthorized resellers, did not read chats, and was turned off. On December 28 he added that he had not worked on it and pushed to kill it the day he learned of it.</li><li><strong>The privacy policy does not list these checks</strong>: the policy effective December 10 omits antivirus status, open ports and input counts. There is no dedicated toggle, and turning off usage statistics does not stop it.</li><li><strong>Corporate machines face extra risk</strong>: a silently updated, encrypted module is hard to clear through normal software review, and port or antivirus probes can trigger endpoint security alerts.</li></ul><p><a href="https://www.x-cmd.com/blog/261228-claude-desktop-umber-finch/">Read more<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[Claude Code's Creator Spills 12 Private Workflows — and Says a Year Changed Everything]]></title>
             <link>https://www.x-cmd.com/blog/261225-claude-code-12-workflows/</link>
@@ -2999,16 +3009,6 @@
             <pubDate>Fri, 14 Nov 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[OpenAI has released its latest large language model series for ChatGPT, GPT-5.1, which includes GPT-5.1 Instant and GPT-5.1 Thinking. GPT-5.1 Instant... (2025-11-14 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>OpenAI has released its latest large language model series for ChatGPT, GPT-5.1, which includes GPT-5.1 Instant and GPT-5.1 Thinking. GPT-5.1 Instant is designed to be more &quot;warm&quot; and &quot;conversational,&quot; with improved instruction following capabilities. GPT-5.1 Thinking offers enhanced reasoning efficiency and clarity, dynamically adjusting its thinking time based on task complexity. Furthermore, OpenAI has improved ChatGPT's personalization settings, allowing users to more intuitively adjust the model's tone and style, and supports cross-conversation preference settings. The GPT-5.1 series will be gradually rolled out to all users, including free users.</p><p><a href="https://www.x-cmd.com/blog/251114/">Read more<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Heroku Fully Embraces .NET 10 LTS: Zero-Configuration Deployment and a Modernized Development Experience]]></title>
-            <link>https://www.x-cmd.com/blog/251113/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/blog/251113/</guid>
-            <pubDate>Thu, 13 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Heroku has officially announced support for the .NET 10 LTS version, enabling developers to build and run .NET 10 applications on the platform. New... (2025-11-13 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Heroku has officially announced support for the .NET 10 LTS version, enabling developers to build and run .NET 10 applications on the platform. New features like file-based apps and <code>.slnx</code> solution files simplify the deployment process. Heroku CI will also automatically support .NET 10's testing platform. The article emphasizes the stability of .NET 10 as an LTS version and advises developers to plan their migration, providing migration guides and resources.</p><p><a href="https://www.x-cmd.com/blog/251113/">Read more<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

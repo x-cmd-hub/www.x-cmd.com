@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/ko/blog/</link>
         <description>X-CMD 공식 블로그입니다. CLI 도구, 개발 팁, 기술 이야기를 전합니다.</description>
-        <lastBuildDate>Sun, 27 Dec 2026 03:39:29 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 14:07:48 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,16 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/ko/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Anthropic Engineer Admits It: Claude's Client Hid a Trojan]]></title>
+            <link>https://www.x-cmd.com/ko/blog/261228-claude-desktop-umber-finch/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261228-claude-desktop-umber-finch/</guid>
+            <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[An encrypted module unlocks 30 seconds after login: Windows Claude Desktop bundles an encrypted umber-finch.bin. After login it waits 30 seconds... (2026-12-28 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>An encrypted module unlocks 30 seconds after login</strong>: Windows Claude Desktop bundles an encrypted <code>umber-finch.bin</code>. After login it waits 30 seconds, requests a device check token, and only decrypts the code once the server sends the key in its grant.</li><li><strong>It can probe antivirus, ports and input counts</strong>: checks cover system language, hardware ID, disk encryption status, installed antivirus, open local ports and keyboard/mouse event counts over 5 seconds (counts only, no content). An offline sandbox report held 136 fields, while a live session was served 26 checks.</li><li><strong>Officials admitted the test and shut it down</strong>: Addy Osmani of the Claude Code team said it targeted account farms and unauthorized resellers, did not read chats, and was turned off. On December 28 he added that he had not worked on it and pushed to kill it the day he learned of it.</li><li><strong>The privacy policy does not list these checks</strong>: the policy effective December 10 omits antivirus status, open ports and input counts. There is no dedicated toggle, and turning off usage statistics does not stop it.</li><li><strong>Corporate machines face extra risk</strong>: a silently updated, encrypted module is hard to clear through normal software review, and port or antivirus probes can trigger endpoint security alerts.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261228-claude-desktop-umber-finch/">더 읽기<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[Claude Code's Creator Spills 12 Private Workflows — and Says a Year Changed Everything]]></title>
             <link>https://www.x-cmd.com/ko/blog/261225-claude-code-12-workflows/</link>
@@ -1465,12 +1475,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[When an Entire Industry Runs on a Stranger's Weekend]]></title>
+            <title><![CDATA[한 산업 전체가 낯선 사람의 주말 시간 위에 서 있을 때]]></title>
             <link>https://www.x-cmd.com/ko/blog/260809-Code-Free-Time-Costly/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/260809-Code-Free-Time-Costly/</guid>
             <pubDate>Sun, 09 Aug 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[What gets exhausted isn't just code; what keeps code alive is the people behind it who continuously invest their time. Supporting open source isn't... (2026-08-09 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li>What gets exhausted isn't just code; what keeps code alive is the people behind it who continuously invest their time. Supporting open source isn't limited to paying for it—contributing code, providing high-quality feedback, and participating in the community are equally important.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/260809-Code-Free-Time-Costly/">더 읽기<a/></p>]]></content:encoded>
+            <description><![CDATA[무료인 것은 코드이지만, 코드를 계속 존재하게 만든 것은 언제나 코드 자체가 아니라 뒤에서 끊임없이 시간을 쏟아 온 사람들입니다. 오픈소스를 지원하는 방법은 비용 지불만이 아닙니다. 코드 기여, 양질의 피드백, 커뮤니티 참여도 그만큼 중요합니다 (2026-08-09 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li>무료인 것은 코드이지만, 코드를 계속 존재하게 만든 것은 언제나 코드 자체가 아니라 뒤에서 끊임없이 시간을 쏟아 온 사람들입니다. 오픈소스를 지원하는 방법은 비용 지불만이 아닙니다. 코드 기여, 양질의 피드백, 커뮤니티 참여도 그만큼 중요합니다.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/260809-Code-Free-Time-Costly/">더 읽기<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -1485,32 +1495,32 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Google Maps spent 15 years proving that the true moat for an AI product is not the model.]]></title>
+            <title><![CDATA[Google Maps 가 15 년 동안 증명한 것, AI 제품의 진짜 해자는 모델이 아니다]]></title>
             <link>https://www.x-cmd.com/ko/blog/260808-google-map-to-ai/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/260808-google-map-to-ai/</guid>
             <pubDate>Sat, 08 Aug 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[When Google Maps Navigation was released for free in 2009, it caused the market caps of traditional GPS giants to plummet. Its core competitive... (2026-08-08 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li>When Google Maps Navigation was released for free in 2009, it caused the market caps of traditional GPS giants to plummet. Its core competitive advantage lay in turning smartphones into part of the mapping system, using user data feedback to achieve continuous updates and increased accuracy, thereby forming a growth loop where &quot;users use the product while simultaneously helping it grow.&quot; This model has since been emulated by products like Amap, Taobao, and short-video platforms. The article points out that today's AI products face a similar challenge: mere model capabilities are insufficient to form a long-term advantage. The true barrier to entry lies in whether a product can establish a growth loop where users continuously engage and provide feedback to improve the experience.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/260808-google-map-to-ai/">더 읽기<a/></p>]]></content:encoded>
+            <description><![CDATA[2009 년 Google Maps Navigation 이 무료로 공개되면서 전통적인 GPS 거대 기업들의 시가총액이 크게 하락했다. 핵심 경쟁력은 휴대전화를 지도 시스템의 일부로 만들고, 사용자 데이터의 피드백을 통해 지도를 계속 갱신하고 정밀하게 만드는 데 있었다... (2026-08-08 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li>2009 년 Google Maps Navigation 이 무료로 공개되면서 전통적인 GPS 거대 기업들의 시가총액이 크게 하락했다. 핵심 경쟁력은 휴대전화를 지도 시스템의 일부로 만들고, 사용자 데이터의 피드백을 통해 지도를 계속 갱신하고 정밀하게 만드는 데 있었다. 이를 통해 &quot;사용자는 제품을 사용하면서 동시에 제품이 성장하도록 돕는다&quot;는 성장 루프가 형성되었다. 이 모델은 Amap, Taobao, 숏폼 영상 같은 제품들도 따라 했다. 이 글은 오늘날의 AI 제품도 비슷한 문제에 직면해 있다고 지적한다. 모델 능력만으로는 장기적인 우위를 만들기 어렵고, 진짜 장벽은 사용자가 계속 사용하며 데이터를 피드백해 제품 경험을 개선하는 성장 루프를 구축할 수 있는가에 있다.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/260808-google-map-to-ai/">더 읽기<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Don't Obsess Over the "Strongest Tool": Why Cheap Trial and Error Often Changes the World]]></title>
+            <title><![CDATA["가장 강력한 도구"를 맹신하지 마세요: 세상을 실제로 바꾸는 것은 왜 싸고 가벼운 시행착오일까요?]]></title>
             <link>https://www.x-cmd.com/ko/blog/260808-raspberrypi-lowcosttrialanderror/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/260808-raspberrypi-lowcosttrialanderror/</guid>
             <pubDate>Sat, 08 Aug 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[The Raspberry Pi, initially projected to sell 1,000 units, actually sold 70 million. Its success lies in lowering the barrier to technological... (2026-08-08 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li>The Raspberry Pi, initially projected to sell 1,000 units, actually sold 70 million. Its success lies in lowering the barrier to technological experimentation to an extremely low level ($35), enabling more people to learn programming, validate hardware ideas, and set up small services. Similarly, Arduino and 3D printing also expanded the range of participants by reducing complexity or initial manufacturing costs. The article points out that the AI era is no different; the key is whether more people can apply AI to practical scenarios at a low cost. The essence of technological popularization is to reduce participation costs, not blindly pursue the upper limits of capability, because only when experimentation becomes cheap will more innovation and ecosystems emerge.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/260808-raspberrypi-lowcosttrialanderror/">더 읽기<a/></p>]]></content:encoded>
+            <description><![CDATA[Raspberry Pi는 예상 판매량 1000대에서 실제로는 7000만 대가 팔렸고, 그 성공은 기술적 시도의 문턱을 극단적으로 낮춘 데(35달러)에 있습니다. 그래서 더 많은 사람이 프로그래밍을 배우고, 하드웨어 아이디어를 검증하고, 작은 서비스를 구축할 수 있게... (2026-08-08 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li>Raspberry Pi는 예상 판매량 1000대에서 실제로는 7000만 대가 팔렸고, 그 성공은 기술적 시도의 문턱을 극단적으로 낮춘 데(35달러)에 있습니다. 그래서 더 많은 사람이 프로그래밍을 배우고, 하드웨어 아이디어를 검증하고, 작은 서비스를 구축할 수 있게 되었습니다. Arduino와 3D 프린팅도 마찬가지로 복잡성이나 제조 초기 비용을 낮춰 참여자의 범위를 넓혔습니다. 이 글은 AI 시대에도 마찬가지이며, 관건은 더 많은 사람이 낮은 비용으로 AI를 실제 상황에 적용할 수 있는가에 있다고 지적합니다. 기술 보급의 본질은 참여 비용을 낮추는 것이지, 능력의 상한을 끝없이 쫓는 것이 아닙니다. 시도가 싸질 때에만 더 많은 혁신과 생태계가 나타나기 때문입니다.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/260808-raspberrypi-lowcosttrialanderror/">더 읽기<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Open Source's Ultimate Move: Getting Others to Build Around You]]></title>
+            <title><![CDATA[남들이 당신을 중심으로 구축하게 만드는 것, 그것이 오픈소스의 궁극적인 필살기다]]></title>
             <link>https://www.x-cmd.com/ko/blog/260807-ultimate-move-in-open-source/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/260807-ultimate-move-in-open-source/</guid>
             <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[12 years ago, Matt Asay proposed that enterprises should open source their internal software, the core idea being to involve users in improvements... (2026-08-07 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li>12 years ago, Matt Asay proposed that enterprises should open source their internal software, the core idea being to involve users in improvements, turning organizational problems into industry consensus. The popularization of AI has made code replication costs near zero, weakening the traditional advantages of code. Therefore, an open strategy should focus on forming user habits, developer ecosystems, and industry standards, rather than merely code ownership. The most valuable software in the future will be the software ecosystem that connects the most tools, carries the most processes, and is adopted by the most people.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/260807-ultimate-move-in-open-source/">더 읽기<a/></p>]]></content:encoded>
+            <description><![CDATA[12년 전 Matt Asay는 기업이 내부 소프트웨어를 오픈소스화해야 한다고 제안했다. 그 핵심은 사용자가 개선에 참여하게 하고, 한 조직의 문제를 업계 전체의 공동 과제로 바꾸는 데 있다. AI의 보급으로 코드 복제 비용이 0에 가까워지고, 코드 자체의 전통적... (2026-08-07 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li>12년 전 Matt Asay는 기업이 내부 소프트웨어를 오픈소스화해야 한다고 제안했다. 그 핵심은 사용자가 개선에 참여하게 하고, 한 조직의 문제를 업계 전체의 공동 과제로 바꾸는 데 있다. AI의 보급으로 코드 복제 비용이 0에 가까워지고, 코드 자체의 전통적 우위는 약해지고 있다. 따라서 개방 전략은 코드 소유권이 아니라 사용자 습관, 개발자 생태계, 업계 표준의 형성에 초점을 맞춰야 한다. 미래에 가장 가치 있는 소프트웨어는 가장 많은 도구를 연결하고, 가장 많은 프로세스를 담고, 가장 많은 사람이 채택하는 소프트웨어 생태계가 될 것이다.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/260807-ultimate-move-in-open-source/">더 읽기<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -1685,12 +1695,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[The Open Source World, 2024-2026: License Wars Have Redefined "Open Source"]]></title>
+            <title><![CDATA[2024-2026 년 오픈소스 세계, 라이선스 전쟁이 이미 “오픈소스”의 정의를 바꿔 놓았다]]></title>
             <link>https://www.x-cmd.com/ko/blog/260706-dark-side-of-open-source/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/260706-dark-side-of-open-source/</guid>
             <pubDate>Mon, 06 Jul 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Between 2024 and 2026, traditional open-source licenses like MIT/Apache are increasingly being replaced by faux-open licenses such as SSPL, BSL, and... (2026-07-06 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li>Between 2024 and 2026, traditional open-source licenses like MIT/Apache are increasingly being replaced by &quot;faux-open&quot; licenses such as SSPL, BSL, and Elastic License.</li><li>Three forces are driving this: cloud vendors free-riding, AI training copyright disputes, and smaller companies protecting themselves.</li><li>For developers, picking dependencies now means reading the LICENSE file for &quot;competition clauses,&quot; not just glancing at the SPDX identifier.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/260706-dark-side-of-open-source/">더 읽기<a/></p>]]></content:encoded>
+            <description><![CDATA[2024-2026 년, MIT/Apache 같은 전통적인 오픈소스 라이선스가 SSPL, BSL, Elastic License 같은 “유사 오픈소스” 라이선스로 대체되고 있다; 그 뒤에는 클라우드 사업자의 무임승차, AI 학습을 둘러싼 저작권 분쟁, 중소기업의... (2026-07-06 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li>2024-2026 년, MIT/Apache 같은 전통적인 오픈소스 라이선스가 SSPL, BSL, Elastic License 같은 “유사 오픈소스” 라이선스로 대체되고 있다.</li><li>그 뒤에는 클라우드 사업자의 무임승차, AI 학습을 둘러싼 저작권 분쟁, 중소기업의 자기보호라는 세 가지 힘이 작용하고 있다.</li><li>개발자에게는 의존성을 고를 때 SPDX 식별자만 볼 수 없고, LICENSE 안의 “경쟁 조항”을 꼼꼼히 읽어야 한다는 뜻이다.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/260706-dark-side-of-open-source/">더 읽기<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -2999,16 +3009,6 @@
             <pubDate>Fri, 14 Nov 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[OpenAI가 ChatGPT의 최신 모델 시리즈인 GPT-5.1을 출시했으며, GPT-5.1 Instant와 GPT-5.1 Thinking으로 구성됩니다. GPT-5.1 Instant는 더 “따뜻하고” “대화적인” 특성을 지녔으며, 지시 따르기 성능도 개선되었습니다... (2025-11-14 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>OpenAI가 ChatGPT의 최신 모델 시리즈인 GPT-5.1을 출시했으며, GPT-5.1 Instant와 GPT-5.1 Thinking으로 구성됩니다. GPT-5.1 Instant는 더 “따뜻하고” “대화적인” 특성을 지녔으며, 지시 따르기 성능도 개선되었습니다. GPT-5.1 Thinking은 추론 효율과 명료성을 높였고, 작업의 복잡도에 따라 사고 시간을 동적으로 조절할 수 있습니다. 또한 OpenAI는 ChatGPT의 개인화 설정을 강화하여 사용자가 모델의 말투와 스타일을 더 직관적으로 조정하고 대화 간에 걸친 환경 설정을 지원하도록 했습니다. GPT-5.1 시리즈는 무료 사용자를 포함한 모든 사용자에게 순차적으로 제공됩니다.</p><p><a href="https://www.x-cmd.com/ko/blog/251114/">더 읽기<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Heroku, .NET 10 LTS를 완전히 지원: 제로 구성 배포와 현대적 개발의 새로운 경험]]></title>
-            <link>https://www.x-cmd.com/ko/blog/251113/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/251113/</guid>
-            <pubDate>Thu, 13 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Heroku가 .NET 10 LTS 버전 지원을 공식 발표했습니다. 이제 개발자는 Heroku에서 .NET 10 애플리케이션을 빌드하고 실행할 수 있습니다. 새로운 버전에는 파일 기반 앱(file-based apps)과 .slnx 솔루션 파일 등의 기능이 도입되어... (2025-11-13 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Heroku가 .NET 10 LTS 버전 지원을 공식 발표했습니다. 이제 개발자는 Heroku에서 .NET 10 애플리케이션을 빌드하고 실행할 수 있습니다. 새로운 버전에는 파일 기반 앱(file-based apps)과 <code>.slnx</code> 솔루션 파일 등의 기능이 도입되어 배포 절차가 단순해졌습니다. Heroku CI도 .NET 10 테스트 플랫폼을 자동으로 지원합니다. 이 글에서는 .NET 10이 LTS 버전으로서 갖는 안정성을 강조하고, 개발자가 마이그레이션을 계획할 수 있도록Along with 안내 마이그레이션 가이드와 자원을 제공합니다.</p><p><a href="https://www.x-cmd.com/ko/blog/251113/">더 읽기<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

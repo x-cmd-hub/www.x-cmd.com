@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/de/blog/</link>
         <description>Offizieller Blog von X-CMD mit CLI-Tools, Entwicklertipps und technischen Einblicken.</description>
-        <lastBuildDate>Sun, 27 Dec 2026 03:38:43 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 14:07:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,16 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/de/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Anthropic Engineer Admits It: Claude's Client Hid a Trojan]]></title>
+            <link>https://www.x-cmd.com/de/blog/261228-claude-desktop-umber-finch/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261228-claude-desktop-umber-finch/</guid>
+            <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[An encrypted module unlocks 30 seconds after login: Windows Claude Desktop bundles an encrypted umber-finch.bin. After login it waits 30 seconds... (2026-12-28 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>An encrypted module unlocks 30 seconds after login</strong>: Windows Claude Desktop bundles an encrypted <code>umber-finch.bin</code>. After login it waits 30 seconds, requests a device check token, and only decrypts the code once the server sends the key in its grant.</li><li><strong>It can probe antivirus, ports and input counts</strong>: checks cover system language, hardware ID, disk encryption status, installed antivirus, open local ports and keyboard/mouse event counts over 5 seconds (counts only, no content). An offline sandbox report held 136 fields, while a live session was served 26 checks.</li><li><strong>Officials admitted the test and shut it down</strong>: Addy Osmani of the Claude Code team said it targeted account farms and unauthorized resellers, did not read chats, and was turned off. On December 28 he added that he had not worked on it and pushed to kill it the day he learned of it.</li><li><strong>The privacy policy does not list these checks</strong>: the policy effective December 10 omits antivirus status, open ports and input counts. There is no dedicated toggle, and turning off usage statistics does not stop it.</li><li><strong>Corporate machines face extra risk</strong>: a silently updated, encrypted module is hard to clear through normal software review, and port or antivirus probes can trigger endpoint security alerts.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261228-claude-desktop-umber-finch/">Weiterlesen<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[Claude Code's Creator Spills 12 Private Workflows — and Says a Year Changed Everything]]></title>
             <link>https://www.x-cmd.com/de/blog/261225-claude-code-12-workflows/</link>
@@ -1465,12 +1475,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[When an Entire Industry Runs on a Stranger's Weekend]]></title>
+            <title><![CDATA[Wenn eine ganze Branche auf der Wochenendzeit eines Fremden aufgebaut ist]]></title>
             <link>https://www.x-cmd.com/de/blog/260809-Code-Free-Time-Costly/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/260809-Code-Free-Time-Costly/</guid>
             <pubDate>Sun, 09 Aug 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[What gets exhausted isn't just code; what keeps code alive is the people behind it who continuously invest their time. Supporting open source isn't... (2026-08-09 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li>What gets exhausted isn't just code; what keeps code alive is the people behind it who continuously invest their time. Supporting open source isn't limited to paying for it—contributing code, providing high-quality feedback, and participating in the community are equally important.</li></ul><p><a href="https://www.x-cmd.com/de/blog/260809-Code-Free-Time-Costly/">Weiterlesen<a/></p>]]></content:encoded>
+            <description><![CDATA[Kostenlos ist der Code, aber was den Code am Leben hält, war nie der Code selbst, sondern die Menschen, die im Hintergrund ständig Zeit investieren... (2026-08-09 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li>Kostenlos ist der Code, aber was den Code am Leben hält, war nie der Code selbst, sondern die Menschen, die im Hintergrund ständig Zeit investieren. Open Source zu unterstützen heißt nicht nur zu bezahlen — Code beizutragen, hochwertiges Feedback zu geben und sich in der Community zu beteiligen ist genauso wichtig.</li></ul><p><a href="https://www.x-cmd.com/de/blog/260809-Code-Free-Time-Costly/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -1485,32 +1495,32 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Google Maps spent 15 years proving that the true moat for an AI product is not the model.]]></title>
+            <title><![CDATA[Google Maps brauchte 15 Jahre, um zu beweisen: Der eigentliche Burggraben von KI-Produkten ist nicht das Modell]]></title>
             <link>https://www.x-cmd.com/de/blog/260808-google-map-to-ai/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/260808-google-map-to-ai/</guid>
             <pubDate>Sat, 08 Aug 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[When Google Maps Navigation was released for free in 2009, it caused the market caps of traditional GPS giants to plummet. Its core competitive... (2026-08-08 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li>When Google Maps Navigation was released for free in 2009, it caused the market caps of traditional GPS giants to plummet. Its core competitive advantage lay in turning smartphones into part of the mapping system, using user data feedback to achieve continuous updates and increased accuracy, thereby forming a growth loop where &quot;users use the product while simultaneously helping it grow.&quot; This model has since been emulated by products like Amap, Taobao, and short-video platforms. The article points out that today's AI products face a similar challenge: mere model capabilities are insufficient to form a long-term advantage. The true barrier to entry lies in whether a product can establish a growth loop where users continuously engage and provide feedback to improve the experience.</li></ul><p><a href="https://www.x-cmd.com/de/blog/260808-google-map-to-ai/">Weiterlesen<a/></p>]]></content:encoded>
+            <description><![CDATA[Als Google Maps Navigation 2009 kostenlos veröffentlicht wurde, brachte das die Marktwerte der traditionellen GPS-Giganten zum Einsturz. Deren... (2026-08-08 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li>Als Google Maps Navigation 2009 kostenlos veröffentlicht wurde, brachte das die Marktwerte der traditionellen GPS-Giganten zum Einsturz. Deren Kernkompetenz lag darin, das Smartphone zu einem Teil des Kartensystems zu machen und über die Rückmeldung von Nutzerdaten eine laufende Aktualisierung und Präzisierung der Karten zu erreichen – daraus entstand ein Wachstumskreislauf, in dem „Nutzer das Produkt nutzen und gleichzeitig dazu beitragen, dass es wächst“. Dieses Modell wurde auch von Produkten wie Amap, Taobao und Kurzvideo-Plattformen übernommen. Der Artikel weist darauf hin, dass heutige KI-Produkte vor einem ähnlichen Problem stehen: Reine Modellfähigkeiten reichen nicht aus, um einen langfristigen Vorteil zu bilden. Die eigentliche Hürde liegt darin, ob es gelingt, einen Wachstumskreislauf aufzubauen, in dem Nutzer das Produkt dauerhaft nutzen und Daten zurückmelden, die das Produkterlebnis verbessern.</li></ul><p><a href="https://www.x-cmd.com/de/blog/260808-google-map-to-ai/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Don't Obsess Over the "Strongest Tool": Why Cheap Trial and Error Often Changes the World]]></title>
+            <title><![CDATA[Glauben Sie nicht an „das stärkste Werkzeug“: Warum es oft das billige Ausprobieren ist, das die Welt wirklich verändert?]]></title>
             <link>https://www.x-cmd.com/de/blog/260808-raspberrypi-lowcosttrialanderror/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/260808-raspberrypi-lowcosttrialanderror/</guid>
             <pubDate>Sat, 08 Aug 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[The Raspberry Pi, initially projected to sell 1,000 units, actually sold 70 million. Its success lies in lowering the barrier to technological... (2026-08-08 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li>The Raspberry Pi, initially projected to sell 1,000 units, actually sold 70 million. Its success lies in lowering the barrier to technological experimentation to an extremely low level ($35), enabling more people to learn programming, validate hardware ideas, and set up small services. Similarly, Arduino and 3D printing also expanded the range of participants by reducing complexity or initial manufacturing costs. The article points out that the AI era is no different; the key is whether more people can apply AI to practical scenarios at a low cost. The essence of technological popularization is to reduce participation costs, not blindly pursue the upper limits of capability, because only when experimentation becomes cheap will more innovation and ecosystems emerge.</li></ul><p><a href="https://www.x-cmd.com/de/blog/260808-raspberrypi-lowcosttrialanderror/">Weiterlesen<a/></p>]]></content:encoded>
+            <description><![CDATA[Vom erwarteten Absatz von 1000 Stück auf tatsächlich 70 Millionen: Der Erfolg des Raspberry Pi liegt darin, dass er die Hürde für technisches... (2026-08-08 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li>Vom erwarteten Absatz von 1000 Stück auf tatsächlich 70 Millionen: Der Erfolg des Raspberry Pi liegt darin, dass er die Hürde für technisches Ausprobieren extrem niedrig hält (35 US-Dollar), sodass mehr Menschen Programmieren lernen, Hardware-Ideen überprüfen und kleine Dienste aufbauen können. Ähnlich haben Arduino und der 3D-Druck den Kreis der Beteiligten erweitert, indem sie Komplexität oder die Kosten der frühen Fertigungsphase gesenkt haben. Der Artikel weist darauf hin, dass dies im KI-Zeitalter ebenso gilt und dass es entscheidend ist, ob mehr Menschen KI kostengünstig in realen Szenarien einsetzen können. Das Wesen der Technologieverbreitung besteht darin, die Beteiligungskosten zu senken, nicht darin, die Obergrenze der Leistungsfähigkeit immer weiter zu steigern – denn nur wenn Ausprobieren billig wird, entstehen mehr Innovationen und Ökosysteme.</li></ul><p><a href="https://www.x-cmd.com/de/blog/260808-raspberrypi-lowcosttrialanderror/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Open Source's Ultimate Move: Getting Others to Build Around You]]></title>
+            <title><![CDATA[Andere dazu bringen, um dich herum zu bauen – der ultimative Trumpf von Open Source]]></title>
             <link>https://www.x-cmd.com/de/blog/260807-ultimate-move-in-open-source/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/260807-ultimate-move-in-open-source/</guid>
             <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[12 years ago, Matt Asay proposed that enterprises should open source their internal software, the core idea being to involve users in improvements... (2026-08-07 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li>12 years ago, Matt Asay proposed that enterprises should open source their internal software, the core idea being to involve users in improvements, turning organizational problems into industry consensus. The popularization of AI has made code replication costs near zero, weakening the traditional advantages of code. Therefore, an open strategy should focus on forming user habits, developer ecosystems, and industry standards, rather than merely code ownership. The most valuable software in the future will be the software ecosystem that connects the most tools, carries the most processes, and is adopted by the most people.</li></ul><p><a href="https://www.x-cmd.com/de/blog/260807-ultimate-move-in-open-source/">Weiterlesen<a/></p>]]></content:encoded>
+            <description><![CDATA[Vor 12 Jahren schlug Matt Asay vor, dass Unternehmen ihre interne Software öffnen; der Kern dabei ist, die Nutzer an der Weiterentwicklung zu... (2026-08-07 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li>Vor 12 Jahren schlug Matt Asay vor, dass Unternehmen ihre interne Software öffnen; der Kern dabei ist, die Nutzer an der Weiterentwicklung zu beteiligen und aus dem Problem einer Organisation einen Konsens der ganzen Branche zu machen. Die Verbreitung von KI drückt die Kosten für das Kopieren von Code gegen null, der klassische Codevorteil schrumpft, und eine offene Strategie sollte deshalb auf Nutzungsgewohnheiten, Entwicklerökosystem und Branchenstandards zielen – nicht allein auf den Besitz des Codes. Die wertvollste Software der Zukunft wird das Ökosystem sein, das die meisten Werkzeuge verbindet, die meisten Abläufe trägt und von den meisten Menschen genutzt wird.</li></ul><p><a href="https://www.x-cmd.com/de/blog/260807-ultimate-move-in-open-source/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -1685,12 +1695,12 @@
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[The Open Source World, 2024-2026: License Wars Have Redefined "Open Source"]]></title>
+            <title><![CDATA[Die Open-Source-Welt 2024-2026: Der Lizenzkrieg hat die Definition von „Open Source“ bereits verändert]]></title>
             <link>https://www.x-cmd.com/de/blog/260706-dark-side-of-open-source/</link>
             <guid isPermaLink="false">https://www.x-cmd.com/de/blog/260706-dark-side-of-open-source/</guid>
             <pubDate>Mon, 06 Jul 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Between 2024 and 2026, traditional open-source licenses like MIT/Apache are increasingly being replaced by faux-open licenses such as SSPL, BSL, and... (2026-07-06 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li>Between 2024 and 2026, traditional open-source licenses like MIT/Apache are increasingly being replaced by &quot;faux-open&quot; licenses such as SSPL, BSL, and Elastic License.</li><li>Three forces are driving this: cloud vendors free-riding, AI training copyright disputes, and smaller companies protecting themselves.</li><li>For developers, picking dependencies now means reading the LICENSE file for &quot;competition clauses,&quot; not just glancing at the SPDX identifier.</li></ul><p><a href="https://www.x-cmd.com/de/blog/260706-dark-side-of-open-source/">Weiterlesen<a/></p>]]></content:encoded>
+            <description><![CDATA[2024-2026 werden klassische Open-Source-Lizenzen wie MIT/Apache zunehmend durch „Pseudo-Open-Source“-Lizenzen wie SSPL, BSL oder Elastic License... (2026-07-06 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li>2024-2026 werden klassische Open-Source-Lizenzen wie MIT/Apache zunehmend durch „Pseudo-Open-Source“-Lizenzen wie SSPL, BSL oder Elastic License ersetzt.</li><li>Dahinter stecken drei Kräfte: Cloud-Anbieter, die sich kostenlos bedienen, der Streit um Urheberrechte beim KI-Training und die Selbstabsicherung kleiner und mittlerer Unternehmen.</li><li>Für Entwickler heißt das: Bei der Auswahl einer Abhängigkeit reicht der Blick auf den SPDX-Identifier nicht aus – man muss die „Wettbewerbsklauseln“ in der LICENSE genau lesen.</li></ul><p><a href="https://www.x-cmd.com/de/blog/260706-dark-side-of-open-source/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -2999,16 +3009,6 @@
             <pubDate>Fri, 14 Nov 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[OpenAI hat die neueste Modellreihe von ChatGPT veröffentlicht, GPT-5.1, bestehend aus GPT-5.1 Instant und GPT-5.1 Thinking. GPT-5.1 Instant ist... (2025-11-14 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>OpenAI hat die neueste Modellreihe von ChatGPT veröffentlicht, GPT-5.1, bestehend aus GPT-5.1 Instant und GPT-5.1 Thinking. GPT-5.1 Instant ist „wärmer“ und „gesprächiger“ und verfügt über eine verbesserte Befolgung von Anweisungen. GPT-5.1 Thinking hingegen bietet mehr Effizienz und Klarheit beim Reasoning und passt die Denkzeit dynamisch an die Komplexität der Aufgabe an. Darüber hinaus hat OpenAI die Personalisierungseinstellungen von ChatGPT erweitert, sodass Nutzer den Ton und Stil des Modells intuitiver anpassen und Einstellungen über Konversationen hinweg beibehalten können. Die GPT-5.1-Reihe wird nach und nach für alle Nutzer freigeschaltet, einschließlich kostenloser Nutzer.</p><p><a href="https://www.x-cmd.com/de/blog/251114/">Weiterlesen<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Heroku setzt konsequent auf .NET 10 LTS: Zero-Config-Deployment und ein modernes Entwicklungserlebnis]]></title>
-            <link>https://www.x-cmd.com/de/blog/251113/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/251113/</guid>
-            <pubDate>Thu, 13 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Heroku hat offiziell die Unterstützung für .NET 10 LTS angekündigt. Entwickler können jetzt .NET 10-Anwendungen auf Heroku erstellen und ausführen... (2025-11-13 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Heroku hat offiziell die Unterstützung für .NET 10 LTS angekündigt. Entwickler können jetzt .NET 10-Anwendungen auf Heroku erstellen und ausführen. Die neue Version bringt Funktionen wie dateibasierte Apps (file-based apps) und <code>.slnx</code>-Solution-Dateien mit sich und vereinfacht damit den Deployment-Prozess. Heroku CI unterstützt außerdem automatisch die Testplattform von .NET 10. Der Artikel betont die Stabilität von .NET 10 als LTS-Version, rät Entwicklern zur Planung der Migration und liefert einen Migrationsleitfaden sowie Ressourcen.</p><p><a href="https://www.x-cmd.com/de/blog/251113/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
