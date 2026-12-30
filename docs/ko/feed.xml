@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/ko/blog/</link>
         <description>X-CMD 공식 블로그입니다. CLI 도구, 개발 팁, 기술 이야기를 전합니다.</description>
-        <lastBuildDate>Wed, 30 Dec 2026 04:43:19 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 13:23:46 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,36 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/ko/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Anthropic Spent $8.7M on Open-Source Scans and Got 85,077 Bug Reports]]></title>
+            <link>https://www.x-cmd.com/ko/blog/261230-anthropic-oss-scanner-85k-reports/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261230-anthropic-oss-scanner-85k-reports/</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[$8.7M across 594 open-source projects: Anthropic's OSS Scanner, launched in October 2026, spent about $8.7 million in API fees over roughly two... (2026-12-30 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>$8.7M across 594 open-source projects</strong>: Anthropic's OSS Scanner, launched in October 2026, spent about $8.7 million in API fees over roughly two months and sent maintainers 85,077 reports. By December 15, issues tied to 21,337 of those reports had been fixed (~25%).</li><li><strong>12,253 were rated High or Critical (14%)</strong>: reports fall into Critical, High, Medium, Low and Other Bugs. Because Other Bugs includes ordinary code issues and hardening suggestions, 85,077 reports do not equal 85,077 confirmed security vulnerabilities.</li><li><strong>84% came with a Claude-reviewed patch</strong>: 71,199 reports included at least one patch that passed a second agent's review. Among merged fixes, 17% used Claude's patch as-is, 49% with minor edits and 34% heavily modified or rewritten. Unmodified Claude patches resolved issues without new regressions 85% of the time versus 62% for maintainer-written ones — a comparison that may reflect problem difficulty.</li><li><strong>Strong but sample-only expert checks</strong>: external experts reviewed 100 recent High/Critical reports and found 99 met coordinated vulnerability disclosure (CVD) standards (the remaining one was a real but already-public flaw). Severity ratings matched experts on 78% of 186 checked issues.</li><li><strong>What the money buys</strong>: paid by Anthropic's Defender Advantage Fund, cost averages ~$79 per report or ~$550 for High/Critical ones, covering verification, patch generation and review, deduplication and rating across more than ten stages. Anthropic says the pipeline is not yet cost-optimized.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261230-anthropic-oss-scanner-85k-reports/">더 읽기<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Urgent Fix: 26-Year-Old Linux Flaw Affects All Major Distributions]]></title>
+            <link>https://www.x-cmd.com/ko/blog/261230-glibc-cve-2026-136270-lpe/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261230-glibc-cve-2026-136270-lpe/</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A 26-year-old glibc privilege escalation flaw: CVE-2026-136270 (CVSS 3.1 score 7.8 High, rated Important by Red Hat) affects glibc 2.2 through 2.44... (2026-12-30 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>A 26-year-old glibc privilege escalation flaw</strong>: CVE-2026-136270 (CVSS 3.1 score 7.8 High, rated Important by Red Hat) affects <code>glibc 2.2</code> through <code>2.44</code>, putting Ubuntu, Debian, RHEL, Fedora, Amazon Linux and other major distributions at risk. An attacker with a regular account can escalate to root without the root password.</li><li><strong>Local escalation, not direct remote exploitation</strong>: an attacker must first gain a foothold as an unprivileged user — via weak passwords, phishing, a web application flaw or a compromised CI/CD pipeline. So far there is no reliable evidence of large-scale in-the-wild exploitation or mass data breaches.</li><li><strong>Seven legacy steps combine into one chain</strong>: from environment-variable filtering gaps and UTF-7 length rewriting to gettext dropping lengths and an <code>fprintf</code> format string, each piece looks benign alone but forms a memory-write primitive together. With an AI agent, Wakefield researchers verified root on Debian 12 in about two hours.</li><li><strong>Patches require reloads or reboots</strong>: running processes may still use the old glibc mapped in memory, so services or whole machines must be restarted after upgrading. Container base images and CI/CD environments need rebuilding too. CentOS 7 and RHEL 7 are end-of-life with no standard official patches.</li><li><strong>Three priorities for ops teams</strong>: install your distribution's official glibc update, confirm key processes have loaded the fixed library, and tighten regular accounts, setuid binaries and SSH/web entry points. Isolate and restrict older systems you cannot upgrade yet.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261230-glibc-cve-2026-136270-lpe/">더 읽기<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Slow Internet and Banned Accounts: Hackers Are Selling Your Home Broadband]]></title>
+            <link>https://www.x-cmd.com/ko/blog/261230-residential-proxy-broadband-ip-risk/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/261230-residential-proxy-broadband-ip-risk/</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Home broadband is a sellable identity: residential proxy services pool household IPs and rent them out by traffic or time. Requests look like... (2026-12-30 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Home broadband is a sellable identity</strong>: residential proxy services pool household IPs and rent them out by traffic or time. Requests look like ordinary residents browsing, making them harder to flag than datacenter IPs.</li><li><strong>Exit nodes are not always opt-in</strong>: preloaded TV boxes, third-party SDKs in free apps, pirated software and poisoned updates, and leftover autostart services from bandwidth-sharing tools can all turn a connection into a proxy node without the owner's knowledge.</li><li><strong>How big 911 S5 was</strong>: according to May 2024 DOJ and FBI notices, 911 S5 involved over 19 million infected IP addresses across more than 190 countries and regions, with estimated fraud losses exceeding $5.9 billion.</li><li><strong>Abuse comes back to haunt you</strong>: if your exit IP is used for malicious requests, it gets flagged, and your own browsing can hit more CAPTCHAs and access blocks.</li><li><strong>Four checks plus network isolation</strong>: watch late-night uploads, look for unknown autostart items and certificates, compare on cellular data, and separate IoT gear from your main computer with a guest network or VLAN.</li></ul><p><a href="https://www.x-cmd.com/ko/blog/261230-residential-proxy-broadband-ip-risk/">더 읽기<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[Anthropic Engineer Admits It: Claude's Client Hid a Trojan]]></title>
             <link>https://www.x-cmd.com/ko/blog/261228-claude-desktop-umber-finch/</link>
@@ -2979,36 +3009,6 @@
             <pubDate>Mon, 17 Nov 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[AMD GAIA 프로젝트가 v0.13.0 버전을 출시하며 강력한 AI 코딩 어시스턴트인 GAIA Code Agent와 Docker Agent를 도입했습니다. 또한 에이전트 아키텍처를 리팩터링하여 API, MCP, CLI 등 다양한 방식으로 노출할 수 있게 되어... (2025-11-17 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>AMD GAIA 프로젝트가 v0.13.0 버전을 출시하며 강력한 AI 코딩 어시스턴트인 GAIA Code Agent와 Docker Agent를 도입했습니다. 또한 에이전트 아키텍처를 리팩터링하여 API, MCP, CLI 등 다양한 방식으로 노출할 수 있게 되어 GAIA의 확장성과 통합 능력이 크게 강화되었습니다. 더 스마트하고 자동화된 개발 워크플로를 구축하기 위한 기반을 마련했습니다.</p><p><a href="https://www.x-cmd.com/ko/blog/251117/">더 읽기<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[TIOBE Index 2025년 11월 보고서: C#와 Java의 치열한 경쟁, 누가 1위를 차지할까?]]></title>
-            <link>https://www.x-cmd.com/ko/blog/251116/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/251116/</guid>
-            <pubDate>Sun, 16 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[TIOBE Index 2025년 11월 보고서에 따르면 C#가 빠르게 상승하면서 Java와의 격차를 1% 미만으로 좁혔고, TIOBE Index에서 최초로 Java를 추월해 가장 인기 있는 언어가 될 가능성을 품고 있다. Python의 성장세는 둔화됐지만 C와... (2025-11-16 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>TIOBE Index 2025년 11월 보고서에 따르면 C#가 빠르게 상승하면서 Java와의 격차를 1% 미만으로 좁혔고, TIOBE Index에서 최초로 Java를 추월해 가장 인기 있는 언어가 될 가능성을 품고 있다. Python의 성장세는 둔화됐지만 C와 C++는 변동이 큰 순위를 보였다. TIOBE Index는 검색 엔진 결과를 분석해 프로그래밍 언어의 인기도를 측정하며, 개발자와 기업이 기술 관련 결정을 내리는 데 도움을 주는 것을 목표로 한다. 그러나 일부 전문가들은 이 지표의 신뢰성에 의문을 제기하며, 방법론에 편향이 있을 수 있다고 지적하고 RedMonk와 같은 다른 포괄적인 인기도 지표를 권고하고 있다.</p><p><a href="https://www.x-cmd.com/ko/blog/251116/">더 읽기<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[RHEL 10.1 살펴보기: 오프라인 AI 어시스턴트, 편리한 AI 액셀러레이터, 그리고 더 혁신적인 업그레이드]]></title>
-            <link>https://www.x-cmd.com/ko/blog/251115/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/251115/</guid>
-            <pubDate>Sat, 15 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Red Hat Enterprise Linux 10.1(RHEL 10.1)이 출시되었습니다. 이번 버전에는 오프라인 AI 어시스턴트 지원(Red Hat Satellite 구독 필요), AI 액셀러레이터 드라이버의 가용성과 호환성 대폭 향상(NVIDIA, AMD... (2025-11-15 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Red Hat Enterprise Linux 10.1(RHEL 10.1)이 출시되었습니다. 이번 버전에는 오프라인 AI 어시스턴트 지원(Red Hat Satellite 구독 필요), AI 액셀러레이터 드라이버의 가용성과 호환성 대폭 향상(NVIDIA, AMD, Intel 지원), 이미지 모드의 다운타임 감소를 위한 &quot;소프트 재부팅&quot; 기능 도입, 재현 가능한 컨테이너 빌드 등 여러 중요한 변경 사항이 포함됩니다. 또한 Go, LLVM, Rust, GCC, .NET, Valkey, Node.js 등 주요 개발 도구 세트가 업데이트되었으며, 양자 이후 암호화(PQC) 지원이 강화되고 RHEL 이미지 빌딩 프로세스도 간소화되었습니다.</p><p><a href="https://www.x-cmd.com/ko/blog/251115/">더 읽기<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[대화의 새 시대: OpenAI GPT-5.1 출시, ChatGPT가 인간의 감정을 더 잘 “이해”]]></title>
-            <link>https://www.x-cmd.com/ko/blog/251114/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/ko/blog/251114/</guid>
-            <pubDate>Fri, 14 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[OpenAI가 ChatGPT의 최신 모델 시리즈인 GPT-5.1을 출시했으며, GPT-5.1 Instant와 GPT-5.1 Thinking으로 구성됩니다. GPT-5.1 Instant는 더 “따뜻하고” “대화적인” 특성을 지녔으며, 지시 따르기 성능도 개선되었습니다... (2025-11-14 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>OpenAI가 ChatGPT의 최신 모델 시리즈인 GPT-5.1을 출시했으며, GPT-5.1 Instant와 GPT-5.1 Thinking으로 구성됩니다. GPT-5.1 Instant는 더 “따뜻하고” “대화적인” 특성을 지녔으며, 지시 따르기 성능도 개선되었습니다. GPT-5.1 Thinking은 추론 효율과 명료성을 높였고, 작업의 복잡도에 따라 사고 시간을 동적으로 조절할 수 있습니다. 또한 OpenAI는 ChatGPT의 개인화 설정을 강화하여 사용자가 모델의 말투와 스타일을 더 직관적으로 조정하고 대화 간에 걸친 환경 설정을 지원하도록 했습니다. GPT-5.1 시리즈는 무료 사용자를 포함한 모든 사용자에게 순차적으로 제공됩니다.</p><p><a href="https://www.x-cmd.com/ko/blog/251114/">더 읽기<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

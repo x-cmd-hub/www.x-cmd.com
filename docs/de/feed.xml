@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://www.x-cmd.com/de/blog/</link>
         <description>Offizieller Blog von X-CMD mit CLI-Tools, Entwicklertipps und technischen Einblicken.</description>
-        <lastBuildDate>Wed, 30 Dec 2026 04:42:28 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 13:23:13 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,36 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © Edwin.JH.Lee</copyright>
         <atom:link href="https://www.x-cmd.com/de/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Anthropic Spent $8.7M on Open-Source Scans and Got 85,077 Bug Reports]]></title>
+            <link>https://www.x-cmd.com/de/blog/261230-anthropic-oss-scanner-85k-reports/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261230-anthropic-oss-scanner-85k-reports/</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[$8.7M across 594 open-source projects: Anthropic's OSS Scanner, launched in October 2026, spent about $8.7 million in API fees over roughly two... (2026-12-30 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>$8.7M across 594 open-source projects</strong>: Anthropic's OSS Scanner, launched in October 2026, spent about $8.7 million in API fees over roughly two months and sent maintainers 85,077 reports. By December 15, issues tied to 21,337 of those reports had been fixed (~25%).</li><li><strong>12,253 were rated High or Critical (14%)</strong>: reports fall into Critical, High, Medium, Low and Other Bugs. Because Other Bugs includes ordinary code issues and hardening suggestions, 85,077 reports do not equal 85,077 confirmed security vulnerabilities.</li><li><strong>84% came with a Claude-reviewed patch</strong>: 71,199 reports included at least one patch that passed a second agent's review. Among merged fixes, 17% used Claude's patch as-is, 49% with minor edits and 34% heavily modified or rewritten. Unmodified Claude patches resolved issues without new regressions 85% of the time versus 62% for maintainer-written ones — a comparison that may reflect problem difficulty.</li><li><strong>Strong but sample-only expert checks</strong>: external experts reviewed 100 recent High/Critical reports and found 99 met coordinated vulnerability disclosure (CVD) standards (the remaining one was a real but already-public flaw). Severity ratings matched experts on 78% of 186 checked issues.</li><li><strong>What the money buys</strong>: paid by Anthropic's Defender Advantage Fund, cost averages ~$79 per report or ~$550 for High/Critical ones, covering verification, patch generation and review, deduplication and rating across more than ten stages. Anthropic says the pipeline is not yet cost-optimized.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261230-anthropic-oss-scanner-85k-reports/">Weiterlesen<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Urgent Fix: 26-Year-Old Linux Flaw Affects All Major Distributions]]></title>
+            <link>https://www.x-cmd.com/de/blog/261230-glibc-cve-2026-136270-lpe/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261230-glibc-cve-2026-136270-lpe/</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A 26-year-old glibc privilege escalation flaw: CVE-2026-136270 (CVSS 3.1 score 7.8 High, rated Important by Red Hat) affects glibc 2.2 through 2.44... (2026-12-30 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>A 26-year-old glibc privilege escalation flaw</strong>: CVE-2026-136270 (CVSS 3.1 score 7.8 High, rated Important by Red Hat) affects <code>glibc 2.2</code> through <code>2.44</code>, putting Ubuntu, Debian, RHEL, Fedora, Amazon Linux and other major distributions at risk. An attacker with a regular account can escalate to root without the root password.</li><li><strong>Local escalation, not direct remote exploitation</strong>: an attacker must first gain a foothold as an unprivileged user — via weak passwords, phishing, a web application flaw or a compromised CI/CD pipeline. So far there is no reliable evidence of large-scale in-the-wild exploitation or mass data breaches.</li><li><strong>Seven legacy steps combine into one chain</strong>: from environment-variable filtering gaps and UTF-7 length rewriting to gettext dropping lengths and an <code>fprintf</code> format string, each piece looks benign alone but forms a memory-write primitive together. With an AI agent, Wakefield researchers verified root on Debian 12 in about two hours.</li><li><strong>Patches require reloads or reboots</strong>: running processes may still use the old glibc mapped in memory, so services or whole machines must be restarted after upgrading. Container base images and CI/CD environments need rebuilding too. CentOS 7 and RHEL 7 are end-of-life with no standard official patches.</li><li><strong>Three priorities for ops teams</strong>: install your distribution's official glibc update, confirm key processes have loaded the fixed library, and tighten regular accounts, setuid binaries and SSH/web entry points. Isolate and restrict older systems you cannot upgrade yet.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261230-glibc-cve-2026-136270-lpe/">Weiterlesen<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Slow Internet and Banned Accounts: Hackers Are Selling Your Home Broadband]]></title>
+            <link>https://www.x-cmd.com/de/blog/261230-residential-proxy-broadband-ip-risk/</link>
+            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/261230-residential-proxy-broadband-ip-risk/</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Home broadband is a sellable identity: residential proxy services pool household IPs and rent them out by traffic or time. Requests look like... (2026-12-30 · X-CMD Blog)]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Home broadband is a sellable identity</strong>: residential proxy services pool household IPs and rent them out by traffic or time. Requests look like ordinary residents browsing, making them harder to flag than datacenter IPs.</li><li><strong>Exit nodes are not always opt-in</strong>: preloaded TV boxes, third-party SDKs in free apps, pirated software and poisoned updates, and leftover autostart services from bandwidth-sharing tools can all turn a connection into a proxy node without the owner's knowledge.</li><li><strong>How big 911 S5 was</strong>: according to May 2024 DOJ and FBI notices, 911 S5 involved over 19 million infected IP addresses across more than 190 countries and regions, with estimated fraud losses exceeding $5.9 billion.</li><li><strong>Abuse comes back to haunt you</strong>: if your exit IP is used for malicious requests, it gets flagged, and your own browsing can hit more CAPTCHAs and access blocks.</li><li><strong>Four checks plus network isolation</strong>: watch late-night uploads, look for unknown autostart items and certificates, compare on cellular data, and separate IoT gear from your main computer with a guest network or VLAN.</li></ul><p><a href="https://www.x-cmd.com/de/blog/261230-residential-proxy-broadband-ip-risk/">Weiterlesen<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[Anthropic Engineer Admits It: Claude's Client Hid a Trojan]]></title>
             <link>https://www.x-cmd.com/de/blog/261228-claude-desktop-umber-finch/</link>
@@ -2979,36 +3009,6 @@
             <pubDate>Mon, 17 Nov 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Das AMD-GAIA-Projekt hat die Version v0.13.0 veröffentlicht. Sie führt den leistungsfähigen KI-Coding-Assistenten GAIA Code Agent sowie den Docker... (2025-11-17 · X-CMD Blog)]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Das AMD-GAIA-Projekt hat die Version v0.13.0 veröffentlicht. Sie führt den leistungsfähigen KI-Coding-Assistenten GAIA Code Agent sowie den Docker Agent ein und refaktoriert die Agent-Architektur so, dass diese über mehrere Kanäle wie API, MCP und CLI bereitgestellt werden kann. Damit werden Skalierbarkeit und Integrationsfähigkeit von GAIA erheblich erweitert und die Grundlage für intelligentere, stärker automatisierte Entwicklungsworkflows gelegt.</p><p><a href="https://www.x-cmd.com/de/blog/251117/">Weiterlesen<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[TIOBE-Index November 2025: Ein erbitterter Wettkampf zwischen C# und Java – wer wird den Spitzenplatz erringen?]]></title>
-            <link>https://www.x-cmd.com/de/blog/251116/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/251116/</guid>
-            <pubDate>Sun, 16 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Der TIOBE-Index im November 2025 zeigt einen rasanten Aufstieg von C#, wodurch sich der Abstand zu Java auf weniger als 1 % verringert. Dadurch... (2025-11-16 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Der TIOBE-Index im November 2025 zeigt einen rasanten Aufstieg von C#, wodurch sich der Abstand zu Java auf weniger als 1 % verringert. Dadurch könnte C# Java im TIOBE-Index erstmals als beliebteste Sprache überholen. Pythons Wachstum hat sich verlangsamt, während C und C++ schwankende Platzierungen verzeichnen. Der TIOBE-Index misst die Beliebtheit von Programmiersprachen durch die Auswertung von Suchmaschinenergebnissen und soll Entwicklern sowie Unternehmen bei technologischen Entscheidungen helfen. Allerdings wurde die Zuverlässigkeit des Index von einigen Experten infrage gestellt, die vermuten, dass seine Methodik verzerrt sein könnte, und alternative, umfassendere Beliebtheitsmesswerte wie RedMonk empfehlen.</p><p><a href="https://www.x-cmd.com/de/blog/251116/">Weiterlesen<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[RHEL 10.1 erkundet: Offline-KI-Assistent, komfortable KI-Beschleuniger und weitere innovative Upgrades]]></title>
-            <link>https://www.x-cmd.com/de/blog/251115/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/251115/</guid>
-            <pubDate>Sat, 15 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Red Hat Enterprise Linux 10.1 (RHEL 10.1) wurde veröffentlicht und bringt mehrere significantische Updates mit: Unterstützung für einen... (2025-11-15 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Red Hat Enterprise Linux 10.1 (RHEL 10.1) wurde veröffentlicht und bringt mehrere significantische Updates mit: Unterstützung für einen Offline-KI-Assistenten (erfordert ein Red Hat Satellite-Abonnement), deutlich verbesserte Verfügbarkeit und Kompatibilität von Treibern für KI-Beschleuniger (unterstützt NVIDIA, AMD und Intel), die Einführung einer Funktion für „Soft Reboot“ im Image Mode zur Minimierung von Ausfallzeiten sowie reproduzierbare Container-Builds. Darüber hinaus wurden zentrale Entwicklungstoolsets wie Go, LLVM, Rust, GCC, .NET, Valkey und Node.js aktualisiert, die Unterstützung für Post-Quanten-Kryptografie (PQC) wurde verstärkt und der RHEL Image-Building-Prozess vereinfacht.</p><p><a href="https://www.x-cmd.com/de/blog/251115/">Weiterlesen<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Eine neue Ära der Unterhaltung: OpenAI GPT-5.1 ist da, ChatGPT versteht menschliche Emotionen besser]]></title>
-            <link>https://www.x-cmd.com/de/blog/251114/</link>
-            <guid isPermaLink="false">https://www.x-cmd.com/de/blog/251114/</guid>
-            <pubDate>Fri, 14 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[OpenAI hat die neueste Modellreihe von ChatGPT veröffentlicht, GPT-5.1, bestehend aus GPT-5.1 Instant und GPT-5.1 Thinking. GPT-5.1 Instant ist... (2025-11-14 · X-CMD Blog)]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>OpenAI hat die neueste Modellreihe von ChatGPT veröffentlicht, GPT-5.1, bestehend aus GPT-5.1 Instant und GPT-5.1 Thinking. GPT-5.1 Instant ist „wärmer“ und „gesprächiger“ und verfügt über eine verbesserte Befolgung von Anweisungen. GPT-5.1 Thinking hingegen bietet mehr Effizienz und Klarheit beim Reasoning und passt die Denkzeit dynamisch an die Komplexität der Aufgabe an. Darüber hinaus hat OpenAI die Personalisierungseinstellungen von ChatGPT erweitert, sodass Nutzer den Ton und Stil des Modells intuitiver anpassen und Einstellungen über Konversationen hinweg beibehalten können. Die GPT-5.1-Reihe wird nach und nach für alle Nutzer freigeschaltet, einschließlich kostenloser Nutzer.</p><p><a href="https://www.x-cmd.com/de/blog/251114/">Weiterlesen<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://www.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
