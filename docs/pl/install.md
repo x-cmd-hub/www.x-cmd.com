@@ -311,6 +311,7 @@ x install <package>
 - [terminal-bench](/pl/terminal-bench): Benchmark dla agentów AI w środowiskach terminala (wymaga git i Dockera)
 - [terminalGPT](/pl/terminalgpt): Używaj GPT w stylu ChatGPT w swoim terminalu
 - [tgpt](/pl/tgpt): tgpt to wieloplatformowe narzędzie wiersza poleceń (CLI), które pozwala korzystać z chatbotów AI w terminalu bez kluczy API.
+- [thunderbolt](/pl/thunderbolt): Otwartoźródłowy, jednoplikowy agent AI terminala od Thunderbirda (thunderbolt) – uruchamiaj bash, read, write, edit i webfetch wprost z terminala i używaj własnych modeli Anthropic, OpenAI, Google czy xAI; to wersja wiersza poleceń otwartoźródłowego obszaru roboczego AI Thunderbolt
 - [tlm](/pl/tlm): Lokalny Copilot CLI, napędzany przez Ollama. 💻🦙
 - [tmuxwatch](/pl/tmuxwatch): Prosty TUI do śledzenia sesji tmux
 - [tokscale](/pl/tokscale): tokscale śledzi zużycie tokenów i koszty w agentach programistycznych AI – Claude Code, Codex, Cursor, Gemini CLI, OpenCode i wielu innych – w terminalowym TUI, z dziennymi raportami kosztów i opcjonalnym globalnym rankingiem.
@@ -375,6 +376,7 @@ x install <package>
 - [flameshot](/pl/flameshot): Potężne, ale łatwe w obsłudze oprogramowanie do zrzutów ekranu
 - [immich](/pl/immich): Wydajne, samodzielnie hostowane rozwiązanie do zarządzania zdjęciami i wideo
 - [iterm2](/pl/iterm2): iTerm2 to emulator terminala dla Mac OS X, który potrafi niezwykłe rzeczy.
+- [jasper](/pl/jasper): Elastyczny i potężny czytnik issue dla GitHuba — czytaj, śledź i odkrywaj aktywne issue
 - [lunacy](/pl/lunacy): Bezpłatne oprogramowanie do projektowania, które dzięki narzędziom AI i wbudowanej grafice utrzymuje Twój rytm
 - [notesmd-cli](/pl/notesmd-cli): Zewnętrzne CLI do zarządzania notatkami Obsidian bez uruchamiania Obsidiana (dawniej Obsidian CLI)
 - [onedrive-cli](/pl/onedrive-cli): Zewnętrzny klient open source dla OneDrive Personal działający w wierszu poleceń, wieloplatformowy
@@ -533,6 +535,7 @@ x install <package>
 
 - [ansible](/pl/ansible): Ansible to radykalnie prosta platforma automatyzacji IT, która ułatwia wdrażanie i utrzymanie aplikacji oraz systemów
 - [awsesh](/pl/awsesh): Menedżer sesji i poświadczeń AWS oraz SDK
+- [cf](/pl/cf): Agentyczne CLI dla całego API Cloudflare — zarządzaj Workers, D1, R2, KV, Pages i nie tylko z terminala
 - [cloudlist](/pl/cloudlist): Cloudlist to narzędzie multi-cloud, które pobiera zasoby od dostawców chmury i utrzymuje scentralizowaną listę zasobów w wielu chmurach przy minimalnym nakładzie konfiguracji
 - [cueitup](/pl/cueitup): Przeglądaj wiadomości w kolejce AWS SQS w prosty i przemyślany sposób
 - [gws](/pl/gws): Google Workspace CLI — jedno narzędzie wiersza poleceń dla Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin i nie tylko. Dynamicznie budowane z Google Discovery Service. Zawiera umiejętności agentów AI.
@@ -1666,6 +1669,7 @@ x install <package>
 - [q](/pl/q): Mały wiersz poleceń klient DNS obsługujący UDP, TCP, DoT, DoH, DoQ i ODoH
 - [qdns](/pl/qdns): Mały i bogaty w funkcje wiersz poleceń klient DNS obsługujący UDP, TCP, DoT, DoH, DoQ i ODoH
 - [quien](/pl/quien): Lepszy zestaw narzędzi do whois i analizy domen
+- [rstream-go](/pl/rstream-go): Tunele wychodzące do publicznego lub prywatnego dostępu do usług lokalnych. CLI zawiera również WebTTY do zdalnego dostępu do terminala oraz serwer MCP dla agentów kodujących.
 - [rustnet](/pl/rustnet): Monitorowanie sieci per proces dla terminala z głęboką inspekcją pakietów. Wiele platform, w piaskownicy.
 - [serviceman](/pl/serviceman): Zarządzanie usługami na różnych platformach dla Mac, Linux i Windows
 - [shadowsocks-rust](/pl/shadowsocks-rust): Shadowsocks to szybki proxy tunelowy, który pomaga omijać zapory sieciowe
@@ -2481,6 +2485,7 @@ x install <package>
 - [rustfs-cli](/pl/rustfs-cli): Klient wiersza poleceń zgodny z S3 napisany w Rust
 - [rustfs](/pl/rustfs): Wysokowydajny rozproszony system magazynowania obiektów zbudowany w Rust
 - [serve](/pl/serve): Udostępnia statyczne witryny, aplikacje jednostronicowe oraz zasoby (HTML, JavaScript, CSS i obrazy)
+- [sumimi](/pl/sumimi): Samodzielnie hostowana analityka WWW na DuckDB - jeden plik binarny i jeden katalog instancji, 57,5× mniejszy dysk niż Umami, z API HTTP zgodnym z Umami
 - [tomcat](/pl/tomcat): Apache Tomcat
 - [zola](/pl/zola): Szybki generator stron statycznych w jednym pliku binarnym z wszystkimi funkcjami wbudowanymi
 

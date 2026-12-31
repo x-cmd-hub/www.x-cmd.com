@@ -311,6 +311,7 @@ x install <package>
 - [terminal-bench](/terminal-bench): a benchmark for ai agents in terminal environments (requires git and Docker)
 - [terminalGPT](/terminalgpt): Get GPT like chatGPT on your terminal
 - [tgpt](/tgpt): tgpt is a cross-platform command-line interface (CLI) tool that allows you to use AI chatbot in your Terminal without requiring API keys.
+- [thunderbolt](/thunderbolt): The open-source single-binary terminal AI agent from Thunderbird (thunderbolt) - drive bash, read, write, edit and webfetch straight from your terminal and bring your own Anthropic, OpenAI, Google or xAI models; it is the command-line end of the open-source Thunderbolt AI workspace
 - [tlm](/tlm): Local CLI Copilot, powered by Ollama. 💻🦙
 - [tmuxwatch](/tmuxwatch): A simple TUI to watch tmux sessions
 - [tokscale](/tokscale): tokscale tracks token usage and spend across AI coding agents — Claude Code, Codex, Cursor, Gemini CLI, OpenCode and dozens more — in a terminal TUI, with per-day cost reports and an optional global leaderboard.
@@ -375,6 +376,7 @@ x install <package>
 - [flameshot](/flameshot): Powerful yet simple to use screenshot software
 - [immich](/immich): High performance self-hosted photo and video management solution
 - [iterm2](/iterm2): iTerm2 is a terminal emulator for Mac OS X that does amazing things.
+- [jasper](/jasper): A flexible and powerful issue reader for GitHub
 - [lunacy](/lunacy): Free design software that keeps your flow with AI tools and built-in graphics
 - [notesmd-cli](/notesmd-cli): Third-party CLI for managing Obsidian notes without running Obsidian (formerly Obsidian CLI)
 - [onedrive-cli](/onedrive-cli): Open-source third-party command-line client for OneDrive Personal, cross-platform
@@ -533,6 +535,7 @@ x install <package>
 
 - [ansible](/ansible): Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain
 - [awsesh](/awsesh): An AWS session and credential manager and SDK ✨
+- [cf](/cf): The agentic CLI for the entire Cloudflare API - manage Workers, D1, R2, KV, Pages and more from the terminal
 - [cloudlist](/cloudlist): Cloudlist is a multi-cloud tool for getting Assets from Cloud Providers, maintaining a centralized list of assets across multiple clouds with very little configuration efforts
 - [cueitup](/cueitup): Inspect messages in an AWS SQS queue in a simple and deliberate manner
 - [gws](/gws): Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin, and more. Dynamically built from Google Discovery Service. Includes AI agent skills.
@@ -1666,6 +1669,7 @@ x install <package>
 - [q](/q): A tiny command line DNS client with support for UDP, TCP, DoT, DoH, DoQ and ODoH
 - [qdns](/qdns): A tiny and feature-rich command line DNS client with support for UDP, TCP, DoT, DoH, DoQ, and ODoH
 - [quien](/quien): A better whois and domain intelligence toolkit
+- [rstream-go](/rstream-go): Outbound tunnels for public or private access to local services. The CLI includes WebTTY for remote terminal access and an MCP server for coding agents.
 - [rustnet](/rustnet): Per-process network monitoring for your terminal with deep packet inspection. Cross-platform, sandboxed.
 - [serviceman](/serviceman): Cross-platform service management for Mac, Linux, and Windows
 - [shadowsocks-rust](/shadowsocks-rust): shadowsocks is a fast tunnel proxy that helps you bypass firewalls
@@ -2481,6 +2485,7 @@ x install <package>
 - [rustfs-cli](/rustfs-cli): A S3-compatible command-line client written in Rust
 - [rustfs](/rustfs): A high-performance, distributed object storage system built in Rust
 - [serve](/serve): Serve static sites, single-page apps and assets (HTML, JavaScript, CSS, and images)
+- [sumimi](/sumimi): Self-hosted web analytics on DuckDB - one binary and one instance directory, 57.5x less disk than Umami, with an Umami-compatible HTTP API
 - [tomcat](/tomcat): Apache Tomcat
 - [zola](/zola): A fast static site generator in a single binary with everything built-in
 

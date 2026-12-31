@@ -311,6 +311,7 @@ x install <package>
 - [terminal-bench](/pt-pt/terminal-bench): Um benchmark para agentes de IA em ambientes de terminal (requer git e Docker)
 - [terminalGPT](/pt-pt/terminalgpt): Tem um GPT ao estilo do ChatGPT no teu terminal
 - [tgpt](/pt-pt/tgpt): O tgpt é uma ferramenta de interface de linha de comandos (CLI) multiplataforma que permite usar um chatbot de IA no teu terminal sem precisar de chaves de API.
+- [thunderbolt](/pt-pt/thunderbolt): Agente de IA de terminal num único ficheiro e de código aberto da Thunderbird (thunderbolt) — execute bash, read, write, edit e webfetch diretamente a partir do terminal e use os seus próprios modelos da Anthropic, OpenAI, Google ou xAI; é o lado de linha de comandos do espaço de trabalho de IA de código aberto Thunderbolt
 - [tlm](/pt-pt/tlm): Copilot de CLI local, com tecnologia Ollama. 💻🦙
 - [tmuxwatch](/pt-pt/tmuxwatch): Uma TUI simples para acompanhar sessões do tmux
 - [tokscale](/pt-pt/tokscale): O tokscale acompanha a utilização de tokens e os gastos em agentes de programação com IA — Claude Code, Codex, Cursor, Gemini CLI, OpenCode e dezenas de outros — numa TUI de terminal, com relatórios de custos diários e uma classificação global opcional.
@@ -375,6 +376,7 @@ x install <package>
 - [flameshot](/pt-pt/flameshot): Software de captura de ecrã poderoso e fácil de usar
 - [immich](/pt-pt/immich): Solução de gestão de fotografias e vídeos auto-hospedada e de alto desempenho
 - [iterm2](/pt-pt/iterm2): O iTerm2 é um emulador de terminal para Mac OS X que faz coisas incríveis.
+- [jasper](/pt-pt/jasper): Um leitor de issues flexível e poderoso para o GitHub — leia, acompanhe e descubra issues ativas
 - [lunacy](/pt-pt/lunacy): Software de design gratuito que mantém o teu ritmo com ferramentas de IA e gráficos integrados
 - [notesmd-cli](/pt-pt/notesmd-cli): CLI de terceiros para gerir notas do Obsidian sem abrir o Obsidian (antigo Obsidian CLI)
 - [onedrive-cli](/pt-pt/onedrive-cli): Cliente de linha de comandos de terceiros e código aberto para OneDrive Personal, multiplataforma
@@ -533,6 +535,7 @@ x install <package>
 
 - [ansible](/pt-pt/ansible): O Ansible é uma plataforma de automatização de TI radicalmente simples que facilita a implementação e a manutenção das tuas aplicações e sistemas
 - [awsesh](/pt-pt/awsesh): Um gestor de sessões e credenciais da AWS e um SDK ✨
+- [cf](/pt-pt/cf): A CLI agêntica para toda a API da Cloudflare — faça a gestão de Workers, D1, R2, KV, Pages e mais a partir do terminal
 - [cloudlist](/pt-pt/cloudlist): Cloudlist é uma ferramenta multicloud para obter ativos de providers de cloud, mantendo uma lista centralizada de ativos em várias clouds com muito pouco esforço de configuração
 - [cueitup](/pt-pt/cueitup): Inspeciona mensagens numa fila AWS SQS de forma simples e intencional
 - [gws](/pt-pt/gws): Google Workspace CLI — uma única ferramenta de linha de comandos para Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin e muito mais. Construída dinamicamente a partir do Google Discovery Service. Inclui competências para agentes de IA.
@@ -1666,6 +1669,7 @@ x install <package>
 - [q](/pt-pt/q): Um pequeno cliente DNS de linha de comandos com suporte para UDP, TCP, DoT, DoH, DoQ e ODoH
 - [qdns](/pt-pt/qdns): Um cliente DNS de linha de comandos pequeno e repleto de funcionalidades, com suporte a UDP, TCP, DoT, DoH, DoQ e ODoH
 - [quien](/pt-pt/quien): Um conjunto de ferramentas melhor para whois e inteligência de domínios
+- [rstream-go](/pt-pt/rstream-go): Túneis de saída para acesso público ou privado a serviços locais. A CLI também inclui WebTTY para acesso remoto a terminais e um servidor MCP para agentes de programação.
 - [rustnet](/pt-pt/rustnet): Monitorização de rede por processo para o teu terminal com inspeção profunda de pacotes. Multiplataforma, em sandbox.
 - [serviceman](/pt-pt/serviceman): Gestão de serviços multiplataforma para Mac, Linux e Windows
 - [shadowsocks-rust](/pt-pt/shadowsocks-rust): Shadowsocks é um proxy de túnel rápido que te ajuda a contornar firewalls
@@ -2481,6 +2485,7 @@ x install <package>
 - [rustfs-cli](/pt-pt/rustfs-cli): Cliente de linha de comandos compatível com S3 escrito em Rust
 - [rustfs](/pt-pt/rustfs): Um sistema de armazenamento de objetos distribuído e de alto desempenho construído em Rust
 - [serve](/pt-pt/serve): Serve sites estáticos, aplicações de página única e recursos (HTML, JavaScript, CSS e imagens)
+- [sumimi](/pt-pt/sumimi): Análise web auto-hospedada sobre DuckDB: um único binário e um único diretório de instância, 57,5× menos disco que o Umami, com uma API HTTP compatível com o Umami
 - [tomcat](/pt-pt/tomcat): Apache Tomcat
 - [zola](/pt-pt/zola): Um gerador rápido de sites estáticos num único binário com tudo embebido
 

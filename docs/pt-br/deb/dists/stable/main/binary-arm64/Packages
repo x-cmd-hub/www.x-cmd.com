@@ -1,0 +1,45 @@
+Package: spinip
+Architecture: arm64
+Version: 0.5.0
+Priority: optional
+Section: utils
+Maintainer: Li Junhao <l@x-cmd.com>
+Filename: pool/main/s/spinip/spinip_0.5.0_arm64.deb
+Size: 440612
+MD5sum: 156eae6635a83770a295adf005b7ab42
+SHA1: 2ff5c86d1974d608c72ad2d09289ec5307620749
+SHA256: 1ce563a089a357dcf563ad8ebe7c90e16b6d83aa04833b403b8dc9d2616c4fe5
+SHA512: 98db7078dbf8cfb4bb11093dfcff41129443d62be16fa36a02c30be76c478e5402071ada134f9137cebc9f2d144777fd95a1c35be2c6a9210d559c8e6037bcc4
+Homepage: https://www.x-cmd.com
+Description: Speed-pin the fastest edge IPs into /etc/hosts
+
+Package: token-actuary
+Architecture: arm64
+Version: 0.1.2
+Priority: optional
+Section: utils
+Maintainer: Li Junhao <l@x-cmd.com>
+Filename: pool/main/t/token-actuary/token-actuary_0.1.2_arm64.deb
+Size: 3371716
+MD5sum: 44393f2088997ecba6e45953a06db441
+SHA1: a9ccf011af6954fb84d931dae743cac817a2730a
+SHA256: aabfbfc30cb1f6dca399ec0a31832a82e6fdb131bd31f804edd2edfce91ab5dc
+SHA512: 1c3e8dc44ee73a2f049a9e0a5b2045177bbf5badc1663f28678b562db474e9280ef15f160238c9497fdb1eeaa2d09641fb582117a3339d08cae530d9d943a65d
+Homepage: https://www.x-cmd.com
+Description: Audit LLM API tokens and usage
+
+Package: zhhz
+Architecture: arm64
+Version: 0.8.4
+Priority: optional
+Section: utils
+Maintainer: Li Junhao <l@x-cmd.com>
+Filename: pool/main/z/zhhz/zhhz_0.8.4_arm64.deb
+Size: 590584
+MD5sum: 884101af101c956b3e9c80274666030f
+SHA1: d95ebd38c7dc19bec159dfb660e93936639e9cae
+SHA256: cd613e3ed86e2f169f4d04a8390718dbadb181b294b54f72dd510dcdfc71f397
+SHA512: 1d1d17eb583fe998e544853f99e54c29bf921c9710a045ee65d07a6fbd0d1a0c75ed9b2f1bb947c8e1344fc5d71504440979f234c3f0fb3cc58a73f0c2d52a9a
+Homepage: https://www.x-cmd.com
+Description: Simplified/Traditional Chinese conversion
+

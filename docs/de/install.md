@@ -311,6 +311,7 @@ x install <package>
 - [terminal-bench](/de/terminal-bench): Ein Benchmark für KI-Agenten in Terminalumgebungen (benötigt git und Docker)
 - [terminalGPT](/de/terminalgpt): Nutze GPT wie ChatGPT direkt in deinem Terminal
 - [tgpt](/de/tgpt): tgpt ist ein plattformübergreifendes Kommandozeilen-Tool (CLI), mit dem du einen KI-Chatbot in deinem Terminal nutzen kannst, ganz ohne API-Schlüssel.
+- [thunderbolt](/de/thunderbolt): Der quelloffene Single-Binary-Terminal-KI-Agent von Thunderbird (thunderbolt) – steuern Sie bash, read, write, edit und webfetch direkt aus dem Terminal und nutzen Sie eigene Modelle von Anthropic, OpenAI, Google oder xAI; er ist die Kommandozeilen-Seite des quelloffenen KI-Arbeitsbereichs Thunderbolt
 - [tlm](/de/tlm): Lokaler CLI-Copilot, angetrieben von Ollama. 💻🦙
 - [tmuxwatch](/de/tmuxwatch): Eine einfache TUI zum Beobachten von tmux-Sitzungen
 - [tokscale](/de/tokscale): tokscale erfasst Token-Verbrauch und Kosten über KI-Coding-Agenten hinweg – Claude Code, Codex, Cursor, Gemini CLI, OpenCode und Dutzende mehr – in einem Terminal-TUI, mit täglichen Kostenberichten und einer optionalen globalen Rangliste.
@@ -375,6 +376,7 @@ x install <package>
 - [flameshot](/de/flameshot): Leistungsstarke, dennoch einfach zu bedienende Screenshot-Software
 - [immich](/de/immich): Hochleistungsfähige Self-Hosted-Lösung zur Verwaltung von Fotos und Videos
 - [iterm2](/de/iterm2): iTerm2 ist ein Terminalemulator für Mac OS X, der erstaunliche Dinge kann.
+- [jasper](/de/jasper): Ein flexibler und leistungsstarker Issue-Reader für GitHub – Issues lesen, verfolgen und entdecken
 - [lunacy](/de/lunacy): Kostenlose Designsoftware, die Ihren Flow mit KI-Werkzeugen und integrierter Grafik am Laufen hält
 - [notesmd-cli](/de/notesmd-cli): CLI eines Drittanbieters zum Verwalten von Obsidian-Notizen, ohne dass Obsidian läuft (früher Obsidian CLI)
 - [onedrive-cli](/de/onedrive-cli): Quelloffener Kommandozeilen-Client eines Drittanbieters für OneDrive Personal, plattformübergreifend
@@ -533,6 +535,7 @@ x install <package>
 
 - [ansible](/de/ansible): Ansible ist eine radikal einfache IT-Automatisierungsplattform, die das Bereitstellen und Warten Ihrer Anwendungen und Systeme erleichtert
 - [awsesh](/de/awsesh): AWS-Sitzungs- und Anmeldeinformationsverwaltung und SDK
+- [cf](/de/cf): Die agentische CLI für die gesamte Cloudflare-API – verwalten Sie Workers, D1, R2, KV, Pages und mehr vom Terminal aus
 - [cloudlist](/de/cloudlist): Cloudlist ist ein Multi-Cloud-Werkzeug, das Assets von Cloud-Anbietern abruft und mit sehr geringem Konfigurationsaufwand eine zentrale Asset-Liste über mehrere Clouds hinweg verwaltet
 - [cueitup](/de/cueitup): Nachrichten in einer AWS SQS-Warteschlange auf einfache und durchdachte Weise inspizieren
 - [gws](/de/gws): Google Workspace CLI — ein Kommandozeilen-Werkzeug für Drive, Gmail, Kalender, Tabellen, Docs, Chat, Admin und mehr. Dynamisch aus dem Google Discovery Service erzeugt. Enthält KI-Agenten-Skills.
@@ -1666,6 +1669,7 @@ x install <package>
 - [q](/de/q): Ein winziger DNS-Client für die Kommandozeile mit Unterstützung für UDP, TCP, DoT, DoH, DoQ und ODoH
 - [qdns](/de/qdns): Ein winziger, funktionsreicher DNS-Client für die Kommandozeile mit Unterstützung für UDP, TCP, DoT, DoH, DoQ und ODoH
 - [quien](/de/quien): Ein besseres Toolkit für whois und Domain-Intelligence
+- [rstream-go](/de/rstream-go): Ausgehende Tunnel für öffentlichen oder privaten Zugriff auf lokale Dienste. Die CLI enthält außerdem WebTTY für Remote-Terminalzugriff und einen MCP-Server für agentische Coding-Tools.
 - [rustnet](/de/rustnet): Prozessbezogenes Netzwerk-Monitoring für Ihr Terminal mit Deep Packet Inspection. Plattformübergreifend, sandboxed.
 - [serviceman](/de/serviceman): Plattformübergreifende Dienstverwaltung für Mac, Linux und Windows
 - [shadowsocks-rust](/de/shadowsocks-rust): Shadowsocks ist ein schneller Tunnel-Proxy, mit dem Sie Firewalls umgehen können
@@ -2481,6 +2485,7 @@ x install <package>
 - [rustfs-cli](/de/rustfs-cli): Ein in Rust geschriebener S3-kompatibler Kommandozeilen-Client
 - [rustfs](/de/rustfs): Ein in Rust entwickeltes, hochleistungsfähiges verteiltes Objektspeichersystem
 - [serve](/de/serve): Liefert statische Websites, Single-Page-Apps und Assets (HTML, JavaScript, CSS und Bilder) aus
+- [sumimi](/de/sumimi): Selbst gehostete Web-Analytics auf DuckDB - eine Binärdatei und ein Instanzverzeichnis, 57,5× weniger Plattenplatz als Umami, mit einer zu Umami kompatiblen HTTP-API
 - [tomcat](/de/tomcat): Apache Tomcat
 - [zola](/de/zola): Ein schneller Generator für statische Websites in einer einzigen Binärdatei mit allem eingebaut
 

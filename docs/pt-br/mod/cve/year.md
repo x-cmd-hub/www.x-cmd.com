@@ -1,0 +1,38 @@
+---
+url: /pt-br/mod/cve/year.md
+---
+# x cve year
+
+Navegar pelos CVEs publicados em um determinado ano
+
+## Exemplo
+
+Transmitir todos os CVE publicados em 2024 (TSV bruto)
+
+```sh
+x cve year --tsv 2024
+```
+
+Apenas CVEs com pontuação CVSS ≥ 9
+
+```sh
+x cve year --tsv 2024 --score 9
+```
+
+Filtrar linhas cujo cve / ghsa / desc contenha 'chromium' (sem distinção entre maiúsculas e minúsculas)
+
+```sh
+x cve year --tsv 2024 --grep chromium
+```
+
+Transmitir três anos de uma vez
+
+```sh
+x cve year --tsv 2023 2024 2025
+```
+
+## Uso
+
+```sh
+x cve year
+```

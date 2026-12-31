@@ -311,6 +311,7 @@ x install <package>
 - [terminal-bench](/es/terminal-bench): Un benchmark para agentes de IA en entornos de terminal (requiere git y Docker)
 - [terminalGPT](/es/terminalgpt): Obtén GPT como ChatGPT en tu terminal
 - [tgpt](/es/tgpt): tgpt es una herramienta de interfaz de línea de comandos (CLI) multiplataforma que te permite usar un chatbot de IA en tu terminal sin necesidad de claves de API.
+- [thunderbolt](/es/thunderbolt): El agente de IA de terminal en un único archivo y de código abierto de Thunderbird (thunderbolt) – ejecuta bash, read, write, edit y webfetch desde la terminal y usa tus propios modelos de Anthropic, OpenAI, Google o xAI; es el lado de línea de comandos del espacio de trabajo de IA Thunderbolt
 - [tlm](/es/tlm): Copilot de CLI local, impulsado por Ollama. 💻🦙
 - [tmuxwatch](/es/tmuxwatch): Una TUI sencilla para observar sesiones de tmux
 - [tokscale](/es/tokscale): tokscale rastrea el uso de tokens y el gasto en agentes de programación con IA — Claude Code, Codex, Cursor, Gemini CLI, OpenCode y muchos más — en una TUI de terminal, con informes de coste diarios y una clasificación global opcional.
@@ -375,6 +376,7 @@ x install <package>
 - [flameshot](/es/flameshot): Software de capturas de pantalla potente y fácil de usar
 - [immich](/es/immich): Solución de gestión de fotos y vídeos autohospedada y de alto rendimiento
 - [iterm2](/es/iterm2): iTerm2 es un emulador de terminal para Mac OS X que hace cosas sorprendentes.
+- [jasper](/es/jasper): Un lector de incidencias flexible y potente para GitHub – lee, sigue y descubre incidencias activas
 - [lunacy](/es/lunacy): Software de diseño gratuito que mantiene tu ritmo con herramientas de IA y gráficos integrados
 - [notesmd-cli](/es/notesmd-cli): CLI de terceros para gestionar notas de Obsidian sin ejecutar Obsidian (antes Obsidian CLI)
 - [onedrive-cli](/es/onedrive-cli): Cliente de línea de comandos de código abierto y de terceros para OneDrive Personal, multiplataforma
@@ -533,6 +535,7 @@ x install <package>
 
 - [ansible](/es/ansible): Ansible es una plataforma de automatización de TI radicalmente simple que facilita el despliegue y el mantenimiento de sus aplicaciones y sistemas
 - [awsesh](/es/awsesh): Un gestor de sesión y credenciales de AWS y un SDK
+- [cf](/es/cf): La CLI agéntica para toda la API de Cloudflare – gestione Workers, D1, R2, KV, Pages y más desde la terminal
 - [cloudlist](/es/cloudlist): Cloudlist es una herramienta multinube para obtener activos de proveedores de nube, que mantiene una lista centralizada de activos en varias nubes con muy poco esfuerzo de configuración
 - [cueitup](/es/cueitup): Inspecciona mensajes en una cola de AWS SQS de forma simple y deliberada
 - [gws](/es/gws): Google Workspace CLI: una única herramienta de línea de comandos para Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin y más. Se genera dinámicamente a partir de Google Discovery Service. Incluye habilidades de agentes de IA.
@@ -1666,6 +1669,7 @@ x install <package>
 - [q](/es/q): Un diminuto cliente DNS de línea de comandos compatible con UDP, TCP, DoT, DoH, DoQ y ODoH
 - [qdns](/es/qdns): Un cliente DNS de línea de comandos diminuto y lleno de funciones, compatible con UDP, TCP, DoT, DoH, DoQ y ODoH
 - [quien](/es/quien): Un mejor conjunto de herramientas para whois e inteligencia de dominios
+- [rstream-go](/es/rstream-go): Túneles salientes para el acceso público o privado a servicios locales. La CLI también incluye WebTTY para el acceso remoto al terminal y un servidor MCP para agentes de programación.
 - [rustnet](/es/rustnet): Supervisión de red por proceso para tu terminal con inspección profunda de paquetes. Multiplataforma, en entorno aislado.
 - [serviceman](/es/serviceman): Gestión de servicios multiplataforma para Mac, Linux y Windows
 - [shadowsocks-rust](/es/shadowsocks-rust): Shadowsocks es un proxy de túnel rápido que te ayuda a sortear firewalls
@@ -2481,6 +2485,7 @@ x install <package>
 - [rustfs-cli](/es/rustfs-cli): Cliente de línea de comandos compatible con S3 escrito en Rust
 - [rustfs](/es/rustfs): Sistema de almacenamiento de objetos distribuido y de alto rendimiento construido en Rust
 - [serve](/es/serve): Sirve sitios web estáticos, aplicaciones de una sola página y recursos (HTML, JavaScript, CSS e imágenes)
+- [sumimi](/es/sumimi): Analítica web autoalojada sobre DuckDB: un único binario y un único directorio de instancia, 57,5 veces menos disco que Umami, con una API HTTP compatible con Umami
 - [tomcat](/es/tomcat): Apache Tomcat
 - [zola](/es/zola): Un rápido generador de sitios estáticos en un único binario con todo integrado
 

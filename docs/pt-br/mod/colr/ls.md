@@ -1,0 +1,12 @@
+---
+url: /pt-br/mod/colr/ls.md
+---
+# x colr ls
+
+Encontra cores semelhantes à cor de 8 cores ou 256 cores especificada
+
+## Uso
+
+```sh
+x colr ls
+```

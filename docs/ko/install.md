@@ -311,6 +311,7 @@ x install <package>
 - [terminal-bench](/ko/terminal-bench): 터미널 환경에서의 AI 에이전트 벤치마크 (git와 Docker 필요)
 - [terminalGPT](/ko/terminalgpt): 터미널에서 ChatGPT처럼 GPT를 사용하세요
 - [tgpt](/ko/tgpt): tgpt은 API 키 없이 터미널에서 AI 챗봇을 사용할 수 있게 해주는 크로스 플랫폼 명령줄 인터페이스(CLI) 도구입니다.
+- [thunderbolt](/ko/thunderbolt): Thunderbird의 오픈 소스 단일 바이너리 터미널 AI 에이전트(thunderbolt) — bash, read, write, edit, webfetch를 터미널에서 바로 구동하고 Anthropic, OpenAI, Google, xAI 등 원하는 모델을 연결하세요. 오픈 소스 AI 워크스페이스 Thunderbolt의 명령줄 버전입니다
 - [tlm](/ko/tlm): Ollama를 기반으로 한 로컬 CLI Copilot. 💻🦙
 - [tmuxwatch](/ko/tmuxwatch): tmux 세션을 관찰하기 위한 간단한 TUI
 - [tokscale](/ko/tokscale): tokscale는 터미널 TUI에서 Claude Code, Codex, Cursor, Gemini CLI, OpenCode 등 수십 개 AI 코딩 에이전트의 토큰 사용량과 비용을 추적하며, 일일 비용 보고와 선택적 글로벌 리더보드를 제공합니다.
@@ -375,6 +376,7 @@ x install <package>
 - [flameshot](/ko/flameshot): 강력하면서도 사용하기 쉬운 스크린샷 소프트웨어
 - [immich](/ko/immich): 고성능 셀프호스팅 사진 및 동영상 관리 솔루션
 - [iterm2](/ko/iterm2): iTerm2는 Mac OS X용 터미널 에뮬레이터로 놀라운 일을 할 수 있습니다.
+- [jasper](/ko/jasper): GitHub을 위한 유연하고 강력한 이슈 리더 — 활성 이슈를 자유롭게 조합해 읽고 추적하세요
 - [lunacy](/ko/lunacy): AI 도구와 내장 그래픽으로 작업 흐름을 유지하는 무료 디자인 소프트웨어
 - [notesmd-cli](/ko/notesmd-cli): Obsidian을 실행하지 않고 Obsidian 노트를 관리하는 서드파티 CLI(이전 이름 Obsidian CLI)
 - [onedrive-cli](/ko/onedrive-cli): OneDrive Personal용 오픈소스 서드파티 명령줄 클라이언트, 크로스 플랫폼 지원
@@ -533,6 +535,7 @@ x install <package>
 
 - [ansible](/ko/ansible): Ansible는 애플리케이션과 시스템의 배포 및 유지 관리를 훨씬 쉽게 만들어 주는 매우 단순한 IT 자동화 플랫폼입니다
 - [awsesh](/ko/awsesh): AWS 세션 및 자격 증명 관리자이자 SDK
+- [cf](/ko/cf): Cloudflare API 전체를 위한 에이전트형 CLI — 터미널에서 Workers, D1, R2, KV, Pages 등을 관리하세요
 - [cloudlist](/ko/cloudlist): Cloudlist는 클라우드 제공업체에서 자산을 가져오는 멀티 클라우드 도구로, 매우 적은 설정 작업만으로 여러 클라우드에 걸친 중앙화된 자산 목록을 유지합니다
 - [cueitup](/ko/cueitup): 간결하고도 명료한 방식으로 AWS SQS 큐의 메시지를 살펴봅니다
 - [gws](/ko/gws): Google Workspace CLI — Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin 등을 위한 단일 명령줄 도구입니다. Google Discovery Service에서 동적으로 생성되며 AI 에이전트 스킬을 포함합니다.
@@ -1666,6 +1669,7 @@ x install <package>
 - [q](/ko/q): UDP, TCP, DoT, DoH, DoQ, ODoH를 지원하는 작은 명령줄 DNS 클라이언트.
 - [qdns](/ko/qdns): UDP, TCP, DoT, DoH, DoQ, ODoH를 지원하는 작고 기능이 풍부한 명령줄 DNS 클라이언트.
 - [quien](/ko/quien): whois와 도메인 인텔리전스를 위한 더 나은 도구 모음.
+- [rstream-go](/ko/rstream-go): 로컬 서비스에 공개 또는 비공개로 접근하기 위한 아웃바운드 터널. CLI에는 원격 터미널용 WebTTY와 코딩 에이전트용 MCP 서버가 포함되어 있습니다.
 - [rustnet](/ko/rustnet): 딥 패킷 인스펙션을 제공하는 터미널용 프로세스별 네트워크 모니터링. 크로스 플랫폼, 샌드박스 지원.
 - [serviceman](/ko/serviceman): Mac, Linux, Windows를 위한 크로스 플랫폼 서비스 관리.
 - [shadowsocks-rust](/ko/shadowsocks-rust): Shadowsocks는 방화벽을 우회하도록 도와주는 빠른 터널 프록시입니다
@@ -2481,6 +2485,7 @@ x install <package>
 - [rustfs-cli](/ko/rustfs-cli): Rust로 작성된 S3 호환 명령줄 클라이언트
 - [rustfs](/ko/rustfs): Rust로 구축된 고성능 분산 객체 스토리지 시스템
 - [serve](/ko/serve): 정적 사이트, 단일 페이지 애플리케이션, 자산(HTML, JavaScript, CSS, 이미지)을 제공합니다
+- [sumimi](/ko/sumimi): DuckDB 기반 셀프 호스팅 웹 분석 - 바이너리 하나와 인스턴스 디렉터리 하나, Umami보다 57.5배 적은 디스크, Umami 호환 HTTP API
 - [tomcat](/ko/tomcat): Apache Tomcat
 - [zola](/ko/zola): 모든 기능이 내장된 단일 바이너리 기반의 빠른 정적 사이트 생성기
 

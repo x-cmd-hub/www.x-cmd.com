@@ -1,0 +1,68 @@
+---
+url: /pt-br/mod/gpu.md
+---
+# x gpu
+
+Ferramenta de GPU com três modos (sum/info/stat), multiplataforma com formato de saída unificado
+
+
+::: tip
+Quer uma visão completa? `x gpu` combina info (capacidades de hardware) e stat (carga ao vivo)
+:::
+
+::: tip
+Coletando estatísticas em um script? `x gpu stat` imprime apenas uso/memória ao vivo, pronto para pipes
+:::
+
+::: tip
+Precisa de capacidades do Metal, monitor e taxa de atualização? `x gpu info` omite a utilização
+:::
+
+::: tip
+No macOS, info é armazenado em cache por 1 dia; adicione `--fresh` para reexecutar system_profiler/ioreg
+:::
+
+::: tip
+Quer só o básico? `x gpu info --simple` omite os campos extras da API Metal e do IOKit
+:::
+
+
+## Exemplo
+
+Exemplo: Exibir uma visão geral completa da GPU (info + stat)
+
+```sh
+x gpu
+```
+
+Exemplo: Exibir apenas as informações estáticas de hardware da GPU
+
+```sh
+x gpu info
+```
+
+Exemplo: Exibir as informações básicas da GPU
+
+```sh
+x gpu info --simple
+```
+
+Exemplo: Forçar a atualização do cache e obter novamente as informações da GPU
+
+```sh
+x gpu info --fresh
+```
+
+Exemplo: Exibir apenas a utilização da GPU em tempo real
+
+```sh
+x gpu stat
+```
+
+## Subcomando
+
+| Nome | Descrição |
+| ------- | ------- |
+| [x gpu sum](/pt-br/mod/gpu/sum.md) | Combina "x gpu info" e "x gpu stat" em uma única saída (igual a executar "x gpu" diretamente) |
+| [x gpu info](/pt-br/mod/gpu/info.md) | Mostrar apenas as informações estáticas de hardware da GPU — sem estatísticas de utilização |
+| [x gpu stat](/pt-br/mod/gpu/stat.md) | Mostrar apenas a utilização da GPU e o uso de memória em tempo real — sem informações de hardware |

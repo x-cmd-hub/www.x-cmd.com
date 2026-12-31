@@ -311,6 +311,7 @@ x install <package>
 - [terminal-bench](/ja/terminal-bench): ターミナル環境におけるAIエージェントのベンチマーク（gitとDockerが必要）
 - [terminalGPT](/ja/terminalgpt): ターミナルでChatGPTのようなGPTを利用できます
 - [tgpt](/ja/tgpt): tgpt はクロスプラットフォームのコマンドラインインターフェース（CLI）ツールで、APIキー不要でターミナル上でAIチャットボットを利用できます。
+- [thunderbolt](/ja/thunderbolt): Thunderbird が推出的オープンソースの単一バイナリ端末 AI エージェント（thunderbolt）。bash、read、write、edit、webfetch をターミナルから直接動かせ、Anthropic、OpenAI、Google、xAI など自分で選んだモデルを接続できます。オープンソースの AI ワークスペース Thunderbolt のコマンドライン版です
 - [tlm](/ja/tlm): Ollamaで動くローカルCLI Copilot。💻🦙
 - [tmuxwatch](/ja/tmuxwatch): tmux セッションを監視するシンプルな TUI
 - [tokscale](/ja/tokscale): tokscale は、Claude Code、Codex、Cursor、Gemini CLI、OpenCode など数十の AI コーディングエージェントのトークン使用量と費用をターミナル TUI で可視化し、日次のコストレポートと任意のグローバルランキングを提供します。
@@ -375,6 +376,7 @@ x install <package>
 - [flameshot](/ja/flameshot): 強力ながら使いやすいスクリーンショットソフト
 - [immich](/ja/immich): 高性能なセルフホスト型の写真・動画管理ソリューション
 - [iterm2](/ja/iterm2): iTerm2はMac OS X向けのターミナルエミュレータで、素晴らしい機能を実現します。
+- [jasper](/ja/jasper): GitHub 向けの柔軟な高性能なイシューリーダー。条件を組み合わせ、アクティブな issue を自由に読めます
 - [lunacy](/ja/lunacy): AIツールと内蔵グラフィックで作業の流れを保つ無料のデザインソフトウェア
 - [notesmd-cli](/ja/notesmd-cli): Obsidian を起動せずに Obsidian のノートを管理できるサードパーティ製 CLI（旧 Obsidian CLI）
 - [onedrive-cli](/ja/onedrive-cli): OneDrive Personal 用のオープンソースのサードパーティ製コマンドラインクライアント。クロスプラットフォーム対応
@@ -533,6 +535,7 @@ x install <package>
 
 - [ansible](/ja/ansible): Ansible は、アプリケーションやシステムのデプロイとメンテナンスを容易にする、実に簡単な IT 自動化プラットフォームです
 - [awsesh](/ja/awsesh): AWS セッションと資格情報のマネージャーおよび SDK
+- [cf](/ja/cf): Cloudflare API 全体を扱うエージェント型 CLI。Workers、D1、R2、KV、Pages などをターミナルから管理できます
 - [cloudlist](/ja/cloudlist): Cloudlist はクラウドプロバイダーから資産を取得するためのマルチクラウドツールで、わずかな設定作業だけで複数のクラウドにまたがる一元的な資産リストを維持します
 - [cueitup](/ja/cueitup): シンプルで意図的な方法で AWS SQS キューのメッセージを調べます
 - [gws](/ja/gws): Google Workspace CLI — Drive、Gmail、Calendar、Sheets、Docs、Chat、管理者機能などのための単一のコマンドラインツール。Google Discovery Service から動的に構築されます。AI エージェントのスキルも含まれます。
@@ -1666,6 +1669,7 @@ x install <package>
 - [q](/ja/q): UDP、TCP、DoT、DoH、DoQ、ODoH に対応した小さなコマンドライン DNS クライアント。
 - [qdns](/ja/qdns): UDP、TCP、DoT、DoH、DoQ、ODoH に対応した小さく機能豊富なコマンドライン DNS クライアント。
 - [quien](/ja/quien): より優れた whois とドメインインテリジェンスのツールキット。
+- [rstream-go](/ja/rstream-go): ローカルサービスへの公開または非公開アクセスのための出射トンネル。CLI にはリモートターミナル向けの WebTTY と、コーディングエージェント向けの MCP サーバーが含まれます。
 - [rustnet](/ja/rustnet): ターミナル向けにプロセス単位のネットワーク監視と深いパケット解析を提供します。クロスプラットフォーム、サンドボックス対応。
 - [serviceman](/ja/serviceman): Mac、Linux、Windows 向けのクロスプラットフォームなサービス管理。
 - [shadowsocks-rust](/ja/shadowsocks-rust): Shadowsocks はファイアウォールの回避に役立つ高速なトンネルプロキシです
@@ -2481,6 +2485,7 @@ x install <package>
 - [rustfs-cli](/ja/rustfs-cli): Rust で書かれた S3 互換のコマンドラインクライアント
 - [rustfs](/ja/rustfs): Rust で構築された高性能な分散オブジェクトストレージシステム
 - [serve](/ja/serve): 静的サイト、シングルページアプリケーション、資産 (HTML、JavaScript、CSS、画像) を配信します
+- [sumimi](/ja/sumimi): DuckDB 上のセルフホスト型 Web アナリティクス - バイナリ 1 つとインスタンスディレクトリ 1 つだけで、Umami より 57.5 倍少ないディスク、Umami 互換の HTTP API を備える
 - [tomcat](/ja/tomcat): Apache Tomcat
 - [zola](/ja/zola): すべての機能が組み込まれた単一バイナリの高速静的サイトジェネレーター
 

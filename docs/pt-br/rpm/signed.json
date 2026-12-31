@@ -1,0 +1,85 @@
+{
+  "rpm": {
+    "spinip": {
+      "0.5.0": {
+        "fingerprint": "622e8c0586df25b66cb74eaccd71901237a4cd4cf45855e2d82259270caa5c6f",
+        "mapping": {
+          "Packages/spinip-0.5.0-1.aarch64.x-cmd-signed.rpm": "https://github.com/x-cmd-pkgbuild/spinip/releases/download/spinip-0.5.0/spinip-0.5.0-1.aarch64.x-cmd-signed.rpm",
+          "Packages/spinip-0.5.0-1.x86_64.x-cmd-signed.rpm": "https://github.com/x-cmd-pkgbuild/spinip/releases/download/spinip-0.5.0/spinip-0.5.0-1.x86_64.x-cmd-signed.rpm"
+        },
+        "files": {
+          "spinip-0.5.0-1.aarch64.rpm": {
+            "plain": "https://github.com/x-cmd-pkgbuild/spinip/releases/download/spinip-0.5.0/spinip-0.5.0-1.aarch64.rpm",
+            "published": "https://github.com/x-cmd-pkgbuild/spinip/releases/download/spinip-0.5.0/spinip-0.5.0-1.aarch64.x-cmd-signed.rpm"
+          },
+          "spinip-0.5.0-1.x86_64.rpm": {
+            "plain": "https://github.com/x-cmd-pkgbuild/spinip/releases/download/spinip-0.5.0/spinip-0.5.0-1.x86_64.rpm",
+            "published": "https://github.com/x-cmd-pkgbuild/spinip/releases/download/spinip-0.5.0/spinip-0.5.0-1.x86_64.x-cmd-signed.rpm"
+          }
+        }
+      }
+    },
+    "token-actuary": {
+      "0.1.2": {
+        "fingerprint": "862275edc5b22fac3f5cc6fc85ef27a7d144ba62dcac73e6096717cab3d69f8e",
+        "mapping": {
+          "Packages/token-actuary-0.1.2-1.aarch64.x-cmd-signed.rpm": "https://github.com/x-cmd-pkgbuild/token-actuary/releases/download/token-actuary-0.1.2/token-actuary-0.1.2-1.aarch64.x-cmd-signed.rpm",
+          "Packages/token-actuary-0.1.2-1.x86_64.x-cmd-signed.rpm": "https://github.com/x-cmd-pkgbuild/token-actuary/releases/download/token-actuary-0.1.2/token-actuary-0.1.2-1.x86_64.x-cmd-signed.rpm"
+        },
+        "files": {
+          "token-actuary-0.1.2-1.aarch64.rpm": {
+            "plain": "https://github.com/x-cmd-pkgbuild/token-actuary/releases/download/token-actuary-0.1.2/token-actuary-0.1.2-1.aarch64.rpm",
+            "published": "https://github.com/x-cmd-pkgbuild/token-actuary/releases/download/token-actuary-0.1.2/token-actuary-0.1.2-1.aarch64.x-cmd-signed.rpm"
+          },
+          "token-actuary-0.1.2-1.x86_64.rpm": {
+            "plain": "https://github.com/x-cmd-pkgbuild/token-actuary/releases/download/token-actuary-0.1.2/token-actuary-0.1.2-1.x86_64.rpm",
+            "published": "https://github.com/x-cmd-pkgbuild/token-actuary/releases/download/token-actuary-0.1.2/token-actuary-0.1.2-1.x86_64.x-cmd-signed.rpm"
+          }
+        }
+      }
+    },
+    "zhhz": {
+      "0.8.4": {
+        "fingerprint": "bbe6a992822b883c9e6dcd8c73da04bc370ca7a4ec50d8b09d584556147c6cc7",
+        "mapping": {
+          "Packages/zhhz-0.8.4-1.aarch64.x-cmd-signed.rpm": "https://github.com/x-cmd-pkgbuild/zhhz/releases/download/zhhz-0.8.4/zhhz-0.8.4-1.aarch64.x-cmd-signed.rpm",
+          "Packages/zhhz-0.8.4-1.x86_64.x-cmd-signed.rpm": "https://github.com/x-cmd-pkgbuild/zhhz/releases/download/zhhz-0.8.4/zhhz-0.8.4-1.x86_64.x-cmd-signed.rpm"
+        },
+        "files": {
+          "zhhz-0.8.4-1.aarch64.rpm": {
+            "plain": "https://github.com/x-cmd-pkgbuild/zhhz/releases/download/zhhz-0.8.4/zhhz-0.8.4-1.aarch64.rpm",
+            "published": "https://github.com/x-cmd-pkgbuild/zhhz/releases/download/zhhz-0.8.4/zhhz-0.8.4-1.aarch64.x-cmd-signed.rpm"
+          },
+          "zhhz-0.8.4-1.x86_64.rpm": {
+            "plain": "https://github.com/x-cmd-pkgbuild/zhhz/releases/download/zhhz-0.8.4/zhhz-0.8.4-1.x86_64.rpm",
+            "published": "https://github.com/x-cmd-pkgbuild/zhhz/releases/download/zhhz-0.8.4/zhhz-0.8.4-1.x86_64.x-cmd-signed.rpm"
+          }
+        }
+      }
+    },
+    "fd": {
+      "full": {
+        "fingerprint": "b95a0183e33ce4473aa28551e951ac04973354027fd91946033e275a348856af",
+        "mapping": {},
+        "files": {}
+      }
+    },
+    "resvg": {
+      "dev": {
+        "fingerprint": "f1ee5dc0980e6737e889c4bb51246bff2582392385a3e84d3914b5755888d673",
+        "mapping": {},
+        "files": {}
+      },
+      "v0.51.1": {
+        "fingerprint": "749349635c2c2a0aa6ddb6e95a2f75a435e279b8253919d4f13b4d4ca6823b9a",
+        "mapping": {},
+        "files": {}
+      },
+      "v0.51.0": {
+        "fingerprint": "009718e937233790cffa69fb0e25e8ba469c66ce560beacffa6832c1efed8ff6",
+        "mapping": {},
+        "files": {}
+      }
+    }
+  }
+}

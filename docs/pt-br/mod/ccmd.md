@@ -1,0 +1,87 @@
+---
+url: /pt-br/mod/ccmd.md
+---
+# x ccmd
+
+Armazena em cache os resultados da execução de comandos para evitar reexecutar comandos
+
+demorados.
+
+Suporta tempo de expiração do cache (formato n[smhdw]), invalidação e atualização
+
+automáticas.
+
+Ideal para operações lentas como curl ou consultas complexas.
+
+
+::: tip **Execução padrão**: `x ccmd -- <command>` armazena em cache diretamente a saída do
+comando
+
+**Unidades de tempo**: s(segundo), m(minuto), h(hora), d(dia), s(semana) - padrão 1d
+
+**Exemplo**: `x ccmd 1h -- curl https://api.example.com/data`
+
+
+
+**Nota**: o separador -- é obrigatório ao usar o subcomando exec, para separar os
+
+argumentos do ccmd do comando a executar
+:::
+
+
+## Exemplo
+
+Exemplo: armazenar em cache o resultado do comando ls (padrão 1 dia)
+
+```sh
+x ccmd -- ls -la
+```
+
+Exemplo: armazenar em cache uma requisição HTTP por 1 hora
+
+```sh
+x ccmd 1h -- curl https://httpbin.org/get
+```
+
+Exemplo: armazenar em cache uma consulta de geolocalização de IP por 30 minutos
+
+```sh
+x ccmd 30m -- x ips geo 1.1.1.1
+```
+
+Exemplo: ver o caminho do cache do comando curl
+
+```sh
+x ccmd which curl
+```
+
+Exemplo: limpar o cache do comando curl
+
+```sh
+x ccmd invalidate curl
+```
+
+Exemplo: limpar todos os caches
+
+```sh
+x ccmd clear
+```
+
+Exemplo: usar um diretório de cache personalizado
+
+```sh
+x ccmd setup /tmp/my-cache
+```
+
+## Subcomando
+
+| Nome | Descrição |
+| ------- | ------- |
+| [x ccmd which](/pt-br/mod/ccmd/which.md) | Ver o caminho do arquivo de cache para o comando especificado |
+| [x ccmd clear](/pt-br/mod/ccmd/clear.md) | Limpar todos os arquivos de cache |
+| [x ccmd invalidate](/pt-br/mod/ccmd/invalidate.md) | Invalidar o cache do comando especificado, será regenerado na próxima execução |
+| [x ccmd setup](/pt-br/mod/ccmd/setup.md) | Definir um diretório de cache personalizado (por padrão usa o diretório temporário do sistema) |
+| [x ccmd teardown](/pt-br/mod/ccmd/teardown.md) | Limpar e remover a configuração de diretório de cache personalizado |
+| [x ccmd exec](/pt-br/mod/ccmd/exec.md) | Executar o comando e armazenar o resultado em cache (subcomando padrão) |
+| [x ccmd v1](/pt-br/mod/ccmd/v1.md) | Interface da API v1 (uso interno) |
+| [x ccmd _x_cmd_advise_json](/pt-br/mod/ccmd/_x_cmd_advise_json.md) | Gerar o JSON do advise (uso interno) |

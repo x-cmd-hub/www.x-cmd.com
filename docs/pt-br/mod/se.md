@@ -1,0 +1,72 @@
+---
+url: /pt-br/mod/se.md
+---
+# x se
+
+Pesquisar e navegar no Stack Exchange
+
+## Exemplo
+
+Exemplo: pesquisar perguntas sobre 'how to use jq'
+
+```sh
+x se search "how to use jq"
+```
+
+Exemplo: pesquisar perguntas de bash no Ask Ubuntu
+
+```sh
+x se :au "bash loop"
+```
+
+Exemplo: pesquisar python json no Stack Overflow
+
+```sh
+x se :so "python json"
+```
+
+Exemplo: obter resposta da pergunta com ID 75261408
+
+```sh
+x se question 75261408
+```
+
+Exemplo: ver interativamente as respostas da pergunta
+
+```sh
+x se question --app 75261408
+```
+
+Exemplo: obter todas as respostas da pergunta
+
+```sh
+x se question --showall 75261408
+```
+
+Exemplo: obter a resposta por ID
+
+```sh
+x se answer 75261409
+```
+
+Exemplo: listar todos os sites suportados
+
+```sh
+x se site ls
+```
+
+Exemplo: ver o domínio do site stackoverflow
+
+```sh
+x se site domain stackoverflow
+```
+
+## Subcomando
+
+| Nome | Descrição |
+| ------- | ------- |
+| [x se search](/pt-br/mod/se/search.md) | Pesquisar as perguntas que atendem a certos critérios |
+| [x se question](/pt-br/mod/se/question.md) | Obter a resposta da pergunta |
+| [x se answer](/pt-br/mod/se/answer.md) | Obter a resposta indicada |
+| [x se site](/pt-br/mod/se/site.md) | Ver a lista de sites |
+| [x se ddgo](/pt-br/mod/se/ddgo.md) | Pesquisar informações relevantes no site Stack Exchange usando DuckDuckGo |
