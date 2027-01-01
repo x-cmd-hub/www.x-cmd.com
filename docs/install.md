@@ -312,6 +312,7 @@ x install <package>
 - [terminalGPT](/terminalgpt): Get GPT like chatGPT on your terminal
 - [tgpt](/tgpt): tgpt is a cross-platform command-line interface (CLI) tool that allows you to use AI chatbot in your Terminal without requiring API keys.
 - [thunderbolt](/thunderbolt): The open-source single-binary terminal AI agent from Thunderbird (thunderbolt) - drive bash, read, write, edit and webfetch straight from your terminal and bring your own Anthropic, OpenAI, Google or xAI models; it is the command-line end of the open-source Thunderbolt AI workspace
+- [tingo](/tingo): Transcribe Chinese meetings locally with speaker labels and timestamps, and optionally generate minutes with an LLM. Requires Python 3.11+ and FFmpeg.
 - [tlm](/tlm): Local CLI Copilot, powered by Ollama. 💻🦙
 - [tmuxwatch](/tmuxwatch): A simple TUI to watch tmux sessions
 - [tokscale](/tokscale): tokscale tracks token usage and spend across AI coding agents — Claude Code, Codex, Cursor, Gemini CLI, OpenCode and dozens more — in a terminal TUI, with per-day cost reports and an optional global leaderboard.

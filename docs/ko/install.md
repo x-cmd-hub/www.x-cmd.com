@@ -312,6 +312,7 @@ x install <package>
 - [terminalGPT](/ko/terminalgpt): 터미널에서 ChatGPT처럼 GPT를 사용하세요
 - [tgpt](/ko/tgpt): tgpt은 API 키 없이 터미널에서 AI 챗봇을 사용할 수 있게 해주는 크로스 플랫폼 명령줄 인터페이스(CLI) 도구입니다.
 - [thunderbolt](/ko/thunderbolt): Thunderbird의 오픈 소스 단일 바이너리 터미널 AI 에이전트(thunderbolt) — bash, read, write, edit, webfetch를 터미널에서 바로 구동하고 Anthropic, OpenAI, Google, xAI 등 원하는 모델을 연결하세요. 오픈 소스 AI 워크스페이스 Thunderbolt의 명령줄 버전입니다
+- [tingo](/ko/tingo): 회의 녹음을 로컬에서 속기하며 화자 라벨과 타임스탬프를 붙입니다. 필요하면 대규모 언어 모델로 회의록을 생성할 수도 있습니다. Python 3.11+와 FFmpeg가 필요합니다.
 - [tlm](/ko/tlm): Ollama를 기반으로 한 로컬 CLI Copilot. 💻🦙
 - [tmuxwatch](/ko/tmuxwatch): tmux 세션을 관찰하기 위한 간단한 TUI
 - [tokscale](/ko/tokscale): tokscale는 터미널 TUI에서 Claude Code, Codex, Cursor, Gemini CLI, OpenCode 등 수십 개 AI 코딩 에이전트의 토큰 사용량과 비용을 추적하며, 일일 비용 보고와 선택적 글로벌 리더보드를 제공합니다.

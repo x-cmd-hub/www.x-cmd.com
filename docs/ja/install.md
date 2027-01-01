@@ -312,6 +312,7 @@ x install <package>
 - [terminalGPT](/ja/terminalgpt): ターミナルでChatGPTのようなGPTを利用できます
 - [tgpt](/ja/tgpt): tgpt はクロスプラットフォームのコマンドラインインターフェース（CLI）ツールで、APIキー不要でターミナル上でAIチャットボットを利用できます。
 - [thunderbolt](/ja/thunderbolt): Thunderbird が推出的オープンソースの単一バイナリ端末 AI エージェント（thunderbolt）。bash、read、write、edit、webfetch をターミナルから直接動かせ、Anthropic、OpenAI、Google、xAI など自分で選んだモデルを接続できます。オープンソースの AI ワークスペース Thunderbolt のコマンドライン版です
+- [tingo](/ja/tingo): 会議音声をローカルで文字起こしし、話者ラベルとタイムスタンプを付与します。必要に応じて大規模言語モデルで議事録を生成することもできます。Python 3.11+ と FFmpeg が必要です。
 - [tlm](/ja/tlm): Ollamaで動くローカルCLI Copilot。💻🦙
 - [tmuxwatch](/ja/tmuxwatch): tmux セッションを監視するシンプルな TUI
 - [tokscale](/ja/tokscale): tokscale は、Claude Code、Codex、Cursor、Gemini CLI、OpenCode など数十の AI コーディングエージェントのトークン使用量と費用をターミナル TUI で可視化し、日次のコストレポートと任意のグローバルランキングを提供します。
